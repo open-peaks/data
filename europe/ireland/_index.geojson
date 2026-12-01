@@ -30,6 +30,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.466667,
+          54.366667
+        ]
+      },
+      "properties": {
+        "feet": 1739,
+        "meters": 530,
+        "latitude": 54.366667,
+        "longitude": -8.466667,
+        "name": "Benbulben",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Ireland"
+        ],
+        "countries": [
+          "Ireland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.75,
           52.0
         ]
@@ -42,7 +69,7 @@
         "name": "Carrantuohill",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
-          "Ireland "
+          "Ireland"
         ],
         "countries": [
           "Ireland"
@@ -81,19 +108,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.711914,
-          53.761702
+          -9.6584,
+          53.7595
         ]
       },
       "properties": {
         "feet": 2493,
         "meters": 760,
-        "latitude": 53.761702,
-        "longitude": -9.711914,
+        "latitude": 53.7595,
+        "longitude": -9.6584,
         "name": "Croagh Patrick",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
-          "Ireland "
+          "Ireland"
+        ],
+        "countries": [
+          "Ireland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.15,
+          53.155
+        ]
+      },
+      "properties": {
+        "feet": 1650,
+        "meters": 503,
+        "latitude": 53.155,
+        "longitude": -6.15,
+        "name": "Great Sugar Loaf",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Ireland"
+        ],
+        "countries": [
+          "Ireland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.57463,
+          54.25891
+        ]
+      },
+      "properties": {
+        "feet": 1078,
+        "meters": 329,
+        "latitude": 54.25891,
+        "longitude": -8.57463,
+        "name": "Knocknarea",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Ireland"
+        ],
+        "countries": [
+          "Ireland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.463,
+          52.966
+        ]
+      },
+      "properties": {
+        "feet": 3035,
+        "meters": 925,
+        "latitude": 52.966,
+        "longitude": -6.463,
+        "name": "Lugnaquilla",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Ireland"
         ],
         "countries": [
           "Ireland"
@@ -146,6 +254,33 @@
         ],
         "continent": "Europe",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.681389,
+          54.638056
+        ]
+      },
+      "properties": {
+        "feet": 1972,
+        "meters": 601,
+        "latitude": 54.638056,
+        "longitude": -8.681389,
+        "name": "Slieve League",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Ireland"
+        ],
+        "countries": [
+          "Ireland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

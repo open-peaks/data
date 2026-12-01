@@ -8,8 +8,10 @@
     ]
   },
   "properties": {
-    "feet": 9 150,
+    "feet": 9150,
     "meters": 2789,
+    "latitude": 44.77528,
+    "longitude": 5.83944,
     "name": "Obiou",
     "regions": [
       "Southern Alps"
@@ -18,7 +20,7 @@
       "France"
     ],
     "continent": "Europe",
-    "marker-size": "small",
+    "marker-size": "medium",
     "marker-symbol": "triangle"
   }
 }

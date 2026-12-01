@@ -29,6 +29,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          160.6,
+          55.966667
+        ]
+      },
+      "properties": {
+        "feet": 9455,
+        "meters": 2882,
+        "latitude": 55.966667,
+        "longitude": 160.6,
+        "name": "Bezymianny",
+        "regions": [
+          "Zagros Mountains",
+          "South Central Zagros"
+        ],
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           146.033,
           65.1833
         ]

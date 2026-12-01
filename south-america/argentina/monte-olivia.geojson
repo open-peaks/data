@@ -3,8 +3,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      -68.1738,
+      -54.7497
     ]
   },
   "properties": {
@@ -18,6 +18,8 @@
     ],
     "continent": "South America",
     "marker-size": "small",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "latitude": -54.7497,
+    "longitude": -68.1738
   }
 }

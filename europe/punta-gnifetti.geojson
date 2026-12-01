@@ -1,12 +1,6 @@
 {
   "type": "Feature",
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      null,
-      null
-    ]
-  },
+  "geometry": null,
   "properties": {
     "feet": 14957,
     "meters": 4559,
@@ -17,6 +11,10 @@
     ],
     "continent": "Europe",
     "marker-size": "large",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ]
   }
 }

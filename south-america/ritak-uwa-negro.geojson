@@ -1,18 +1,15 @@
 {
   "type": "Feature",
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      null,
-      null
-    ]
-  },
+  "geometry": null,
   "properties": {
     "feet": 17388,
     "meters": 5300,
     "name": "Ritak'uwa Negro",
     "continent": "South America",
     "marker-size": "large",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "Colombia"
+    ]
   }
 }

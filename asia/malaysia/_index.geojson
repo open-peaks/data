@@ -29,6 +29,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.893082,
+          4.102006
+        ]
+      },
+      "properties": {
+        "feet": 5741,
+        "meters": 1750,
+        "latitude": 4.102006,
+        "longitude": 114.893082,
+        "name": "Gunung Api",
+        "regions": [
+          "Malay Archipelago",
+          "Borneo"
+        ],
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           101.342441,
           5.134334
         ]
@@ -134,6 +161,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.929953,
+          4.045649
+        ]
+      },
+      "properties": {
+        "feet": 7795,
+        "meters": 2376,
+        "latitude": 4.045649,
+        "longitude": 114.929953,
+        "name": "Gunung Mulu",
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.0,
           3.25
         ]
@@ -184,6 +234,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          102.234994,
+          4.633049
+        ]
+      },
+      "properties": {
+        "feet": 7175,
+        "meters": 2187,
+        "latitude": 4.633049,
+        "longitude": 102.234994,
+        "name": "Gunung Tahan",
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           101.340637,
           4.743413
         ]
@@ -200,6 +273,32 @@
         ],
         "countries": [
           "Malaysia",
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.373682,
+          4.760861
+        ]
+      },
+      "properties": {
+        "feet": 7113,
+        "meters": 2168,
+        "latitude": 4.760861,
+        "longitude": 101.373682,
+        "name": "Gunung Yong Yap",
+        "regions": [
+          "Malay Archipelago"
+        ],
+        "countries": [
           "Malaysia"
         ],
         "continent": "Asia",
@@ -275,6 +374,33 @@
         "latitude": 6.21667,
         "longitude": 116.65,
         "name": "Tambuyukon",
+        "regions": [
+          "Malay Archipelago",
+          "Borneo"
+        ],
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.516667,
+          5.55
+        ]
+      },
+      "properties": {
+        "feet": 8669,
+        "meters": 2642,
+        "latitude": 5.55,
+        "longitude": 116.516667,
+        "name": "Trusmadi",
         "regions": [
           "Malay Archipelago",
           "Borneo"

@@ -3,20 +3,25 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      92.387616,
+      27.794848
     ]
   },
   "properties": {
     "feet": 21286,
     "meters": 6488,
+    "latitude": 27.794848,
+    "longitude": 92.387616,
     "name": "Gori Chen",
     "regions": [
-      "Himalaya ",
+      "Himalaya",
       "Assam Himalaya"
     ],
     "continent": "Asia",
     "marker-size": "large",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "India"
+    ]
   }
 }

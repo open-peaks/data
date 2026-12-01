@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -99.258056,
+          19.2075
+        ]
+      },
+      "properties": {
+        "feet": 12992,
+        "meters": 3960,
+        "latitude": 19.2075,
+        "longitude": -99.258056,
+        "name": "Ajusco",
+        "regions": [
+          "Mexican Ranges",
+          "Cordillera Neovolcanica"
+        ],
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -104.508333,
           21.125
         ]
@@ -52,6 +79,29 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.147825,
+          19.494185
+        ]
+      },
+      "properties": {
+        "feet": 14052,
+        "meters": 4283,
+        "latitude": 19.494185,
+        "longitude": -97.147825,
+        "name": "Cofre De Perote",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -167,6 +217,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -98.031944,
+          19.230833
+        ]
+      },
+      "properties": {
+        "feet": 14640,
+        "meters": 4462,
+        "latitude": 19.230833,
+        "longitude": -98.031944,
+        "name": "Malinche",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -103.633,
           19.55
         ]
@@ -186,6 +259,56 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.755608,
+          19.108761
+        ]
+      },
+      "properties": {
+        "feet": 15197,
+        "meters": 4632,
+        "latitude": 19.108761,
+        "longitude": -99.755608,
+        "name": "Nevado de Toluca",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre Occidental"
+        ],
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.375,
+          30.990833
+        ]
+      },
+      "properties": {
+        "feet": 10157,
+        "meters": 3096,
+        "latitude": 30.990833,
+        "longitude": -115.375,
+        "name": "Picacho del Diablo",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -321,6 +444,34 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.1058,
+          15.1334
+        ]
+      },
+      "properties": {
+        "feet": 13425,
+        "meters": 4092,
+        "latitude": 15.1334,
+        "longitude": -92.1058,
+        "name": "Tacana",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre del Sur"
+        ],
+        "countries": [
+          "Mexico",
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

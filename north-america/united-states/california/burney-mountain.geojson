@@ -9,8 +9,6 @@
   },
   "properties": {
     "feet": 7863,
-    "latitude": 40.806569,
-    "longitude": -121.627931,
     "name": "Burney Mountain",
     "regions": [
       "Pacific Ranges",
@@ -23,7 +21,10 @@
       "United States"
     ],
     "continent": "North America",
-    "marker-size": "small",
-    "marker-symbol": "triangle"
+    "marker-size": "medium",
+    "marker-symbol": "triangle",
+    "meters": 2397,
+    "latitude": 40.806569,
+    "longitude": -121.627931
   }
 }

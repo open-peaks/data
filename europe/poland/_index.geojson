@@ -34,15 +34,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.2344,
-          49.3426
+          19.3956,
+          49.5739
         ]
       },
       "properties": {
         "feet": 3028,
         "meters": 923,
-        "latitude": 49.3426,
-        "longitude": 19.2344,
+        "latitude": 49.5739,
+        "longitude": 19.3956,
         "name": "Beskid Krzyżowski",
         "regions": [
           "Eastern Europe Ranges",
@@ -62,15 +62,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.052795,
-          49.240914
+          19.903306,
+          49.230944
         ]
       },
       "properties": {
         "feet": 6877,
         "meters": 2096,
-        "latitude": 49.240914,
-        "longitude": 20.052795,
+        "latitude": 49.230944,
+        "longitude": 19.903306,
         "name": "Ciemniak",
         "regions": [
           "Eastern Europe Ranges",
@@ -113,15 +113,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.151,
-          49.3354
+          19.933889,
+          49.250556
+        ]
+      },
+      "properties": {
+        "feet": 6263,
+        "meters": 1909,
+        "latitude": 49.250556,
+        "longitude": 19.933889,
+        "name": "Giewont",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.253,
+          49.5652
         ]
       },
       "properties": {
         "feet": 4029,
         "meters": 1228,
-        "latitude": 49.3354,
-        "longitude": 20.151,
+        "latitude": 49.5652,
+        "longitude": 20.253,
         "name": "Gorc",
         "regions": [
           "Eastern Europe Ranges",
@@ -222,6 +249,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.0286,
+          49.2183
+        ]
+      },
+      "properties": {
+        "feet": 7516,
+        "meters": 2291,
+        "latitude": 49.2183,
+        "longitude": 20.0286,
+        "name": "Kozi Wierch",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.897222,
           49.241667
         ]
@@ -277,15 +331,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1906,
-          49.3138
+          20.055,
+          49.1925
+        ]
+      },
+      "properties": {
+        "feet": 6785,
+        "meters": 2068,
+        "latitude": 49.1925,
+        "longitude": 20.055,
+        "name": "Mnich",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.318333,
+          49.527222
         ]
       },
       "properties": {
         "feet": 5108,
         "meters": 1557,
-        "latitude": 49.3138,
-        "longitude": 19.1906,
+        "latitude": 49.527222,
+        "longitude": 19.318333,
         "name": "Pilsko",
         "regions": [
           "Eastern Europe Ranges",
@@ -332,6 +413,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.088056,
+          49.179444
+        ]
+      },
+      "properties": {
+        "feet": 8199,
+        "meters": 2499,
+        "latitude": 49.179444,
+        "longitude": 20.088056,
+        "name": "Rysy",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.849,
           50.207
         ]
@@ -345,6 +453,59 @@
         "countries": [
           "Poland",
           "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.008747,
+          49.219608
+        ]
+      },
+      "properties": {
+        "feet": 7549,
+        "meters": 2301,
+        "latitude": 49.219608,
+        "longitude": 20.008747,
+        "name": "Swinica",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.738056,
+          49.069444
+        ]
+      },
+      "properties": {
+        "feet": 4416,
+        "meters": 1346,
+        "latitude": 49.069444,
+        "longitude": 22.738056,
+        "name": "Tarnica",
+        "regions": [
+          "Eastern Europe Ranges"
+        ],
+        "countries": [
+          "Poland"
         ],
         "continent": "Europe",
         "marker-size": "medium",

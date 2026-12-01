@@ -1,6 +1,31 @@
 {
   "type": "FeatureCollection",
   "features": [
-
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.775315,
+          22.303332
+        ]
+      },
+      "properties": {
+        "feet": 10535,
+        "meters": 3211,
+        "latitude": 22.303332,
+        "longitude": 103.775315,
+        "name": "Fan Si Pan",
+        "regions": [
+          "Southeast Asia"
+        ],
+        "countries": [
+          "Vietnam"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
   ]
 }

@@ -3,20 +3,26 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      87.01601,
+      27.95745
     ]
   },
   "properties": {
     "feet": 22106,
     "meters": 6738,
+    "latitude": 27.95745,
+    "longitude": 87.01601,
     "name": "Pethangtse",
     "regions": [
-      "Himalaya ",
+      "Himalaya",
       "Central Nepal Himalaya"
     ],
     "continent": "Asia",
     "marker-size": "large",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "Nepal",
+      "People's Republic of China"
+    ]
   }
 }

@@ -9,8 +9,6 @@
   },
   "properties": {
     "feet": 4750,
-    "latitude": 11.9167,
-    "longitude": 18.2,
     "name": "Mount Guera",
     "regions": [
       "Sahara Desert Ranges"
@@ -19,7 +17,10 @@
       "Chad"
     ],
     "continent": "Africa",
-    "marker-size": "small",
-    "marker-symbol": "triangle"
+    "marker-size": "medium",
+    "marker-symbol": "triangle",
+    "meters": 1448,
+    "latitude": 11.9167,
+    "longitude": 18.2
   }
 }

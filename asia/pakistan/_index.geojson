@@ -18,7 +18,7 @@
         "name": "Baintha Brakk",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -33,15 +33,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.648,
-          76.6697
+          76.66975,
+          35.647969
         ]
       },
       "properties": {
         "feet": 23835,
         "meters": 7265,
-        "latitude": 76.6697,
-        "longitude": 35.648,
+        "latitude": 35.647969,
+        "longitude": 76.66975,
         "name": "Baltoro Kangri",
         "countries": [
           "Pakistan"
@@ -68,7 +68,7 @@
         "name": "Batura II",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -95,7 +95,7 @@
         "name": "Batura",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -122,7 +122,7 @@
         "name": "Bei Tip",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -149,7 +149,7 @@
         "name": "Broad Peak",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -176,7 +176,34 @@
         "name": "Chogolisa",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
+        ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.848811,
+          36.4476
+        ]
+      },
+      "properties": {
+        "feet": 23687,
+        "meters": 7220,
+        "latitude": 36.4476,
+        "longitude": 71.848811,
+        "name": "Darban Zom",
+        "regions": [
+          "Central Asia Ranges",
+          "Hindu Kush"
         ],
         "countries": [
           "Pakistan"
@@ -214,6 +241,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          76.457222,
+          35.425278
+        ]
+      },
+      "properties": {
+        "feet": 21151,
+        "meters": 6447,
+        "latitude": 35.425278,
+        "longitude": 76.457222,
+        "name": "Drifika",
+        "regions": [
+          "Central Asia Ranges",
+          "Karakoram"
+        ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           76.653028,
           35.757831
         ]
@@ -226,10 +280,38 @@
         "name": "Gasherbrum II",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.641944,
+          35.759444
+        ]
+      },
+      "properties": {
+        "feet": 26089,
+        "meters": 7952,
+        "latitude": 35.759444,
+        "longitude": 76.641944,
+        "name": "Gasherbrum III",
+        "regions": [
+          "Central Asia Ranges",
+          "Karakoram"
+        ],
+        "countries": [
+          "Pakistan",
+          "China"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -253,7 +335,7 @@
         "name": "Gasherbrum IV",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan",
@@ -281,7 +363,34 @@
         "name": "Gasherbrum",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
+        ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.183333,
+          35.766667
+        ]
+      },
+      "properties": {
+        "feet": 20623,
+        "meters": 6286,
+        "latitude": 35.766667,
+        "longitude": 76.183333,
+        "name": "Great Trango Tower",
+        "regions": [
+          "Central Asia Ranges",
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -302,13 +411,13 @@
       },
       "properties": {
         "feet": 24291,
-        "meters": 4800,
+        "meters": 7404,
         "latitude": 35.7167,
         "longitude": 74.1667,
         "name": "Haramosh Kutwal Galli",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -335,7 +444,7 @@
         "name": "Haramosh Peak",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan",
@@ -363,7 +472,7 @@
         "name": "Istor-o-Nal",
         "regions": [
           "Central Asia Ranges",
-          "Hindu Kush "
+          "Hindu Kush"
         ],
         "countries": [
           "Pakistan",
@@ -414,11 +523,38 @@
         "name": "K2",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.418333,
+          36.205
+        ]
+      },
+      "properties": {
+        "feet": 25459,
+        "meters": 7760,
+        "latitude": 36.205,
+        "longitude": 75.418333,
+        "name": "Kanjut Sar",
+        "regions": [
+          "Central Asia Ranges",
+          "Karakoram"
+        ],
+        "countries": [
+          "Pakistan"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -442,7 +578,7 @@
         "name": "Karakoram Pass",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan",
@@ -470,7 +606,7 @@
         "name": "Khiangyang Kish",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -485,19 +621,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.0,
-          36.5833
+          73.240556,
+          36.730833
         ]
       },
       "properties": {
         "feet": 22603,
         "meters": 6889,
-        "latitude": 36.5833,
-        "longitude": 73.0,
+        "latitude": 36.730833,
+        "longitude": 73.240556,
         "name": "Koyo Zom",
         "regions": [
           "Central Asia Ranges",
-          "Hindu Kush "
+          "Hindu Kush"
+        ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.090156,
+          36.72003
+        ]
+      },
+      "properties": {
+        "feet": 21916,
+        "meters": 6680,
+        "latitude": 36.72003,
+        "longitude": 74.090156,
+        "name": "Koz Sar",
+        "regions": [
+          "Central Asia Ranges",
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -524,7 +687,7 @@
         "name": "Lady Finger",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan",
@@ -552,7 +715,7 @@
         "name": "Laila Peak",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -567,19 +730,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.302795,
-          35.42207
+          76.5975,
+          35.4475
         ]
       },
       "properties": {
         "feet": 23100,
         "meters": 7041,
-        "latitude": 35.42207,
-        "longitude": 76.302795,
+        "latitude": 35.4475,
+        "longitude": 76.5975,
         "name": "Link Sar",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -594,19 +757,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.726587,
-          34.82761
+          73.724328,
+          34.805903
         ]
       },
       "properties": {
         "feet": 17356,
         "meters": 5290,
-        "latitude": 34.82761,
-        "longitude": 73.726587,
+        "latitude": 34.805903,
+        "longitude": 73.724328,
         "name": "Malika Parbat",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -633,7 +796,34 @@
         "name": "Masherbrum",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
+        ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.48,
+          35.7
+        ]
+      },
+      "properties": {
+        "feet": 19767,
+        "meters": 6025,
+        "latitude": 35.7,
+        "longitude": 76.48,
+        "name": "Mitre Peak",
+        "regions": [
+          "Central Asia Ranges",
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -660,7 +850,7 @@
         "name": "Muztagh Tower",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -686,7 +876,7 @@
         "longitude": 74.591804,
         "name": "Nanga Parbat",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Punjab Himalaya"
         ],
         "countries": [
@@ -714,7 +904,7 @@
         "name": "Rakaposhi",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -741,7 +931,7 @@
         "name": "Saltoro Kangri",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -768,7 +958,7 @@
         "name": "Saraghrar",
         "regions": [
           "Central Asia Ranges",
-          "Hindu Kush "
+          "Hindu Kush"
         ],
         "countries": [
           "Pakistan"
@@ -795,7 +985,7 @@
         "name": "Sherpi Kangri",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -821,7 +1011,7 @@
         "longitude": 74.653398,
         "name": "Shisper Pak",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "Pakistan"
@@ -848,7 +1038,7 @@
         "name": "Sia Kangri",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan"
@@ -875,7 +1065,7 @@
         "name": "Singhi Kangri",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "Pakistan",
@@ -902,8 +1092,31 @@
         "longitude": 76.4217,
         "name": "Skil Brum",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.964287,
+          36.056905
+        ]
+      },
+      "properties": {
+        "feet": 23054,
+        "meters": 7027,
+        "latitude": 36.056905,
+        "longitude": 74.964287,
+        "name": "Spantik Peak",
         "countries": [
           "Pakistan"
         ],
@@ -929,7 +1142,7 @@
         "name": "Tirich Mir",
         "regions": [
           "Central Asia Ranges",
-          "Hindu Kush "
+          "Hindu Kush"
         ],
         "countries": [
           "Pakistan"

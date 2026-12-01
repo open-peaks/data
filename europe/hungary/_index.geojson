@@ -46,6 +46,29 @@
         "marker-size": "medium",
         "marker-symbol": "triangle"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.383333,
+          46.183333
+        ]
+      },
+      "properties": {
+        "feet": 2238,
+        "meters": 682,
+        "latitude": 46.183333,
+        "longitude": 18.383333,
+        "name": "Zengõ",
+        "countries": [
+          "Hungary"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

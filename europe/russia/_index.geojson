@@ -114,6 +114,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          100.597055,
+          51.718833
+        ]
+      },
+      "properties": {
+        "feet": 11453,
+        "meters": 3491,
+        "latitude": 51.718833,
+        "longitude": 100.597055,
+        "name": "Munkhu Sardyk",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           60.0,
           65.0
         ]

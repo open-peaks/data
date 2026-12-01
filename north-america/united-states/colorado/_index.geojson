@@ -1051,8 +1051,8 @@
         ]
       },
       "properties": {
-        "feet": 13951,
-        "meters": 4346,
+        "feet": 13950,
+        "meters": 4252,
         "latitude": 38.9149,
         "longitude": -106.437,
         "name": "Ice Mountain",
@@ -1342,6 +1342,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.780341,
+          37.862217
+        ]
+      },
+      "properties": {
+        "feet": 13661,
+        "meters": 4164,
+        "latitude": 37.862217,
+        "longitude": -107.780341,
+        "name": "Lookout Peak",
+        "regions": [
+          "Rocky Mountains",
+          "San Juan Mountains"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.672,
           40.6903
         ]
@@ -1461,15 +1491,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.239,
-          38.656
+          -106.246111,
+          38.674167
         ]
       },
       "properties": {
         "feet": 14269,
         "meters": 4349,
-        "latitude": 38.656,
-        "longitude": -106.239,
+        "latitude": 38.674167,
+        "longitude": -106.246111,
         "name": "Mount Antero",
         "regions": [
           "Rocky Mountains",

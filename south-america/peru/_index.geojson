@@ -60,6 +60,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.633333,
+          -8.95
+        ]
+      },
+      "properties": {
+        "feet": 19767,
+        "meters": 6025,
+        "latitude": -8.95,
+        "longitude": -77.633333,
+        "name": "Artesonraju",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.2308,
           -13.7881
         ]
@@ -303,15 +330,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.3,
-          -9.53333
+          -77.31,
+          -9.515833
         ]
       },
       "properties": {
         "feet": 20981,
         "meters": 6395,
-        "latitude": -9.53333,
-        "longitude": -77.3,
+        "latitude": -9.515833,
+        "longitude": -77.31,
         "name": "Huantsan",
         "regions": [
           "Andes",
@@ -357,6 +384,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.370889,
+          -9.408944
+        ]
+      },
+      "properties": {
+        "feet": 17785,
+        "meters": 5421,
+        "latitude": -9.408944,
+        "longitude": -77.370889,
+        "name": "Huapi",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.604246,
           -9.121504
         ]
@@ -384,6 +438,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.4059,
+          -9.39268
+        ]
+      },
+      "properties": {
+        "feet": 18143,
+        "meters": 5530,
+        "latitude": -9.39268,
+        "longitude": -77.4059,
+        "name": "Ishinca",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -76.4319,
           -10.3297
         ]
@@ -394,6 +475,33 @@
         "latitude": -10.3297,
         "longitude": -76.4319,
         "name": "Jirishanca",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3033,
+          -9.45
+        ]
+      },
+      "properties": {
+        "feet": 17474,
+        "meters": 5326,
+        "latitude": -9.45,
+        "longitude": -77.3033,
+        "name": "Maparaju",
         "regions": [
           "Andes",
           "Peruvian Andes"
@@ -492,15 +600,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.050668,
-          -11.96649
+          -75.991667,
+          -11.991667
         ]
       },
       "properties": {
         "feet": 18865,
         "meters": 5750,
-        "latitude": -11.96649,
-        "longitude": -76.050668,
+        "latitude": -11.991667,
+        "longitude": -75.991667,
         "name": "Pariacaca",
         "regions": [
           "Andes",
@@ -546,15 +654,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.008099,
-          -13.177526
+          -77.63252,
+          -9.009614
+        ]
+      },
+      "properties": {
+        "feet": 18871,
+        "meters": 5752,
+        "latitude": -9.009614,
+        "longitude": -77.63252,
+        "name": "Pisco",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.819167,
+          -13.249167
         ]
       },
       "properties": {
         "feet": 19915,
         "meters": 6070,
-        "latitude": -13.177526,
-        "longitude": -73.008099,
+        "latitude": -13.249167,
+        "longitude": -72.819167,
         "name": "Pumasillo",
         "regions": [
           "Andes",
@@ -600,15 +735,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.4,
-          -9.41667
+          -77.4175,
+          -9.4097
         ]
       },
       "properties": {
         "feet": 20216,
         "meters": 6162,
-        "latitude": -9.41667,
-        "longitude": -77.4,
+        "latitude": -9.4097,
+        "longitude": -77.4175,
         "name": "Ranrapalca",
         "regions": [
           "Andes",
@@ -659,7 +794,7 @@
         ]
       },
       "properties": {
-        "feet": 2115,
+        "feet": 20814,
         "meters": 6344,
         "latitude": -10.2833,
         "longitude": -76.8833,
@@ -681,15 +816,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.5333,
-          -9.51667
+          -77.3997,
+          -9.35333
+        ]
+      },
+      "properties": {
+        "feet": 19790,
+        "meters": 6032,
+        "latitude": -9.35333,
+        "longitude": -77.3997,
+        "name": "Tocllaraju",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4258,
+          -9.35472
+        ]
+      },
+      "properties": {
+        "feet": 17880,
+        "meters": 5450,
+        "latitude": -9.35472,
+        "longitude": -77.4258,
+        "name": "Urus",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4564,
+          -9.42222
         ]
       },
       "properties": {
         "feet": 18654,
         "meters": 5686,
-        "latitude": -9.51667,
-        "longitude": -77.5333,
+        "latitude": -9.42222,
+        "longitude": -77.4564,
         "name": "Vallunaraju",
         "regions": [
           "Andes",
@@ -718,6 +907,33 @@
         "latitude": -9.29177,
         "longitude": -77.485844,
         "name": "Vicos",
+        "regions": [
+          "Andes",
+          "Peruvian Andes"
+        ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.902222,
+          -16.348611
+        ]
+      },
+      "properties": {
+        "feet": 18609,
+        "meters": 5672,
+        "latitude": -16.348611,
+        "longitude": -70.902222,
+        "name": "Volcan Ubinas",
         "regions": [
           "Andes",
           "Peruvian Andes"

@@ -60,15 +60,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.329399,
-          40.258241
+          -5.297501,
+          40.246055
         ]
       },
       "properties": {
         "feet": 8504,
         "meters": 2592,
-        "latitude": 40.258241,
-        "longitude": -5.329399,
+        "latitude": 40.246055,
+        "longitude": -5.297501,
         "name": "Almanzor",
         "regions": [
           "Iberian Peninsula",
@@ -141,15 +141,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.596,
-          43.008
+          -2.595364,
+          43.089083
         ]
       },
       "properties": {
         "feet": 4367,
         "meters": 1331,
-        "latitude": 43.008,
-        "longitude": -2.596,
+        "latitude": 43.089083,
+        "longitude": -2.595364,
         "name": "Anboto",
         "countries": [
           "Spain"
@@ -327,15 +327,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.711861,
-          40.327702
+          -5.72139,
+          40.3061
         ]
       },
       "properties": {
         "feet": 7966,
         "meters": 2428,
-        "latitude": 40.327702,
-        "longitude": -5.711861,
+        "latitude": 40.3061,
+        "longitude": -5.72139,
         "name": "Canchal de la Ceja",
         "regions": [
           "Iberian Peninsula",
@@ -597,6 +597,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.353862,
+          42.891768
+        ]
+      },
+      "properties": {
+        "feet": 4255,
+        "meters": 1297,
+        "latitude": 42.891768,
+        "longitude": -1.353862,
+        "name": "Elke",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.015506,
           42.568854
         ]
@@ -836,15 +859,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.22016,
-          43.25902
+          -3.249356,
+          43.20185
         ]
       },
       "properties": {
         "feet": 2884,
         "meters": 879,
-        "latitude": 43.25902,
-        "longitude": -3.22016,
+        "latitude": 43.20185,
+        "longitude": -3.249356,
         "name": "Kolitza",
         "countries": [
           "Spain"
@@ -914,15 +937,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.8871,
-          40.786261
+          -3.825833,
+          40.815833
         ]
       },
       "properties": {
         "feet": 6906,
         "meters": 2105,
-        "latitude": 40.786261,
-        "longitude": -3.8871,
+        "latitude": 40.815833,
+        "longitude": -3.825833,
         "name": "La Najarra",
         "regions": [
           "Iberian Peninsula",
@@ -1819,6 +1842,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.073333,
+          43.253889
+        ]
+      },
+      "properties": {
+        "feet": 2634,
+        "meters": 803,
+        "latitude": 43.253889,
+        "longitude": -3.073333,
+        "name": "Pico De La Cruz",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.640984,
           42.638
         ]
@@ -2177,7 +2223,7 @@
         ]
       },
       "properties": {
-        "feet": 9080,
+        "feet": 9888,
         "meters": 3014,
         "latitude": 42.58595,
         "longitude": 0.87925,
@@ -2258,7 +2304,7 @@
         ]
       },
       "properties": {
-        "feet": 7323,
+        "feet": 7451,
         "meters": 2271,
         "latitude": 42.243197,
         "longitude": -2.97266,
@@ -2576,15 +2622,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.180185,
-          42.418451
+          2.196201,
+          42.390875
         ]
       },
       "properties": {
         "feet": 8894,
         "meters": 2711,
-        "latitude": 42.418451,
-        "longitude": 2.180185,
+        "latitude": 42.390875,
+        "longitude": 2.196201,
         "name": "Torreneules",
         "regions": [
           "Iberian Peninsula",
@@ -2711,15 +2757,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.746925,
-          42.008999
+          -2.878485,
+          42.01144
         ]
       },
       "properties": {
         "feet": 7388,
         "meters": 2252,
-        "latitude": 42.008999,
-        "longitude": -2.746925,
+        "latitude": 42.01144,
+        "longitude": -2.878485,
         "name": "Urbion",
         "regions": [
           "Iberian Peninsula",

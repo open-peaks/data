@@ -90,6 +90,35 @@
         "marker-size": "medium",
         "marker-symbol": "triangle"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5328,
+          38.6999
+        ]
+      },
+      "properties": {
+        "feet": 4863,
+        "meters": 1482,
+        "latitude": 38.6999,
+        "longitude": -79.5328,
+        "name": "Spruce Knob",
+        "regions": [
+          "Appalachian Mountains"
+        ],
+        "states": [
+          "West Virginia"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

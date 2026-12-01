@@ -254,7 +254,7 @@
         ]
       },
       "properties": {
-        "feet": 2625,
+        "feet": 2723,
         "meters": 830,
         "latitude": 11.818419,
         "longitude": -69.951453,
@@ -897,6 +897,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.063611,
+          8.529167
+        ]
+      },
+      "properties": {
+        "feet": 15633,
+        "meters": 4765,
+        "latitude": 8.529167,
+        "longitude": -71.063611,
+        "name": "Pico Espejo",
+        "regions": [
+          "Andes",
+          "Cordillera de Merida"
+        ],
+        "countries": [
+          "Venezuela"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -70.556602,
           8.948921
         ]
@@ -916,6 +943,29 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.046763,
+          8.540804
+        ]
+      },
+      "properties": {
+        "feet": 15748,
+        "meters": 4800,
+        "latitude": 8.540804,
+        "longitude": -71.046763,
+        "name": "Pico Jahn",
+        "countries": [
+          "Venezuela"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },

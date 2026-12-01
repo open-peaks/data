@@ -8,8 +8,10 @@
     ]
   },
   "properties": {
-    "feet": 9 048,
+    "feet": 9048,
     "meters": 2758,
+    "latitude": 44.72194,
+    "longitude": 5.815,
     "name": "Grand Ferrand",
     "regions": [
       "Southern Alps"
@@ -18,7 +20,7 @@
       "France"
     ],
     "continent": "Europe",
-    "marker-size": "small",
+    "marker-size": "medium",
     "marker-symbol": "triangle"
   }
 }

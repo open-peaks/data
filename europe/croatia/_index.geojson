@@ -6,6 +6,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.382909,
+          44.062476
+        ]
+      },
+      "properties": {
+        "feet": 6007,
+        "meters": 1831,
+        "latitude": 44.062476,
+        "longitude": 16.382909,
+        "name": "Dinara",
+        "regions": [
+          "Balkan Peninsula",
+          "Dinaric Alps"
+        ],
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.105957,
+          46.175551
+        ]
+      },
+      "properties": {
+        "feet": 3481,
+        "meters": 1061,
+        "latitude": 46.175551,
+        "longitude": 16.105957,
+        "name": "Ivanscica",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.0083,
           46.2819
         ]
@@ -16,6 +66,55 @@
         "latitude": 46.2819,
         "longitude": 16.0083,
         "name": "Ravna gora",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.621389,
+          45.431389
+        ]
+      },
+      "properties": {
+        "feet": 5013,
+        "meters": 1528,
+        "latitude": 45.431389,
+        "longitude": 14.621389,
+        "name": "Risnjak",
+        "regions": [
+          "Eastern Europe Ranges"
+        ],
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.948611,
+          45.899444
+        ]
+      },
+      "properties": {
+        "feet": 3396,
+        "meters": 1035,
+        "latitude": 45.899444,
+        "longitude": 15.948611,
+        "name": "Sljeme",
         "countries": [
           "Croatia"
         ],
@@ -84,20 +183,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.702209,
-          44.25897
+          15.658278,
+          44.264625
         ]
       },
       "properties": {
-        "feet": 3615,
+        "feet": 3675,
         "meters": 1120,
-        "latitude": 44.25897,
-        "longitude": 15.702209,
+        "latitude": 44.264625,
+        "longitude": 15.658278,
         "name": "Tulove Grede",
         "regions": [
           "Balkan Peninsula",
           "Dinaric Alps"
         ],
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.504556,
+          44.367316
+        ]
+      },
+      "properties": {
+        "feet": 5764,
+        "meters": 1757,
+        "latitude": 44.367316,
+        "longitude": 15.504556,
+        "name": "Vaganski vrh",
         "countries": [
           "Croatia"
         ],

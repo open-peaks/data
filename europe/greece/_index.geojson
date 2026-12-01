@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.327222,
+          40.158333
+        ]
+      },
+      "properties": {
+        "feet": 6670,
+        "meters": 2033,
+        "latitude": 40.158333,
+        "longitude": 24.327222,
+        "name": "Athos",
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.65,
           40.1833
         ]
@@ -33,15 +56,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.84,
-          37.91
+          21.838333,
+          37.971389
         ]
       },
       "properties": {
         "feet": 7297,
         "meters": 2224,
-        "latitude": 37.91,
-        "longitude": 21.84,
+        "latitude": 37.971389,
+        "longitude": 21.838333,
         "name": "Erymanthos",
         "regions": [
           "Balkan Peninsula",
@@ -60,20 +83,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.0833,
-          41.3167
+          24.0947,
+          41.2939
         ]
       },
       "properties": {
         "feet": 7323,
         "meters": 2232,
-        "latitude": 41.3167,
-        "longitude": 24.0833,
+        "latitude": 41.2939,
+        "longitude": 24.0947,
         "name": "Falakro",
         "regions": [
           "Balkan Peninsula",
           "Greek-Albanian Ranges"
         ],
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.81017,
+          39.95792
+        ]
+      },
+      "properties": {
+        "feet": 8192,
+        "meters": 2497,
+        "latitude": 39.95792,
+        "longitude": 20.81017,
+        "name": "Gamila",
         "countries": [
           "Greece"
         ],
@@ -106,6 +152,29 @@
         "continent": "Europe",
         "marker-size": "medium",
         "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.75,
+          40.333333
+        ]
+      },
+      "properties": {
+        "feet": 8268,
+        "meters": 2520,
+        "name": "Grammos",
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "latitude": 40.333333,
+        "longitude": 20.75
       }
     },
     {
@@ -194,15 +263,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.5333,
-          39.5333
+          21.39398,
+          39.582804
         ]
       },
       "properties": {
         "feet": 6237,
         "meters": 1901,
-        "latitude": 39.5333,
-        "longitude": 21.5333,
+        "latitude": 39.582804,
+        "longitude": 21.39398,
         "name": "Koziakas",
         "regions": [
           "Balkan Peninsula",
@@ -334,6 +403,33 @@
         "latitude": 39.0167,
         "longitude": 22.7,
         "name": "Othrys",
+        "regions": [
+          "Balkan Peninsula",
+          "Greek-Albanian Ranges"
+        ],
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.03192,
+          35.292011
+        ]
+      },
+      "properties": {
+        "feet": 8048,
+        "meters": 2453,
+        "latitude": 35.292011,
+        "longitude": 24.03192,
+        "name": "Pachnes",
         "regions": [
           "Balkan Peninsula",
           "Greek-Albanian Ranges"
@@ -483,6 +579,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.926111,
+          40.089722
+        ]
+      },
+      "properties": {
+        "feet": 8651,
+        "meters": 2637,
+        "latitude": 40.089722,
+        "longitude": 20.926111,
+        "name": "Smolikas",
+        "regions": [
+          "Balkan Peninsula",
+          "Greek-Albanian Ranges"
+        ],
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.7,
           39.15
         ]
@@ -497,6 +620,29 @@
           "Balkan Peninsula",
           "Greek-Albanian Ranges"
         ],
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.706111,
+          40.703056
+        ]
+      },
+      "properties": {
+        "feet": 3957,
+        "meters": 1206,
+        "latitude": 40.703056,
+        "longitude": 24.706111,
+        "name": "Ypsario",
         "countries": [
           "Greece"
         ],

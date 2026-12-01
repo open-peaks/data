@@ -111,6 +111,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.320833,
+          42.199444
+        ]
+      },
+      "properties": {
+        "feet": 8087,
+        "meters": 2465,
+        "latitude": 42.199444,
+        "longitude": 23.320833,
+        "name": "Haiduta",
+        "regions": [
+          "Balkan Peninsula",
+          "Macedonia-Thrace"
+        ],
+        "countries": [
+          "Bulgaria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.592539,
           42.185094
         ]
@@ -165,6 +192,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.400028,
+          41.776861
+        ]
+      },
+      "properties": {
+        "feet": 9541,
+        "meters": 2908,
+        "latitude": 41.776861,
+        "longitude": 23.400028,
+        "name": "Kutelo",
+        "regions": [
+          "Balkan Peninsula",
+          "Macedonia-Thrace"
+        ],
+        "countries": [
+          "Bulgaria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.5678,
           42.3697
         ]
@@ -202,6 +256,33 @@
         "latitude": 41.3678,
         "longitude": 24.0322,
         "name": "Marashka Chuka",
+        "regions": [
+          "Balkan Peninsula",
+          "Macedonia-Thrace"
+        ],
+        "countries": [
+          "Bulgaria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.585278,
+          42.179167
+        ]
+      },
+      "properties": {
+        "feet": 9596,
+        "meters": 2925,
+        "latitude": 42.179167,
+        "longitude": 23.585278,
+        "name": "Musala",
         "regions": [
           "Balkan Peninsula",
           "Macedonia-Thrace"

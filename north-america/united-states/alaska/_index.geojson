@@ -6,19 +6,49 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -158.167,
-          56.8833
+          -158.208889,
+          56.905833
         ]
       },
       "properties": {
         "feet": 4400,
         "meters": 1341,
-        "latitude": 56.8833,
-        "longitude": -158.167,
+        "latitude": 56.905833,
+        "longitude": -158.208889,
         "name": "Aniakchak",
         "regions": [
           "Alaska/Yukon Ranges",
           "Aleutian Range"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.153,
+          62.8064
+        ]
+      },
+      "properties": {
+        "feet": 9530,
+        "meters": 2905,
+        "latitude": 62.8064,
+        "longitude": -151.153,
+        "name": "Avalanche Spire",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Alaska Range"
         ],
         "states": [
           "Alaska"
@@ -48,7 +78,7 @@
         "name": "Baird Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -162,7 +192,7 @@
         "name": "Carpathian Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -193,6 +223,36 @@
         "regions": [
           "Alaska/Yukon Ranges",
           "Wrangell Mountains"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.18601,
+          63.559676
+        ]
+      },
+      "properties": {
+        "feet": 6736,
+        "meters": 2053,
+        "latitude": 63.559676,
+        "longitude": -149.18601,
+        "name": "Fang Mountain",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Alaska Range"
         ],
         "states": [
           "Alaska"
@@ -509,6 +569,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -145.966111,
+          60.979206
+        ]
+      },
+      "properties": {
+        "feet": 6565,
+        "meters": 2001,
+        "latitude": 60.979206,
+        "longitude": -145.966111,
+        "name": "Meteorite Mountain",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Chugach Mountains"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.0,
           61.9
         ]
@@ -581,7 +672,7 @@
         "name": "Mount Alice",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -629,15 +720,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -141.167,
-          61.2667
+          -141.142,
+          61.2839
         ]
       },
       "properties": {
         "feet": 14831,
         "meters": 4521,
-        "latitude": 61.2667,
-        "longitude": -141.167,
+        "latitude": 61.2839,
+        "longitude": -141.142,
         "name": "Mount Bear",
         "regions": [
           "Alaska/Yukon Ranges",
@@ -1174,8 +1265,8 @@
         ]
       },
       "properties": {
-        "feet": 11400,
-        "meters": 3,
+        "feet": 11401,
+        "meters": 3475,
         "latitude": 63.49,
         "longitude": -146.37,
         "name": "Mount McGinnis",
@@ -1190,7 +1281,7 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1239,6 +1330,36 @@
         "latitude": 62.5833,
         "longitude": -143.117,
         "name": "Mount Mend Carp",
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.713,
+          63.4125
+        ]
+      },
+      "properties": {
+        "feet": 7840,
+        "meters": 2390,
+        "latitude": 63.4125,
+        "longitude": -149.713,
+        "name": "mount pendleton",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Alaska Range"
+        ],
         "states": [
           "Alaska"
         ],
@@ -1380,8 +1501,6 @@
       },
       "properties": {
         "feet": 11413,
-        "latitude": 61.4086,
-        "longitude": -152.412,
         "name": "Mount Torbert",
         "regions": [
           "Alaska/Yukon Ranges",
@@ -1394,8 +1513,11 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "meters": 3479,
+        "latitude": 61.4086,
+        "longitude": -152.412
       }
     },
     {
@@ -1468,8 +1590,8 @@
         ]
       },
       "properties": {
-        "feet": 6970,
-        "meters": 2,
+        "feet": 6969,
+        "meters": 2124,
         "latitude": 61.3192,
         "longitude": -148.658,
         "name": "Mt. Palmer",
@@ -1484,7 +1606,7 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1647,7 +1769,7 @@
         "name": "Paradise Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -1857,7 +1979,7 @@
         "name": "Phoenix Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -2185,7 +2307,7 @@
         "name": "Tiehacker Mountain",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -2215,7 +2337,7 @@
         "name": "Truuli Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"

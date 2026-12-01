@@ -974,6 +974,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.849,
+          50.0186
+        ]
+      },
+      "properties": {
+        "feet": 8000,
+        "meters": 2438,
+        "latitude": 50.0186,
+        "longitude": -122.849,
+        "name": "Fissile",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.331,
           50.9768
         ]
@@ -1041,6 +1068,60 @@
         "regions": [
           "Rocky Mountains",
           "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.150753,
+          49.977792
+        ]
+      },
+      "properties": {
+        "feet": 6200,
+        "meters": 1890,
+        "latitude": 49.977792,
+        "longitude": -124.150753,
+        "name": "Freda Mountain",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.746977,
+          49.662729
+        ]
+      },
+      "properties": {
+        "feet": 7201,
+        "meters": 2195,
+        "latitude": 49.662729,
+        "longitude": -125.746977,
+        "name": "Golden Hinde",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
         ],
         "countries": [
           "Canada"
@@ -1163,15 +1244,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.433,
-          51.0333
+          -115.399722,
+          51.064167
         ]
       },
       "properties": {
         "feet": 7897,
         "meters": 2407,
-        "latitude": 51.0333,
-        "longitude": -115.433,
+        "latitude": 51.064167,
+        "longitude": -115.399722,
         "name": "Ha Ling Peak",
         "regions": [
           "Rocky Mountains",
@@ -1919,6 +2000,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -124.077,
+          50.2061
+        ]
+      },
+      "properties": {
+        "feet": 7810,
+        "meters": 2381,
+        "latitude": 50.2061,
+        "longitude": -124.077,
+        "name": "Mount Alfred",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -115.224781,
           50.959075
         ]
@@ -2000,15 +2108,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.6,
-          49.2167
+          -124.29,
+          49.12
         ]
       },
       "properties": {
         "feet": 5968,
         "meters": 1819,
-        "latitude": 49.2167,
-        "longitude": -124.6,
+        "latitude": 49.12,
+        "longitude": -124.29,
         "name": "Mount Arrowsmith",
         "regions": [
           "Pacific Ranges",
@@ -2550,6 +2658,33 @@
         "latitude": 50.8917,
         "longitude": -115.315,
         "name": "Mount Buller",
+        "regions": [
+          "Rocky Mountains",
+          "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.505278,
+          51.42
+        ]
+      },
+      "properties": {
+        "feet": 8527,
+        "meters": 2599,
+        "latitude": 51.42,
+        "longitude": -116.505278,
+        "name": "Mount Burgess",
         "regions": [
           "Rocky Mountains",
           "Canadian Rockies"
@@ -3345,6 +3480,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.20882,
+          53.973056
+        ]
+      },
+      "properties": {
+        "feet": 6986,
+        "meters": 2129,
+        "latitude": 53.973056,
+        "longitude": -119.20882,
+        "name": "Mount Hamell",
+        "regions": [
+          "Rocky Mountains",
+          "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.258526,
           51.575576
         ]
@@ -3723,6 +3885,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.519722,
+          52.156667
+        ]
+      },
+      "properties": {
+        "feet": 11450,
+        "meters": 3490,
+        "latitude": 52.156667,
+        "longitude": -117.519722,
+        "name": "Mount King Edward",
+        "regions": [
+          "Rocky Mountains",
+          "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.321281,
           52.215706
         ]
@@ -3990,15 +4179,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.304,
-          50.2798
+          -122.51,
+          50.453889
         ]
       },
       "properties": {
         "feet": 8973,
         "meters": 2735,
-        "latitude": 50.2798,
-        "longitude": -122.304,
+        "latitude": 50.453889,
+        "longitude": -122.51,
         "name": "Mount Marriott",
         "regions": [
           "Pacific Ranges",
@@ -4071,15 +4260,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.674805,
-          51.93347
+          -116.6497,
+          51.9142
         ]
       },
       "properties": {
         "feet": 10935,
         "meters": 3333,
-        "latitude": 51.93347,
-        "longitude": -116.674805,
+        "latitude": 51.9142,
+        "longitude": -116.6497,
         "name": "Mount Murchison",
         "regions": [
           "Rocky Mountains",
@@ -4746,6 +4935,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.8675,
+          51.656667
+        ]
+      },
+      "properties": {
+        "feet": 11550,
+        "meters": 3520,
+        "latitude": 51.656667,
+        "longitude": -117.8675,
+        "name": "Mount Sir Sandford",
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -115.387,
           50.8069
         ]
@@ -5096,15 +5308,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -125.233,
-          51.3667
+          -125.263333,
+          51.373611
         ]
       },
       "properties": {
         "feet": 13177,
         "meters": 4016,
-        "latitude": 51.3667,
-        "longitude": -125.233,
+        "latitude": 51.373611,
+        "longitude": -125.263333,
         "name": "Mount Waddington",
         "regions": [
           "Pacific Ranges",
@@ -5773,8 +5985,8 @@
         ]
       },
       "properties": {
-        "feet": 8500,
-        "meters": 2530,
+        "feet": 8501,
+        "meters": 2591,
         "latitude": 51.0806,
         "longitude": -115.422,
         "name": "Rundle, East End of (EEOR)",

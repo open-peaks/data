@@ -1,12 +1,6 @@
 {
   "type": "Feature",
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      null,
-      null
-    ]
-  },
+  "geometry": null,
   "properties": {
     "feet": 1554,
     "meters": 474,
@@ -17,6 +11,9 @@
     ],
     "continent": "Australia/Oceania",
     "marker-size": "small",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "Northern Mariana Islands"
+    ]
   }
 }

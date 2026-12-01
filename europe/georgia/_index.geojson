@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.2333,
-          42.8667
+          43.179722,
+          42.9575
         ]
       },
       "properties": {
         "feet": 14918,
         "meters": 4547,
-        "latitude": 42.8667,
-        "longitude": 43.2333,
+        "latitude": 42.9575,
+        "longitude": 43.179722,
         "name": "Ailama",
         "regions": [
           "Caucasus Mountains",
@@ -142,15 +142,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.1167,
-          42.95
+          43.025278,
+          43.048056
         ]
       },
       "properties": {
         "feet": 15945,
         "meters": 4860,
-        "latitude": 42.95,
-        "longitude": 43.1167,
+        "latitude": 43.048056,
+        "longitude": 43.025278,
         "name": "Gistola",
         "regions": [
           "Caucasus Mountains",
@@ -295,6 +295,33 @@
         ],
         "countries": [
           "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.071667,
+          43.007778
+        ]
+      },
+      "properties": {
+        "feet": 16273,
+        "meters": 4960,
+        "latitude": 43.007778,
+        "longitude": 43.071667,
+        "name": "Shota Rustaveli Peak",
+        "regions": [
+          "Caucasus Mountains"
+        ],
+        "countries": [
+          "Georgia",
+          "Russia"
         ],
         "continent": "Europe",
         "marker-size": "large",

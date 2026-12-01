@@ -152,15 +152,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.125438,
-          33.955357
+          -109.111,
+          33.9167
         ]
       },
       "properties": {
         "feet": 10912,
         "meters": 3326,
-        "latitude": 33.955357,
-        "longitude": -109.125438,
+        "latitude": 33.9167,
+        "longitude": -109.111,
         "name": "Escudilla Mountain",
         "regions": [
           "Rocky Mountains"
@@ -250,7 +250,7 @@
         "meters": 3851,
         "latitude": 35.3333,
         "longitude": -111.683,
-        "name": "Humphreys Peak ",
+        "name": "Humphreys Peak",
         "regions": [
           "Intermountain West",
           "Colorado Plateau"
@@ -438,16 +438,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.833,
-          31.6833
+          -110.8481,
+          31.69612
         ]
       },
       "properties": {
         "feet": 9453,
         "meters": 2881,
-        "latitude": 31.6833,
-        "longitude": -110.833,
+        "latitude": 31.69612,
+        "longitude": -110.8481,
         "name": "Mount Wrightson",
+        "states": [
+          "Arizona"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.596667,
+          35.241111
+        ]
+      },
+      "properties": {
+        "feet": 9299,
+        "meters": 2834,
+        "latitude": 35.241111,
+        "longitude": -111.596667,
+        "name": "Mt. Elden",
+        "regions": [
+          "Intermountain West",
+          "Southwest Basins and Ranges"
+        ],
         "states": [
           "Arizona"
         ],

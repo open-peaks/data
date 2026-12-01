@@ -17,7 +17,7 @@
         "longitude": 80.651983,
         "name": "Adi Kailash",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -44,7 +44,7 @@
         "longitude": 74.337015,
         "name": "Affarwat",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "India",
@@ -98,7 +98,7 @@
         "longitude": 78.55,
         "name": "Banderpunch",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -125,7 +125,7 @@
         "longitude": 79.15,
         "name": "Bhagirathi",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -152,7 +152,7 @@
         "longitude": 80.041051,
         "name": "Changuch",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -179,7 +179,7 @@
         "longitude": 79.2833,
         "name": "Chaukhamba 1",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -195,18 +195,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.3972,
-          32.2114
+          77.382524,
+          32.194958
         ]
       },
       "properties": {
         "feet": 19688,
         "meters": 6001,
-        "latitude": 32.2114,
-        "longitude": 77.3972,
+        "latitude": 32.194958,
+        "longitude": 77.382524,
         "name": "Deo Tibba",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -233,7 +233,7 @@
         "name": "Distaghil Sar",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
         ],
         "countries": [
           "India"
@@ -248,19 +248,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.8666,
-          30.6666
+          79.833889,
+          30.5325
         ]
       },
       "properties": {
         "feet": 23182,
         "meters": 7066,
-        "latitude": 30.6666,
-        "longitude": 79.8666,
+        "latitude": 30.5325,
+        "longitude": 79.833889,
         "name": "Dunagiri",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.090266,
+          33.46583
+        ]
+      },
+      "properties": {
+        "feet": 20013,
+        "meters": 6100,
+        "latitude": 33.46583,
+        "longitude": 76.090266,
+        "name": "Flat Top",
+        "regions": [
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -286,7 +312,7 @@
         "longitude": 76.891251,
         "name": "Forgotten Peak",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "India",
@@ -313,7 +339,7 @@
         "longitude": 77.257097,
         "name": "Gumburanjo",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Punjab Himalaya"
         ],
         "countries": [
@@ -352,19 +378,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.3412,
-          31.0112
+          78.932778,
+          30.895833
+        ]
+      },
+      "properties": {
+        "feet": 20800,
+        "meters": 6340,
+        "latitude": 30.895833,
+        "longitude": 78.932778,
+        "name": "Jogin Ii",
+        "regions": [
+          "Himalaya",
+          "Garhwal Himalaya"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.57,
+          31.02
         ]
       },
       "properties": {
         "feet": 20955,
         "meters": 6387,
-        "latitude": 31.0112,
-        "longitude": 78.3412,
+        "latitude": 31.02,
+        "longitude": 78.57,
         "name": "Kalanag",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.28,
+          30.922222
+        ]
+      },
+      "properties": {
+        "feet": 20300,
+        "meters": 6188,
+        "latitude": 30.922222,
+        "longitude": 79.28,
+        "name": "Kalindi",
+        "regions": [
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -413,12 +492,38 @@
         "longitude": 79.593611,
         "name": "Kamet",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
           "India",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.556944,
+          33.748333
+        ]
+      },
+      "properties": {
+        "feet": 20997,
+        "meters": 6400,
+        "latitude": 33.748333,
+        "longitude": 77.556944,
+        "name": "Kang-Yatze",
+        "regions": [
+          "Himalaya"
+        ],
+        "countries": [
+          "India"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -441,7 +546,7 @@
         "longitude": 79.0667,
         "name": "Kedarnath Dome",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -468,7 +573,7 @@
         "longitude": 79.0667,
         "name": "kedarnath",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -484,23 +589,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.74249,
-          31.901935
+          76.056842,
+          34.013
+        ]
+      },
+      "properties": {
+        "feet": 23218,
+        "meters": 7077,
+        "latitude": 34.013,
+        "longitude": 76.056842,
+        "name": "Kun",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7353,
+          31.8844
         ]
       },
       "properties": {
         "feet": 22362,
         "meters": 6816,
-        "latitude": 31.901935,
-        "longitude": 78.74249,
+        "latitude": 31.8844,
+        "longitude": 78.7353,
         "name": "Leo Pargial",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Punjab Himalaya"
         ],
         "countries": [
           "India",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.457123,
+          32.932467
+        ]
+      },
+      "properties": {
+        "feet": 21870,
+        "meters": 6666,
+        "latitude": 32.932467,
+        "longitude": 78.457123,
+        "name": "Lungser Kangri",
+        "regions": [
+          "Himalaya"
+        ],
+        "countries": [
+          "India"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -523,7 +677,7 @@
         "longitude": 74.987268,
         "name": "Mahadev",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -549,7 +703,7 @@
         "longitude": 79.877472,
         "name": "Maiktoli",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -603,8 +757,60 @@
         "longitude": 77.553862,
         "name": "Mount Debachen",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Punjab Himalaya"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.040274,
+          32.341515
+        ]
+      },
+      "properties": {
+        "feet": 19633,
+        "meters": 5984,
+        "latitude": 32.341515,
+        "longitude": 77.040274,
+        "name": "Mount Hanuman Tibba",
+        "regions": [
+          "Indian Subcontinent"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.330278,
+          34.163889
+        ]
+      },
+      "properties": {
+        "feet": 17799,
+        "meters": 5425,
+        "latitude": 34.163889,
+        "longitude": 75.330278,
+        "name": "Mount Kolahoi",
+        "regions": [
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -630,7 +836,7 @@
         "longitude": 77.6806,
         "name": "Mount Rubal Kang",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -657,7 +863,7 @@
         "longitude": 76.390024,
         "name": "Mun Peak",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Punjab Himalaya"
         ],
         "countries": [
@@ -684,7 +890,7 @@
         "longitude": 79.9667,
         "name": "Nanda Devi",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -700,18 +906,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.7166,
-          30.4666
+          79.716111,
+          30.349444
         ]
       },
       "properties": {
         "feet": 20699,
         "meters": 6309,
-        "latitude": 30.4666,
-        "longitude": 79.7166,
+        "latitude": 30.349444,
+        "longitude": 79.716111,
         "name": "Nanda Ghunti",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -738,7 +944,7 @@
         "longitude": 79.975833,
         "name": "Nandakhat",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -765,7 +971,7 @@
         "longitude": 80.0666,
         "name": "Nandakot",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -782,17 +988,17 @@
         "type": "Point",
         "coordinates": [
           79.4,
-          0.0
+          30.72
         ]
       },
       "properties": {
         "feet": 21643,
         "meters": 6597,
-        "latitude": 0.0,
+        "latitude": 30.72,
         "longitude": 79.4,
         "name": "Nilkantha",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -818,7 +1024,7 @@
         "longitude": 76.020584,
         "name": "Nun Kun",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Punjab Himalaya"
         ],
         "countries": [
@@ -845,7 +1051,7 @@
         "longitude": 81.034704,
         "name": "Om Parvat",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -872,7 +1078,7 @@
         "longitude": 80.42,
         "name": "Panchachuli",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -900,7 +1106,7 @@
         "longitude": 79.95,
         "name": "Panwali Dwar",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -916,20 +1122,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.5167,
-          31.45
+          77.565833,
+          10.300278
+        ]
+      },
+      "properties": {
+        "feet": 8022,
+        "meters": 2445,
+        "latitude": 10.300278,
+        "longitude": 77.565833,
+        "name": "Perumal Peak",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.612553,
+          31.353641
         ]
       },
       "properties": {
         "feet": 21499,
         "meters": 6553,
-        "latitude": 31.45,
-        "longitude": 78.5167,
+        "latitude": 31.353641,
+        "longitude": 78.612553,
         "name": "Rangrik Rang",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.088842,
+          27.594235
+        ]
+      },
+      "properties": {
+        "feet": 21916,
+        "meters": 6680,
+        "latitude": 27.594235,
+        "longitude": 88.088842,
+        "name": "Rathong",
         "countries": [
           "India"
         ],
@@ -954,7 +1206,7 @@
         "longitude": 78.735624,
         "name": "Reo pargil",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -1007,7 +1259,57 @@
         "name": "Sasir Kangri",
         "regions": [
           "Central Asia Ranges",
-          "Karakoram "
+          "Karakoram"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.21323,
+          30.845844
+        ]
+      },
+      "properties": {
+        "feet": 23212,
+        "meters": 7075,
+        "latitude": 30.845844,
+        "longitude": 79.21323,
+        "name": "Satopanth",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.065556,
+          30.876944
+        ]
+      },
+      "properties": {
+        "feet": 21466,
+        "meters": 6543,
+        "latitude": 30.876944,
+        "longitude": 79.065556,
+        "name": "Shivling",
+        "regions": [
+          "Himalaya",
+          "Garhwal Himalaya"
         ],
         "countries": [
           "India"
@@ -1033,7 +1335,7 @@
         "longitude": 77.4425,
         "name": "Stok Kangri",
         "regions": [
-          "Himalaya "
+          "Himalaya"
         ],
         "countries": [
           "India"
@@ -1048,18 +1350,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.5,
-          31.1
+          80.38,
+          30.33
+        ]
+      },
+      "properties": {
+        "feet": 20909,
+        "meters": 6373,
+        "latitude": 30.33,
+        "longitude": 80.38,
+        "name": "Suitilla",
+        "regions": [
+          "Himalaya"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.516111,
+          31.084444
         ]
       },
       "properties": {
         "feet": 20512,
         "meters": 6252,
-        "latitude": 31.1,
-        "longitude": 78.5,
+        "latitude": 31.084444,
+        "longitude": 78.516111,
         "name": "Swargarohini",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
@@ -1075,18 +1403,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.48861,
-          33.89333
+          74.5167,
+          33.7043
         ]
       },
       "properties": {
         "feet": 15555,
         "meters": 4741,
-        "latitude": 33.89333,
-        "longitude": 74.48861,
+        "latitude": 33.7043,
+        "longitude": 74.5167,
         "name": "Tattakuti",
         "regions": [
-          "Himalaya "
+          "Himalaya"
+        ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.997222,
+          30.858056
+        ]
+      },
+      "properties": {
+        "feet": 22651,
+        "meters": 6904,
+        "latitude": 30.858056,
+        "longitude": 78.997222,
+        "name": "Thalay Sagar",
+        "regions": [
+          "Himalaya",
+          "Garhwal Himalaya"
         ],
         "countries": [
           "India"
@@ -1112,11 +1467,39 @@
         "longitude": 79.7833,
         "name": "Trisul",
         "regions": [
-          "Himalaya ",
+          "Himalaya",
           "Garhwal Himalaya"
         ],
         "countries": [
           "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.1739,
+          27.6873
+        ]
+      },
+      "properties": {
+        "feet": 25525,
+        "meters": 7780,
+        "latitude": 27.6873,
+        "longitude": 88.1739,
+        "name": "Zemu Gap Peak",
+        "regions": [
+          "Himalaya",
+          "Sikkim-Eastern Nepal Himalaya"
+        ],
+        "countries": [
+          "India",
+          "Nepal"
         ],
         "continent": "Asia",
         "marker-size": "large",

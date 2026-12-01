@@ -33,15 +33,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -44.8333,
-          -22.4667
+          -43.284444,
+          -22.998056
+        ]
+      },
+      "properties": {
+        "feet": 2762,
+        "meters": 842,
+        "latitude": -22.998056,
+        "longitude": -43.284444,
+        "name": "Gavea Rock",
+        "regions": [
+          "Brazilian Highlands",
+          "Southern Brazilian Highlands"
+        ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.474444,
+          -28.125
+        ]
+      },
+      "properties": {
+        "feet": 5978,
+        "meters": 1822,
+        "latitude": -28.125,
+        "longitude": -49.474444,
+        "name": "Morro da Igreja(church hill)",
+        "regions": [
+          "Brazilian Highlands",
+          "Southern Brazilian Highlands"
+        ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.84305,
+          -22.42825
         ]
       },
       "properties": {
         "feet": 9176,
         "meters": 2797,
-        "latitude": -22.4667,
-        "longitude": -44.8333,
+        "latitude": -22.42825,
+        "longitude": -44.84305,
         "name": "Pedra Da Mina",
         "regions": [
           "Brazilian Highlands",
@@ -73,6 +127,112 @@
         "regions": [
           "Brazilian Highlands",
           "Southern Brazilian Highlands"
+        ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.7963,
+          -20.435151
+        ]
+      },
+      "properties": {
+        "feet": 9482,
+        "meters": 2890,
+        "latitude": -20.435151,
+        "longitude": -41.7963,
+        "name": "Pico Da Bandeira",
+        "regions": [
+          "Brazilian Highlands"
+        ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.005358,
+          0.805494
+        ]
+      },
+      "properties": {
+        "feet": 9888,
+        "meters": 2995,
+        "latitude": 0.805494,
+        "longitude": -66.005358,
+        "name": "Pico da Neblina",
+        "regions": [
+          "Guiana Highlands",
+          "Southern Guiana Highlands"
+        ],
+        "countries": [
+          "Brazil",
+          "Venezuela"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -36.320833,
+          -5.706111
+        ]
+      },
+      "properties": {
+        "feet": 2297,
+        "meters": 700,
+        "latitude": -5.706111,
+        "longitude": -36.320833,
+        "name": "Pico do Cabugi",
+        "regions": [
+          "Brazilian Highlands"
+        ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.808755,
+          -25.252724
+        ]
+      },
+      "properties": {
+        "feet": 6158,
+        "meters": 1877,
+        "latitude": -25.252724,
+        "longitude": -48.808755,
+        "name": "Pico Parana",
+        "regions": [
+          "Brazilian Highlands"
         ],
         "countries": [
           "Brazil"

@@ -3,22 +3,25 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      86.3667,
-      27.95
+      86.524034,
+      27.939402
     ]
   },
   "properties": {
     "feet": 22312,
     "meters": 6801,
-    "latitude": 27.95,
-    "longitude": 86.3667,
+    "latitude": 27.939402,
+    "longitude": 86.524034,
     "name": "Drangnag Ri",
     "regions": [
-      "Himalaya ",
+      "Himalaya",
       "Central Nepal Himalaya"
     ],
     "continent": "Asia",
     "marker-size": "large",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "Nepal"
+    ]
   }
 }

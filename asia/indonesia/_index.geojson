@@ -72,7 +72,34 @@
         "name": "Gunung Merapi",
         "regions": [
           "Malay Archipelago",
-          "Java "
+          "Java"
+        ],
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.439688,
+          -7.454244
+        ]
+      },
+      "properties": {
+        "feet": 10315,
+        "meters": 3144,
+        "latitude": -7.454244,
+        "longitude": 110.439688,
+        "name": "Gunung Merbabu",
+        "regions": [
+          "Malay Archipelago",
+          "Java"
         ],
         "countries": [
           "Indonesia"
@@ -184,6 +211,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.046665,
+          -8.125567
+        ]
+      },
+      "properties": {
+        "feet": 10932,
+        "meters": 3332,
+        "latitude": -8.125567,
+        "longitude": 114.046665,
+        "name": "Mount Raung",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           116.458554,
           -8.410225
         ]
@@ -252,7 +302,7 @@
         "name": "Mount Slamet",
         "regions": [
           "Malay Archipelago",
-          "Java "
+          "Java"
         ],
         "countries": [
           "Indonesia"

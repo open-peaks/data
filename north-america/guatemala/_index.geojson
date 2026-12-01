@@ -133,6 +133,87 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.568978,
+          14.741868
+        ]
+      },
+      "properties": {
+        "feet": 8202,
+        "meters": 2500,
+        "latitude": 14.741868,
+        "longitude": -91.568978,
+        "name": "Santiaguito",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre del Sur"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.9,
+          15.033333
+        ]
+      },
+      "properties": {
+        "feet": 13845,
+        "meters": 4220,
+        "latitude": 15.033333,
+        "longitude": -91.9,
+        "name": "Tajumulco",
+        "regions": [
+          "Central American Ranges",
+          "Guatemala Ranges"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.189167,
+          14.6125
+        ]
+      },
+      "properties": {
+        "feet": 10361,
+        "meters": 3158,
+        "latitude": 14.6125,
+        "longitude": -91.189167,
+        "name": "Toliman",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre del Sur"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.35,
           14.63333
         ]
@@ -143,6 +224,33 @@
         "latitude": 14.63333,
         "longitude": -90.35,
         "name": "Tomastepeque",
+        "regions": [
+          "Central American Ranges",
+          "Guatemala Ranges"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.742778,
+          14.465
+        ]
+      },
+      "properties": {
+        "feet": 12336,
+        "meters": 3760,
+        "latitude": 14.465,
+        "longitude": -90.742778,
+        "name": "Volcan de Agua",
         "regions": [
           "Central American Ranges",
           "Guatemala Ranges"
@@ -187,15 +295,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -91.58333,
-          14.8
+          -91.6177,
+          14.8148
         ]
       },
       "properties": {
         "feet": 11056,
         "meters": 3370,
-        "latitude": 14.8,
-        "longitude": -91.58333,
+        "latitude": 14.8148,
+        "longitude": -91.6177,
         "name": "Volcan Siete Orejas",
         "regions": [
           "Central American Ranges",

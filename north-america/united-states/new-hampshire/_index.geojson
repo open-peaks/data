@@ -36,6 +36,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.178889,
+          44.266944
+        ]
+      },
+      "properties": {
+        "feet": 4832,
+        "meters": 1473,
+        "latitude": 44.266944,
+        "longitude": -71.178889,
+        "name": "Carter Dome",
+        "regions": [
+          "Appalachian Mountains",
+          "White Mountains"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.2914,
           44.3203
         ]
@@ -664,6 +694,36 @@
         "latitude": 44.3044,
         "longitude": -71.3181,
         "name": "Mt. Jefferson",
+        "regions": [
+          "Appalachian Mountains",
+          "White Mountains"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.6445,
+          44.149
+        ]
+      },
+      "properties": {
+        "feet": 5089,
+        "meters": 1551,
+        "latitude": 44.149,
+        "longitude": -71.6445,
+        "name": "Mt. Lincoln",
         "regions": [
           "Appalachian Mountains",
           "White Mountains"

@@ -142,6 +142,87 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -66.393333,
+          -17.286389
+        ]
+      },
+      "properties": {
+        "feet": 17060,
+        "meters": 5200,
+        "latitude": -17.286389,
+        "longitude": -66.393333,
+        "name": "Cerro Tunari",
+        "regions": [
+          "Andes",
+          "Bolivian Andes"
+        ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.131389,
+          -16.353333
+        ]
+      },
+      "properties": {
+        "feet": 17700,
+        "meters": 5395,
+        "latitude": -16.353333,
+        "longitude": -68.131389,
+        "name": "Chacaltaya",
+        "regions": [
+          "Andes",
+          "Bolivian Andes"
+        ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.3784,
+          -15.985339
+        ]
+      },
+      "properties": {
+        "feet": 19928,
+        "meters": 6074,
+        "latitude": -15.985339,
+        "longitude": -68.3784,
+        "name": "Chachacomani",
+        "regions": [
+          "Andes",
+          "Bolivian Andes"
+        ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.266598,
           -16.225358
         ]
@@ -249,15 +330,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.1833,
-          -16.2667
+          -68.148889,
+          -16.261944
         ]
       },
       "properties": {
         "feet": 19996,
         "meters": 6094,
-        "latitude": -16.2667,
-        "longitude": -68.1833,
+        "latitude": -16.261944,
+        "longitude": -68.148889,
         "name": "Huayna Potosi",
         "regions": [
           "Andes",
@@ -438,16 +519,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.833333,
-          -16.5
+          -68.178766,
+          -16.266198
+        ]
+      },
+      "properties": {
+        "feet": 18117,
+        "meters": 5522,
+        "latitude": -16.266198,
+        "longitude": -68.178766,
+        "name": "Maria Lloco",
+        "regions": [
+          "Andes",
+          "Bolivian Andes"
+        ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.8275,
+          -16.530556
         ]
       },
       "properties": {
         "feet": 19242,
         "meters": 5865,
-        "latitude": -16.5,
-        "longitude": -67.833333,
+        "latitude": -16.530556,
+        "longitude": -67.8275,
         "name": "Mururata",
+        "regions": [
+          "Andes",
+          "Bolivian Andes"
+        ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.213347,
+          -16.17146
+        ]
+      },
+      "properties": {
+        "feet": 17618,
+        "meters": 5370,
+        "latitude": -16.17146,
+        "longitude": -68.213347,
+        "name": "Pequeno Alpamayo",
         "regions": [
           "Andes",
           "Bolivian Andes"
@@ -481,6 +616,34 @@
         ],
         "countries": [
           "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.890556,
+          -22.718889
+        ]
+      },
+      "properties": {
+        "feet": 19613,
+        "meters": 5978,
+        "latitude": -22.718889,
+        "longitude": -67.890556,
+        "name": "Sairecabur",
+        "regions": [
+          "Andes",
+          "Bolivian Andes"
+        ],
+        "countries": [
+          "Bolivia",
+          "Chile"
         ],
         "continent": "South America",
         "marker-size": "large",

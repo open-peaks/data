@@ -3,16 +3,22 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      7.989112,
+      45.995942
     ]
   },
   "properties": {
     "feet": 9957,
     "meters": 3035,
+    "latitude": 45.995942,
+    "longitude": 7.989112,
     "name": "Joderhorn",
     "continent": "Europe",
     "marker-size": "medium",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ]
   }
 }
