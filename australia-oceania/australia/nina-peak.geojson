@@ -3,8 +3,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      146.279273,
+      -18.330806
     ]
   },
   "properties": {
@@ -14,6 +14,8 @@
     ],
     "continent": "Australia/Oceania",
     "marker-size": "small",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "latitude": -18.330806,
+    "longitude": 146.279273
   }
 }

@@ -3,17 +3,21 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      20.75,
+      40.333333
     ]
   },
   "properties": {
+    "feet": 8268,
+    "meters": 2520,
     "name": "Grammos",
     "countries": [
       "Greece"
     ],
     "continent": "Europe",
-    "marker-size": "small",
-    "marker-symbol": "triangle"
+    "marker-size": "medium",
+    "marker-symbol": "triangle",
+    "latitude": 40.333333,
+    "longitude": 20.75
   }
 }

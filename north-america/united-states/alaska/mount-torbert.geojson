@@ -9,8 +9,6 @@
   },
   "properties": {
     "feet": 11413,
-    "latitude": 61.4086,
-    "longitude": -152.412,
     "name": "Mount Torbert",
     "regions": [
       "Alaska/Yukon Ranges",
@@ -23,7 +21,10 @@
       "United States"
     ],
     "continent": "North America",
-    "marker-size": "small",
-    "marker-symbol": "triangle"
+    "marker-size": "medium",
+    "marker-symbol": "triangle",
+    "meters": 3479,
+    "latitude": 61.4086,
+    "longitude": -152.412
   }
 }

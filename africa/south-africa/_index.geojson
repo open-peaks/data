@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.15,
-          -28.9167
+          29.201389,
+          -28.950278
         ]
       },
       "properties": {
         "feet": 9856,
         "meters": 3004,
-        "latitude": -28.9167,
-        "longitude": 29.15,
+        "latitude": -28.950278,
+        "longitude": 29.201389,
         "name": "Cathedral Peak",
         "regions": [
           "Southern Africa",
@@ -33,19 +33,154 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4167,
-          -33.9167
+          29.0392,
+          -30.4058
+        ]
+      },
+      "properties": {
+        "feet": 6647,
+        "meters": 2026,
+        "latitude": -30.4058,
+        "longitude": 29.0392,
+        "name": "Cedarberg",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.331262,
+          -29.093658
+        ]
+      },
+      "properties": {
+        "feet": 11811,
+        "meters": 3600,
+        "latitude": -29.093658,
+        "longitude": 29.331262,
+        "name": "Champagne Castle",
+        "regions": [
+          "Southern Africa",
+          "Drakensberg"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.439264,
+          -33.954753
         ]
       },
       "properties": {
         "feet": 3281,
         "meters": 1000,
-        "latitude": -33.9167,
-        "longitude": 18.4167,
+        "latitude": -33.954753,
+        "longitude": 18.439264,
         "name": "Devil's Peak",
         "regions": [
           "Southern Africa",
           "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.48364,
+          -29.34608
+        ]
+      },
+      "properties": {
+        "feet": 10761,
+        "meters": 3280,
+        "latitude": -29.34608,
+        "longitude": 29.48364,
+        "name": "Giant's Castle",
+        "regions": [
+          "Southern Africa",
+          "Drakensberg"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.147524,
+          -33.655984
+        ]
+      },
+      "properties": {
+        "feet": 5587,
+        "meters": 1703,
+        "latitude": -33.655984,
+        "longitude": 19.147524,
+        "name": "Groot Wellington Sneeukop",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.946959,
+          -28.619592
+        ]
+      },
+      "properties": {
+        "feet": 7218,
+        "meters": 2200,
+        "latitude": -28.619592,
+        "longitude": 28.946959,
+        "name": "Hlolela",
+        "regions": [
+          "Southern Africa",
+          "Drakensberg"
         ],
         "countries": [
           "South Africa"
@@ -106,6 +241,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.389167,
+          -33.934722
+        ]
+      },
+      "properties": {
+        "feet": 2198,
+        "meters": 670,
+        "latitude": -33.934722,
+        "longitude": 18.389167,
+        "name": "Lion's Head",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.3571,
           -29.2023
         ]
@@ -119,6 +281,33 @@
         "regions": [
           "Southern Africa",
           "Drakensberg"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.668677,
+          -33.381847
+        ]
+      },
+      "properties": {
+        "feet": 7382,
+        "meters": 2250,
+        "latitude": -33.381847,
+        "longitude": 19.668677,
+        "name": "Matroosberg",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
         ],
         "countries": [
           "South Africa"

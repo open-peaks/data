@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          105.444269,
+          -6.1525
+        ]
+      },
+      "properties": {
+        "feet": 2667,
+        "meters": 813,
+        "latitude": -6.1525,
+        "longitude": 105.444269,
+        "name": "Krakatoa",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           137.183,
           -4.08333
         ]
@@ -32,15 +55,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.750501,
-          -4.247641
+          138.65,
+          -4.35
         ]
       },
       "properties": {
         "feet": 15518,
         "meters": 4730,
-        "latitude": -4.247641,
-        "longitude": 138.750501,
+        "latitude": -4.35,
+        "longitude": 138.65,
         "name": "Puncak Trikora",
         "regions": [
           "New Guinea",

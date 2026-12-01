@@ -141,6 +141,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.078505,
+          -32.095997
+        ]
+      },
+      "properties": {
+        "feet": 20046,
+        "meters": 6110,
+        "latitude": -32.095997,
+        "longitude": -70.078505,
+        "name": "Alma Negra",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.977074,
           -32.628099
         ]
@@ -326,6 +353,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.090302,
+          -32.621751
+        ]
+      },
+      "properties": {
+        "feet": 17700,
+        "meters": 5395,
+        "latitude": -32.621751,
+        "longitude": -70.090302,
+        "name": "Cerro De Los Horcones",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.043375,
           -49.271277
         ]
@@ -489,6 +543,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.548294,
+          -54.63982
+        ]
+      },
+      "properties": {
+        "feet": 19393,
+        "meters": 5911,
+        "latitude": -54.63982,
+        "longitude": -68.548294,
+        "name": "Cerro Rojo",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.3833,
           -32.9667
         ]
@@ -625,15 +706,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.8667,
-          -41.15
+          -71.8875,
+          -41.160833
         ]
       },
       "properties": {
         "feet": 11453,
         "meters": 3491,
-        "latitude": -41.15,
-        "longitude": -71.8667,
+        "latitude": -41.160833,
+        "longitude": -71.8875,
         "name": "Cerro Tronador",
         "regions": [
           "Andes",
@@ -711,7 +792,7 @@
         ]
       },
       "properties": {
-        "feet": 15,
+        "feet": 15449,
         "meters": 4709,
         "latitude": -36.9667,
         "longitude": -70.7,
@@ -787,6 +868,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.644453,
+          -43.078393
+        ]
+      },
+      "properties": {
+        "feet": 6627,
+        "meters": 2020,
+        "latitude": -43.078393,
+        "longitude": -71.644453,
+        "name": "Gorsedd Y Cwmwl",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.55,
           -24.7167
         ]
@@ -841,15 +949,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.85,
-          -27.7833
+          -68.1738,
+          -54.7497
+        ]
+      },
+      "properties": {
+        "name": "Monte Olivia",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle",
+        "latitude": -54.7497,
+        "longitude": -68.1738
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.799167,
+          -27.755278
         ]
       },
       "properties": {
         "feet": 22241,
         "meters": 6779,
-        "latitude": -27.7833,
-        "longitude": -68.85,
+        "latitude": -27.755278,
+        "longitude": -68.799167,
         "name": "Monte Pissis",
         "regions": [
           "Andes",
@@ -973,6 +1106,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.1095,
+          -32.0287
+        ]
+      },
+      "properties": {
+        "feet": 19688,
+        "meters": 6001,
+        "latitude": -32.0287,
+        "longitude": -70.1095,
+        "name": "Pico Polaco",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.4167,
           -33.0167
         ]
@@ -1010,33 +1170,6 @@
         "latitude": -32.96986,
         "longitude": -69.43265,
         "name": "Rincón",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -67.8167,
-          -29.0333
-        ]
-      },
-      "properties": {
-        "feet": 20505,
-        "meters": 6250,
-        "latitude": -29.0333,
-        "longitude": -67.8167,
-        "name": "Sierra De Famatina",
         "regions": [
           "Andes",
           "Central Argentina-Chile"
@@ -1136,15 +1269,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.5047,
-          -39.6639
+          -71.503057,
+          -39.637178
         ]
       },
       "properties": {
         "feet": 12388,
         "meters": 3776,
-        "latitude": -39.6639,
-        "longitude": -71.5047,
+        "latitude": -39.637178,
+        "longitude": -71.503057,
         "name": "Volcan Lanin",
         "regions": [
           "Andes",
@@ -1156,6 +1289,33 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.02352,
+          -31.974179
+        ]
+      },
+      "properties": {
+        "feet": 17716,
+        "meters": 5400,
+        "latitude": -31.974179,
+        "longitude": -70.02352,
+        "name": "Wanda Peak",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     }

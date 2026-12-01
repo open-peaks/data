@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.5908,
+          68.1117
+        ]
+      },
+      "properties": {
+        "feet": 6532,
+        "meters": 1991,
+        "latitude": 68.1117,
+        "longitude": 18.5908,
+        "name": "Katotjakka",
+        "regions": [
+          "Scandinavia/European Arctic"
+        ],
+        "countries": [
+          "Sweden"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.55,
           67.8833
         ]

@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.0475,
+          47.429444
+        ]
+      },
+      "properties": {
+        "feet": 8622,
+        "meters": 2628,
+        "latitude": 47.429444,
+        "longitude": 11.0475,
+        "name": "Alpspitze",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.8333,
           47.55
         ]
@@ -68,6 +91,32 @@
         "regions": [
           "Central Europe Ranges",
           "Black Forest"
+        ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.18801,
+          47.42519
+        ]
+      },
+      "properties": {
+        "feet": 5512,
+        "meters": 1680,
+        "latitude": 47.42519,
+        "longitude": 10.18801,
+        "name": "Besler",
+        "regions": [
+          "Northern Alps"
         ],
         "countries": [
           "Germany"
@@ -226,6 +275,29 @@
         "latitude": 50.441944,
         "longitude": 12.971389,
         "name": "Eisenberg",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.08889,
+          49.72944
+        ]
+      },
+      "properties": {
+        "feet": 2684,
+        "meters": 818,
+        "latitude": 49.72944,
+        "longitude": 7.08889,
+        "name": "Erbeskopf",
         "countries": [
           "Germany"
         ],
@@ -620,7 +692,7 @@
         ]
       },
       "properties": {
-        "feet": 5667,
+        "feet": 5817,
         "meters": 1773,
         "latitude": 47.739092,
         "longitude": 12.860527,
@@ -838,11 +910,38 @@
         ]
       },
       "properties": {
-        "feet": 4000,
+        "feet": 3901,
         "meters": 1189,
         "latitude": 47.657872,
         "longitude": 13.016739,
         "name": "Kneifelspitze",
+        "regions": [
+          "Northern Alps",
+          "Bavarian Alps"
+        ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.047778,
+          47.507778
+        ]
+      },
+      "properties": {
+        "feet": 6512,
+        "meters": 1985,
+        "latitude": 47.507778,
+        "longitude": 11.047778,
+        "name": "Kramerspitze",
         "regions": [
           "Northern Alps",
           "Bavarian Alps"
@@ -966,6 +1065,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.3425,
+          47.421667
+        ]
+      },
+      "properties": {
+        "feet": 7296,
+        "meters": 2224,
+        "latitude": 47.421667,
+        "longitude": 10.3425,
+        "name": "Nebelhorn",
+        "regions": [
+          "Northern Alps"
+        ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.1167,
           47.4167
         ]
@@ -989,15 +1114,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.91667,
-          50.5
+          9.921111,
+          50.491389
         ]
       },
       "properties": {
         "feet": 2871,
         "meters": 875,
-        "latitude": 50.5,
-        "longitude": -9.91667,
+        "latitude": 50.491389,
+        "longitude": 9.921111,
         "name": "Pferdskopf",
         "countries": [
           "Germany"
@@ -1256,6 +1381,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.3575,
+          47.481944
+        ]
+      },
+      "properties": {
+        "feet": 7405,
+        "meters": 2257,
+        "latitude": 47.481944,
+        "longitude": 11.3575,
+        "name": "Soiernspitze",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.707405,
           47.681339
         ]
@@ -1369,7 +1517,7 @@
         ]
       },
       "properties": {
-        "feet": 5418,
+        "feet": 5554,
         "meters": 1693,
         "latitude": 47.34,
         "longitude": 12.46,
@@ -1477,7 +1625,7 @@
         ]
       },
       "properties": {
-        "feet": 6314,
+        "feet": 6473,
         "meters": 1973,
         "latitude": 47.690352,
         "longitude": 12.974854,

@@ -1,6 +1,28 @@
 {
   "type": "FeatureCollection",
   "features": [
-
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.195278,
+          40.523056
+        ]
+      },
+      "properties": {
+        "feet": 13418,
+        "meters": 4090,
+        "latitude": 40.523056,
+        "longitude": 44.195278,
+        "name": "Mount Aragats",
+        "countries": [
+          "Armenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
   ]
 }

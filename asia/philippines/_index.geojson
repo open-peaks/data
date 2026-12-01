@@ -620,15 +620,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.2361,
-          10.636969
+          123.25,
+          10.65
         ]
       },
       "properties": {
         "feet": 6181,
         "meters": 1884,
-        "latitude": 10.636969,
-        "longitude": 123.2361,
+        "latitude": 10.65,
+        "longitude": 123.25,
         "name": "Mount Mandalagan",
         "countries": [
           "Philippines"
@@ -723,15 +723,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.839,
-          16.51
+          120.883592,
+          16.583572
         ]
       },
       "properties": {
         "feet": 9586,
         "meters": 2922,
-        "latitude": 16.51,
-        "longitude": 120.839,
+        "latitude": 16.583572,
+        "longitude": 120.883592,
         "name": "Mount Pulag",
         "regions": [
           "Philippines",
@@ -885,7 +885,7 @@
         ]
       },
       "properties": {
-        "feet": 8,
+        "feet": 8038,
         "meters": 2450,
         "latitude": 10.98,
         "longitude": 123.95,
@@ -908,7 +908,7 @@
         ]
       },
       "properties": {
-        "feet": 6380,
+        "feet": 6752,
         "meters": 2058,
         "latitude": 12.4134,
         "longitude": 122.568,
@@ -1049,6 +1049,29 @@
         ],
         "countries": [
           "Philippines",
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5075,
+          7.694444
+        ]
+      },
+      "properties": {
+        "feet": 9236,
+        "meters": 2815,
+        "latitude": 7.694444,
+        "longitude": 124.5075,
+        "name": "Ragang",
+        "countries": [
           "Philippines"
         ],
         "continent": "Asia",

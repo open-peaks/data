@@ -282,8 +282,6 @@
       },
       "properties": {
         "feet": 7863,
-        "latitude": 40.806569,
-        "longitude": -121.627931,
         "name": "Burney Mountain",
         "regions": [
           "Pacific Ranges",
@@ -296,8 +294,11 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "meters": 2397,
+        "latitude": 40.806569,
+        "longitude": -121.627931
       }
     },
     {
@@ -315,6 +316,36 @@
         "latitude": 37.75,
         "longitude": -119.117,
         "name": "Carson Peak",
+        "regions": [
+          "Pacific Ranges",
+          "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.718475,
+          36.508514
+        ]
+      },
+      "properties": {
+        "feet": 7600,
+        "meters": 2317,
+        "latitude": 36.508514,
+        "longitude": -118.718475,
+        "name": "Castle Rock Spire",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -485,15 +516,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.117,
-          37.75
+          -119.173915,
+          37.660433
         ]
       },
       "properties": {
         "feet": 12281,
         "meters": 3743,
-        "latitude": 37.75,
-        "longitude": -119.117,
+        "latitude": 37.660433,
+        "longitude": -119.173915,
         "name": "Clyde Minaret",
         "regions": [
           "Pacific Ranges",
@@ -529,6 +560,32 @@
           "Pacific Ranges",
           "Sierra Nevada"
         ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.3846,
+          37.83548
+        ]
+      },
+      "properties": {
+        "feet": 11065,
+        "meters": 3373,
+        "latitude": 37.83548,
+        "longitude": -119.3846,
+        "name": "Cockscomb",
         "states": [
           "California"
         ],
@@ -961,15 +1018,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.367,
-          36.6167
+          -118.291661,
+          36.575537
         ]
       },
       "properties": {
         "feet": 14260,
         "meters": 4347,
-        "latitude": 36.6167,
-        "longitude": -118.367,
+        "latitude": 36.575537,
+        "longitude": -118.291661,
         "name": "Keeler Needle",
         "regions": [
           "Pacific Ranges",
@@ -1180,7 +1237,7 @@
         "meters": 3738,
         "latitude": 38.0933,
         "longitude": -119.382,
-        "name": "Matterhorn Peak ",
+        "name": "Matterhorn Peak",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -1201,15 +1258,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.5536,
-          41.6111
+          -121.599531,
+          41.582525
         ]
       },
       "properties": {
         "feet": 7913,
         "meters": 2412,
-        "latitude": 41.6111,
-        "longitude": -121.5536,
+        "latitude": 41.582525,
+        "longitude": -121.599531,
         "name": "Medicine Lake Volcano",
         "regions": [
           "Pacific Ranges",
@@ -1276,6 +1333,32 @@
           "Pacific Ranges",
           "Sierra Nevada"
         ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.467067,
+          34.539435
+        ]
+      },
+      "properties": {
+        "feet": 6010,
+        "meters": 1832,
+        "latitude": 34.539435,
+        "longitude": -119.467067,
+        "name": "Monte Arido",
         "states": [
           "California"
         ],
@@ -1392,6 +1475,36 @@
         "latitude": 34.35853,
         "longitude": -117.76464,
         "name": "Mount Baden-Powell",
+        "regions": [
+          "Pacific Ranges",
+          "Central and Southern California Ranges"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647,
+          34.2889
+        ]
+      },
+      "properties": {
+        "feet": 10065,
+        "meters": 3068,
+        "latitude": 34.2889,
+        "longitude": -117.647,
+        "name": "Mount Baldy",
         "regions": [
           "Pacific Ranges",
           "Central and Southern California Ranges"
@@ -1631,7 +1744,7 @@
         "meters": 3749,
         "latitude": 36.5089,
         "longitude": -118.362,
-        "name": "Mount Guyot ",
+        "name": "Mount Guyot",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -1828,15 +1941,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.3,
-          36.5167
+          -118.238889,
+          36.523333
         ]
       },
       "properties": {
         "feet": 14027,
         "meters": 4275,
-        "latitude": 36.5167,
-        "longitude": -118.3,
+        "latitude": 36.523333,
+        "longitude": -118.238889,
         "name": "Mount Langley",
         "regions": [
           "Pacific Ranges",
@@ -1948,7 +2061,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.0,
+          -119.199,
           37.6894
         ]
       },
@@ -1956,8 +2069,38 @@
         "feet": 13143,
         "meters": 4006,
         "latitude": 37.6894,
-        "longitude": -119.0,
+        "longitude": -119.199,
         "name": "Mount Ritter",
+        "regions": [
+          "Pacific Ranges",
+          "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.918,
+          39.3438
+        ]
+      },
+      "properties": {
+        "feet": 10776,
+        "meters": 3285,
+        "latitude": 39.3438,
+        "longitude": -119.918,
+        "name": "Mount Rose",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -2393,15 +2536,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.517,
-          37.0833
+          -118.50038,
+          37.10299
         ]
       },
       "properties": {
         "feet": 13510,
         "meters": 4118,
-        "latitude": 37.0833,
-        "longitude": -118.517,
+        "latitude": 37.10299,
+        "longitude": -118.50038,
         "name": "Mt. Gayley",
         "regions": [
           "Pacific Ranges",
@@ -2603,6 +2746,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.625562,
+          37.140542
+        ]
+      },
+      "properties": {
+        "feet": 13360,
+        "meters": 4072,
+        "latitude": 37.140542,
+        "longitude": -118.625562,
+        "name": "Point Powell",
+        "regions": [
+          "Pacific Ranges",
+          "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.517,
           37.0833
         ]
@@ -2663,15 +2836,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -120.017,
-          38.5
+          -119.987,
+          38.7141
         ]
       },
       "properties": {
         "feet": 10062,
         "meters": 3067,
-        "latitude": 38.5,
-        "longitude": -120.017,
+        "latitude": 38.7141,
+        "longitude": -119.987,
         "name": "Red Lake Peak",
         "regions": [
           "Pacific Ranges",
@@ -3232,6 +3405,36 @@
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.280029,
+          34.215097
+        ]
+      },
+      "properties": {
+        "feet": 3126,
+        "meters": 953,
+        "latitude": 34.215097,
+        "longitude": -118.280029,
+        "name": "Verdugo Peak",
+        "regions": [
+          "Pacific Ranges",
+          "Central and Southern California Ranges"
         ],
         "states": [
           "California"

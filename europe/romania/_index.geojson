@@ -6,6 +6,60 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.677456,
+          45.597595
+        ]
+      },
+      "properties": {
+        "feet": 8097,
+        "meters": 2468,
+        "latitude": 45.597595,
+        "longitude": 24.677456,
+        "name": "Arpasul Mare",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.62454,
+          45.38118
+        ]
+      },
+      "properties": {
+        "feet": 6217,
+        "meters": 1895,
+        "latitude": 45.38118,
+        "longitude": 25.62454,
+        "name": "Baiul Mare",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.6889,
           46.4408
         ]
@@ -19,6 +73,60 @@
         "regions": [
           "Eastern Europe Ranges",
           "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.462389,
+          45.455899
+        ]
+      },
+      "properties": {
+        "feet": 8071,
+        "meters": 2460,
+        "latitude": 45.455899,
+        "longitude": 25.462389,
+        "name": "Bucsoiu",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.454,
+          45.44302
+        ]
+      },
+      "properties": {
+        "feet": 8215,
+        "meters": 2504,
+        "latitude": 45.44302,
+        "longitude": 25.454,
+        "name": "Bucura",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
         ],
         "countries": [
           "Romania"
@@ -49,6 +157,33 @@
         ],
         "countries": [
           "Romania",
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.923611,
+          45.522778
+        ]
+      },
+      "properties": {
+        "feet": 6381,
+        "meters": 1945,
+        "latitude": 45.522778,
+        "longitude": 25.923611,
+        "name": "Ciucas",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
           "Romania"
         ],
         "continent": "Europe",
@@ -115,6 +250,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.97532,
+          45.48983
+        ]
+      },
+      "properties": {
+        "feet": 6178,
+        "meters": 1883,
+        "latitude": 45.48983,
+        "longitude": 25.97532,
+        "name": "Gropsoarele",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.809172,
           46.207756
         ]
@@ -128,6 +286,88 @@
         "regions": [
           "Eastern Europe Ranges",
           "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.62311,
+          45.59947
+        ]
+      },
+      "properties": {
+        "feet": 7930,
+        "meters": 2417,
+        "latitude": 45.59947,
+        "longitude": 24.62311,
+        "name": "Iezerul Caprei",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.56998,
+          45.577942
+        ]
+      },
+      "properties": {
+        "feet": 8274,
+        "meters": 2522,
+        "latitude": 45.577942,
+        "longitude": 24.56998,
+        "name": "Lespezi",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania",
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.736211,
+          45.599439
+        ]
+      },
+      "properties": {
+        "feet": 8350,
+        "meters": 2545,
+        "latitude": 45.599439,
+        "longitude": 24.736211,
+        "name": "Moldoveanu",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
         ],
         "countries": [
           "Romania"
@@ -182,6 +422,322 @@
         "regions": [
           "Eastern Europe Ranges",
           "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.558306,
+          45.584945
+        ]
+      },
+      "properties": {
+        "feet": 8002,
+        "meters": 2439,
+        "latitude": 45.584945,
+        "longitude": 24.558306,
+        "name": "Negoiu",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.456327,
+          45.445606
+        ]
+      },
+      "properties": {
+        "feet": 8225,
+        "meters": 2507,
+        "latitude": 45.445606,
+        "longitude": 25.456327,
+        "name": "Omu",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.539309,
+          45.340164
+        ]
+      },
+      "properties": {
+        "feet": 8264,
+        "meters": 2519,
+        "latitude": 45.340164,
+        "longitude": 23.539309,
+        "name": "Parangul Mare",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.894444,
+          45.366111
+        ]
+      },
+      "properties": {
+        "feet": 8232,
+        "meters": 2509,
+        "latitude": 45.366111,
+        "longitude": 22.894444,
+        "name": "Peleaga",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.910932,
+          45.302256
+        ]
+      },
+      "properties": {
+        "feet": 6827,
+        "meters": 2081,
+        "latitude": 45.302256,
+        "longitude": 22.910932,
+        "name": "Piule",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.684896,
+          45.604247
+        ]
+      },
+      "properties": {
+        "feet": 8077,
+        "meters": 2462,
+        "latitude": 45.604247,
+        "longitude": 24.684896,
+        "name": "Podragu",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.535832,
+          45.280022
+        ]
+      },
+      "properties": {
+        "feet": 7185,
+        "meters": 2190,
+        "latitude": 45.280022,
+        "longitude": 22.535832,
+        "name": "Tarcu",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.71655,
+          45.60694
+        ]
+      },
+      "properties": {
+        "feet": 7985,
+        "meters": 2434,
+        "latitude": 45.60694,
+        "longitude": 24.71655,
+        "name": "Ucea Mare",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.72884,
+          45.60769
+        ]
+      },
+      "properties": {
+        "feet": 7933,
+        "meters": 2418,
+        "latitude": 45.60769,
+        "longitude": 24.72884,
+        "name": "Ucisoara",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.62584,
+          45.60359
+        ]
+      },
+      "properties": {
+        "feet": 7595,
+        "meters": 2315,
+        "latitude": 45.60359,
+        "longitude": 24.62584,
+        "name": "Vaiuga",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.581111,
+          45.604167
+        ]
+      },
+      "properties": {
+        "feet": 8225,
+        "meters": 2507,
+        "latitude": 45.604167,
+        "longitude": 24.581111,
+        "name": "Vanatoarea Lui Buteanu",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.736111,
+          45.602778
+        ]
+      },
+      "properties": {
+        "feet": 8291,
+        "meters": 2527,
+        "latitude": 45.602778,
+        "longitude": 24.736111,
+        "name": "Vistea Mare",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Transylvanian Alps"
         ],
         "countries": [
           "Romania"

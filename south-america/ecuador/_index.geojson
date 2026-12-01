@@ -33,6 +33,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -78.75,
+          -1.406944
+        ]
+      },
+      "properties": {
+        "feet": 16496,
+        "meters": 5028,
+        "latitude": -1.406944,
+        "longitude": -78.75,
+        "name": "Carihuairazo",
+        "regions": [
+          "Andes",
+          "Ecuador Andes"
+        ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.989197,
           0.025105
         ]
@@ -48,6 +75,34 @@
           "Ecuador Andes"
         ],
         "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.204088,
+          -0.187
+        ]
+      },
+      "properties": {
+        "feet": 14606,
+        "meters": 4452,
+        "latitude": -0.187,
+        "longitude": -78.204088,
+        "name": "Cerro Puntas",
+        "regions": [
+          "Andes",
+          "Ecuador Andes"
+        ],
+        "countries": [
+          "Ecuador",
           "Ecuador"
         ],
         "continent": "South America",
@@ -124,6 +179,33 @@
         "latitude": -0.680556,
         "longitude": -78.437778,
         "name": "Cotopaxi",
+        "regions": [
+          "Andes",
+          "Ecuador Andes"
+        ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.411111,
+          -1.664167
+        ]
+      },
+      "properties": {
+        "feet": 17454,
+        "meters": 5320,
+        "latitude": -1.664167,
+        "longitude": -78.411111,
+        "name": "El Altar",
         "regions": [
           "Andes",
           "Ecuador Andes"
@@ -249,6 +331,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -78.483333,
+          -0.433333
+        ]
+      },
+      "properties": {
+        "feet": 13776,
+        "meters": 4199,
+        "latitude": -0.433333,
+        "longitude": -78.483333,
+        "name": "Pasochoa",
+        "regions": [
+          "Andes",
+          "Ecuador Andes"
+        ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.598981,
           -0.171661
         ]
@@ -259,6 +368,60 @@
         "latitude": -0.171661,
         "longitude": -78.598981,
         "name": "Rucu Pichincha",
+        "regions": [
+          "Andes",
+          "Ecuador Andes"
+        ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.506555,
+          -0.581521
+        ]
+      },
+      "properties": {
+        "feet": 15492,
+        "meters": 4722,
+        "latitude": -0.581521,
+        "longitude": -78.506555,
+        "name": "Ruminahui Norte",
+        "regions": [
+          "Andes",
+          "Ecuador Andes"
+        ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.508889,
+          -0.589722
+        ]
+      },
+      "properties": {
+        "feet": 15459,
+        "meters": 4712,
+        "latitude": -0.589722,
+        "longitude": -78.508889,
+        "name": "Rumiñahui",
         "regions": [
           "Andes",
           "Ecuador Andes"
@@ -358,15 +521,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.442,
-          1.467
+          -77.625833,
+          -0.538056
+        ]
+      },
+      "properties": {
+        "feet": 12795,
+        "meters": 3900,
+        "latitude": -0.538056,
+        "longitude": -77.625833,
+        "name": "Sumaco",
+        "regions": [
+          "Andes",
+          "Ecuador Andes"
+        ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.441667,
+          -1.466944
         ]
       },
       "properties": {
         "feet": 16479,
         "meters": 5023,
-        "latitude": 1.467,
-        "longitude": -78.442,
+        "latitude": -1.466944,
+        "longitude": -78.441667,
         "name": "Tungurahua",
         "regions": [
           "Andes",

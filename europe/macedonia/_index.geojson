@@ -84,6 +84,132 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.119444,
+          42.206667
+        ]
+      },
+      "properties": {
+        "feet": 8195,
+        "meters": 2498,
+        "latitude": 42.206667,
+        "longitude": 21.119444,
+        "name": "Ljuboten",
+        "regions": [
+          "Balkan Peninsula"
+        ],
+        "countries": [
+          "Macedonia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1844,
+          41.0033
+        ]
+      },
+      "properties": {
+        "feet": 8533,
+        "meters": 2601,
+        "latitude": 41.0033,
+        "longitude": 21.1844,
+        "name": "Pelister",
+        "regions": [
+          "Balkan Peninsula",
+          "Greek-Albanian Ranges"
+        ],
+        "countries": [
+          "Macedonia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.516322,
+          42.157981
+        ]
+      },
+      "properties": {
+        "feet": 7382,
+        "meters": 2250,
+        "latitude": 42.157981,
+        "longitude": 22.516322,
+        "name": "Ruen",
+        "countries": [
+          "Macedonia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4039,
+          41.7035
+        ]
+      },
+      "properties": {
+        "feet": 8333,
+        "meters": 2540,
+        "latitude": 41.7035,
+        "longitude": 21.4039,
+        "name": "Solunska Glava",
+        "regions": [
+          "Balkan Peninsula",
+          "Greek-Albanian Ranges"
+        ],
+        "countries": [
+          "Macedonia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.798056,
+          41.991944
+        ]
+      },
+      "properties": {
+        "feet": 9012,
+        "meters": 2747,
+        "latitude": 41.991944,
+        "longitude": 20.798056,
+        "name": "Titov vrv",
+        "countries": [
+          "Macedonia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.2132,
           41.4543
         ]

@@ -18,6 +18,32 @@
         "name": "Aorai",
         "continent": "Australia/Oceania",
         "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "countries": [
+          "French Polynesia"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.252641,
+          -36.428096
+        ]
+      },
+      "properties": {
+        "feet": 7037,
+        "meters": 2145,
+        "latitude": -36.428096,
+        "longitude": 148.252641,
+        "name": "Abbott Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -156,15 +182,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.692,
-          -35.5719
+          148.789167,
+          -35.660833
         ]
       },
       "properties": {
         "feet": 6273,
         "meters": 1912,
-        "latitude": -35.5719,
-        "longitude": 148.692,
+        "latitude": -35.660833,
+        "longitude": 148.789167,
         "name": "Bimberi",
         "regions": [
           "Great Dividing Range"
@@ -343,6 +369,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          147.03679,
+          -37.5078
+        ]
+      },
+      "properties": {
+        "feet": 4751,
+        "meters": 1448,
+        "latitude": -37.5078,
+        "longitude": 147.03679,
+        "name": "Castle Hill",
+        "regions": [
+          "Great Dividing Range"
+        ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           145.952125,
           -41.684323
         ]
@@ -382,6 +434,32 @@
         "regions": [
           "Great Dividing Range",
           "North NSW Great Dividing Range"
+        ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.475556,
+          -43.271389
+        ]
+      },
+      "properties": {
+        "feet": 4180,
+        "meters": 1274,
+        "latitude": -43.271389,
+        "longitude": 146.475556,
+        "name": "Federation Peak",
+        "regions": [
+          "Tasmania"
         ],
         "countries": [
           "Australia"
@@ -685,15 +763,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.25,
-          -37.85
+          146.266667,
+          -37.833333
         ]
       },
       "properties": {
         "feet": 5138,
         "meters": 1566,
-        "latitude": -37.85,
-        "longitude": 146.25,
+        "latitude": -37.833333,
+        "longitude": 146.266667,
         "name": "Mount Baw Baw",
         "regions": [
           "Great Dividing Range"
@@ -711,15 +789,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0,
-          -27.0
+          152.883333,
+          -26.9
         ]
       },
       "properties": {
         "feet": 1824,
         "meters": 556,
-        "latitude": -27.0,
-        "longitude": 0.0,
+        "latitude": -26.9,
+        "longitude": 152.883333,
         "name": "Mount Beerwah",
         "countries": [
           "Australia"
@@ -749,6 +827,33 @@
         ],
         "countries": [
           "Australia",
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.305833,
+          -36.7325
+        ]
+      },
+      "properties": {
+        "feet": 6516,
+        "meters": 1986,
+        "latitude": -36.7325,
+        "longitude": 147.305833,
+        "name": "Mount Bogong",
+        "regions": [
+          "Great Dividing Range",
+          "Victoria Alps"
+        ],
+        "countries": [
           "Australia"
         ],
         "continent": "Australia/Oceania",
@@ -939,6 +1044,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          147.133333,
+          -36.9
+        ]
+      },
+      "properties": {
+        "feet": 6306,
+        "meters": 1922,
+        "latitude": -36.9,
+        "longitude": 147.133333,
+        "name": "Mount Feathertop",
+        "regions": [
+          "Great Dividing Range",
+          "Victoria Alps"
+        ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           147.128069,
           -36.975267
         ]
@@ -966,15 +1098,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          150.167,
-          -30.25
+          150.145278,
+          -30.214722
         ]
       },
       "properties": {
         "feet": 4947,
         "meters": 1508,
-        "latitude": -30.25,
-        "longitude": 150.167,
+        "latitude": -30.214722,
+        "longitude": 150.145278,
         "name": "Mount Kaputar",
         "regions": [
           "Great Dividing Range"
@@ -1074,15 +1206,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.017,
-          -41.9
+          146.033344,
+          -41.871025
         ]
       },
       "properties": {
         "feet": 5305,
         "meters": 1617,
-        "latitude": -41.9,
-        "longitude": 146.017,
+        "latitude": -41.871025,
+        "longitude": 146.033344,
         "name": "Mount Ossa",
         "regions": [
           "Tasmania"
@@ -1154,6 +1286,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.265866,
+          -41.461502
+        ]
+      },
+      "properties": {
+        "feet": 4045,
+        "meters": 1233,
+        "latitude": -41.461502,
+        "longitude": 146.265866,
+        "name": "Mount Roland",
+        "regions": [
+          "Tasmania"
+        ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           152.460666,
           -28.218367
         ]
@@ -1181,20 +1339,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.25,
-          -36.4167
+          148.35,
+          -36.35
         ]
       },
       "properties": {
         "feet": 6785,
         "meters": 2068,
-        "latitude": -36.4167,
-        "longitude": 148.25,
+        "latitude": -36.35,
+        "longitude": 148.35,
         "name": "Mount Tate",
         "regions": [
           "Great Dividing Range",
           "South NSW Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.266667,
+          -36.416667
+        ]
+      },
+      "properties": {
+        "feet": 7247,
+        "meters": 2209,
+        "latitude": -36.416667,
+        "longitude": 148.266667,
+        "name": "Mount Townsend",
         "countries": [
           "Australia"
         ],
@@ -1449,15 +1630,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.51583,
-          -42.654632
+          146.587,
+          -42.6553
         ]
       },
       "properties": {
         "feet": 4705,
         "meters": 1434,
-        "latitude": -42.654632,
-        "longitude": 146.51583,
+        "latitude": -42.6553,
+        "longitude": 146.587,
         "name": "Mt Field West",
         "regions": [
           "Tasmania"
@@ -1796,6 +1977,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.279273,
+          -18.330806
+        ]
+      },
+      "properties": {
+        "name": "Nina Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle",
+        "latitude": -18.330806,
+        "longitude": 146.279273
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           152.407905,
           -30.488687
         ]
@@ -1809,6 +2011,32 @@
         "regions": [
           "Great Dividing Range",
           "North NSW Great Dividing Range"
+        ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.604043,
+          -43.470227
+        ]
+      },
+      "properties": {
+        "feet": 3852,
+        "meters": 1174,
+        "latitude": -43.470227,
+        "longitude": 146.604043,
+        "name": "Precipitous Bluff",
+        "regions": [
+          "Tasmania"
         ],
         "countries": [
           "Australia"
@@ -2039,6 +2267,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          152.95,
+          -26.933333
+        ]
+      },
+      "properties": {
+        "feet": 1194,
+        "meters": 364,
+        "latitude": -26.933333,
+        "longitude": 152.95,
+        "name": "Tibrogargan",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           130.983,
           -25.2333
         ]
@@ -2091,6 +2342,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          105.444269,
+          -6.1525
+        ]
+      },
+      "properties": {
+        "feet": 2667,
+        "meters": 813,
+        "latitude": -6.1525,
+        "longitude": 105.444269,
+        "name": "Krakatoa",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           137.183,
           -4.08333
         ]
@@ -2117,15 +2391,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.750501,
-          -4.247641
+          138.65,
+          -4.35
         ]
       },
       "properties": {
         "feet": 15518,
         "meters": 4730,
-        "latitude": -4.247641,
-        "longitude": 138.750501,
+        "latitude": -4.35,
+        "longitude": 138.65,
         "name": "Puncak Trikora",
         "regions": [
           "New Guinea",
@@ -2144,19 +2418,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          170.167,
-          -43.6
+          170.2,
+          -43.551
+        ]
+      },
+      "properties": {
+        "feet": 10065,
+        "meters": 3068,
+        "latitude": -43.551,
+        "longitude": 170.2,
+        "name": "Mount Haidinger",
+        "regions": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "countries": [
+          "New Zealand"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.17034,
+          -43.60476
+        ]
+      },
+      "properties": {
+        "feet": 8307,
+        "meters": 2532,
+        "latitude": -43.60476,
+        "longitude": 170.17034,
+        "name": "Anzac Peaks",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.141944,
+          -43.595
         ]
       },
       "properties": {
         "feet": 12316,
         "meters": 3754,
-        "latitude": -43.6,
-        "longitude": 170.167,
+        "latitude": -43.595,
+        "longitude": 170.141944,
         "name": "Aoraki/Mount Cook",
         "regions": [
           "New Zealand",
           "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.202,
+          -43.542
+        ]
+      },
+      "properties": {
+        "feet": 10128,
+        "meters": 3087,
+        "latitude": -43.542,
+        "longitude": 170.202,
+        "name": "Douglas Peak",
+        "regions": [
+          "New Zealand"
         ],
         "countries": [
           "New Zealand"
@@ -2181,6 +2534,59 @@
         "latitude": -45.6167,
         "longitude": 168.4,
         "name": "Earnslaw",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.21,
+          -43.538
+        ]
+      },
+      "properties": {
+        "feet": 9872,
+        "meters": 3009,
+        "latitude": -43.538,
+        "longitude": 170.21,
+        "name": "Glacier Peak",
+        "regions": [
+          "New Zealand"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.348,
+          -43.501
+        ]
+      },
+      "properties": {
+        "feet": 9262,
+        "meters": 2823,
+        "latitude": -43.501,
+        "longitude": 170.348,
+        "name": "Hochstetter Dome",
         "regions": [
           "New Zealand",
           "South Island"
@@ -2225,6 +2631,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          170.348,
+          -43.527
+        ]
+      },
+      "properties": {
+        "feet": 9557,
+        "meters": 2913,
+        "latitude": -43.527,
+        "longitude": 170.348,
+        "name": "Mount Annan",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           168.733,
           -44.3833
         ]
@@ -2235,6 +2668,112 @@
         "latitude": -44.3833,
         "longitude": 168.733,
         "name": "Mount Aspiring",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.228,
+          -43.519
+        ]
+      },
+      "properties": {
+        "feet": 8737,
+        "meters": 2663,
+        "latitude": -43.519,
+        "longitude": 170.228,
+        "name": "Mount Aurora",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.654,
+          -44.412
+        ]
+      },
+      "properties": {
+        "feet": 7388,
+        "meters": 2252,
+        "latitude": -44.412,
+        "longitude": 168.654,
+        "name": "Mount Barff",
+        "regions": [
+          "New Zealand"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.34,
+          -43.527
+        ]
+      },
+      "properties": {
+        "feet": 9557,
+        "meters": 2913,
+        "latitude": -43.527,
+        "longitude": 170.34,
+        "name": "Mount Darwin",
+        "regions": [
+          "New Zealand"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.181,
+          -43.564
+        ]
+      },
+      "properties": {
+        "feet": 9905,
+        "meters": 3019,
+        "latitude": -43.564,
+        "longitude": 170.181,
+        "name": "Mount Dixon",
         "regions": [
           "New Zealand",
           "South Island"
@@ -2333,6 +2872,114 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          170.312,
+          -43.495
+        ]
+      },
+      "properties": {
+        "feet": 9311,
+        "meters": 2838,
+        "latitude": -43.495,
+        "longitude": 170.312,
+        "name": "Mount Green",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.178,
+          -43.559
+        ]
+      },
+      "properties": {
+        "feet": 10302,
+        "meters": 3140,
+        "latitude": -43.559,
+        "longitude": 170.178,
+        "name": "Mount Haast",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.17,
+          -43.56
+        ]
+      },
+      "properties": {
+        "feet": 10508,
+        "meters": 3203,
+        "latitude": -43.56,
+        "longitude": 170.17,
+        "name": "Mount Lendenfeld",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.591,
+          -45.386
+        ]
+      },
+      "properties": {
+        "feet": 4888,
+        "meters": 1490,
+        "latitude": -45.386,
+        "longitude": 167.591,
+        "name": "Mount Luxmore",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           170.283333,
           -43.583333
         ]
@@ -2348,6 +2995,88 @@
           "South Island"
         ],
         "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.143,
+          -43.622
+        ]
+      },
+      "properties": {
+        "feet": 9557,
+        "meters": 2913,
+        "latitude": -43.622,
+        "longitude": 170.143,
+        "name": "Mount Nazomi",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.631944,
+          -39.156944
+        ]
+      },
+      "properties": {
+        "feet": 7516,
+        "meters": 2291,
+        "latitude": -39.156944,
+        "longitude": 175.631944,
+        "name": "Mount Ngauruhoe",
+        "regions": [
+          "New Zealand",
+          "North Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.0645,
+          -43.7256
+        ]
+      },
+      "properties": {
+        "feet": 6342,
+        "meters": 1933,
+        "latitude": -43.7256,
+        "longitude": 170.0645,
+        "name": "Mount Ollivier",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand",
           "New Zealand"
         ],
         "continent": "Australia/Oceania",
@@ -2397,6 +3126,59 @@
         "latitude": -43.5667,
         "longitude": 170.15,
         "name": "Mount Tasman",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.635833,
+          -39.129722
+        ]
+      },
+      "properties": {
+        "feet": 6457,
+        "meters": 1968,
+        "latitude": -39.129722,
+        "longitude": 175.635833,
+        "name": "Mount Tongariro",
+        "regions": [
+          "New Zealand"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.322,
+          -43.49
+        ]
+      },
+      "properties": {
+        "feet": 9514,
+        "meters": 2900,
+        "latitude": -43.49,
+        "longitude": 170.322,
+        "name": "Mount Walter",
         "regions": [
           "New Zealand",
           "South Island"
@@ -2468,6 +3250,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          175.608171,
+          -39.154938
+        ]
+      },
+      "properties": {
+        "feet": 5551,
+        "meters": 1692,
+        "latitude": -39.154938,
+        "longitude": 175.608171,
+        "name": "Pukekaikiore",
+        "regions": [
+          "New Zealand",
+          "North Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           175.561523,
           -39.289804
         ]
@@ -2481,6 +3290,59 @@
         "regions": [
           "New Zealand",
           "North Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.158,
+          -43.572
+        ]
+      },
+      "properties": {
+        "feet": 10836,
+        "meters": 3303,
+        "latitude": -43.572,
+        "longitude": 170.158,
+        "name": "Silberhorn",
+        "regions": [
+          "New Zealand",
+          "South Island"
+        ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.720726,
+          -37.04796
+        ]
+      },
+      "properties": {
+        "feet": 2490,
+        "meters": 759,
+        "latitude": -37.04796,
+        "longitude": 175.720726,
+        "name": "The Pinnacles",
+        "regions": [
+          "New Zealand"
         ],
         "countries": [
           "New Zealand"
@@ -2591,15 +3453,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          147.5,
-          -8.91667
+          147.533333,
+          -8.8925
         ]
       },
       "properties": {
         "feet": 13363,
         "meters": 4073,
-        "latitude": -8.91667,
-        "longitude": 147.5,
+        "latitude": -8.8925,
+        "longitude": 147.533333,
         "name": "Mount Victoria",
         "regions": [
           "New Guinea",
@@ -2641,15 +3503,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.0,
-          -5.66667
+          144.033333,
+          -5.75
         ]
       },
       "properties": {
         "feet": 12434,
         "meters": 3790,
-        "latitude": -5.66667,
-        "longitude": 144.0,
+        "latitude": -5.75,
+        "longitude": 144.033333,
         "name": "Mt. Hagen",
         "countries": [
           "Papua New Guinea"
@@ -2711,7 +3573,7 @@
         "countries": [
           "United States"
         ],
-        "continent": "North America",
+        "continent": "Australia/Oceania",
         "marker-size": "medium",
         "marker-symbol": "triangle"
       }

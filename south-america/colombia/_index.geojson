@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.281484,
+          6.409708
+        ]
+      },
+      "properties": {
+        "feet": 17060,
+        "meters": 5200,
+        "latitude": 6.409708,
+        "longitude": -72.281484,
+        "name": "Concavo",
+        "regions": [
+          "Andes",
+          "Colombian Andes"
+        ],
+        "countries": [
+          "Colombia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -76.0,
           3.0
         ]
@@ -60,15 +87,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.3667,
-          4.88333
+          -75.3225,
+          4.895278
         ]
       },
       "properties": {
         "feet": 17454,
         "meters": 5320,
-        "latitude": 4.88333,
-        "longitude": -75.3667,
+        "latitude": 4.895278,
+        "longitude": -75.3225,
         "name": "Nevado del Ruiz",
         "regions": [
           "Andes",
@@ -160,6 +187,33 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.2975,
+          6.494167
+        ]
+      },
+      "properties": {
+        "feet": 17552,
+        "meters": 5350,
+        "latitude": 6.494167,
+        "longitude": -72.2975,
+        "name": "Ritacuba Blanco",
+        "regions": [
+          "Andes",
+          "Colombian Andes"
+        ],
+        "countries": [
+          "Colombia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },

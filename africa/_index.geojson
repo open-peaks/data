@@ -33,6 +33,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.448333,
+          -1.511111
+        ]
+      },
+      "properties": {
+        "feet": 12175,
+        "meters": 3711,
+        "latitude": -1.511111,
+        "longitude": 29.448333,
+        "name": "Bisoke",
+        "regions": [
+          "East Africa Mountains",
+          "Virunga Mountains"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "countries": [
+          "Democratic Republic of the Congo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.18333,
           4.2
         ]
@@ -93,8 +120,6 @@
       },
       "properties": {
         "feet": 4750,
-        "latitude": 11.9167,
-        "longitude": 18.2,
         "name": "Mount Guera",
         "regions": [
           "Sahara Desert Ranges"
@@ -103,8 +128,11 @@
           "Chad"
         ],
         "continent": "Africa",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "meters": 1448,
+        "latitude": 11.9167,
+        "longitude": 18.2
       }
     },
     {
@@ -243,15 +271,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          38.4,
-          13.25
+          38.3725,
+          13.236667
         ]
       },
       "properties": {
         "feet": 14928,
         "meters": 4550,
-        "latitude": 13.25,
-        "longitude": 38.4,
+        "latitude": 13.236667,
+        "longitude": 38.3725,
         "name": "Ras Dashen",
         "regions": [
           "Ethiopian Highlands"
@@ -269,15 +297,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.3,
-          -0.15
+          37.2,
+          -0.1
         ]
       },
       "properties": {
         "feet": 17057,
         "meters": 5199,
-        "latitude": -0.15,
-        "longitude": 37.3,
+        "latitude": -0.1,
+        "longitude": 37.2,
         "name": "Mount Kenya",
         "regions": [
           "East Africa Mountains",
@@ -308,6 +336,29 @@
         "name": "Mount Longonot",
         "countries": [
           "Kenya"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.266667,
+          -29.466667
+        ]
+      },
+      "properties": {
+        "feet": 11424,
+        "meters": 3482,
+        "latitude": -29.466667,
+        "longitude": 29.266667,
+        "name": "Thabana Ntlenyana",
+        "countries": [
+          "Lesotho"
         ],
         "continent": "Africa",
         "marker-size": "medium",
@@ -505,6 +556,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.195108,
+          -21.825627
+        ]
+      },
+      "properties": {
+        "feet": 5853,
+        "meters": 1784,
+        "latitude": -21.825627,
+        "longitude": 15.195108,
+        "name": "Spitzkoppe",
+        "countries": [
+          "Namibia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           55.7167,
           -21.2333
         ]
@@ -537,7 +611,7 @@
         ]
       },
       "properties": {
-        "feet": 10700,
+        "feet": 10072,
         "meters": 3070,
         "latitude": -21.0833,
         "longitude": 55.4833,
@@ -615,15 +689,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.6167,
-          -1.33333
+          29.666667,
+          -1.383333
         ]
       },
       "properties": {
         "feet": 13540,
         "meters": 4127,
-        "latitude": -1.33333,
-        "longitude": 29.6167,
+        "latitude": -1.383333,
+        "longitude": 29.666667,
         "name": "Muhabura",
         "regions": [
           "East Africa Mountains"
@@ -642,15 +716,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.15,
-          -28.9167
+          29.201389,
+          -28.950278
         ]
       },
       "properties": {
         "feet": 9856,
         "meters": 3004,
-        "latitude": -28.9167,
-        "longitude": 29.15,
+        "latitude": -28.950278,
+        "longitude": 29.201389,
         "name": "Cathedral Peak",
         "regions": [
           "Southern Africa",
@@ -669,19 +743,154 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4167,
-          -33.9167
+          29.0392,
+          -30.4058
+        ]
+      },
+      "properties": {
+        "feet": 6647,
+        "meters": 2026,
+        "latitude": -30.4058,
+        "longitude": 29.0392,
+        "name": "Cedarberg",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.331262,
+          -29.093658
+        ]
+      },
+      "properties": {
+        "feet": 11811,
+        "meters": 3600,
+        "latitude": -29.093658,
+        "longitude": 29.331262,
+        "name": "Champagne Castle",
+        "regions": [
+          "Southern Africa",
+          "Drakensberg"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.439264,
+          -33.954753
         ]
       },
       "properties": {
         "feet": 3281,
         "meters": 1000,
-        "latitude": -33.9167,
-        "longitude": 18.4167,
+        "latitude": -33.954753,
+        "longitude": 18.439264,
         "name": "Devil's Peak",
         "regions": [
           "Southern Africa",
           "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.48364,
+          -29.34608
+        ]
+      },
+      "properties": {
+        "feet": 10761,
+        "meters": 3280,
+        "latitude": -29.34608,
+        "longitude": 29.48364,
+        "name": "Giant's Castle",
+        "regions": [
+          "Southern Africa",
+          "Drakensberg"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.147524,
+          -33.655984
+        ]
+      },
+      "properties": {
+        "feet": 5587,
+        "meters": 1703,
+        "latitude": -33.655984,
+        "longitude": 19.147524,
+        "name": "Groot Wellington Sneeukop",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.946959,
+          -28.619592
+        ]
+      },
+      "properties": {
+        "feet": 7218,
+        "meters": 2200,
+        "latitude": -28.619592,
+        "longitude": 28.946959,
+        "name": "Hlolela",
+        "regions": [
+          "Southern Africa",
+          "Drakensberg"
         ],
         "countries": [
           "South Africa"
@@ -742,6 +951,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.389167,
+          -33.934722
+        ]
+      },
+      "properties": {
+        "feet": 2198,
+        "meters": 670,
+        "latitude": -33.934722,
+        "longitude": 18.389167,
+        "name": "Lion's Head",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.3571,
           -29.2023
         ]
@@ -755,6 +991,33 @@
         "regions": [
           "Southern Africa",
           "Drakensberg"
+        ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.668677,
+          -33.381847
+        ]
+      },
+      "properties": {
+        "feet": 7382,
+        "meters": 2250,
+        "latitude": -33.381847,
+        "longitude": 19.668677,
+        "name": "Matroosberg",
+        "regions": [
+          "Southern Africa",
+          "Cape Ranges"
         ],
         "countries": [
           "South Africa"
@@ -904,15 +1167,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.0167,
-          21.9167
+          24.922222,
+          21.919444
         ]
       },
       "properties": {
         "feet": 6345,
         "meters": 1934,
-        "latitude": 21.9167,
-        "longitude": 25.0167,
+        "latitude": 21.919444,
+        "longitude": 24.922222,
         "name": "Jebel Uweinat",
         "regions": [
           "Sahara Desert Ranges"
@@ -981,6 +1244,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.455061,
+          -3.095436
+        ]
+      },
+      "properties": {
+        "feet": 16893,
+        "meters": 5149,
+        "latitude": -3.095436,
+        "longitude": 37.455061,
+        "name": "Mawenzi",
+        "regions": [
+          "East Africa Mountains",
+          "Northeast Tanzania"
+        ],
+        "countries": [
+          "Tanzania"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.35,
           -3.06667
         ]
@@ -1035,15 +1325,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.75,
-          6.866666
+          0.754601,
+          6.870536
         ]
       },
       "properties": {
         "feet": 3235,
         "meters": 986,
-        "latitude": 6.866666,
-        "longitude": -0.75,
+        "latitude": 6.870536,
+        "longitude": 0.754601,
         "name": "Mont Agou",
         "regions": [
           "West Africa Mountains"
@@ -1142,15 +1432,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.55,
-          1.13333
+          34.5265,
+          1.1185
         ]
       },
       "properties": {
         "feet": 14178,
         "meters": 4321,
-        "latitude": 1.13333,
-        "longitude": 34.55,
+        "latitude": 1.1185,
+        "longitude": 34.5265,
         "name": "Mount Elgon",
         "regions": [
           "East Africa Mountains",

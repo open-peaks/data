@@ -58,6 +58,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.194167,
+          61.764444
+        ]
+      },
+      "properties": {
+        "feet": 6621,
+        "meters": 2018,
+        "latitude": 61.764444,
+        "longitude": 7.194167,
+        "name": "Brenibba",
+        "regions": [
+          "Scandinavia/European Arctic"
+        ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.459722,
           61.731315
         ]
@@ -116,7 +142,7 @@
         ]
       },
       "properties": {
-        "feet": 6539,
+        "feet": 6342,
         "meters": 1933,
         "latitude": 60.608806,
         "longitude": 7.782249,
@@ -124,6 +150,29 @@
         "regions": [
           "Scandinavia/European Arctic"
         ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.184722,
+          68.234167
+        ]
+      },
+      "properties": {
+        "feet": 5656,
+        "meters": 1724,
+        "latitude": 68.234167,
+        "longitude": 17.184722,
+        "name": "Frostisen",
         "countries": [
           "Norway"
         ],
@@ -448,6 +497,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.450608,
+          68.921623
+        ]
+      },
+      "properties": {
+        "feet": 3320,
+        "meters": 1012,
+        "latitude": 68.921623,
+        "longitude": 16.450608,
+        "name": "Nona",
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.0,
           78.0
         ]
@@ -528,6 +600,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.151181,
+          61.607781
+        ]
+      },
+      "properties": {
+        "feet": 6571,
+        "meters": 2003,
+        "latitude": 61.607781,
+        "longitude": 8.151181,
+        "name": "Skagsnebb",
+        "regions": [
+          "Scandinavia/European Arctic",
+          "Jotunheimen"
+        ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.0225,
           65.4466
         ]
@@ -538,6 +637,32 @@
         "latitude": 65.4466,
         "longitude": 12.0225,
         "name": "Skjæringen",
+        "regions": [
+          "Scandinavia/European Arctic"
+        ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.268333,
+          62.32
+        ]
+      },
+      "properties": {
+        "feet": 7500,
+        "meters": 2286,
+        "latitude": 62.32,
+        "longitude": 9.268333,
+        "name": "Snøhetta",
         "regions": [
           "Scandinavia/European Arctic"
         ],

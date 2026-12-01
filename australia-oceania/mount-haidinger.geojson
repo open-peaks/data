@@ -3,19 +3,24 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      170.2,
+      -43.551
     ]
   },
   "properties": {
     "feet": 10065,
     "meters": 3068,
+    "latitude": -43.551,
+    "longitude": 170.2,
     "name": "Mount Haidinger",
     "regions": [
       "New Zealand"
     ],
     "continent": "Australia/Oceania",
     "marker-size": "medium",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "New Zealand"
+    ]
   }
 }

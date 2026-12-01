@@ -29,15 +29,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.01123,
-          16.494032
+          -89.05,
+          16.5
         ]
       },
       "properties": {
         "feet": 3711,
         "meters": 1131,
-        "latitude": 16.494032,
-        "longitude": -89.01123,
+        "latitude": 16.5,
+        "longitude": -89.05,
         "name": "Doyle's Delight",
         "regions": [
           "Central American Ranges"
@@ -1069,6 +1069,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.849,
+          50.0186
+        ]
+      },
+      "properties": {
+        "feet": 8000,
+        "meters": 2438,
+        "latitude": 50.0186,
+        "longitude": -122.849,
+        "name": "Fissile",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.331,
           50.9768
         ]
@@ -1136,6 +1163,60 @@
         "regions": [
           "Rocky Mountains",
           "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.150753,
+          49.977792
+        ]
+      },
+      "properties": {
+        "feet": 6200,
+        "meters": 1890,
+        "latitude": 49.977792,
+        "longitude": -124.150753,
+        "name": "Freda Mountain",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.746977,
+          49.662729
+        ]
+      },
+      "properties": {
+        "feet": 7201,
+        "meters": 2195,
+        "latitude": 49.662729,
+        "longitude": -125.746977,
+        "name": "Golden Hinde",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
         ],
         "countries": [
           "Canada"
@@ -1258,15 +1339,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.433,
-          51.0333
+          -115.399722,
+          51.064167
         ]
       },
       "properties": {
         "feet": 7897,
         "meters": 2407,
-        "latitude": 51.0333,
-        "longitude": -115.433,
+        "latitude": 51.064167,
+        "longitude": -115.399722,
         "name": "Ha Ling Peak",
         "regions": [
           "Rocky Mountains",
@@ -2014,6 +2095,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -124.077,
+          50.2061
+        ]
+      },
+      "properties": {
+        "feet": 7810,
+        "meters": 2381,
+        "latitude": 50.2061,
+        "longitude": -124.077,
+        "name": "Mount Alfred",
+        "regions": [
+          "Pacific Ranges",
+          "British Columbia Coast Ranges"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -115.224781,
           50.959075
         ]
@@ -2095,15 +2203,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.6,
-          49.2167
+          -124.29,
+          49.12
         ]
       },
       "properties": {
         "feet": 5968,
         "meters": 1819,
-        "latitude": 49.2167,
-        "longitude": -124.6,
+        "latitude": 49.12,
+        "longitude": -124.29,
         "name": "Mount Arrowsmith",
         "regions": [
           "Pacific Ranges",
@@ -2645,6 +2753,33 @@
         "latitude": 50.8917,
         "longitude": -115.315,
         "name": "Mount Buller",
+        "regions": [
+          "Rocky Mountains",
+          "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.505278,
+          51.42
+        ]
+      },
+      "properties": {
+        "feet": 8527,
+        "meters": 2599,
+        "latitude": 51.42,
+        "longitude": -116.505278,
+        "name": "Mount Burgess",
         "regions": [
           "Rocky Mountains",
           "Canadian Rockies"
@@ -3440,6 +3575,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.20882,
+          53.973056
+        ]
+      },
+      "properties": {
+        "feet": 6986,
+        "meters": 2129,
+        "latitude": 53.973056,
+        "longitude": -119.20882,
+        "name": "Mount Hamell",
+        "regions": [
+          "Rocky Mountains",
+          "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.258526,
           51.575576
         ]
@@ -3818,6 +3980,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.519722,
+          52.156667
+        ]
+      },
+      "properties": {
+        "feet": 11450,
+        "meters": 3490,
+        "latitude": 52.156667,
+        "longitude": -117.519722,
+        "name": "Mount King Edward",
+        "regions": [
+          "Rocky Mountains",
+          "Canadian Rockies"
+        ],
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.321281,
           52.215706
         ]
@@ -4085,15 +4274,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.304,
-          50.2798
+          -122.51,
+          50.453889
         ]
       },
       "properties": {
         "feet": 8973,
         "meters": 2735,
-        "latitude": 50.2798,
-        "longitude": -122.304,
+        "latitude": 50.453889,
+        "longitude": -122.51,
         "name": "Mount Marriott",
         "regions": [
           "Pacific Ranges",
@@ -4166,15 +4355,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.674805,
-          51.93347
+          -116.6497,
+          51.9142
         ]
       },
       "properties": {
         "feet": 10935,
         "meters": 3333,
-        "latitude": 51.93347,
-        "longitude": -116.674805,
+        "latitude": 51.9142,
+        "longitude": -116.6497,
         "name": "Mount Murchison",
         "regions": [
           "Rocky Mountains",
@@ -4841,6 +5030,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.8675,
+          51.656667
+        ]
+      },
+      "properties": {
+        "feet": 11550,
+        "meters": 3520,
+        "latitude": 51.656667,
+        "longitude": -117.8675,
+        "name": "Mount Sir Sandford",
+        "countries": [
+          "Canada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -115.387,
           50.8069
         ]
@@ -5191,15 +5403,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -125.233,
-          51.3667
+          -125.263333,
+          51.373611
         ]
       },
       "properties": {
         "feet": 13177,
         "meters": 4016,
-        "latitude": 51.3667,
-        "longitude": -125.233,
+        "latitude": 51.373611,
+        "longitude": -125.263333,
         "name": "Mount Waddington",
         "regions": [
           "Pacific Ranges",
@@ -5868,8 +6080,8 @@
         ]
       },
       "properties": {
-        "feet": 8500,
-        "meters": 2530,
+        "feet": 8501,
+        "meters": 2591,
         "latitude": 51.0806,
         "longitude": -115.422,
         "name": "Rundle, East End of (EEOR)",
@@ -6646,6 +6858,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.847657,
+          9.981446
+        ]
+      },
+      "properties": {
+        "feet": 11260,
+        "meters": 3432,
+        "latitude": 9.981446,
+        "longitude": -83.847657,
+        "name": "Irazu",
+        "countries": [
+          "Costa Rica"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -84.101316,
           10.131577
         ]
@@ -6780,15 +7015,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.0974,
-          14.3416
+          -89.116667,
+          14.383333
         ]
       },
       "properties": {
         "feet": 8957,
         "meters": 2730,
-        "latitude": 14.3416,
-        "longitude": -89.0974,
+        "latitude": 14.383333,
+        "longitude": -89.116667,
         "name": "Cerro El Pital",
         "countries": [
           "El Salvador",
@@ -7183,6 +7418,87 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.568978,
+          14.741868
+        ]
+      },
+      "properties": {
+        "feet": 8202,
+        "meters": 2500,
+        "latitude": 14.741868,
+        "longitude": -91.568978,
+        "name": "Santiaguito",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre del Sur"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.9,
+          15.033333
+        ]
+      },
+      "properties": {
+        "feet": 13845,
+        "meters": 4220,
+        "latitude": 15.033333,
+        "longitude": -91.9,
+        "name": "Tajumulco",
+        "regions": [
+          "Central American Ranges",
+          "Guatemala Ranges"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.189167,
+          14.6125
+        ]
+      },
+      "properties": {
+        "feet": 10361,
+        "meters": 3158,
+        "latitude": 14.6125,
+        "longitude": -91.189167,
+        "name": "Toliman",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre del Sur"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.35,
           14.63333
         ]
@@ -7193,6 +7509,33 @@
         "latitude": 14.63333,
         "longitude": -90.35,
         "name": "Tomastepeque",
+        "regions": [
+          "Central American Ranges",
+          "Guatemala Ranges"
+        ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.742778,
+          14.465
+        ]
+      },
+      "properties": {
+        "feet": 12336,
+        "meters": 3760,
+        "latitude": 14.465,
+        "longitude": -90.742778,
+        "name": "Volcan de Agua",
         "regions": [
           "Central American Ranges",
           "Guatemala Ranges"
@@ -7237,15 +7580,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -91.58333,
-          14.8
+          -91.6177,
+          14.8148
         ]
       },
       "properties": {
         "feet": 11056,
         "meters": 3370,
-        "latitude": 14.8,
-        "longitude": -91.58333,
+        "latitude": 14.8148,
+        "longitude": -91.6177,
         "name": "Volcan Siete Orejas",
         "regions": [
           "Central American Ranges",
@@ -7337,6 +7680,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -99.258056,
+          19.2075
+        ]
+      },
+      "properties": {
+        "feet": 12992,
+        "meters": 3960,
+        "latitude": 19.2075,
+        "longitude": -99.258056,
+        "name": "Ajusco",
+        "regions": [
+          "Mexican Ranges",
+          "Cordillera Neovolcanica"
+        ],
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -104.508333,
           21.125
         ]
@@ -7383,6 +7753,29 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.147825,
+          19.494185
+        ]
+      },
+      "properties": {
+        "feet": 14052,
+        "meters": 4283,
+        "latitude": 19.494185,
+        "longitude": -97.147825,
+        "name": "Cofre De Perote",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -7498,6 +7891,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -98.031944,
+          19.230833
+        ]
+      },
+      "properties": {
+        "feet": 14640,
+        "meters": 4462,
+        "latitude": 19.230833,
+        "longitude": -98.031944,
+        "name": "Malinche",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -103.633,
           19.55
         ]
@@ -7517,6 +7933,56 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.755608,
+          19.108761
+        ]
+      },
+      "properties": {
+        "feet": 15197,
+        "meters": 4632,
+        "latitude": 19.108761,
+        "longitude": -99.755608,
+        "name": "Nevado de Toluca",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre Occidental"
+        ],
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.375,
+          30.990833
+        ]
+      },
+      "properties": {
+        "feet": 10157,
+        "meters": 3096,
+        "latitude": 30.990833,
+        "longitude": -115.375,
+        "name": "Picacho del Diablo",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -7660,6 +8126,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -92.1058,
+          15.1334
+        ]
+      },
+      "properties": {
+        "feet": 13425,
+        "meters": 4092,
+        "latitude": 15.1334,
+        "longitude": -92.1058,
+        "name": "Tacana",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre del Sur"
+        ],
+        "countries": [
+          "Mexico",
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -98.65,
           19.1833
         ]
@@ -7779,7 +8273,10 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
+        "marker-symbol": "triangle",
+        "countries": [
+          "France"
+        ]
       }
     },
     {
@@ -7799,7 +8296,10 @@
         "name": "Montserrat",
         "continent": "North America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
+        "marker-symbol": "triangle",
+        "countries": [
+          "Spain"
+        ]
       }
     },
     {
@@ -7819,7 +8319,10 @@
         "name": "Mount Liamuiga",
         "continent": "North America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
+        "marker-symbol": "triangle",
+        "countries": [
+          "Saint Kitts and Nevis"
+        ]
       }
     },
     {
@@ -7839,7 +8342,10 @@
         "name": "Mount Tallac",
         "continent": "North America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
+        "marker-symbol": "triangle",
+        "countries": [
+          "United States"
+        ]
       }
     },
     {
@@ -7998,6 +8504,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.959945,
+          11.827321
+        ]
+      },
+      "properties": {
+        "feet": 4413,
+        "meters": 1345,
+        "latitude": 11.827321,
+        "longitude": -85.959945,
+        "name": "Volcan Mombacho",
+        "regions": [
+          "Central American Ranges",
+          "Nicaragua - Honduras - El Salvador Ranges"
+        ],
+        "countries": [
+          "Nicaragua"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.53,
           8.8
         ]
@@ -8075,19 +8608,49 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -158.167,
-          56.8833
+          -158.208889,
+          56.905833
         ]
       },
       "properties": {
         "feet": 4400,
         "meters": 1341,
-        "latitude": 56.8833,
-        "longitude": -158.167,
+        "latitude": 56.905833,
+        "longitude": -158.208889,
         "name": "Aniakchak",
         "regions": [
           "Alaska/Yukon Ranges",
           "Aleutian Range"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.153,
+          62.8064
+        ]
+      },
+      "properties": {
+        "feet": 9530,
+        "meters": 2905,
+        "latitude": 62.8064,
+        "longitude": -151.153,
+        "name": "Avalanche Spire",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Alaska Range"
         ],
         "states": [
           "Alaska"
@@ -8117,7 +8680,7 @@
         "name": "Baird Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -8231,7 +8794,7 @@
         "name": "Carpathian Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -8262,6 +8825,36 @@
         "regions": [
           "Alaska/Yukon Ranges",
           "Wrangell Mountains"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.18601,
+          63.559676
+        ]
+      },
+      "properties": {
+        "feet": 6736,
+        "meters": 2053,
+        "latitude": 63.559676,
+        "longitude": -149.18601,
+        "name": "Fang Mountain",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Alaska Range"
         ],
         "states": [
           "Alaska"
@@ -8578,6 +9171,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -145.966111,
+          60.979206
+        ]
+      },
+      "properties": {
+        "feet": 6565,
+        "meters": 2001,
+        "latitude": 60.979206,
+        "longitude": -145.966111,
+        "name": "Meteorite Mountain",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Chugach Mountains"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.0,
           61.9
         ]
@@ -8650,7 +9274,7 @@
         "name": "Mount Alice",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -8698,15 +9322,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -141.167,
-          61.2667
+          -141.142,
+          61.2839
         ]
       },
       "properties": {
         "feet": 14831,
         "meters": 4521,
-        "latitude": 61.2667,
-        "longitude": -141.167,
+        "latitude": 61.2839,
+        "longitude": -141.142,
         "name": "Mount Bear",
         "regions": [
           "Alaska/Yukon Ranges",
@@ -9243,8 +9867,8 @@
         ]
       },
       "properties": {
-        "feet": 11400,
-        "meters": 3,
+        "feet": 11401,
+        "meters": 3475,
         "latitude": 63.49,
         "longitude": -146.37,
         "name": "Mount McGinnis",
@@ -9259,7 +9883,7 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -9308,6 +9932,36 @@
         "latitude": 62.5833,
         "longitude": -143.117,
         "name": "Mount Mend Carp",
+        "states": [
+          "Alaska"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.713,
+          63.4125
+        ]
+      },
+      "properties": {
+        "feet": 7840,
+        "meters": 2390,
+        "latitude": 63.4125,
+        "longitude": -149.713,
+        "name": "mount pendleton",
+        "regions": [
+          "Alaska/Yukon Ranges",
+          "Alaska Range"
+        ],
         "states": [
           "Alaska"
         ],
@@ -9449,8 +10103,6 @@
       },
       "properties": {
         "feet": 11413,
-        "latitude": 61.4086,
-        "longitude": -152.412,
         "name": "Mount Torbert",
         "regions": [
           "Alaska/Yukon Ranges",
@@ -9463,8 +10115,11 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "meters": 3479,
+        "latitude": 61.4086,
+        "longitude": -152.412
       }
     },
     {
@@ -9537,8 +10192,8 @@
         ]
       },
       "properties": {
-        "feet": 6970,
-        "meters": 2,
+        "feet": 6969,
+        "meters": 2124,
         "latitude": 61.3192,
         "longitude": -148.658,
         "name": "Mt. Palmer",
@@ -9553,7 +10208,7 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -9716,7 +10371,7 @@
         "name": "Paradise Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -9926,7 +10581,7 @@
         "name": "Phoenix Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -10254,7 +10909,7 @@
         "name": "Tiehacker Mountain",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -10284,7 +10939,7 @@
         "name": "Truuli Peak",
         "regions": [
           "Alaska/Yukon Ranges",
-          "Kenai Mountains "
+          "Kenai Mountains"
         ],
         "states": [
           "Alaska"
@@ -10538,15 +11193,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.125438,
-          33.955357
+          -109.111,
+          33.9167
         ]
       },
       "properties": {
         "feet": 10912,
         "meters": 3326,
-        "latitude": 33.955357,
-        "longitude": -109.125438,
+        "latitude": 33.9167,
+        "longitude": -109.111,
         "name": "Escudilla Mountain",
         "regions": [
           "Rocky Mountains"
@@ -10636,7 +11291,7 @@
         "meters": 3851,
         "latitude": 35.3333,
         "longitude": -111.683,
-        "name": "Humphreys Peak ",
+        "name": "Humphreys Peak",
         "regions": [
           "Intermountain West",
           "Colorado Plateau"
@@ -10824,16 +11479,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.833,
-          31.6833
+          -110.8481,
+          31.69612
         ]
       },
       "properties": {
         "feet": 9453,
         "meters": 2881,
-        "latitude": 31.6833,
-        "longitude": -110.833,
+        "latitude": 31.69612,
+        "longitude": -110.8481,
         "name": "Mount Wrightson",
+        "states": [
+          "Arizona"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.596667,
+          35.241111
+        ]
+      },
+      "properties": {
+        "feet": 9299,
+        "meters": 2834,
+        "latitude": 35.241111,
+        "longitude": -111.596667,
+        "name": "Mt. Elden",
+        "regions": [
+          "Intermountain West",
+          "Southwest Basins and Ranges"
+        ],
         "states": [
           "Arizona"
         ],
@@ -11265,8 +11950,6 @@
       },
       "properties": {
         "feet": 7863,
-        "latitude": 40.806569,
-        "longitude": -121.627931,
         "name": "Burney Mountain",
         "regions": [
           "Pacific Ranges",
@@ -11279,8 +11962,11 @@
           "United States"
         ],
         "continent": "North America",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
+        "marker-size": "medium",
+        "marker-symbol": "triangle",
+        "meters": 2397,
+        "latitude": 40.806569,
+        "longitude": -121.627931
       }
     },
     {
@@ -11298,6 +11984,36 @@
         "latitude": 37.75,
         "longitude": -119.117,
         "name": "Carson Peak",
+        "regions": [
+          "Pacific Ranges",
+          "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.718475,
+          36.508514
+        ]
+      },
+      "properties": {
+        "feet": 7600,
+        "meters": 2317,
+        "latitude": 36.508514,
+        "longitude": -118.718475,
+        "name": "Castle Rock Spire",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -11468,15 +12184,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.117,
-          37.75
+          -119.173915,
+          37.660433
         ]
       },
       "properties": {
         "feet": 12281,
         "meters": 3743,
-        "latitude": 37.75,
-        "longitude": -119.117,
+        "latitude": 37.660433,
+        "longitude": -119.173915,
         "name": "Clyde Minaret",
         "regions": [
           "Pacific Ranges",
@@ -11512,6 +12228,32 @@
           "Pacific Ranges",
           "Sierra Nevada"
         ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.3846,
+          37.83548
+        ]
+      },
+      "properties": {
+        "feet": 11065,
+        "meters": 3373,
+        "latitude": 37.83548,
+        "longitude": -119.3846,
+        "name": "Cockscomb",
         "states": [
           "California"
         ],
@@ -11944,15 +12686,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.367,
-          36.6167
+          -118.291661,
+          36.575537
         ]
       },
       "properties": {
         "feet": 14260,
         "meters": 4347,
-        "latitude": 36.6167,
-        "longitude": -118.367,
+        "latitude": 36.575537,
+        "longitude": -118.291661,
         "name": "Keeler Needle",
         "regions": [
           "Pacific Ranges",
@@ -12163,7 +12905,7 @@
         "meters": 3738,
         "latitude": 38.0933,
         "longitude": -119.382,
-        "name": "Matterhorn Peak ",
+        "name": "Matterhorn Peak",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -12184,15 +12926,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.5536,
-          41.6111
+          -121.599531,
+          41.582525
         ]
       },
       "properties": {
         "feet": 7913,
         "meters": 2412,
-        "latitude": 41.6111,
-        "longitude": -121.5536,
+        "latitude": 41.582525,
+        "longitude": -121.599531,
         "name": "Medicine Lake Volcano",
         "regions": [
           "Pacific Ranges",
@@ -12259,6 +13001,32 @@
           "Pacific Ranges",
           "Sierra Nevada"
         ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.467067,
+          34.539435
+        ]
+      },
+      "properties": {
+        "feet": 6010,
+        "meters": 1832,
+        "latitude": 34.539435,
+        "longitude": -119.467067,
+        "name": "Monte Arido",
         "states": [
           "California"
         ],
@@ -12375,6 +13143,36 @@
         "latitude": 34.35853,
         "longitude": -117.76464,
         "name": "Mount Baden-Powell",
+        "regions": [
+          "Pacific Ranges",
+          "Central and Southern California Ranges"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647,
+          34.2889
+        ]
+      },
+      "properties": {
+        "feet": 10065,
+        "meters": 3068,
+        "latitude": 34.2889,
+        "longitude": -117.647,
+        "name": "Mount Baldy",
         "regions": [
           "Pacific Ranges",
           "Central and Southern California Ranges"
@@ -12614,7 +13412,7 @@
         "meters": 3749,
         "latitude": 36.5089,
         "longitude": -118.362,
-        "name": "Mount Guyot ",
+        "name": "Mount Guyot",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -12811,15 +13609,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.3,
-          36.5167
+          -118.238889,
+          36.523333
         ]
       },
       "properties": {
         "feet": 14027,
         "meters": 4275,
-        "latitude": 36.5167,
-        "longitude": -118.3,
+        "latitude": 36.523333,
+        "longitude": -118.238889,
         "name": "Mount Langley",
         "regions": [
           "Pacific Ranges",
@@ -12931,7 +13729,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.0,
+          -119.199,
           37.6894
         ]
       },
@@ -12939,8 +13737,38 @@
         "feet": 13143,
         "meters": 4006,
         "latitude": 37.6894,
-        "longitude": -119.0,
+        "longitude": -119.199,
         "name": "Mount Ritter",
+        "regions": [
+          "Pacific Ranges",
+          "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.918,
+          39.3438
+        ]
+      },
+      "properties": {
+        "feet": 10776,
+        "meters": 3285,
+        "latitude": 39.3438,
+        "longitude": -119.918,
+        "name": "Mount Rose",
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
@@ -13376,15 +14204,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.517,
-          37.0833
+          -118.50038,
+          37.10299
         ]
       },
       "properties": {
         "feet": 13510,
         "meters": 4118,
-        "latitude": 37.0833,
-        "longitude": -118.517,
+        "latitude": 37.10299,
+        "longitude": -118.50038,
         "name": "Mt. Gayley",
         "regions": [
           "Pacific Ranges",
@@ -13586,6 +14414,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.625562,
+          37.140542
+        ]
+      },
+      "properties": {
+        "feet": 13360,
+        "meters": 4072,
+        "latitude": 37.140542,
+        "longitude": -118.625562,
+        "name": "Point Powell",
+        "regions": [
+          "Pacific Ranges",
+          "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.517,
           37.0833
         ]
@@ -13646,15 +14504,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -120.017,
-          38.5
+          -119.987,
+          38.7141
         ]
       },
       "properties": {
         "feet": 10062,
         "meters": 3067,
-        "latitude": 38.5,
-        "longitude": -120.017,
+        "latitude": 38.7141,
+        "longitude": -119.987,
         "name": "Red Lake Peak",
         "regions": [
           "Pacific Ranges",
@@ -14215,6 +15073,36 @@
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
+        ],
+        "states": [
+          "California"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.280029,
+          34.215097
+        ]
+      },
+      "properties": {
+        "feet": 3126,
+        "meters": 953,
+        "latitude": 34.215097,
+        "longitude": -118.280029,
+        "name": "Verdugo Peak",
+        "regions": [
+          "Pacific Ranges",
+          "Central and Southern California Ranges"
         ],
         "states": [
           "California"
@@ -15390,8 +16278,8 @@
         ]
       },
       "properties": {
-        "feet": 13951,
-        "meters": 4346,
+        "feet": 13950,
+        "meters": 4252,
         "latitude": 38.9149,
         "longitude": -106.437,
         "name": "Ice Mountain",
@@ -15681,6 +16569,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.780341,
+          37.862217
+        ]
+      },
+      "properties": {
+        "feet": 13661,
+        "meters": 4164,
+        "latitude": 37.862217,
+        "longitude": -107.780341,
+        "name": "Lookout Peak",
+        "regions": [
+          "Rocky Mountains",
+          "San Juan Mountains"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.672,
           40.6903
         ]
@@ -15800,15 +16718,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.239,
-          38.656
+          -106.246111,
+          38.674167
         ]
       },
       "properties": {
         "feet": 14269,
         "meters": 4349,
-        "latitude": 38.656,
-        "longitude": -106.239,
+        "latitude": 38.674167,
+        "longitude": -106.246111,
         "name": "Mount Antero",
         "regions": [
           "Rocky Mountains",
@@ -19443,6 +20361,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.730992,
+          46.78328
+        ]
+      },
+      "properties": {
+        "feet": 1850,
+        "meters": 564,
+        "latitude": 46.78328,
+        "longitude": -89.730992,
+        "name": "Government Peak",
+        "regions": [
+          "Central American Ranges"
+        ],
+        "states": [
+          "Michigan"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.156,
           46.7555
         ]
@@ -19465,6 +20412,37 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.859809,
+          47.584255
+        ]
+      },
+      "properties": {
+        "feet": 1526,
+        "meters": 465,
+        "latitude": 47.584255,
+        "longitude": -90.859809,
+        "name": "Carlton Peak",
+        "regions": [
+          "North American Plains",
+          "Midwest-Great Lakes Area"
+        ],
+        "states": [
+          "Minnesota"
+        ],
+        "countries": [
+          "United States",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -20191,6 +21169,36 @@
         "regions": [
           "Rocky Mountains",
           "Central Montana Rockies"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.543056,
+          45.027778
+        ]
+      },
+      "properties": {
+        "feet": 12019,
+        "meters": 3663,
+        "latitude": 45.027778,
+        "longitude": -109.543056,
+        "name": "Metcalf Mountain",
+        "regions": [
+          "Rocky Mountains",
+          "Absaroka Range"
         ],
         "states": [
           "Montana"
@@ -21065,6 +22073,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.353036,
+          38.832664
+        ]
+      },
+      "properties": {
+        "feet": 11775,
+        "meters": 3589,
+        "latitude": 38.832664,
+        "longitude": -117.353036,
+        "name": "Arc Dome",
+        "regions": [
+          "Intermountain West",
+          "Great Basin Ranges"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.35,
           37.85
         ]
@@ -21095,6 +22133,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.126,
+          39.2529
+        ]
+      },
+      "properties": {
+        "feet": 11475,
+        "meters": 3498,
+        "latitude": 39.2529,
+        "longitude": -117.126,
+        "name": "Bunker Hill",
+        "states": [
+          "Nevada"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.25,
           36.4167
         ]
@@ -21105,6 +22169,36 @@
         "latitude": 36.4167,
         "longitude": -116.25,
         "name": "Mount Charleston",
+        "regions": [
+          "Intermountain West",
+          "Great Basin Ranges"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.649,
+          36.2994
+        ]
+      },
+      "properties": {
+        "feet": 11530,
+        "meters": 3514,
+        "latitude": 36.2994,
+        "longitude": -115.649,
+        "name": "Mummy Mountain",
         "regions": [
           "Intermountain West",
           "Great Basin Ranges"
@@ -21195,6 +22289,36 @@
         "latitude": 44.140667,
         "longitude": -71.540667,
         "name": "Bondcliff",
+        "regions": [
+          "Appalachian Mountains",
+          "White Mountains"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.178889,
+          44.266944
+        ]
+      },
+      "properties": {
+        "feet": 4832,
+        "meters": 1473,
+        "latitude": 44.266944,
+        "longitude": -71.178889,
+        "name": "Carter Dome",
         "regions": [
           "Appalachian Mountains",
           "White Mountains"
@@ -21863,6 +22987,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.6445,
+          44.149
+        ]
+      },
+      "properties": {
+        "feet": 5089,
+        "meters": 1551,
+        "latitude": 44.149,
+        "longitude": -71.6445,
+        "name": "Mt. Lincoln",
+        "regions": [
+          "Appalachian Mountains",
+          "White Mountains"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.5586,
           43.9672
         ]
@@ -22008,15 +23162,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.0,
-          36.4714
+          -108.989167,
+          36.488889
         ]
       },
       "properties": {
         "feet": 9388,
         "meters": 2861,
-        "latitude": 36.4714,
-        "longitude": -109.0,
+        "latitude": 36.488889,
+        "longitude": -108.989167,
         "name": "Beautiful Mountain",
         "regions": [
           "Intermountain West",
@@ -23621,15 +24775,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.8619,
-          36.115
+          -81.811389,
+          36.111111
         ]
       },
       "properties": {
         "feet": 5964,
         "meters": 1818,
-        "latitude": 36.115,
-        "longitude": -81.8619,
+        "latitude": 36.111111,
+        "longitude": -81.811389,
         "name": "Grandfather Mountain",
         "regions": [
           "Appalachian Mountains",
@@ -23824,6 +24978,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.389769,
+          35.630887
+        ]
+      },
+      "properties": {
+        "feet": 6150,
+        "meters": 1875,
+        "latitude": 35.630887,
+        "longitude": -83.389769,
+        "name": "Mount Kephart",
+        "regions": [
+          "Appalachian Mountains",
+          "Blue Ridge Mountains"
+        ],
+        "states": [
+          "North Carolina",
+          "Tennessee"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.2653,
           35.7647
         ]
@@ -23985,6 +25170,35 @@
         "latitude": 35.8383,
         "longitude": -81.8944,
         "name": "Shortoff Mountain",
+        "regions": [
+          "Appalachian Mountains"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.665898,
+          44.561066
+        ]
+      },
+      "properties": {
+        "feet": 2600,
+        "meters": 792,
+        "latitude": 44.561066,
+        "longitude": -71.665898,
+        "name": "Stone Mountain",
         "regions": [
           "Appalachian Mountains"
         ],
@@ -25798,15 +27012,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.7,
-          42.0167
+          -122.717222,
+          42.080556
         ]
       },
       "properties": {
         "feet": 7500,
         "meters": 2286,
-        "latitude": 42.0167,
-        "longitude": -122.7,
+        "latitude": 42.080556,
+        "longitude": -122.717222,
         "name": "Mt. Ashland",
         "regions": [
           "Pacific Ranges",
@@ -26275,15 +27489,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.55,
-          42.6833
+          -118.576717,
+          42.636419
         ]
       },
       "properties": {
         "feet": 9733,
         "meters": 2967,
-        "latitude": 42.6833,
-        "longitude": -118.55,
+        "latitude": 42.636419,
+        "longitude": -118.576717,
         "name": "Steens Mountain",
         "regions": [
           "Intermountain West",
@@ -27338,15 +28552,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.667,
-          31.8333
+          -104.858,
+          31.8772
         ]
       },
       "properties": {
         "feet": 8085,
         "meters": 2464,
-        "latitude": 31.8333,
-        "longitude": -104.667,
+        "latitude": 31.8772,
+        "longitude": -104.858,
         "name": "El Capitan",
         "regions": [
           "Intermountain West",
@@ -27489,8 +28703,8 @@
         ]
       },
       "properties": {
-        "feet": 7535,
-        "meters": 2262,
+        "feet": 7536,
+        "meters": 2297,
         "latitude": 29.275756,
         "longitude": -103.25823,
         "name": "Lost Mine Peak",
@@ -27708,6 +28922,32 @@
           "Rocky Mountains",
           "Wasatch Range"
         ],
+        "states": [
+          "Utah"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3686,
+          38.6514
+        ]
+      },
+      "properties": {
+        "feet": 6656,
+        "meters": 2029,
+        "latitude": 38.6514,
+        "longitude": -109.3686,
+        "name": "Castleton Tower",
         "states": [
           "Utah"
         ],
@@ -28139,6 +29379,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.671316,
+          40.591329
+        ]
+      },
+      "properties": {
+        "feet": 11132,
+        "meters": 3393,
+        "latitude": 40.591329,
+        "longitude": -111.671316,
+        "name": "Monte Cristo",
+        "regions": [
+          "Rocky Mountains",
+          "Wasatch Range"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -112.371,
           38.3692
         ]
@@ -28441,6 +29711,66 @@
         "latitude": 40.5333,
         "longitude": -111.7,
         "name": "Pfeifferhorn",
+        "regions": [
+          "Rocky Mountains",
+          "Wasatch Range"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.667139,
+          40.540314
+        ]
+      },
+      "properties": {
+        "feet": 11171,
+        "meters": 3405,
+        "latitude": 40.540314,
+        "longitude": -111.667139,
+        "name": "Red Baldy",
+        "regions": [
+          "Rocky Mountains",
+          "Wasatch Range"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.760768,
+          40.538304
+        ]
+      },
+      "properties": {
+        "feet": 10292,
+        "meters": 3137,
+        "latitude": 40.538304,
+        "longitude": -111.760768,
+        "name": "Rocky Mouth Canyon Peak",
         "regions": [
           "Rocky Mountains",
           "Wasatch Range"
@@ -28888,6 +30218,36 @@
         "latitude": 37.5167,
         "longitude": -79.5,
         "name": "Apple Orchard Mountain",
+        "regions": [
+          "Appalachian Mountains",
+          "Blue Ridge Mountains"
+        ],
+        "states": [
+          "Virginia"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.395138,
+          38.555363
+        ]
+      },
+      "properties": {
+        "feet": 4091,
+        "meters": 1247,
+        "latitude": 38.555363,
+        "longitude": -78.395138,
+        "name": "Hawksbill",
         "regions": [
           "Appalachian Mountains",
           "Blue Ridge Mountains"
@@ -30827,6 +32187,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -121.434571,
+          47.664501
+        ]
+      },
+      "properties": {
+        "feet": 5326,
+        "meters": 1623,
+        "latitude": 47.664501,
+        "longitude": -121.434571,
+        "name": "Easter Peak",
+        "regions": [
+          "Pacific Ranges",
+          "Cascade Range"
+        ],
+        "states": [
+          "Washington"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.895,
           47.5322
         ]
@@ -30957,6 +32347,36 @@
         "latitude": 48.380654,
         "longitude": -121.745725,
         "name": "Finney Peak",
+        "regions": [
+          "Pacific Ranges",
+          "Cascade Range"
+        ],
+        "states": [
+          "Washington"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.450022,
+          47.547154
+        ]
+      },
+      "properties": {
+        "feet": 5120,
+        "meters": 1561,
+        "latitude": 47.547154,
+        "longitude": -121.450022,
+        "name": "Floating Rock",
         "regions": [
           "Pacific Ranges",
           "Cascade Range"
@@ -35722,8 +37142,8 @@
         ]
       },
       "properties": {
-        "feet": 8680,
-        "meters": 2586,
+        "feet": 8681,
+        "meters": 2646,
         "latitude": 48.491184,
         "longitude": -121.038566,
         "name": "Sahale Mountain",
@@ -36293,7 +37713,7 @@
       },
       "properties": {
         "feet": 6112,
-        "meters": 1824,
+        "meters": 1863,
         "latitude": 48.751945,
         "longitude": -121.12843,
         "name": "Sourdough Mountain",
@@ -37668,6 +39088,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -79.5328,
+          38.6999
+        ]
+      },
+      "properties": {
+        "feet": 4863,
+        "meters": 1482,
+        "latitude": 38.6999,
+        "longitude": -79.5328,
+        "name": "Spruce Knob",
+        "regions": [
+          "Appalachian Mountains"
+        ],
+        "states": [
+          "West Virginia"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.1951,
           45.4511
         ]
@@ -37814,15 +39263,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.402,
-          43.1836
+          -109.673,
+          43.31
         ]
       },
       "properties": {
         "feet": 13349,
         "meters": 4069,
-        "latitude": 43.1836,
-        "longitude": -109.402,
+        "latitude": 43.31,
+        "longitude": -109.673,
         "name": "Downs Mountain",
         "regions": [
           "Rocky Mountains",

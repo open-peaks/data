@@ -6,6 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.730992,
+          46.78328
+        ]
+      },
+      "properties": {
+        "feet": 1850,
+        "meters": 564,
+        "latitude": 46.78328,
+        "longitude": -89.730992,
+        "name": "Government Peak",
+        "regions": [
+          "Central American Ranges"
+        ],
+        "states": [
+          "Michigan"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.156,
           46.7555
         ]

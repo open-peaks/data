@@ -3,15 +3,15 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0,
-      45.8333
+      6.959444,
+      45.861944
     ]
   },
   "properties": {
     "feet": 13126,
     "meters": 4001,
-    "latitude": 45.8333,
-    "longitude": 7.0,
+    "latitude": 45.861944,
+    "longitude": 6.959444,
     "name": "Aiguille De Rochefort",
     "regions": [
       "Western Alps",
@@ -19,6 +19,10 @@
     ],
     "continent": "Europe",
     "marker-size": "medium",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "France",
+      "Italy"
+    ]
   }
 }

@@ -1,6 +1,57 @@
 {
   "type": "FeatureCollection",
   "features": [
-
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7,
+          62.3
+        ]
+      },
+      "properties": {
+        "feet": 2808,
+        "meters": 856,
+        "latitude": 62.3,
+        "longitude": -7,
+        "name": "Gráfelli",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland"
+        ],
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0132,
+          62.296717
+        ]
+      },
+      "properties": {
+        "feet": 2894,
+        "meters": 882,
+        "latitude": 62.296717,
+        "longitude": -7.0132,
+        "name": "Slættaratindur",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland"
+        ],
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
   ]
 }

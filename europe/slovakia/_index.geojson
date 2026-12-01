@@ -87,6 +87,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.593056,
+          48.943056
+        ]
+      },
+      "properties": {
+        "feet": 6640,
+        "meters": 2024,
+        "latitude": 48.943056,
+        "longitude": 19.593056,
+        "name": "Chopok",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.5713,
           48.9416
         ]
@@ -124,6 +151,33 @@
         "latitude": 49.177793,
         "longitude": 20.144449,
         "name": "Diva veza",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.640169,
+          48.936611
+        ]
+      },
+      "properties": {
+        "feet": 6703,
+        "meters": 2043,
+        "latitude": 48.936611,
+        "longitude": 19.640169,
+        "name": "Dumbier",
         "regions": [
           "Eastern Europe Ranges",
           "Carpathian Mountains"
@@ -304,6 +358,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.000047,
+          49.162833
+        ]
+      },
+      "properties": {
+        "feet": 8182,
+        "meters": 2494,
+        "latitude": 49.162833,
+        "longitude": 20.000047,
+        "name": "Krivan",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.183116,
           49.198213
         ]
@@ -331,15 +412,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.0833,
-          49.15
+          20.212778,
+          49.2
         ]
       },
       "properties": {
         "feet": 8638,
         "meters": 2633,
-        "latitude": 49.15,
-        "longitude": 20.0833,
+        "latitude": 49.2,
+        "longitude": 20.212778,
         "name": "Lomnicky Stit",
         "countries": [
           "Slovakia"
@@ -462,6 +543,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.184639,
+          49.166222
+        ]
+      },
+      "properties": {
+        "feet": 8045,
+        "meters": 2452,
+        "latitude": 49.166222,
+        "longitude": 20.184639,
+        "name": "Slavkovsky Stit",
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.135308,
           49.173922
         ]
@@ -472,6 +576,33 @@
         "latitude": 49.173922,
         "longitude": 20.135308,
         "name": "Velicky stit",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.145556,
+          49.175278
+        ]
+      },
+      "properties": {
+        "feet": 7966,
+        "meters": 2428,
+        "latitude": 49.175278,
+        "longitude": 20.145556,
+        "name": "Vychodna Vysoka",
         "regions": [
           "Eastern Europe Ranges",
           "Carpathian Mountains"

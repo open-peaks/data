@@ -141,6 +141,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.847657,
+          9.981446
+        ]
+      },
+      "properties": {
+        "feet": 11260,
+        "meters": 3432,
+        "latitude": 9.981446,
+        "longitude": -83.847657,
+        "name": "Irazu",
+        "countries": [
+          "Costa Rica"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -84.101316,
           10.131577
         ]

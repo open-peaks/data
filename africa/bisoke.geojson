@@ -3,13 +3,15 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      29.448333,
+      -1.511111
     ]
   },
   "properties": {
     "feet": 12175,
     "meters": 3711,
+    "latitude": -1.511111,
+    "longitude": 29.448333,
     "name": "Bisoke",
     "regions": [
       "East Africa Mountains",
@@ -17,6 +19,9 @@
     ],
     "continent": "Africa",
     "marker-size": "medium",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "Democratic Republic of the Congo"
+    ]
   }
 }

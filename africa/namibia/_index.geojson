@@ -23,6 +23,29 @@
         "marker-size": "medium",
         "marker-symbol": "triangle"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.195108,
+          -21.825627
+        ]
+      },
+      "properties": {
+        "feet": 5853,
+        "meters": 1784,
+        "latitude": -21.825627,
+        "longitude": 15.195108,
+        "name": "Spitzkoppe",
+        "countries": [
+          "Namibia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

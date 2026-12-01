@@ -114,6 +114,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          30.72685,
+          37.75453
+        ]
+      },
+      "properties": {
+        "feet": 8694,
+        "meters": 2650,
+        "latitude": 37.75453,
+        "longitude": 30.72685,
+        "name": "Davraz",
+        "regions": [
+          "Anatolia",
+          "Taurus Mountains"
+        ],
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.1667,
           37.8167
         ]
@@ -642,6 +669,33 @@
         ],
         "countries": [
           "Turkey",
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.22201,
+          40.070529
+        ]
+      },
+      "properties": {
+        "feet": 8343,
+        "meters": 2543,
+        "latitude": 40.070529,
+        "longitude": 29.22201,
+        "name": "Uludag",
+        "regions": [
+          "Anatolia",
+          "Western Anatolia"
+        ],
+        "countries": [
           "Turkey"
         ],
         "continent": "Asia",

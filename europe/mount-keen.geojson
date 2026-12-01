@@ -3,13 +3,15 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      null,
-      null
+      -2.9,
+      56.966667
     ]
   },
   "properties": {
     "feet": 3081,
     "meters": 939,
+    "latitude": 56.966667,
+    "longitude": -2.9,
     "name": "Mount Keen",
     "regions": [
       "United Kingdom, Ireland, & Iceland",
@@ -17,6 +19,9 @@
     ],
     "continent": "Europe",
     "marker-size": "medium",
-    "marker-symbol": "triangle"
+    "marker-symbol": "triangle",
+    "countries": [
+      "United Kingdom"
+    ]
   }
 }
