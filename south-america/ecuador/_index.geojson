@@ -87,34 +87,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.204088,
-          -0.187
-        ]
-      },
-      "properties": {
-        "feet": 14606,
-        "meters": 4452,
-        "latitude": -0.187,
-        "longitude": -78.204088,
-        "name": "Cerro Puntas",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador",
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.817034,
           -1.469175
         ]
@@ -368,33 +340,6 @@
         "latitude": -0.171661,
         "longitude": -78.598981,
         "name": "Rucu Pichincha",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.506555,
-          -0.581521
-        ]
-      },
-      "properties": {
-        "feet": 15492,
-        "meters": 4722,
-        "latitude": -0.581521,
-        "longitude": -78.506555,
-        "name": "Ruminahui Norte",
         "regions": [
           "Andes",
           "Ecuador Andes"

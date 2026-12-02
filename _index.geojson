@@ -796,33 +796,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.0392,
-          -30.4058
-        ]
-      },
-      "properties": {
-        "feet": 6647,
-        "meters": 2026,
-        "latitude": -30.4058,
-        "longitude": 29.0392,
-        "name": "Cedarberg",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           29.331262,
           -29.093658
         ]
@@ -887,60 +860,6 @@
         "latitude": -29.34608,
         "longitude": 29.48364,
         "name": "Giant's Castle",
-        "regions": [
-          "Southern Africa",
-          "Drakensberg"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.147524,
-          -33.655984
-        ]
-      },
-      "properties": {
-        "feet": 5587,
-        "meters": 1703,
-        "latitude": -33.655984,
-        "longitude": 19.147524,
-        "name": "Groot Wellington Sneeukop",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.934598,
-          -28.647231
-        ]
-      },
-      "properties": {
-        "feet": 7218,
-        "meters": 2200,
-        "latitude": -28.647231,
-        "longitude": 28.934598,
-        "name": "Hlolela",
         "regions": [
           "Southern Africa",
           "Drakensberg"
@@ -1044,33 +963,6 @@
         "regions": [
           "Southern Africa",
           "Drakensberg"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.668677,
-          -33.381847
-        ]
-      },
-      "properties": {
-        "feet": 7382,
-        "meters": 2250,
-        "latitude": -33.381847,
-        "longitude": 19.668677,
-        "name": "Matroosberg",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
         ],
         "countries": [
           "South Africa"
@@ -3461,32 +3353,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.090266,
-          33.46583
-        ]
-      },
-      "properties": {
-        "feet": 20013,
-        "meters": 6100,
-        "latitude": 33.46583,
-        "longitude": 76.090266,
-        "name": "Flat Top",
-        "regions": [
-          "Himalaya"
-        ],
-        "countries": [
-          "India"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           76.891251,
           33.110523
         ]
@@ -4778,33 +4644,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.439688,
-          -7.454244
-        ]
-      },
-      "properties": {
-        "feet": 10315,
-        "meters": 3144,
-        "latitude": -7.454244,
-        "longitude": 110.439688,
-        "name": "Gunung Merbabu",
-        "regions": [
-          "Malay Archipelago",
-          "Java"
-        ],
-        "countries": [
-          "Indonesia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           116.457972,
           -8.411802
         ]
@@ -4889,29 +4728,6 @@
           "Malay Archipelago",
           "Sumatra"
         ],
-        "countries": [
-          "Indonesia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.046665,
-          -8.125567
-        ]
-      },
-      "properties": {
-        "feet": 10932,
-        "meters": 3332,
-        "latitude": -8.125567,
-        "longitude": 114.046665,
-        "name": "Mount Raung",
         "countries": [
           "Indonesia"
         ],
@@ -7141,29 +6957,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.929953,
-          4.045649
-        ]
-      },
-      "properties": {
-        "feet": 7795,
-        "meters": 2376,
-        "latitude": 4.045649,
-        "longitude": 114.929953,
-        "name": "Gunung Mulu",
-        "countries": [
-          "Malaysia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0,
           3.25
         ]
@@ -7214,29 +7007,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.234994,
-          4.633049
-        ]
-      },
-      "properties": {
-        "feet": 7175,
-        "meters": 2187,
-        "latitude": 4.633049,
-        "longitude": 102.234994,
-        "name": "Gunung Tahan",
-        "countries": [
-          "Malaysia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           101.340637,
           4.743413
         ]
@@ -7253,32 +7023,6 @@
         ],
         "countries": [
           "Malaysia",
-          "Malaysia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          101.373682,
-          4.760861
-        ]
-      },
-      "properties": {
-        "feet": 7113,
-        "meters": 2168,
-        "latitude": 4.760861,
-        "longitude": 101.373682,
-        "name": "Gunung Yong Yap",
-        "regions": [
-          "Malay Archipelago"
-        ],
-        "countries": [
           "Malaysia"
         ],
         "continent": "Asia",
@@ -7975,33 +7719,6 @@
         "latitude": 28.7311,
         "longitude": 84.0851,
         "name": "Chulu (Far) East",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
-        ],
-        "countries": [
-          "Nepal"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          84.022832,
-          28.745405
-        ]
-      },
-      "properties": {
-        "feet": 21059,
-        "meters": 6419,
-        "latitude": 28.745405,
-        "longitude": 84.022832,
-        "name": "Chulu West",
         "regions": [
           "Himalaya",
           "Central Nepal Himalaya"
@@ -8985,33 +8702,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.762903,
-          27.977511
-        ]
-      },
-      "properties": {
-        "feet": 20240,
-        "meters": 6169,
-        "latitude": 27.977511,
-        "longitude": 86.762903,
-        "name": "Nirekha Peak",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
-        ],
-        "countries": [
-          "Nepal"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           86.886806,
           27.967361
         ]
@@ -9022,33 +8712,6 @@
         "latitude": 27.967361,
         "longitude": 86.886806,
         "name": "Nuptse",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
-        ],
-        "countries": [
-          "Nepal"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          85.187181,
-          28.277378
-        ]
-      },
-      "properties": {
-        "feet": 19449,
-        "meters": 5928,
-        "latitude": 28.277378,
-        "longitude": 85.187181,
-        "name": "Paldor",
         "regions": [
           "Himalaya",
           "Central Nepal Himalaya"
@@ -9866,33 +9529,6 @@
         "regions": [
           "Central Asia Ranges",
           "Karakoram"
-        ],
-        "countries": [
-          "Pakistan"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          71.848811,
-          36.4476
-        ]
-      },
-      "properties": {
-        "feet": 23687,
-        "meters": 7220,
-        "latitude": 36.4476,
-        "longitude": 71.848811,
-        "name": "Darban Zom",
-        "regions": [
-          "Central Asia Ranges",
-          "Hindu Kush"
         ],
         "countries": [
           "Pakistan"
@@ -10810,29 +10446,6 @@
         "regions": [
           "Himalaya"
         ],
-        "countries": [
-          "Pakistan"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.964287,
-          36.056905
-        ]
-      },
-      "properties": {
-        "feet": 23054,
-        "meters": 7027,
-        "latitude": 36.056905,
-        "longitude": 74.964287,
-        "name": "Spantik Peak",
         "countries": [
           "Pakistan"
         ],
@@ -13455,29 +13068,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.252641,
-          -36.428096
-        ]
-      },
-      "properties": {
-        "feet": 7037,
-        "meters": 2145,
-        "latitude": -36.428096,
-        "longitude": 148.252641,
-        "name": "Abbott Peak",
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           159.251,
           -31.7558
         ]
@@ -13779,32 +13369,6 @@
         "latitude": -36.408611,
         "longitude": 148.291111,
         "name": "Carruthers Peak",
-        "regions": [
-          "Great Dividing Range"
-        ],
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.03679,
-          -37.5078
-        ]
-      },
-      "properties": {
-        "feet": 4751,
-        "meters": 1448,
-        "latitude": -37.5078,
-        "longitude": 147.03679,
-        "name": "Castle Hill",
         "regions": [
           "Great Dividing Range"
         ],
@@ -14764,32 +14328,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.265866,
-          -41.461502
-        ]
-      },
-      "properties": {
-        "feet": 4045,
-        "meters": 1233,
-        "latitude": -41.461502,
-        "longitude": 146.265866,
-        "name": "Mount Roland",
-        "regions": [
-          "Tasmania"
-        ],
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           152.460666,
           -28.218367
         ]
@@ -15455,27 +14993,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.279273,
-          -18.330806
-        ]
-      },
-      "properties": {
-        "name": "Nina Peak",
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "small",
-        "marker-symbol": "triangle",
-        "latitude": -18.330806,
-        "longitude": 146.279273
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           152.407905,
           -30.488687
         ]
@@ -15489,32 +15006,6 @@
         "regions": [
           "Great Dividing Range",
           "North NSW Great Dividing Range"
-        ],
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.604043,
-          -43.470227
-        ]
-      },
-      "properties": {
-        "feet": 3852,
-        "meters": 1174,
-        "latitude": -43.470227,
-        "longitude": 146.604043,
-        "name": "Precipitous Bluff",
-        "regions": [
-          "Tasmania"
         ],
         "countries": [
           "Australia"
@@ -24366,29 +23857,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.134958,
-          44.164302
-        ]
-      },
-      "properties": {
-        "feet": 8894,
-        "meters": 2711,
-        "latitude": 44.164302,
-        "longitude": 7.134958,
-        "name": "Mont Saint Sauveur",
-        "countries": [
-          "France"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.64556,
           43.53917
         ]
@@ -25261,33 +24729,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.883219,
-          45.823434
-        ]
-      },
-      "properties": {
-        "feet": 13113,
-        "meters": 3997,
-        "latitude": 45.823434,
-        "longitude": 6.883219,
-        "name": "Pointe Durier",
-        "regions": [
-          "Western Alps",
-          "Savoy Alps"
-        ],
-        "countries": [
-          "France"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.229154,
           41.818707
         ]
@@ -25490,33 +24931,6 @@
         "regions": [
           "Italian Peninsula and Islands",
           "Tyrrhennian Islands"
-        ],
-        "countries": [
-          "France"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.503266,
-          43.353461
-        ]
-      },
-      "properties": {
-        "feet": 11250,
-        "meters": 3429,
-        "latitude": 43.353461,
-        "longitude": 5.503266,
-        "name": "Tete Blanche",
-        "regions": [
-          "Western Alps",
-          "Savoy Alps"
         ],
         "countries": [
           "France"
@@ -31739,33 +31153,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.382778,
-          45.676944
-        ]
-      },
-      "properties": {
-        "feet": 11676,
-        "meters": 3559,
-        "latitude": 45.676944,
-        "longitude": 7.382778,
-        "name": "Monte Emilius",
-        "regions": [
-          "Southern Alps",
-          "Pennine Alps"
-        ],
-        "countries": [
-          "Italy"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.0,
           37.75
         ]
@@ -36742,33 +36129,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.677456,
-          45.597595
-        ]
-      },
-      "properties": {
-        "feet": 8097,
-        "meters": 2468,
-        "latitude": 45.597595,
-        "longitude": 24.677456,
-        "name": "Arpasul Mare",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Transylvanian Alps"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.62454,
           45.38118
         ]
@@ -37063,34 +36423,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.56998,
-          45.577942
-        ]
-      },
-      "properties": {
-        "feet": 8274,
-        "meters": 2522,
-        "latitude": 45.577942,
-        "longitude": 24.56998,
-        "name": "Lespezi",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
-        "countries": [
-          "Romania",
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.736211,
           45.599439
         ]
@@ -37199,60 +36531,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.456327,
-          45.445606
-        ]
-      },
-      "properties": {
-        "feet": 8225,
-        "meters": 2507,
-        "latitude": 45.445606,
-        "longitude": 25.456327,
-        "name": "Omu",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.539309,
-          45.340164
-        ]
-      },
-      "properties": {
-        "feet": 8264,
-        "meters": 2519,
-        "latitude": 45.340164,
-        "longitude": 23.539309,
-        "name": "Parangul Mare",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.894444,
           45.366111
         ]
@@ -37263,33 +36541,6 @@
         "latitude": 45.366111,
         "longitude": 22.894444,
         "name": "Peleaga",
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.910932,
-          45.302256
-        ]
-      },
-      "properties": {
-        "feet": 6827,
-        "meters": 2081,
-        "latitude": 45.302256,
-        "longitude": 22.910932,
-        "name": "Piule",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Transylvanian Alps"
-        ],
         "countries": [
           "Romania"
         ],
@@ -37317,29 +36568,6 @@
           "Eastern Europe Ranges",
           "Transylvanian Alps"
         ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.535832,
-          45.280022
-        ]
-      },
-      "properties": {
-        "feet": 7185,
-        "meters": 2190,
-        "latitude": 45.280022,
-        "longitude": 22.535832,
-        "name": "Tarcu",
         "countries": [
           "Romania"
         ],
@@ -43098,29 +42326,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.735,
-          46.468611
-        ]
-      },
-      "properties": {
-        "feet": 11952,
-        "meters": 3643,
-        "latitude": 46.468611,
-        "longitude": 7.735,
-        "name": "Doldenhorn",
-        "countries": [
-          "Switzerland"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.859861,
           46.095139
         ]
@@ -48679,32 +47884,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.486707,
-          54.702937
-        ]
-      },
-      "properties": {
-        "feet": 2902,
-        "meters": 885,
-        "latitude": 54.702937,
-        "longitude": -2.486707,
-        "name": "Cross Fell",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.502917,
           55.54625
         ]
@@ -49244,59 +48423,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.270525,
-          49.960146
-        ]
-      },
-      "properties": {
-        "feet": 1224,
-        "meters": 373,
-        "latitude": 49.960146,
-        "longitude": -6.270525,
-        "name": "Gun Hill",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Pennine Chain"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.046279,
-          53.150768
-        ]
-      },
-      "properties": {
-        "feet": 1257,
-        "meters": 383,
-        "latitude": 53.150768,
-        "longitude": -2.046279,
-        "name": "Gun",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.110561,
           54.456869
         ]
@@ -49670,33 +48796,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.809642,
-          53.349258
-        ]
-      },
-      "properties": {
-        "feet": 1696,
-        "meters": 517,
-        "latitude": 53.349258,
-        "longitude": -1.809642,
-        "name": "Mam Tor",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Pennine Chain"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -6.13329,
           57.2492
         ]
@@ -49899,32 +48998,6 @@
         "latitude": 53.069572,
         "longitude": -4.181028,
         "name": "Mynydd Mawr",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.186023,
-          53.03975
-        ]
-      },
-      "properties": {
-        "feet": 2142,
-        "meters": 653,
-        "latitude": 53.03975,
-        "longitude": -4.186023,
-        "name": "Mynydd Tal-y- Mignedd",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
         ],
@@ -50207,32 +49280,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.235136,
-          54.540801
-        ]
-      },
-      "properties": {
-        "feet": 2417,
-        "meters": 737,
-        "latitude": 54.540801,
-        "longitude": -3.235136,
-        "name": "Robinson",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.1073,
           54.5054
         ]
@@ -50305,33 +49352,6 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.292167,
-          55.836177
-        ]
-      },
-      "properties": {
-        "feet": 1899,
-        "meters": 579,
-        "latitude": 55.836177,
-        "longitude": -3.292167,
-        "name": "Scald Law",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Scottish Highlands"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -50728,33 +49748,6 @@
         "latitude": 54.185089,
         "longitude": -5.989489,
         "name": "Slieve Bearnagh",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Mourne Mountains"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.980061,
-          54.141981
-        ]
-      },
-      "properties": {
-        "feet": 2451,
-        "meters": 747,
-        "latitude": 54.141981,
-        "longitude": -5.980061,
-        "name": "Slieve Binnian",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
           "Mourne Mountains"
@@ -51323,33 +50316,6 @@
         "name": "Whernside",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.000942,
-          55.677515
-        ]
-      },
-      "properties": {
-        "feet": 2162,
-        "meters": 659,
-        "latitude": 55.677515,
-        "longitude": -3.000942,
-        "name": "Windlestraw Law",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Scottish Highlands"
         ],
         "countries": [
           "United Kingdom"
@@ -55093,33 +54059,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.20882,
-          53.973056
-        ]
-      },
-      "properties": {
-        "feet": 6986,
-        "meters": 2129,
-        "latitude": 53.973056,
-        "longitude": -119.20882,
-        "name": "Mount Hamell",
-        "regions": [
-          "Rocky Mountains",
-          "Canadian Rockies"
-        ],
-        "countries": [
-          "Canada"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -116.258526,
           51.575576
         ]
@@ -58376,29 +57315,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.854583,
-          9.976528
-        ]
-      },
-      "properties": {
-        "feet": 11260,
-        "meters": 3432,
-        "latitude": 9.976528,
-        "longitude": -83.854583,
-        "name": "Irazu",
-        "countries": [
-          "Costa Rica"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -84.101316,
           10.131577
         ]
@@ -58936,33 +57852,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -91.568978,
-          14.741868
-        ]
-      },
-      "properties": {
-        "feet": 8202,
-        "meters": 2500,
-        "latitude": 14.741868,
-        "longitude": -91.568978,
-        "name": "Santiaguito",
-        "regions": [
-          "Mexican Ranges",
-          "Sierra Madre del Sur"
-        ],
-        "countries": [
-          "Guatemala"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -91.90375,
           15.043472
         ]
@@ -59271,29 +58160,6 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.147825,
-          19.494185
-        ]
-      },
-      "properties": {
-        "feet": 14052,
-        "meters": 4283,
-        "latitude": 19.494185,
-        "longitude": -97.147825,
-        "name": "Cofre De Perote",
-        "countries": [
-          "Mexico"
-        ],
-        "continent": "North America",
-        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -60360,36 +59226,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -149.18601,
-          63.559676
-        ]
-      },
-      "properties": {
-        "feet": 6736,
-        "meters": 2053,
-        "latitude": 63.559676,
-        "longitude": -149.18601,
-        "name": "Fang Mountain",
-        "regions": [
-          "Alaska/Yukon Ranges",
-          "Alaska Range"
-        ],
-        "states": [
-          "Alaska"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -149.195452,
           61.744653
         ]
@@ -60677,37 +59513,6 @@
           "Alaska"
         ],
         "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -145.966111,
-          60.979206
-        ]
-      },
-      "properties": {
-        "feet": 6565,
-        "meters": 2001,
-        "latitude": 60.979206,
-        "longitude": -145.966111,
-        "name": "Meteorite Mountain",
-        "regions": [
-          "Alaska/Yukon Ranges",
-          "Chugach Mountains"
-        ],
-        "states": [
-          "Alaska"
-        ],
-        "countries": [
-          "United States",
           "United States"
         ],
         "continent": "North America",
@@ -63522,36 +62327,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.718475,
-          36.508514
-        ]
-      },
-      "properties": {
-        "feet": 7600,
-        "meters": 2317,
-        "latitude": 36.508514,
-        "longitude": -118.718475,
-        "name": "Castle Rock Spire",
-        "regions": [
-          "Pacific Ranges",
-          "Sierra Nevada"
-        ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.462417,
           36.777117
         ]
@@ -63746,32 +62521,6 @@
           "Pacific Ranges",
           "Sierra Nevada"
         ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.3846,
-          37.83548
-        ]
-      },
-      "properties": {
-        "feet": 11065,
-        "meters": 3373,
-        "latitude": 37.83548,
-        "longitude": -119.3846,
-        "name": "Cockscomb",
         "states": [
           "California"
         ],
@@ -64535,32 +63284,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.467067,
-          34.539435
-        ]
-      },
-      "properties": {
-        "feet": 6010,
-        "meters": 1832,
-        "latitude": 34.539435,
-        "longitude": -119.467067,
-        "name": "Monte Arido",
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -120.86755,
           35.36943
         ]
@@ -64661,36 +63384,6 @@
         "latitude": 34.35853,
         "longitude": -117.76464,
         "name": "Mount Baden-Powell",
-        "regions": [
-          "Pacific Ranges",
-          "Central and Southern California Ranges"
-        ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.647,
-          34.2889
-        ]
-      },
-      "properties": {
-        "feet": 10065,
-        "meters": 3068,
-        "latitude": 34.2889,
-        "longitude": -117.647,
-        "name": "Mount Baldy",
         "regions": [
           "Pacific Ranges",
           "Central and Southern California Ranges"
@@ -66591,36 +65284,6 @@
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
-        ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.280029,
-          34.215097
-        ]
-      },
-      "properties": {
-        "feet": 3126,
-        "meters": 953,
-        "latitude": 34.215097,
-        "longitude": -118.280029,
-        "name": "Verdugo Peak",
-        "regions": [
-          "Pacific Ranges",
-          "Central and Southern California Ranges"
         ],
         "states": [
           "California"
@@ -71968,37 +70631,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.859809,
-          47.584255
-        ]
-      },
-      "properties": {
-        "feet": 1526,
-        "meters": 465,
-        "latitude": 47.584255,
-        "longitude": -90.859809,
-        "name": "Carlton Peak",
-        "regions": [
-          "North American Plains",
-          "Midwest-Great Lakes Area"
-        ],
-        "states": [
-          "Minnesota"
-        ],
-        "countries": [
-          "United States",
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -90.5601,
           47.8974
         ]
@@ -76737,35 +75369,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.665898,
-          44.561066
-        ]
-      },
-      "properties": {
-        "feet": 2600,
-        "meters": 792,
-        "latitude": 44.561066,
-        "longitude": -71.665898,
-        "name": "Stone Mountain",
-        "regions": [
-          "Appalachian Mountains"
-        ],
-        "states": [
-          "North Carolina"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -81.8831,
           35.8908
         ]
@@ -80957,36 +79560,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.671316,
-          40.591329
-        ]
-      },
-      "properties": {
-        "feet": 11132,
-        "meters": 3393,
-        "latitude": 40.591329,
-        "longitude": -111.671316,
-        "name": "Monte Cristo",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -112.371,
           38.3692
         ]
@@ -81289,66 +79862,6 @@
         "latitude": 40.534028,
         "longitude": -111.705972,
         "name": "Pfeifferhorn",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.667139,
-          40.540314
-        ]
-      },
-      "properties": {
-        "feet": 11171,
-        "meters": 3405,
-        "latitude": 40.540314,
-        "longitude": -111.667139,
-        "name": "Red Baldy",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.760768,
-          40.538304
-        ]
-      },
-      "properties": {
-        "feet": 10292,
-        "meters": 3137,
-        "latitude": 40.538304,
-        "longitude": -111.760768,
-        "name": "Rocky Mouth Canyon Peak",
         "regions": [
           "Rocky Mountains",
           "Wasatch Range"
@@ -83795,36 +82308,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.434571,
-          47.664501
-        ]
-      },
-      "properties": {
-        "feet": 5326,
-        "meters": 1623,
-        "latitude": 47.664501,
-        "longitude": -121.434571,
-        "name": "Easter Peak",
-        "regions": [
-          "Pacific Ranges",
-          "Cascade Range"
-        ],
-        "states": [
-          "Washington"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -120.895,
           47.5322
         ]
@@ -83955,36 +82438,6 @@
         "latitude": 48.380654,
         "longitude": -121.745725,
         "name": "Finney Peak",
-        "regions": [
-          "Pacific Ranges",
-          "Cascade Range"
-        ],
-        "states": [
-          "Washington"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.450022,
-          47.547154
-        ]
-      },
-      "properties": {
-        "feet": 5120,
-        "meters": 1561,
-        "latitude": 47.547154,
-        "longitude": -121.450022,
-        "name": "Floating Rock",
         "regions": [
           "Pacific Ranges",
           "Cascade Range"
@@ -91541,33 +89994,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.078505,
-          -32.095997
-        ]
-      },
-      "properties": {
-        "feet": 20046,
-        "meters": 6110,
-        "latitude": -32.095997,
-        "longitude": -70.078505,
-        "name": "Alma Negra",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -69.977074,
           -32.628099
         ]
@@ -91753,33 +90179,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.090302,
-          -32.621751
-        ]
-      },
-      "properties": {
-        "feet": 17700,
-        "meters": 5395,
-        "latitude": -32.621751,
-        "longitude": -70.090302,
-        "name": "Cerro De Los Horcones",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -73.043375,
           -49.271277
         ]
@@ -91926,33 +90325,6 @@
         "latitude": -32.968581,
         "longitude": -69.430106,
         "name": "Cerro Rincón",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -68.548294,
-          -54.63982
-        ]
-      },
-      "properties": {
-        "feet": 19393,
-        "meters": 5911,
-        "latitude": -54.63982,
-        "longitude": -68.548294,
-        "name": "Cerro Rojo",
         "regions": [
           "Andes",
           "Central Argentina-Chile"
@@ -92260,33 +90632,6 @@
         ],
         "continent": "South America",
         "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.644453,
-          -43.078393
-        ]
-      },
-      "properties": {
-        "feet": 6627,
-        "meters": 2020,
-        "latitude": -43.078393,
-        "longitude": -71.644453,
-        "name": "Gorsedd Y Cwmwl",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -92697,33 +91042,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.02352,
-          -31.974179
-        ]
-      },
-      "properties": {
-        "feet": 17716,
-        "meters": 5400,
-        "latitude": -31.974179,
-        "longitude": -70.02352,
-        "name": "Wanda Peak",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -69.05,
           -18.383
         ]
@@ -92897,33 +91215,6 @@
         "latitude": -16.349583,
         "longitude": -68.127083,
         "name": "Chacaltaya",
-        "regions": [
-          "Andes",
-          "Bolivian Andes"
-        ],
-        "countries": [
-          "Bolivia"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -68.3784,
-          -15.985339
-        ]
-      },
-      "properties": {
-        "feet": 19928,
-        "meters": 6074,
-        "latitude": -15.985339,
-        "longitude": -68.3784,
-        "name": "Chachacomani",
         "regions": [
           "Andes",
           "Bolivian Andes"
@@ -93220,33 +91511,6 @@
         "latitude": -16.215469,
         "longitude": -68.271919,
         "name": "Kollpani",
-        "regions": [
-          "Andes",
-          "Bolivian Andes"
-        ],
-        "countries": [
-          "Bolivia"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -68.178766,
-          -16.266198
-        ]
-      },
-      "properties": {
-        "feet": 18117,
-        "meters": 5522,
-        "latitude": -16.266198,
-        "longitude": -68.178766,
-        "name": "Maria Lloco",
         "regions": [
           "Andes",
           "Bolivian Andes"
@@ -93966,33 +92230,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.481405,
-          -22.968073
-        ]
-      },
-      "properties": {
-        "feet": 15256,
-        "meters": 4650,
-        "latitude": -22.968073,
-        "longitude": -67.481405,
-        "name": "Cerro Morado",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Chile"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -69.8667,
           -33.5333
         ]
@@ -94591,33 +92828,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.266216,
-          -40.974044
-        ]
-      },
-      "properties": {
-        "feet": 7841,
-        "meters": 2390,
-        "latitude": -40.974044,
-        "longitude": -72.266216,
-        "name": "Puntiagudo",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Chile"
-        ],
-        "continent": "South America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -72.11875,
           -40.593194
         ]
@@ -94880,60 +93090,6 @@
         "countries": [
           "Chile",
           "Chile"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.939563,
-          -39.421025
-        ]
-      },
-      "properties": {
-        "feet": 9317,
-        "meters": 2840,
-        "latitude": -39.421025,
-        "longitude": -71.939563,
-        "name": "Volcan Villarrica",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Chile"
-        ],
-        "continent": "South America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -72.281484,
-          6.409708
-        ]
-      },
-      "properties": {
-        "feet": 17060,
-        "meters": 5200,
-        "latitude": 6.409708,
-        "longitude": -72.281484,
-        "name": "Concavo",
-        "regions": [
-          "Andes",
-          "Colombian Andes"
-        ],
-        "countries": [
-          "Colombia"
         ],
         "continent": "South America",
         "marker-size": "large",
@@ -95269,34 +93425,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.204088,
-          -0.187
-        ]
-      },
-      "properties": {
-        "feet": 14606,
-        "meters": 4452,
-        "latitude": -0.187,
-        "longitude": -78.204088,
-        "name": "Cerro Puntas",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador",
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.817034,
           -1.469175
         ]
@@ -95550,33 +93678,6 @@
         "latitude": -0.171661,
         "longitude": -78.598981,
         "name": "Rucu Pichincha",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.506555,
-          -0.581521
-        ]
-      },
-      "properties": {
-        "feet": 15492,
-        "meters": 4722,
-        "latitude": -0.581521,
-        "longitude": -78.506555,
-        "name": "Ruminahui Norte",
         "regions": [
           "Andes",
           "Ecuador Andes"
@@ -96471,33 +94572,6 @@
         "latitude": -16.441833,
         "longitude": -71.238028,
         "name": "Picchu Picchu",
-        "regions": [
-          "Andes",
-          "Peruvian Andes"
-        ],
-        "countries": [
-          "Peru"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.63252,
-          -9.009614
-        ]
-      },
-      "properties": {
-        "feet": 18871,
-        "meters": 5752,
-        "latitude": -9.009614,
-        "longitude": -77.63252,
-        "name": "Pisco",
         "regions": [
           "Andes",
           "Peruvian Andes"
@@ -97879,29 +95953,6 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.046763,
-          8.540804
-        ]
-      },
-      "properties": {
-        "feet": 15748,
-        "meters": 4800,
-        "latitude": 8.540804,
-        "longitude": -71.046763,
-        "name": "Pico Jahn",
-        "countries": [
-          "Venezuela"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },

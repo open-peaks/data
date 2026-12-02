@@ -141,33 +141,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.078505,
-          -32.095997
-        ]
-      },
-      "properties": {
-        "feet": 20046,
-        "meters": 6110,
-        "latitude": -32.095997,
-        "longitude": -70.078505,
-        "name": "Alma Negra",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -69.977074,
           -32.628099
         ]
@@ -353,33 +326,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.090302,
-          -32.621751
-        ]
-      },
-      "properties": {
-        "feet": 17700,
-        "meters": 5395,
-        "latitude": -32.621751,
-        "longitude": -70.090302,
-        "name": "Cerro De Los Horcones",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -73.043375,
           -49.271277
         ]
@@ -526,33 +472,6 @@
         "latitude": -32.968581,
         "longitude": -69.430106,
         "name": "Cerro Rincón",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -68.548294,
-          -54.63982
-        ]
-      },
-      "properties": {
-        "feet": 19393,
-        "meters": 5911,
-        "latitude": -54.63982,
-        "longitude": -68.548294,
-        "name": "Cerro Rojo",
         "regions": [
           "Andes",
           "Central Argentina-Chile"
@@ -860,33 +779,6 @@
         ],
         "continent": "South America",
         "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.644453,
-          -43.078393
-        ]
-      },
-      "properties": {
-        "feet": 6627,
-        "meters": 2020,
-        "latitude": -43.078393,
-        "longitude": -71.644453,
-        "name": "Gorsedd Y Cwmwl",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1289,33 +1181,6 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.02352,
-          -31.974179
-        ]
-      },
-      "properties": {
-        "feet": 17716,
-        "meters": 5400,
-        "latitude": -31.974179,
-        "longitude": -70.02352,
-        "name": "Wanda Peak",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     }

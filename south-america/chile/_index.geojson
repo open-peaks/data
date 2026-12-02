@@ -142,33 +142,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.481405,
-          -22.968073
-        ]
-      },
-      "properties": {
-        "feet": 15256,
-        "meters": 4650,
-        "latitude": -22.968073,
-        "longitude": -67.481405,
-        "name": "Cerro Morado",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Chile"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -69.8667,
           -33.5333
         ]
@@ -767,33 +740,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.266216,
-          -40.974044
-        ]
-      },
-      "properties": {
-        "feet": 7841,
-        "meters": 2390,
-        "latitude": -40.974044,
-        "longitude": -72.266216,
-        "name": "Puntiagudo",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Chile"
-        ],
-        "continent": "South America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -72.11875,
           -40.593194
         ]
@@ -1059,33 +1005,6 @@
         ],
         "continent": "South America",
         "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.939563,
-          -39.421025
-        ]
-      },
-      "properties": {
-        "feet": 9317,
-        "meters": 2840,
-        "latitude": -39.421025,
-        "longitude": -71.939563,
-        "name": "Volcan Villarrica",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Chile"
-        ],
-        "continent": "South America",
-        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

@@ -29,29 +29,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.252641,
-          -36.428096
-        ]
-      },
-      "properties": {
-        "feet": 7037,
-        "meters": 2145,
-        "latitude": -36.428096,
-        "longitude": 148.252641,
-        "name": "Abbott Peak",
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           159.251,
           -31.7558
         ]
@@ -353,32 +330,6 @@
         "latitude": -36.408611,
         "longitude": 148.291111,
         "name": "Carruthers Peak",
-        "regions": [
-          "Great Dividing Range"
-        ],
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.03679,
-          -37.5078
-        ]
-      },
-      "properties": {
-        "feet": 4751,
-        "meters": 1448,
-        "latitude": -37.5078,
-        "longitude": 147.03679,
-        "name": "Castle Hill",
         "regions": [
           "Great Dividing Range"
         ],
@@ -1338,32 +1289,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.265866,
-          -41.461502
-        ]
-      },
-      "properties": {
-        "feet": 4045,
-        "meters": 1233,
-        "latitude": -41.461502,
-        "longitude": 146.265866,
-        "name": "Mount Roland",
-        "regions": [
-          "Tasmania"
-        ],
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           152.460666,
           -28.218367
         ]
@@ -2029,27 +1954,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.279273,
-          -18.330806
-        ]
-      },
-      "properties": {
-        "name": "Nina Peak",
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "small",
-        "marker-symbol": "triangle",
-        "latitude": -18.330806,
-        "longitude": 146.279273
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           152.407905,
           -30.488687
         ]
@@ -2063,32 +1967,6 @@
         "regions": [
           "Great Dividing Range",
           "North NSW Great Dividing Range"
-        ],
-        "countries": [
-          "Australia"
-        ],
-        "continent": "Australia/Oceania",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.604043,
-          -43.470227
-        ]
-      },
-      "properties": {
-        "feet": 3852,
-        "meters": 1174,
-        "latitude": -43.470227,
-        "longitude": 146.604043,
-        "name": "Precipitous Bluff",
-        "regions": [
-          "Tasmania"
         ],
         "countries": [
           "Australia"

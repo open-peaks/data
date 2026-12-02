@@ -33,33 +33,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.0392,
-          -30.4058
-        ]
-      },
-      "properties": {
-        "feet": 6647,
-        "meters": 2026,
-        "latitude": -30.4058,
-        "longitude": 29.0392,
-        "name": "Cedarberg",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           29.331262,
           -29.093658
         ]
@@ -124,60 +97,6 @@
         "latitude": -29.34608,
         "longitude": 29.48364,
         "name": "Giant's Castle",
-        "regions": [
-          "Southern Africa",
-          "Drakensberg"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.147524,
-          -33.655984
-        ]
-      },
-      "properties": {
-        "feet": 5587,
-        "meters": 1703,
-        "latitude": -33.655984,
-        "longitude": 19.147524,
-        "name": "Groot Wellington Sneeukop",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.934598,
-          -28.647231
-        ]
-      },
-      "properties": {
-        "feet": 7218,
-        "meters": 2200,
-        "latitude": -28.647231,
-        "longitude": 28.934598,
-        "name": "Hlolela",
         "regions": [
           "Southern Africa",
           "Drakensberg"
@@ -281,33 +200,6 @@
         "regions": [
           "Southern Africa",
           "Drakensberg"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.668677,
-          -33.381847
-        ]
-      },
-      "properties": {
-        "feet": 7382,
-        "meters": 2250,
-        "latitude": -33.381847,
-        "longitude": 19.668677,
-        "name": "Matroosberg",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
         ],
         "countries": [
           "South Africa"

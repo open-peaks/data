@@ -217,33 +217,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          71.848811,
-          36.4476
-        ]
-      },
-      "properties": {
-        "feet": 23687,
-        "meters": 7220,
-        "latitude": 36.4476,
-        "longitude": 71.848811,
-        "name": "Darban Zom",
-        "regions": [
-          "Central Asia Ranges",
-          "Hindu Kush"
-        ],
-        "countries": [
-          "Pakistan"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           74.660172,
           36.120728
         ]
@@ -1147,29 +1120,6 @@
         "regions": [
           "Himalaya"
         ],
-        "countries": [
-          "Pakistan"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.964287,
-          36.056905
-        ]
-      },
-      "properties": {
-        "feet": 23054,
-        "meters": 7027,
-        "latitude": 36.056905,
-        "longitude": 74.964287,
-        "name": "Spantik Peak",
         "countries": [
           "Pakistan"
         ],

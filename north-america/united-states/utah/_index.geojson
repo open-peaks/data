@@ -597,36 +597,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.671316,
-          40.591329
-        ]
-      },
-      "properties": {
-        "feet": 11132,
-        "meters": 3393,
-        "latitude": 40.591329,
-        "longitude": -111.671316,
-        "name": "Monte Cristo",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -112.371,
           38.3692
         ]
@@ -929,66 +899,6 @@
         "latitude": 40.534028,
         "longitude": -111.705972,
         "name": "Pfeifferhorn",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.667139,
-          40.540314
-        ]
-      },
-      "properties": {
-        "feet": 11171,
-        "meters": 3405,
-        "latitude": 40.540314,
-        "longitude": -111.667139,
-        "name": "Red Baldy",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.760768,
-          40.538304
-        ]
-      },
-      "properties": {
-        "feet": 10292,
-        "meters": 3137,
-        "latitude": 40.538304,
-        "longitude": -111.760768,
-        "name": "Rocky Mouth Canyon Peak",
         "regions": [
           "Rocky Mountains",
           "Wasatch Range"

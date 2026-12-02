@@ -7141,29 +7141,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.134958,
-          44.164302
-        ]
-      },
-      "properties": {
-        "feet": 8894,
-        "meters": 2711,
-        "latitude": 44.164302,
-        "longitude": 7.134958,
-        "name": "Mont Saint Sauveur",
-        "countries": [
-          "France"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.64556,
           43.53917
         ]
@@ -8036,33 +8013,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.883219,
-          45.823434
-        ]
-      },
-      "properties": {
-        "feet": 13113,
-        "meters": 3997,
-        "latitude": 45.823434,
-        "longitude": 6.883219,
-        "name": "Pointe Durier",
-        "regions": [
-          "Western Alps",
-          "Savoy Alps"
-        ],
-        "countries": [
-          "France"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.229154,
           41.818707
         ]
@@ -8265,33 +8215,6 @@
         "regions": [
           "Italian Peninsula and Islands",
           "Tyrrhennian Islands"
-        ],
-        "countries": [
-          "France"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.503266,
-          43.353461
-        ]
-      },
-      "properties": {
-        "feet": 11250,
-        "meters": 3429,
-        "latitude": 43.353461,
-        "longitude": 5.503266,
-        "name": "Tete Blanche",
-        "regions": [
-          "Western Alps",
-          "Savoy Alps"
         ],
         "countries": [
           "France"
@@ -14514,33 +14437,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.382778,
-          45.676944
-        ]
-      },
-      "properties": {
-        "feet": 11676,
-        "meters": 3559,
-        "latitude": 45.676944,
-        "longitude": 7.382778,
-        "name": "Monte Emilius",
-        "regions": [
-          "Southern Alps",
-          "Pennine Alps"
-        ],
-        "countries": [
-          "Italy"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.0,
           37.75
         ]
@@ -19517,33 +19413,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.677456,
-          45.597595
-        ]
-      },
-      "properties": {
-        "feet": 8097,
-        "meters": 2468,
-        "latitude": 45.597595,
-        "longitude": 24.677456,
-        "name": "Arpasul Mare",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Transylvanian Alps"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.62454,
           45.38118
         ]
@@ -19838,34 +19707,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.56998,
-          45.577942
-        ]
-      },
-      "properties": {
-        "feet": 8274,
-        "meters": 2522,
-        "latitude": 45.577942,
-        "longitude": 24.56998,
-        "name": "Lespezi",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
-        "countries": [
-          "Romania",
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.736211,
           45.599439
         ]
@@ -19974,60 +19815,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.456327,
-          45.445606
-        ]
-      },
-      "properties": {
-        "feet": 8225,
-        "meters": 2507,
-        "latitude": 45.445606,
-        "longitude": 25.456327,
-        "name": "Omu",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.539309,
-          45.340164
-        ]
-      },
-      "properties": {
-        "feet": 8264,
-        "meters": 2519,
-        "latitude": 45.340164,
-        "longitude": 23.539309,
-        "name": "Parangul Mare",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.894444,
           45.366111
         ]
@@ -20038,33 +19825,6 @@
         "latitude": 45.366111,
         "longitude": 22.894444,
         "name": "Peleaga",
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.910932,
-          45.302256
-        ]
-      },
-      "properties": {
-        "feet": 6827,
-        "meters": 2081,
-        "latitude": 45.302256,
-        "longitude": 22.910932,
-        "name": "Piule",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Transylvanian Alps"
-        ],
         "countries": [
           "Romania"
         ],
@@ -20092,29 +19852,6 @@
           "Eastern Europe Ranges",
           "Transylvanian Alps"
         ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.535832,
-          45.280022
-        ]
-      },
-      "properties": {
-        "feet": 7185,
-        "meters": 2190,
-        "latitude": 45.280022,
-        "longitude": 22.535832,
-        "name": "Tarcu",
         "countries": [
           "Romania"
         ],
@@ -25873,29 +25610,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.735,
-          46.468611
-        ]
-      },
-      "properties": {
-        "feet": 11952,
-        "meters": 3643,
-        "latitude": 46.468611,
-        "longitude": 7.735,
-        "name": "Doldenhorn",
-        "countries": [
-          "Switzerland"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.859861,
           46.095139
         ]
@@ -31454,32 +31168,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.486707,
-          54.702937
-        ]
-      },
-      "properties": {
-        "feet": 2902,
-        "meters": 885,
-        "latitude": 54.702937,
-        "longitude": -2.486707,
-        "name": "Cross Fell",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.502917,
           55.54625
         ]
@@ -32019,59 +31707,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.270525,
-          49.960146
-        ]
-      },
-      "properties": {
-        "feet": 1224,
-        "meters": 373,
-        "latitude": 49.960146,
-        "longitude": -6.270525,
-        "name": "Gun Hill",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Pennine Chain"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.046279,
-          53.150768
-        ]
-      },
-      "properties": {
-        "feet": 1257,
-        "meters": 383,
-        "latitude": 53.150768,
-        "longitude": -2.046279,
-        "name": "Gun",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.110561,
           54.456869
         ]
@@ -32445,33 +32080,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.809642,
-          53.349258
-        ]
-      },
-      "properties": {
-        "feet": 1696,
-        "meters": 517,
-        "latitude": 53.349258,
-        "longitude": -1.809642,
-        "name": "Mam Tor",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Pennine Chain"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -6.13329,
           57.2492
         ]
@@ -32674,32 +32282,6 @@
         "latitude": 53.069572,
         "longitude": -4.181028,
         "name": "Mynydd Mawr",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.186023,
-          53.03975
-        ]
-      },
-      "properties": {
-        "feet": 2142,
-        "meters": 653,
-        "latitude": 53.03975,
-        "longitude": -4.186023,
-        "name": "Mynydd Tal-y- Mignedd",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
         ],
@@ -32982,32 +32564,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.235136,
-          54.540801
-        ]
-      },
-      "properties": {
-        "feet": 2417,
-        "meters": 737,
-        "latitude": 54.540801,
-        "longitude": -3.235136,
-        "name": "Robinson",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.1073,
           54.5054
         ]
@@ -33080,33 +32636,6 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.292167,
-          55.836177
-        ]
-      },
-      "properties": {
-        "feet": 1899,
-        "meters": 579,
-        "latitude": 55.836177,
-        "longitude": -3.292167,
-        "name": "Scald Law",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Scottish Highlands"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -33503,33 +33032,6 @@
         "latitude": 54.185089,
         "longitude": -5.989489,
         "name": "Slieve Bearnagh",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Mourne Mountains"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.980061,
-          54.141981
-        ]
-      },
-      "properties": {
-        "feet": 2451,
-        "meters": 747,
-        "latitude": 54.141981,
-        "longitude": -5.980061,
-        "name": "Slieve Binnian",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
           "Mourne Mountains"
@@ -34098,33 +33600,6 @@
         "name": "Whernside",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.000942,
-          55.677515
-        ]
-      },
-      "properties": {
-        "feet": 2162,
-        "meters": 659,
-        "latitude": 55.677515,
-        "longitude": -3.000942,
-        "name": "Windlestraw Law",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Scottish Highlands"
         ],
         "countries": [
           "United Kingdom"

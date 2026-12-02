@@ -1554,32 +1554,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.090266,
-          33.46583
-        ]
-      },
-      "properties": {
-        "feet": 20013,
-        "meters": 6100,
-        "latitude": 33.46583,
-        "longitude": 76.090266,
-        "name": "Flat Top",
-        "regions": [
-          "Himalaya"
-        ],
-        "countries": [
-          "India"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           76.891251,
           33.110523
         ]
@@ -2871,33 +2845,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.439688,
-          -7.454244
-        ]
-      },
-      "properties": {
-        "feet": 10315,
-        "meters": 3144,
-        "latitude": -7.454244,
-        "longitude": 110.439688,
-        "name": "Gunung Merbabu",
-        "regions": [
-          "Malay Archipelago",
-          "Java"
-        ],
-        "countries": [
-          "Indonesia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           116.457972,
           -8.411802
         ]
@@ -2982,29 +2929,6 @@
           "Malay Archipelago",
           "Sumatra"
         ],
-        "countries": [
-          "Indonesia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.046665,
-          -8.125567
-        ]
-      },
-      "properties": {
-        "feet": 10932,
-        "meters": 3332,
-        "latitude": -8.125567,
-        "longitude": 114.046665,
-        "name": "Mount Raung",
         "countries": [
           "Indonesia"
         ],
@@ -5234,29 +5158,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.929953,
-          4.045649
-        ]
-      },
-      "properties": {
-        "feet": 7795,
-        "meters": 2376,
-        "latitude": 4.045649,
-        "longitude": 114.929953,
-        "name": "Gunung Mulu",
-        "countries": [
-          "Malaysia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0,
           3.25
         ]
@@ -5307,29 +5208,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.234994,
-          4.633049
-        ]
-      },
-      "properties": {
-        "feet": 7175,
-        "meters": 2187,
-        "latitude": 4.633049,
-        "longitude": 102.234994,
-        "name": "Gunung Tahan",
-        "countries": [
-          "Malaysia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           101.340637,
           4.743413
         ]
@@ -5346,32 +5224,6 @@
         ],
         "countries": [
           "Malaysia",
-          "Malaysia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          101.373682,
-          4.760861
-        ]
-      },
-      "properties": {
-        "feet": 7113,
-        "meters": 2168,
-        "latitude": 4.760861,
-        "longitude": 101.373682,
-        "name": "Gunung Yong Yap",
-        "regions": [
-          "Malay Archipelago"
-        ],
-        "countries": [
           "Malaysia"
         ],
         "continent": "Asia",
@@ -6068,33 +5920,6 @@
         "latitude": 28.7311,
         "longitude": 84.0851,
         "name": "Chulu (Far) East",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
-        ],
-        "countries": [
-          "Nepal"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          84.022832,
-          28.745405
-        ]
-      },
-      "properties": {
-        "feet": 21059,
-        "meters": 6419,
-        "latitude": 28.745405,
-        "longitude": 84.022832,
-        "name": "Chulu West",
         "regions": [
           "Himalaya",
           "Central Nepal Himalaya"
@@ -7078,33 +6903,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.762903,
-          27.977511
-        ]
-      },
-      "properties": {
-        "feet": 20240,
-        "meters": 6169,
-        "latitude": 27.977511,
-        "longitude": 86.762903,
-        "name": "Nirekha Peak",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
-        ],
-        "countries": [
-          "Nepal"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           86.886806,
           27.967361
         ]
@@ -7115,33 +6913,6 @@
         "latitude": 27.967361,
         "longitude": 86.886806,
         "name": "Nuptse",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
-        ],
-        "countries": [
-          "Nepal"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          85.187181,
-          28.277378
-        ]
-      },
-      "properties": {
-        "feet": 19449,
-        "meters": 5928,
-        "latitude": 28.277378,
-        "longitude": 85.187181,
-        "name": "Paldor",
         "regions": [
           "Himalaya",
           "Central Nepal Himalaya"
@@ -7959,33 +7730,6 @@
         "regions": [
           "Central Asia Ranges",
           "Karakoram"
-        ],
-        "countries": [
-          "Pakistan"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          71.848811,
-          36.4476
-        ]
-      },
-      "properties": {
-        "feet": 23687,
-        "meters": 7220,
-        "latitude": 36.4476,
-        "longitude": 71.848811,
-        "name": "Darban Zom",
-        "regions": [
-          "Central Asia Ranges",
-          "Hindu Kush"
         ],
         "countries": [
           "Pakistan"
@@ -8903,29 +8647,6 @@
         "regions": [
           "Himalaya"
         ],
-        "countries": [
-          "Pakistan"
-        ],
-        "continent": "Asia",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.964287,
-          36.056905
-        ]
-      },
-      "properties": {
-        "feet": 23054,
-        "meters": 7027,
-        "latitude": 36.056905,
-        "longitude": 74.964287,
-        "name": "Spantik Peak",
         "countries": [
           "Pakistan"
         ],

@@ -336,36 +336,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.718475,
-          36.508514
-        ]
-      },
-      "properties": {
-        "feet": 7600,
-        "meters": 2317,
-        "latitude": 36.508514,
-        "longitude": -118.718475,
-        "name": "Castle Rock Spire",
-        "regions": [
-          "Pacific Ranges",
-          "Sierra Nevada"
-        ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.462417,
           36.777117
         ]
@@ -560,32 +530,6 @@
           "Pacific Ranges",
           "Sierra Nevada"
         ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.3846,
-          37.83548
-        ]
-      },
-      "properties": {
-        "feet": 11065,
-        "meters": 3373,
-        "latitude": 37.83548,
-        "longitude": -119.3846,
-        "name": "Cockscomb",
         "states": [
           "California"
         ],
@@ -1349,32 +1293,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.467067,
-          34.539435
-        ]
-      },
-      "properties": {
-        "feet": 6010,
-        "meters": 1832,
-        "latitude": 34.539435,
-        "longitude": -119.467067,
-        "name": "Monte Arido",
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -120.86755,
           35.36943
         ]
@@ -1475,36 +1393,6 @@
         "latitude": 34.35853,
         "longitude": -117.76464,
         "name": "Mount Baden-Powell",
-        "regions": [
-          "Pacific Ranges",
-          "Central and Southern California Ranges"
-        ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.647,
-          34.2889
-        ]
-      },
-      "properties": {
-        "feet": 10065,
-        "meters": 3068,
-        "latitude": 34.2889,
-        "longitude": -117.647,
-        "name": "Mount Baldy",
         "regions": [
           "Pacific Ranges",
           "Central and Southern California Ranges"
@@ -3405,36 +3293,6 @@
         "regions": [
           "Pacific Ranges",
           "Sierra Nevada"
-        ],
-        "states": [
-          "California"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.280029,
-          34.215097
-        ]
-      },
-      "properties": {
-        "feet": 3126,
-        "meters": 953,
-        "latitude": 34.215097,
-        "longitude": -118.280029,
-        "name": "Verdugo Peak",
-        "regions": [
-          "Pacific Ranges",
-          "Central and Southern California Ranges"
         ],
         "states": [
           "California"
