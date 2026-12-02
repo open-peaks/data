@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.770694,
+      39.970694
+    ]
+  },
   "properties": {
     "feet": 7992,
     "meters": 2436,
+    "latitude": 39.970694,
+    "longitude": 20.770694,
     "name": "Astraka",
     "regions": [
       "Balkan Peninsula"

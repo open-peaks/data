@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.34489,
+      61.600393
+    ]
+  },
   "properties": {
     "feet": 4751,
     "meters": 1448,
+    "latitude": 61.600393,
+    "longitude": 7.34489,
     "name": "Myrhorn",
     "countries": [
       "Norway"

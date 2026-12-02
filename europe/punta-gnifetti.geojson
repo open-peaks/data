@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.876528,
+      45.926806
+    ]
+  },
   "properties": {
     "feet": 14957,
     "meters": 4559,
+    "latitude": 45.926806,
+    "longitude": 7.876528,
     "name": "Punta Gnifetti",
     "regions": [
       "Southern Alps",

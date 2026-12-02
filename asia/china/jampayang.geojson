@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      100.356568,
+      28.356335
+    ]
+  },
   "properties": {
     "feet": 19521,
     "meters": 5950,
+    "latitude": 28.356335,
+    "longitude": 100.356568,
     "name": "Jampayang",
     "regions": [
       "Himalaya"

@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.895769,
+      45.138883
+    ]
+  },
   "properties": {
     "feet": 11040,
     "meters": 3365,
+    "latitude": 45.138883,
+    "longitude": 6.895769,
     "name": "Monte Niblè",
     "regions": [
       "Western Alps",

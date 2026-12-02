@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.502361,
+      42.245478
+    ]
+  },
   "properties": {
     "feet": 2287,
     "meters": 697,
+    "latitude": 42.245478,
+    "longitude": 12.502361,
     "name": "Monte Soratte",
     "regions": [
       "Italian Peninsula and Islands",

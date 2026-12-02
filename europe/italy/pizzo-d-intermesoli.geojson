@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.527508,
+      42.472589
+    ]
+  },
   "properties": {
     "feet": 8645,
     "meters": 2635,
+    "latitude": 42.472589,
+    "longitude": 13.527508,
     "name": "Pizzo d'Intermesoli",
     "regions": [
       "Italian Peninsula and Islands",

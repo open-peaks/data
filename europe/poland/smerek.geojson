@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.479906,
+      49.186506
+    ]
+  },
   "properties": {
     "feet": 4009,
     "meters": 1222,
+    "latitude": 49.186506,
+    "longitude": 22.479906,
     "name": "Smerek",
     "regions": [
       "Eastern Europe Ranges",

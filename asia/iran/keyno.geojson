@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      49.513583,
+      32.605417
+    ]
+  },
   "properties": {
     "feet": 12142,
     "meters": 3701,
+    "latitude": 32.605417,
+    "longitude": 49.513583,
     "name": "Keyno",
     "regions": [
       "Iranian Plateau"

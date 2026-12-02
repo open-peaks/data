@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.520417,
+      60.089931
+    ]
+  },
   "properties": {
     "feet": 2310,
     "meters": 704,
+    "latitude": 60.089931,
+    "longitude": 10.520417,
     "name": "Oppkuven",
     "regions": [
       "Scandinavia/European Arctic"

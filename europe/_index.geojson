@@ -111,15 +111,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.335587,
-          47.55753
+          12.346559,
+          47.559058
         ]
       },
       "properties": {
         "feet": 7641,
         "meters": 2329,
-        "latitude": 47.55753,
-        "longitude": 12.335587,
+        "latitude": 47.559058,
+        "longitude": 12.346559,
         "name": "Ackerlspitze",
         "regions": [
           "Eastern Alps",
@@ -218,15 +218,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.2,
-          46.8667
+          10.203126,
+          46.862557
         ]
       },
       "properties": {
         "feet": 10590,
         "meters": 3228,
-        "latitude": 46.8667,
-        "longitude": 10.2,
+        "latitude": 46.862557,
+        "longitude": 10.203126,
         "name": "Augstenberg",
         "regions": [
           "Northern Alps"
@@ -245,15 +245,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.952778,
-          47.024444
+          10.949861,
+          47.02125
         ]
       },
       "properties": {
         "feet": 8711,
         "meters": 2655,
-        "latitude": 47.024444,
-        "longitude": 10.952778,
+        "latitude": 47.02125,
+        "longitude": 10.949861,
         "name": "Ausserer Hahlkogel",
         "regions": [
           "Eastern Alps",
@@ -272,15 +272,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.4375,
-          47.411389
+          11.430139,
+          47.412361
         ]
       },
       "properties": {
         "feet": 9019,
         "meters": 2749,
-        "latitude": 47.411389,
-        "longitude": 11.4375,
+        "latitude": 47.412361,
+        "longitude": 11.430139,
         "name": "Birkkarspitze",
         "regions": [
           "Eastern Alps"
@@ -298,15 +298,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.81667,
-          47.0167
+          9.809583,
+          47.024583
         ]
       },
       "properties": {
         "feet": 9285,
         "meters": 2830,
-        "latitude": 47.0167,
-        "longitude": 9.81667,
+        "latitude": 47.024583,
+        "longitude": 9.809583,
         "name": "Drei Türme",
         "countries": [
           "Austria"
@@ -321,15 +321,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.82937,
-          47.118154
+          12.831145,
+          47.123659
         ]
       },
       "properties": {
         "feet": 8453,
         "meters": 2576,
-        "latitude": 47.118154,
-        "longitude": 12.82937,
+        "latitude": 47.123659,
+        "longitude": 12.831145,
         "name": "Edelweißspitze",
         "regions": [
           "Central Europe Ranges"
@@ -455,19 +455,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.276634,
-          47.790209
+          11.051227,
+          46.851997
+        ]
+      },
+      "properties": {
+        "feet": 9957,
+        "meters": 3035,
+        "latitude": 46.851997,
+        "longitude": 11.051227,
+        "name": "Festkogel",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.27094,
+          47.786459
         ]
       },
       "properties": {
         "feet": 4284,
         "meters": 1306,
-        "latitude": 47.790209,
-        "longitude": 13.276634,
+        "latitude": 47.786459,
+        "longitude": 13.27094,
         "name": "Filbling",
         "regions": [
           "Northern Alps",
           "Austrian Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.832361,
+          46.780417
+        ]
+      },
+      "properties": {
+        "feet": 11535,
+        "meters": 3516,
+        "latitude": 46.780417,
+        "longitude": 10.832361,
+        "name": "Finailspitze",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
         ],
         "countries": [
           "Austria"
@@ -644,6 +698,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.329017,
+          47.008206
+        ]
+      },
+      "properties": {
+        "feet": 8104,
+        "meters": 2470,
+        "latitude": 47.008206,
+        "longitude": 11.329017,
+        "name": "Garklerin",
+        "regions": [
+          "Eastern Alps",
+          "Stubai Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.30925,
           47.674866
         ]
@@ -750,15 +831,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.35,
-          46.6667
+          13.365139,
+          46.671839
         ]
       },
       "properties": {
         "feet": 6575,
         "meters": 2004,
-        "latitude": 46.6667,
-        "longitude": 13.35,
+        "latitude": 46.671839,
+        "longitude": 13.365139,
         "name": "Golz",
         "regions": [
           "Eastern Alps"
@@ -831,15 +912,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.5167,
-          47.35
+          11.519894,
+          47.344306
         ]
       },
       "properties": {
         "feet": 8940,
         "meters": 2725,
-        "latitude": 47.35,
-        "longitude": 11.5167,
+        "latitude": 47.344306,
+        "longitude": 11.519894,
         "name": "Grosser Bettelwurf",
         "regions": [
           "Eastern Alps"
@@ -857,15 +938,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.786884,
-          47.631966
+          12.779801,
+          47.626549
         ]
       },
       "properties": {
         "feet": 6151,
         "meters": 1864,
-        "latitude": 47.631966,
-        "longitude": 12.786884,
+        "latitude": 47.626549,
+        "longitude": 12.779801,
         "name": "Großer Bruder",
         "regions": [
           "Northern Alps",
@@ -897,6 +978,33 @@
         "regions": [
           "Northern Alps",
           "Austrian Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.062361,
+          47.716806
+        ]
+      },
+      "properties": {
+        "feet": 8251,
+        "meters": 2515,
+        "latitude": 47.716806,
+        "longitude": 14.062361,
+        "name": "Grosser Priel",
+        "regions": [
+          "Eastern Alps",
+          "Salzkammergut"
         ],
         "countries": [
           "Austria"
@@ -1044,15 +1152,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.35,
-          47.1
+          12.345972,
+          47.109306
         ]
       },
       "properties": {
         "feet": 12054,
         "meters": 3674,
-        "latitude": 47.1,
-        "longitude": 12.35,
+        "latitude": 47.109306,
+        "longitude": 12.345972,
         "name": "Grossvenediger",
         "regions": [
           "Eastern Alps",
@@ -1338,15 +1446,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.3167,
-          47.0
+          13.321528,
+          47.015972
         ]
       },
       "properties": {
         "feet": 11023,
         "meters": 3360,
-        "latitude": 47.0,
-        "longitude": 13.3167,
+        "latitude": 47.015972,
+        "longitude": 13.321528,
         "name": "Hochalmspitze",
         "regions": [
           "Eastern Alps",
@@ -1415,15 +1523,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.05,
-          47.4167
+          13.062194,
+          47.420667
         ]
       },
       "properties": {
         "feet": 9649,
         "meters": 2941,
-        "latitude": 47.4167,
-        "longitude": 13.05,
+        "latitude": 47.420667,
+        "longitude": 13.062194,
         "name": "Hochkönig",
         "countries": [
           "Austria"
@@ -1438,15 +1546,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.1833,
-          46.4333
+          14.174272,
+          46.433994
         ]
       },
       "properties": {
         "feet": 7336,
         "meters": 2236,
-        "latitude": 46.4333,
-        "longitude": 14.1833,
+        "latitude": 46.433994,
+        "longitude": 14.174272,
         "name": "Hochstuhl",
         "countries": [
           "Austria",
@@ -1588,16 +1696,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.0833,
-          47.3333
+          11.071639,
+          47.348728
         ]
       },
       "properties": {
         "feet": 8733,
         "meters": 2662,
-        "latitude": 47.3333,
-        "longitude": 11.0833,
+        "latitude": 47.348728,
+        "longitude": 11.071639,
         "name": "Hohe Munde",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.022897,
+          46.764297
+        ]
+      },
+      "properties": {
+        "feet": 11338,
+        "meters": 3456,
+        "latitude": 46.764297,
+        "longitude": 11.022897,
+        "name": "Hohe Wilde",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
+        ],
         "countries": [
           "Austria"
         ],
@@ -1634,15 +1769,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8,
-          47.3
+          9.778058,
+          47.306773
         ]
       },
       "properties": {
         "feet": 6575,
         "meters": 2004,
-        "latitude": 47.3,
-        "longitude": 9.8,
+        "latitude": 47.306773,
+        "longitude": 9.778058,
         "name": "Hoher Freschen",
         "countries": [
           "Austria"
@@ -1670,6 +1805,33 @@
         "regions": [
           "Northern Alps",
           "Austrian Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.064594,
+          46.979339
+        ]
+      },
+      "properties": {
+        "feet": 10535,
+        "meters": 3211,
+        "latitude": 46.979339,
+        "longitude": 11.064594,
+        "name": "Hoher Nebelkogel",
+        "regions": [
+          "Eastern Alps",
+          "Stubai Alps"
         ],
         "countries": [
           "Austria"
@@ -1738,15 +1900,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.558333,
-          47.341111
+          11.577361,
+          47.362917
         ]
       },
       "properties": {
         "feet": 7358,
         "meters": 2243,
-        "latitude": 47.341111,
-        "longitude": 11.558333,
+        "latitude": 47.362917,
+        "longitude": 11.577361,
         "name": "Hundskopf",
         "regions": [
           "Northern Alps",
@@ -1765,15 +1927,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.338954,
-          47.065832
+          11.329963,
+          47.057292
         ]
       },
       "properties": {
         "feet": 8832,
         "meters": 2692,
-        "latitude": 47.065832,
-        "longitude": 11.338954,
+        "latitude": 47.057292,
+        "longitude": 11.329963,
         "name": "Ilmspitze",
         "regions": [
           "Eastern Alps",
@@ -2099,15 +2261,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.346573,
-          46.969008
+          12.354591,
+          46.976203
         ]
       },
       "properties": {
         "feet": 10164,
         "meters": 3098,
-        "latitude": 46.969008,
-        "longitude": 12.346573,
+        "latitude": 46.976203,
+        "longitude": 12.354591,
         "name": "Lasörling",
         "regions": [
           "Northern Alps",
@@ -2126,15 +2288,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.5167,
-          47.2167
+          10.52375,
+          47.220694
         ]
       },
       "properties": {
         "feet": 9022,
         "meters": 2750,
-        "latitude": 47.2167,
-        "longitude": 10.5167,
+        "latitude": 47.220694,
+        "longitude": 10.52375,
         "name": "Leiterspitze",
         "regions": [
           "Northern Alps"
@@ -2179,15 +2341,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1167,
-          47.0833
+          11.105139,
+          47.081528
         ]
       },
       "properties": {
         "feet": 10823,
         "meters": 3299,
-        "latitude": 47.0833,
-        "longitude": 11.1167,
+        "latitude": 47.081528,
+        "longitude": 11.105139,
         "name": "Lisenser Fernerkogel",
         "regions": [
           "Eastern Alps",
@@ -2206,15 +2368,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.700753,
-          47.030258
+          12.674781,
+          47.030952
         ]
       },
       "properties": {
         "feet": 8756,
         "meters": 2669,
-        "latitude": 47.030258,
-        "longitude": 12.700753,
+        "latitude": 47.030952,
+        "longitude": 12.674781,
         "name": "Medelspitze",
         "regions": [
           "Eastern Alps",
@@ -2333,15 +2495,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.95,
-          47.13
+          10.950972,
+          47.158194
         ]
       },
       "properties": {
         "feet": 7575,
         "meters": 2309,
-        "latitude": 47.13,
-        "longitude": 10.95,
+        "latitude": 47.158194,
+        "longitude": 10.950972,
         "name": "Narrenkogel",
         "regions": [
           "Eastern Alps",
@@ -2387,15 +2549,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1667,
-          47.05
+          11.182361,
+          47.063706
         ]
       },
       "properties": {
         "feet": 10174,
         "meters": 3101,
-        "latitude": 47.05,
-        "longitude": 11.1667,
+        "latitude": 47.063706,
+        "longitude": 11.182361,
         "name": "Oestliche Knotenspitze",
         "regions": [
           "Eastern Alps"
@@ -2590,6 +2752,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.857361,
+          48.771528
+        ]
+      },
+      "properties": {
+        "feet": 4524,
+        "meters": 1379,
+        "latitude": 48.771528,
+        "longitude": 13.857361,
+        "name": "Plöckenstein",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.5693,
           46.6515
         ]
@@ -2641,15 +2826,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.5,
-          47.55
+          14.514306,
+          47.553194
         ]
       },
       "properties": {
         "feet": 6909,
         "meters": 2106,
-        "latitude": 47.55,
-        "longitude": 14.5,
+        "latitude": 47.553194,
+        "longitude": 14.514306,
         "name": "Riffel",
         "regions": [
           "Eastern Alps"
@@ -2743,15 +2928,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.13333,
-          47.25
+          10.125972,
+          47.16485
         ]
       },
       "properties": {
         "feet": 8678,
         "meters": 2645,
-        "latitude": 47.25,
-        "longitude": 9.13333,
+        "latitude": 47.16485,
+        "longitude": 10.125972,
         "name": "Roggalspitze",
         "countries": [
           "Austria"
@@ -2793,15 +2978,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.608509,
-          47.499577
+          10.614481,
+          47.501383
         ]
       },
       "properties": {
         "feet": 6926,
         "meters": 2111,
-        "latitude": 47.499577,
-        "longitude": 10.608509,
+        "latitude": 47.501383,
+        "longitude": 10.614481,
         "name": "Rote Fluh",
         "countries": [
           "Austria"
@@ -2866,15 +3051,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.1,
-          47.0833
+          9.768068,
+          47.080054
         ]
       },
       "properties": {
         "feet": 8254,
         "meters": 2516,
-        "latitude": 47.0833,
-        "longitude": 9.1,
+        "latitude": 47.080054,
+        "longitude": 9.768068,
         "name": "Saulakopf",
         "countries": [
           "Austria"
@@ -2912,15 +3097,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.463745,
-          47.739323
+          13.433472,
+          47.77625
         ]
       },
       "properties": {
         "feet": 5846,
         "meters": 1782,
-        "latitude": 47.739323,
-        "longitude": 13.463745,
+        "latitude": 47.77625,
+        "longitude": 13.433472,
         "name": "Schafberg",
         "regions": [
           "Northern Alps",
@@ -3152,15 +3337,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.937946,
-          47.457925
+          12.963085,
+          47.446675
         ]
       },
       "properties": {
         "feet": 8782,
         "meters": 2653,
-        "latitude": 47.457925,
-        "longitude": 12.937946,
+        "latitude": 47.446675,
+        "longitude": 12.963085,
         "name": "Schönfeldspitze",
         "regions": [
           "Northern Alps",
@@ -3180,15 +3365,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1,
-          47.0333
+          11.09875,
+          47.044272
         ]
       },
       "properties": {
         "feet": 11473,
         "meters": 3497,
-        "latitude": 47.0333,
-        "longitude": 11.1,
+        "latitude": 47.044272,
+        "longitude": 11.09875,
         "name": "Schrankogel",
         "regions": [
           "Eastern Alps",
@@ -3315,15 +3500,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.6,
-          47.4
+          11.604583,
+          47.412361
         ]
       },
       "properties": {
         "feet": 8064,
         "meters": 2458,
-        "latitude": 47.4,
-        "longitude": 11.6,
+        "latitude": 47.412361,
+        "longitude": 11.604583,
         "name": "Sonnjoch",
         "regions": [
           "Eastern Alps"
@@ -3394,15 +3579,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.4833,
-          47.35
+          11.487361,
+          47.346261
         ]
       },
       "properties": {
         "feet": 8599,
         "meters": 2621,
-        "latitude": 47.35,
-        "longitude": 11.4833,
+        "latitude": 47.346261,
+        "longitude": 11.487361,
         "name": "Speckkarspitze",
         "regions": [
           "Eastern Alps"
@@ -3420,15 +3605,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.4,
-          46.65
+          13.410417,
+          46.655139
         ]
       },
       "properties": {
         "feet": 6952,
         "meters": 2119,
-        "latitude": 46.65,
-        "longitude": 13.4,
+        "latitude": 46.655139,
+        "longitude": 13.410417,
         "name": "Spitzegel",
         "countries": [
           "Austria"
@@ -3525,15 +3710,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8308,
-          47.0141
+          9.838111,
+          47.01275
         ]
       },
       "properties": {
         "feet": 9245,
         "meters": 2818,
-        "latitude": 47.0141,
-        "longitude": 9.8308,
+        "latitude": 47.01275,
+        "longitude": 9.838111,
         "name": "Sulzfluh",
         "regions": [
           "Northern Alps",
@@ -3553,15 +3738,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.311944,
-          47.57
+          12.314861,
+          47.567083
         ]
       },
       "properties": {
         "feet": 7185,
         "meters": 2190,
-        "latitude": 47.57,
-        "longitude": 12.311944,
+        "latitude": 47.567083,
+        "longitude": 12.314861,
         "name": "Totenkirchl",
         "regions": [
           "Northern Alps",
@@ -3760,15 +3945,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.75,
-          47.75
+          14.742839,
+          47.753861
         ]
       },
       "properties": {
         "feet": 5807,
         "meters": 1770,
-        "latitude": 47.75,
-        "longitude": 14.75,
+        "latitude": 47.753861,
+        "longitude": 14.742839,
         "name": "Voralpe",
         "countries": [
           "Austria"
@@ -3810,16 +3995,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.811944,
-          46.989444
+          10.795138,
+          46.989583
         ]
       },
       "properties": {
         "feet": 11588,
         "meters": 3532,
-        "latitude": 46.989444,
-        "longitude": 10.811944,
+        "latitude": 46.989583,
+        "longitude": 10.795138,
         "name": "Watzespitze",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.726513,
+          46.796291
+        ]
+      },
+      "properties": {
+        "feet": 12267,
+        "meters": 3739,
+        "latitude": 46.796291,
+        "longitude": 10.726513,
+        "name": "Weisskugel",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
+        ],
         "countries": [
           "Austria"
         ],
@@ -3861,15 +4073,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.4,
-          47.0667
+          12.392113,
+          47.07599
         ]
       },
       "properties": {
         "feet": 10827,
         "meters": 3300,
-        "latitude": 47.0667,
-        "longitude": 12.4,
+        "latitude": 47.07599,
+        "longitude": 12.392113,
         "name": "Weissspitze",
         "countries": [
           "Austria"
@@ -3938,15 +4150,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.899639,
-          46.884483
+          10.894039,
+          46.874328
         ]
       },
       "properties": {
         "feet": 9918,
         "meters": 3023,
-        "latitude": 46.884483,
-        "longitude": 10.899639,
+        "latitude": 46.874328,
+        "longitude": 10.894039,
         "name": "Wildes Mannle",
         "regions": [
           "Northern Alps",
@@ -3992,15 +4204,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8833,
-          46.8833
+          10.867639,
+          46.886528
         ]
       },
       "properties": {
         "feet": 12375,
         "meters": 3772,
-        "latitude": 46.8833,
-        "longitude": 10.8833,
+        "latitude": 46.886528,
+        "longitude": 10.867639,
         "name": "Wildspitze",
         "regions": [
           "Eastern Alps",
@@ -4043,15 +4255,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.15,
-          46.95
+          11.15375,
+          46.964583
         ]
       },
       "properties": {
         "feet": 11499,
         "meters": 3505,
-        "latitude": 46.95,
-        "longitude": 11.15,
+        "latitude": 46.964583,
+        "longitude": 11.15375,
         "name": "Zuckerhuetl",
         "regions": [
           "Eastern Alps",
@@ -4175,15 +4387,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4,
-          43.85
+          18.163472,
+          43.695694
         ]
       },
       "properties": {
         "feet": 6765,
         "meters": 2062,
-        "latitude": 43.85,
-        "longitude": 18.4,
+        "latitude": 43.695694,
+        "longitude": 18.163472,
         "name": "Krvavac",
         "regions": [
           "Balkan Peninsula",
@@ -4363,15 +4575,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.75,
-          43.3167
+          22.761806,
+          43.323228
         ]
       },
       "properties": {
         "feet": 6375,
         "meters": 1943,
-        "latitude": 43.3167,
-        "longitude": 22.75,
+        "latitude": 43.323228,
+        "longitude": 22.761806,
         "name": "Bratkov Peak",
         "regions": [
           "Balkan Peninsula",
@@ -4414,15 +4626,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.05,
-          42.1
+          23.27875,
+          42.564028
         ]
       },
       "properties": {
         "feet": 7513,
         "meters": 2290,
-        "latitude": 42.1,
-        "longitude": 23.05,
+        "latitude": 42.564028,
+        "longitude": 23.27875,
         "name": "Cherni Vrah",
         "countries": [
           "Bulgaria"
@@ -4733,15 +4945,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.35,
-          42.5
+          22.374583,
+          42.528194
         ]
       },
       "properties": {
         "feet": 5597,
         "meters": 1706,
-        "latitude": 42.5,
-        "longitude": 22.35,
+        "latitude": 42.528194,
+        "longitude": 22.374583,
         "name": "Ruy",
         "regions": [
           "Balkan Peninsula",
@@ -4892,15 +5104,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.105957,
-          46.175551
+          16.127207,
+          46.181523
         ]
       },
       "properties": {
         "feet": 3481,
         "meters": 1061,
-        "latitude": 46.175551,
-        "longitude": 16.105957,
+        "latitude": 46.181523,
+        "longitude": 16.127207,
         "name": "Ivanscica",
         "countries": [
           "Croatia"
@@ -4915,15 +5127,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.0083,
-          46.2819
+          15.984028,
+          46.271778
         ]
       },
       "properties": {
         "feet": 2251,
         "meters": 686,
-        "latitude": 46.2819,
-        "longitude": 16.0083,
+        "latitude": 46.271778,
+        "longitude": 15.984028,
         "name": "Ravna gora",
         "countries": [
           "Croatia"
@@ -5092,15 +5304,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.627106,
-          43.283983
+          16.6203,
+          43.279677
         ]
       },
       "properties": {
         "feet": 2552,
         "meters": 778,
-        "latitude": 43.283983,
-        "longitude": 16.627106,
+        "latitude": 43.279677,
+        "longitude": 16.6203,
         "name": "Vidova Gora",
         "regions": [
           "Balkan Peninsula",
@@ -5142,15 +5354,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0,
-          49.0
+          16.989306,
+          48.974861
         ]
       },
       "properties": {
         "feet": 682,
         "meters": 208,
-        "latitude": 49.0,
-        "longitude": 17.0,
+        "latitude": 48.974861,
+        "longitude": 16.989306,
         "name": "Jochy",
         "regions": [
           "Eastern Europe Ranges",
@@ -5297,15 +5509,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.685047,
-          56.105169
+          9.682686,
+          56.101142
         ]
       },
       "properties": {
         "feet": 584,
         "meters": 178,
-        "latitude": 56.105169,
-        "longitude": 9.685047,
+        "latitude": 56.101142,
+        "longitude": 9.682686,
         "name": "Himmelbjerget",
         "regions": [
           "Scandinavia/European Arctic"
@@ -5323,15 +5535,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.826228,
-          55.997189
+          9.826191,
+          55.977877
         ]
       },
       "properties": {
         "feet": 558,
         "meters": 170,
-        "latitude": 55.997189,
-        "longitude": 9.826228,
+        "latitude": 55.977877,
+        "longitude": 9.826191,
         "name": "Mollehoj",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
@@ -5349,15 +5561,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7,
-          62.3
+          -7.012361,
+          62.296806
         ]
       },
       "properties": {
         "feet": 2808,
         "meters": 856,
-        "latitude": 62.3,
-        "longitude": -7,
+        "latitude": 62.296806,
+        "longitude": -7.012361,
         "name": "Gráfelli",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
@@ -5609,15 +5821,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.95639,
-          45.93278
+          6.980696,
+          45.931252
         ]
       },
       "properties": {
         "feet": 12320,
         "meters": 3755,
-        "latitude": 45.93278,
-        "longitude": 6.95639,
+        "latitude": 45.931252,
+        "longitude": 6.980696,
         "name": "Aiguille du Dru",
         "regions": [
           "Western Alps",
@@ -5636,15 +5848,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.843109,
-          45.842434
+          6.82797,
+          45.832017
         ]
       },
       "properties": {
         "feet": 12674,
         "meters": 3863,
-        "latitude": 45.842434,
-        "longitude": 6.843109,
+        "latitude": 45.832017,
+        "longitude": 6.82797,
         "name": "Aiguille du Goûter",
         "regions": [
           "Northern Alps"
@@ -5662,15 +5874,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.91917,
-          45.9025
+          6.905142,
+          45.887083
         ]
       },
       "properties": {
         "feet": 11424,
         "meters": 3482,
-        "latitude": 45.9025,
-        "longitude": 6.91917,
+        "latitude": 45.887083,
+        "longitude": 6.905142,
         "name": "Aiguille Du Grépon",
         "regions": [
           "Western Alps",
@@ -5771,15 +5983,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.964224,
-          45.93336
+          6.969363,
+          45.93461
         ]
       },
       "properties": {
         "feet": 13064,
         "meters": 3982,
-        "latitude": 45.93336,
-        "longitude": 6.964224,
+        "latitude": 45.93461,
+        "longitude": 6.969363,
         "name": "Aiguille Sans Nom",
         "regions": [
           "Western Alps",
@@ -5929,15 +6141,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.95167,
-          45.86194
+          6.959583,
+          45.862361
         ]
       },
       "properties": {
         "feet": 13166,
         "meters": 4013,
-        "latitude": 45.86194,
-        "longitude": 6.95167,
+        "latitude": 45.862361,
+        "longitude": 6.959583,
         "name": "Dent Du Geant",
         "regions": [
           "Western Alps",
@@ -5980,15 +6192,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.853237,
-          45.837889
+          6.843472,
+          45.842361
         ]
       },
       "properties": {
         "feet": 14121,
         "meters": 4304,
-        "latitude": 45.837889,
-        "longitude": 6.853237,
+        "latitude": 45.842361,
+        "longitude": 6.843472,
         "name": "Dôme du Goûter",
         "regions": [
           "Northern Alps"
@@ -6006,15 +6218,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.955547,
-          45.932647
+          6.980964,
+          45.931397
         ]
       },
       "properties": {
         "feet": 12316,
         "meters": 3754,
-        "latitude": 45.932647,
-        "longitude": 6.955547,
+        "latitude": 45.931397,
+        "longitude": 6.980964,
         "name": "Drus",
         "regions": [
           "Northern Alps"
@@ -6032,15 +6244,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.36667,
-          44.9167
+          6.35792,
+          44.922394
         ]
       },
       "properties": {
         "feet": 13455,
         "meters": 4101,
-        "latitude": 44.9167,
-        "longitude": 6.36667,
+        "latitude": 44.922394,
+        "longitude": 6.35792,
         "name": "Ecrins",
         "regions": [
           "Western Alps",
@@ -6082,15 +6294,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.897693,
-          45.853658
+          6.90811,
+          45.843797
         ]
       },
       "properties": {
         "feet": 12592,
         "meters": 3838,
-        "latitude": 45.853658,
-        "longitude": 6.897693,
+        "latitude": 45.843797,
+        "longitude": 6.90811,
         "name": "Grand Capucin",
         "regions": [
           "Western Alps",
@@ -6110,15 +6322,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.815,
-          44.72194
+          5.816806,
+          44.725134
         ]
       },
       "properties": {
         "feet": 9048,
         "meters": 2758,
-        "latitude": 44.72194,
-        "longitude": 5.815,
+        "latitude": 44.725134,
+        "longitude": 5.816806,
         "name": "Grand Ferrand",
         "regions": [
           "Southern Alps"
@@ -6298,15 +6510,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.98333,
-          45.8667
+          6.988747,
+          45.868228
         ]
       },
       "properties": {
         "feet": 13806,
         "meters": 4208,
-        "latitude": 45.8667,
-        "longitude": 6.98333,
+        "latitude": 45.868228,
+        "longitude": 6.988747,
         "name": "Grandes Jorasses",
         "regions": [
           "Western Alps",
@@ -6379,15 +6591,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.2,
-          44.633
+          5.20005,
+          44.636794
         ]
       },
       "properties": {
         "feet": 5213,
         "meters": 1589,
-        "latitude": 44.633,
-        "longitude": 5.2,
+        "latitude": 44.636794,
+        "longitude": 5.20005,
         "name": "Le Veyou",
         "regions": [
           "Western Alps"
@@ -6432,15 +6644,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.989466,
-          45.930835
+          6.969605,
+          45.934585
         ]
       },
       "properties": {
         "feet": 13123,
         "meters": 4000,
-        "latitude": 45.930835,
-        "longitude": 6.989466,
+        "latitude": 45.934585,
+        "longitude": 6.969605,
         "name": "Les Droites",
         "regions": [
           "Western Alps",
@@ -6798,15 +7010,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.88333,
-          45.85
+          6.875413,
+          45.847639
         ]
       },
       "properties": {
         "feet": 14649,
         "meters": 4465,
-        "latitude": 45.85,
-        "longitude": 6.88333,
+        "latitude": 45.847639,
+        "longitude": 6.875413,
         "name": "Mont Maudit",
         "regions": [
           "Western Alps",
@@ -6825,15 +7037,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.18333,
-          44.9
+          4.190969,
+          44.910972
         ]
       },
       "properties": {
         "feet": 5755,
         "meters": 1754,
-        "latitude": 44.9,
-        "longitude": 4.18333,
+        "latitude": 44.910972,
+        "longitude": 4.190969,
         "name": "Mont Mezenc",
         "regions": [
           "Central Europe Ranges",
@@ -6998,15 +7210,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.05,
-          44.0333
+          5.28875,
+          44.171806
         ]
       },
       "properties": {
         "feet": 6069,
         "meters": 1850,
-        "latitude": 44.0333,
-        "longitude": 5.05,
+        "latitude": 44.171806,
+        "longitude": 5.28875,
         "name": "Mont Ventoux",
         "countries": [
           "France"
@@ -7021,15 +7233,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.41667,
-          44.95
+          6.427642,
+          44.951528
         ]
       },
       "properties": {
         "feet": 12021,
         "meters": 3664,
-        "latitude": 44.95,
-        "longitude": 6.41667,
+        "latitude": 44.951528,
+        "longitude": 6.427642,
         "name": "Montagne des Agneaux",
         "regions": [
           "Western Alps",
@@ -7178,15 +7390,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.08,
-          44.6573
+          6.995696,
+          44.690439
         ]
       },
       "properties": {
         "feet": 10525,
         "meters": 3208,
-        "latitude": 44.6573,
-        "longitude": 7.08,
+        "latitude": 44.690439,
+        "longitude": 6.995696,
         "name": "Pain de Sucre",
         "regions": [
           "Southern Alps"
@@ -7258,15 +7470,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.95639,
-          45.93278
+          6.980696,
+          45.931252
         ]
       },
       "properties": {
         "feet": 12237,
         "meters": 3730,
-        "latitude": 45.93278,
-        "longitude": 6.95639,
+        "latitude": 45.931252,
+        "longitude": 6.980696,
         "name": "Petit Dru",
         "regions": [
           "Western Alps",
@@ -7464,15 +7676,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.7,
-          43.3
+          5.689719,
+          43.312108
         ]
       },
       "properties": {
         "feet": 3442,
         "meters": 1049,
-        "latitude": 43.3,
-        "longitude": 5.7,
+        "latitude": 43.312108,
+        "longitude": 5.689719,
         "name": "Pic De Bertagne",
         "regions": [
           "Western Alps",
@@ -7491,15 +7703,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.91667,
-          44.6167
+          5.931528,
+          44.624817
         ]
       },
       "properties": {
         "feet": 8884,
         "meters": 2708,
-        "latitude": 44.6167,
-        "longitude": 5.91667,
+        "latitude": 44.624817,
+        "longitude": 5.931528,
         "name": "Pic De Bure",
         "countries": [
           "France"
@@ -7592,15 +7804,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.38333,
-          44.95
+          6.389028,
+          44.956528
         ]
       },
       "properties": {
         "feet": 11857,
         "meters": 3614,
-        "latitude": 44.95,
-        "longitude": 6.38333,
+        "latitude": 44.956528,
+        "longitude": 6.389028,
         "name": "pic De Neige Cordier",
         "countries": [
           "France"
@@ -7720,15 +7932,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.098834,
-          42.800974
+          0.119806,
+          42.791946
         ]
       },
       "properties": {
         "feet": 10472,
         "meters": 3192,
-        "latitude": 42.800974,
-        "longitude": 0.098834,
+        "latitude": 42.791946,
+        "longitude": 0.119806,
         "name": "Pic Long",
         "regions": [
           "Iberian Peninsula",
@@ -7747,15 +7959,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.7,
-          45.1
+          2.76125,
+          45.05875
         ]
       },
       "properties": {
         "feet": 6086,
         "meters": 1855,
-        "latitude": 45.1,
-        "longitude": 3.7,
+        "latitude": 45.05875,
+        "longitude": 2.76125,
         "name": "Plomb du Cantal",
         "regions": [
           "Central Europe Ranges",
@@ -7774,15 +7986,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.2333,
-          45.6833
+          6.228194,
+          45.684028
         ]
       },
       "properties": {
         "feet": 7274,
         "meters": 2217,
-        "latitude": 45.6833,
-        "longitude": 6.2333,
+        "latitude": 45.684028,
+        "longitude": 6.228194,
         "name": "Pointe d'Arcalod",
         "regions": [
           "Western Alps",
@@ -7824,15 +8036,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.871136,
-          45.853295
+          6.883219,
+          45.823434
         ]
       },
       "properties": {
         "feet": 13113,
         "meters": 3997,
-        "latitude": 45.853295,
-        "longitude": 6.871136,
+        "latitude": 45.823434,
+        "longitude": 6.883219,
         "name": "Pointe Durier",
         "regions": [
           "Western Alps",
@@ -7851,15 +8063,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.213737,
-          41.805235
+          9.229154,
+          41.818707
         ]
       },
       "properties": {
         "feet": 5121,
         "meters": 1561,
-        "latitude": 41.805235,
-        "longitude": 9.213737,
+        "latitude": 41.818707,
+        "longitude": 9.229154,
         "name": "Punta di a Vacca (Tower III)",
         "regions": [
           "Italian Peninsula and Islands",
@@ -8040,15 +8252,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.255528,
-          41.826716
+          9.269556,
+          41.80741
         ]
       },
       "properties": {
         "feet": 3363,
         "meters": 1025,
-        "latitude": 41.826716,
-        "longitude": 9.255528,
+        "latitude": 41.80741,
+        "longitude": 9.269556,
         "name": "Teghie Lisce",
         "regions": [
           "Italian Peninsula and Islands",
@@ -8149,15 +8361,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.03333,
-          45.4667
+          7.046247,
+          45.479339
         ]
       },
       "properties": {
         "feet": 11817,
         "meters": 3602,
-        "latitude": 45.4667,
-        "longitude": 7.03333,
+        "latitude": 45.479339,
+        "longitude": 7.046247,
         "name": "Tsanteleina",
         "regions": [
           "Western Alps",
@@ -8176,15 +8388,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.106087,
-          42.828646
+          0.110139,
+          42.829906
         ]
       },
       "properties": {
         "feet": 9911,
         "meters": 3021,
-        "latitude": 42.828646,
-        "longitude": 0.106087,
+        "latitude": 42.829906,
+        "longitude": 0.110139,
         "name": "Turon de Néouvielle",
         "regions": [
           "Iberian Peninsula",
@@ -8258,15 +8470,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.4,
-          42.8833
+          42.514722,
+          43.194722
         ]
       },
       "properties": {
         "feet": 14613,
         "meters": 4454,
-        "latitude": 42.8833,
-        "longitude": 43.4,
+        "latitude": 43.194722,
+        "longitude": 42.514722,
         "name": "Babis Mta",
         "regions": [
           "Caucasus Mountains",
@@ -8449,15 +8661,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.75,
-          42.6667
+          44.755694,
+          42.675728
         ]
       },
       "properties": {
         "feet": 14603,
         "meters": 4451,
-        "latitude": 42.6667,
-        "longitude": 44.75,
+        "latitude": 42.675728,
+        "longitude": 44.755694,
         "name": "Shan",
         "regions": [
           "Caucasus Mountains",
@@ -8476,15 +8688,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.2617,
-          41.3935
+          41.392528,
+          43.248506
         ]
       },
       "properties": {
         "feet": 9350,
         "meters": 2850,
-        "latitude": 41.3935,
-        "longitude": 43.2617,
+        "latitude": 43.248506,
+        "longitude": 41.392528,
         "name": "Shavi Klde",
         "regions": [
           "Caucasus Mountains",
@@ -8612,15 +8824,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.15,
-          44.1
+          42.993194,
+          43.030694
         ]
       },
       "properties": {
         "feet": 15922,
         "meters": 4853,
-        "latitude": 44.1,
-        "longitude": 42.15,
+        "latitude": 43.030694,
+        "longitude": 42.993194,
         "name": "Tetnuldi",
         "regions": [
           "Caucasus Mountains"
@@ -8638,15 +8850,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.6667,
-          43.1333
+          42.664894,
+          43.127606
         ]
       },
       "properties": {
         "feet": 15453,
         "meters": 4710,
-        "latitude": 43.1333,
-        "longitude": 42.6667,
+        "latitude": 43.127606,
+        "longitude": 42.664894,
         "name": "Ushba",
         "regions": [
           "Caucasus Mountains",
@@ -8688,15 +8900,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8333,
-          47.55
+          10.840106,
+          47.551806
         ]
       },
       "properties": {
         "feet": 6831,
         "meters": 2082,
-        "latitude": 47.55,
-        "longitude": 10.8333,
+        "latitude": 47.551806,
+        "longitude": 10.840106,
         "name": "Ammergauer Hochplatte",
         "regions": [
           "Northern Alps"
@@ -8790,15 +9002,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.25,
-          47.2667
+          10.232778,
+          47.270667
         ]
       },
       "properties": {
         "feet": 8527,
         "meters": 2599,
-        "latitude": 47.2667,
-        "longitude": 10.25,
+        "latitude": 47.270667,
+        "longitude": 10.232778,
         "name": "Biberkopf",
         "regions": [
           "Northern Alps"
@@ -9157,15 +9369,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.382938,
-          47.465526
+          10.380871,
+          47.458483
         ]
       },
       "properties": {
         "feet": 6588,
         "meters": 2008,
-        "latitude": 47.465526,
-        "longitude": 10.382938,
+        "latitude": 47.458483,
+        "longitude": 10.380871,
         "name": "Heubatspitze",
         "regions": [
           "Northern Alps",
@@ -9346,15 +9558,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.860527,
-          47.739092
+          12.848721,
+          47.755064
         ]
       },
       "properties": {
         "feet": 5817,
         "meters": 1773,
-        "latitude": 47.739092,
-        "longitude": 12.860527,
+        "latitude": 47.755064,
+        "longitude": 12.848721,
         "name": "Hochstaufen",
         "regions": [
           "Northern Alps",
@@ -9510,15 +9722,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.3667,
-          47.75
+          12.366561,
+          47.755972
         ]
       },
       "properties": {
         "feet": 5472,
         "meters": 1668,
-        "latitude": 47.75,
-        "longitude": 12.3667,
+        "latitude": 47.755972,
+        "longitude": 12.366561,
         "name": "Kampenwand",
         "regions": [
           "Northern Alps",
@@ -10063,15 +10275,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.707405,
-          47.681339
+          12.695972,
+          47.682361
         ]
       },
       "properties": {
         "feet": 6275,
         "meters": 1913,
-        "latitude": 47.681339,
-        "longitude": 12.707405,
+        "latitude": 47.682361,
+        "longitude": 12.695972,
         "name": "Sonntagshorn",
         "regions": [
           "Northern Alps",
@@ -10118,15 +10330,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.491491,
-          47.658018
+          12.519685,
+          47.628712
         ]
       },
       "properties": {
         "feet": 5228,
         "meters": 1593,
-        "latitude": 47.658018,
-        "longitude": 12.491491,
+        "latitude": 47.628712,
+        "longitude": 12.519685,
         "name": "Streicher, Zenokopf",
         "regions": [
           "Eastern Alps"
@@ -10226,15 +10438,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.295863,
-          47.303709
+          10.295539,
+          47.299899
         ]
       },
       "properties": {
         "feet": 8514,
         "meters": 2595,
-        "latitude": 47.303709,
-        "longitude": 10.295863,
+        "latitude": 47.299899,
+        "longitude": 10.295539,
         "name": "Trettachspitze",
         "regions": [
           "Northern Alps"
@@ -10252,15 +10464,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.639489,
-          47.604658
+          7.637683,
+          47.61563
         ]
       },
       "properties": {
         "feet": 1509,
         "meters": 460,
-        "latitude": 47.604658,
-        "longitude": 7.639489,
+        "latitude": 47.61563,
+        "longitude": 7.637683,
         "name": "Tüllinger Berg",
         "regions": [
           "Central Europe Ranges",
@@ -10279,15 +10491,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.974854,
-          47.690352
+          12.986382,
+          47.693546
         ]
       },
       "properties": {
         "feet": 6473,
         "meters": 1973,
-        "latitude": 47.690352,
-        "longitude": 12.974854,
+        "latitude": 47.693546,
+        "longitude": 12.986382,
         "name": "Untersberg",
         "regions": [
           "Northern Alps",
@@ -10362,15 +10574,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0,
-          47.7
+          12.012639,
+          47.70375
         ]
       },
       "properties": {
         "feet": 6030,
         "meters": 1838,
-        "latitude": 47.7,
-        "longitude": 12.0,
+        "latitude": 47.70375,
+        "longitude": 12.012639,
         "name": "Wendelstein",
         "regions": [
           "Northern Alps",
@@ -10416,15 +10628,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.3333,
-          47.45
+          11.349272,
+          47.448194
         ]
       },
       "properties": {
         "feet": 8123,
         "meters": 2476,
-        "latitude": 47.45,
-        "longitude": 11.3333,
+        "latitude": 47.448194,
+        "longitude": 11.349272,
         "name": "Woerner",
         "regions": [
           "Northern Alps",
@@ -10444,15 +10656,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.9833,
-          47.4167
+          10.984828,
+          47.421006
         ]
       },
       "properties": {
         "feet": 9718,
         "meters": 2962,
-        "latitude": 47.4167,
-        "longitude": 10.9833,
+        "latitude": 47.421006,
+        "longitude": 10.984828,
         "name": "Zugspitze",
         "regions": [
           "Northern Alps",
@@ -10498,6 +10710,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.770694,
+          39.970694
+        ]
+      },
+      "properties": {
+        "feet": 7992,
+        "meters": 2436,
+        "latitude": 39.970694,
+        "longitude": 20.770694,
+        "name": "Astraka",
+        "regions": [
+          "Balkan Peninsula"
+        ],
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.327222,
           40.158333
         ]
@@ -10521,15 +10759,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.65,
-          40.1833
+          21.672361,
+          40.176217
         ]
       },
       "properties": {
         "feet": 6122,
         "meters": 1866,
-        "latitude": 40.1833,
-        "longitude": 21.65,
+        "latitude": 40.176217,
+        "longitude": 21.672361,
         "name": "Bourinos",
         "regions": [
           "Balkan Peninsula",
@@ -10674,15 +10912,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.2,
-          39.5333
+          21.200694,
+          39.527084
         ]
       },
       "properties": {
         "feet": 7969,
         "meters": 2429,
-        "latitude": 39.5333,
-        "longitude": 21.2,
+        "latitude": 39.527084,
+        "longitude": 21.200694,
         "name": "Kakarditsa",
         "regions": [
           "Balkan Peninsula",
@@ -10701,15 +10939,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.5833,
-          39.3167
+          21.557606,
+          39.311561
         ]
       },
       "properties": {
         "feet": 7165,
         "meters": 2184,
-        "latitude": 39.3167,
-        "longitude": 21.5833,
+        "latitude": 39.311561,
+        "longitude": 21.557606,
         "name": "Karava",
         "regions": [
           "Balkan Peninsula",
@@ -10809,15 +11047,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.4333,
-          39.4833
+          21.440972,
+          39.489861
         ]
       },
       "properties": {
         "feet": 6778,
         "meters": 2066,
-        "latitude": 39.4833,
-        "longitude": 21.4333,
+        "latitude": 39.489861,
+        "longitude": 21.440972,
         "name": "Loupata",
         "countries": [
           "Greece"
@@ -10885,15 +11123,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7,
-          39.0167
+          22.706806,
+          39.016839
         ]
       },
       "properties": {
         "feet": 5656,
         "meters": 1724,
-        "latitude": 39.0167,
-        "longitude": 22.7,
+        "latitude": 39.016839,
+        "longitude": 22.706806,
         "name": "Othrys",
         "regions": [
           "Balkan Peninsula",
@@ -10939,15 +11177,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1959,
-          40.5722
+          22.334022,
+          40.956114
         ]
       },
       "properties": {
         "feet": 5381,
         "meters": 1640,
-        "latitude": 40.5722,
-        "longitude": 22.1959,
+        "latitude": 40.956114,
+        "longitude": 22.334022,
         "name": "Paiko",
         "regions": [
           "Balkan Peninsula",
@@ -10967,15 +11205,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6167,
-          38.5333
+          22.622394,
+          38.535083
         ]
       },
       "properties": {
         "feet": 8062,
         "meters": 2457,
-        "latitude": 38.5333,
-        "longitude": 22.6167,
+        "latitude": 38.535083,
+        "longitude": 22.622394,
         "name": "Parnassus",
         "regions": [
           "Balkan Peninsula",
@@ -11021,15 +11259,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1167,
-          41.1
+          22.119861,
+          41.103194
         ]
       },
       "properties": {
         "feet": 7067,
         "meters": 2154,
-        "latitude": 41.1,
-        "longitude": 22.1167,
+        "latitude": 41.103194,
+        "longitude": 22.119861,
         "name": "Pinovo",
         "countries": [
           "Greece"
@@ -11044,15 +11282,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.75,
-          35.2167
+          24.770694,
+          35.226283
         ]
       },
       "properties": {
         "feet": 8058,
         "meters": 2456,
-        "latitude": 35.2167,
-        "longitude": 24.75,
+        "latitude": 35.226283,
+        "longitude": 24.770694,
         "name": "Psiloreitis",
         "regions": [
           "Balkan Peninsula",
@@ -11098,15 +11336,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.7,
-          39.15
+          21.70375,
+          39.156806
         ]
       },
       "properties": {
         "feet": 6699,
         "meters": 2042,
-        "latitude": 39.15,
-        "longitude": 21.7,
+        "latitude": 39.156806,
+        "longitude": 21.70375,
         "name": "Svoni",
         "regions": [
           "Balkan Peninsula",
@@ -11148,15 +11386,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -30.8,
-          68.95
+          -30.820972,
+          68.964861
         ]
       },
       "properties": {
         "feet": 10335,
         "meters": 3150,
-        "latitude": 68.95,
-        "longitude": -30.8,
+        "latitude": 68.964861,
+        "longitude": -30.820972,
         "name": "Snebordet",
         "countries": [
           "Greenland"
@@ -11217,15 +11455,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.383333,
-          46.183333
+          18.377361,
+          46.180139
         ]
       },
       "properties": {
         "feet": 2238,
         "meters": 682,
-        "latitude": 46.183333,
-        "longitude": 18.383333,
+        "latitude": 46.180139,
+        "longitude": 18.377361,
         "name": "Zengõ",
         "countries": [
           "Hungary"
@@ -11250,6 +11488,33 @@
         "latitude": 65.03,
         "longitude": -16.75,
         "name": "Askja",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Iceland"
+        ],
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.06935,
+          63.976939
+        ]
+      },
+      "properties": {
+        "feet": 3094,
+        "meters": 943,
+        "latitude": 63.976939,
+        "longitude": -19.06935,
+        "name": "Blahnukur",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
           "Iceland"
@@ -11373,15 +11638,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -16.6833,
-          64.0167
+          -16.678439,
+          64.013783
         ]
       },
       "properties": {
         "feet": 6952,
         "meters": 2119,
-        "latitude": 64.0167,
-        "longitude": -16.6833,
+        "latitude": 64.013783,
+        "longitude": -16.678439,
         "name": "Hvannadalshnukur",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -11400,15 +11665,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.6833,
-          64.2833
+          -16.925417,
+          64.069306
+        ]
+      },
+      "properties": {
+        "feet": 3694,
+        "meters": 1126,
+        "latitude": 64.069306,
+        "longitude": -16.925417,
+        "name": "Kristínartindar",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Iceland"
+        ],
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.655106,
+          64.268161
         ]
       },
       "properties": {
         "feet": 4380,
         "meters": 1335,
-        "latitude": 64.2833,
-        "longitude": -17.6833,
+        "latitude": 64.268161,
+        "longitude": -17.655106,
         "name": "Palsfjall",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -11451,15 +11743,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.466667,
-          54.366667
+          -8.472917,
+          54.364861
         ]
       },
       "properties": {
         "feet": 1739,
         "meters": 530,
-        "latitude": 54.366667,
-        "longitude": -8.466667,
+        "latitude": 54.364861,
+        "longitude": -8.472917,
         "name": "Benbulben",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -11478,15 +11770,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.75,
-          52.0
+          -9.742917,
+          51.999306
         ]
       },
       "properties": {
         "feet": 3414,
         "meters": 1040,
-        "latitude": 52.0,
-        "longitude": -9.75,
+        "latitude": 51.999306,
+        "longitude": -9.742917,
         "name": "Carrantuohill",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -11683,15 +11975,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.681389,
-          54.638056
+          -8.707083,
+          54.65125
         ]
       },
       "properties": {
         "feet": 1972,
         "meters": 601,
-        "latitude": 54.638056,
-        "longitude": -8.681389,
+        "latitude": 54.65125,
+        "longitude": -8.707083,
         "name": "Slieve League",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -11922,15 +12214,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.3,
-          44.1667
+          7.305417,
+          44.179617
         ]
       },
       "properties": {
         "feet": 10817,
         "meters": 3297,
-        "latitude": 44.1667,
-        "longitude": 7.3,
+        "latitude": 44.179617,
+        "longitude": 7.305417,
         "name": "Argentera",
         "regions": [
           "Western Alps",
@@ -12003,15 +12295,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.866667,
-          45.915751
+          7.860973,
+          45.908112
         ]
       },
       "properties": {
         "feet": 13671,
         "meters": 4167,
-        "latitude": 45.915751,
-        "longitude": 7.866667,
+        "latitude": 45.908112,
+        "longitude": 7.860973,
         "name": "Balmenhorn",
         "regions": [
           "Southern Alps",
@@ -12193,15 +12485,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8946,
-          46.1615
+          10.895961,
+          46.166275
         ]
       },
       "properties": {
         "feet": 9439,
         "meters": 2877,
-        "latitude": 46.1615,
-        "longitude": 10.8946,
+        "latitude": 46.166275,
+        "longitude": 10.895961,
         "name": "Campanile Basso",
         "regions": [
           "Western Alps"
@@ -12324,15 +12616,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.6505,
-          46.4716
+          11.64425,
+          46.473961
         ]
       },
       "properties": {
         "feet": 9780,
         "meters": 2981,
-        "latitude": 46.4716,
-        "longitude": 11.6505,
+        "latitude": 46.473961,
+        "longitude": 11.64425,
         "name": "Catinaccio",
         "regions": [
           "Eastern Alps",
@@ -12641,15 +12933,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.85,
-          46.3833
+          11.843194,
+          46.410383
         ]
       },
       "properties": {
         "feet": 9839,
         "meters": 2999,
-        "latitude": 46.3833,
-        "longitude": 11.85,
+        "latitude": 46.410383,
+        "longitude": 11.843194,
         "name": "Cima Grande",
         "regions": [
           "Eastern Alps",
@@ -12668,15 +12960,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.55,
-          46.5167
+          10.544306,
+          46.508228
         ]
       },
       "properties": {
         "feet": 12802,
         "meters": 3902,
-        "latitude": 46.5167,
-        "longitude": 10.55,
+        "latitude": 46.508228,
+        "longitude": 10.544306,
         "name": "Cima Ortles",
         "regions": [
           "Southern Alps",
@@ -12748,15 +13040,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8633,
-          46.1556
+          10.871217,
+          46.155183
         ]
       },
       "properties": {
         "feet": 10410,
         "meters": 3173,
-        "latitude": 46.1556,
-        "longitude": 10.8633,
+        "latitude": 46.155183,
+        "longitude": 10.871217,
         "name": "Cima Tosa",
         "regions": [
           "Eastern Alps",
@@ -12825,15 +13117,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.820602,
-          46.285828
+          11.830185,
+          46.289856
         ]
       },
       "properties": {
         "feet": 10446,
         "meters": 3184,
-        "latitude": 46.285828,
-        "longitude": 11.820602,
+        "latitude": 46.289856,
+        "longitude": 11.830185,
         "name": "Cimon della Pala",
         "regions": [
           "Eastern Alps",
@@ -12929,15 +13221,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.097442,
-          46.586652
+          12.081192,
+          46.604291
         ]
       },
       "properties": {
         "feet": 7106,
         "meters": 2166,
-        "latitude": 46.586652,
-        "longitude": 12.097442,
+        "latitude": 46.604291,
+        "longitude": 12.081192,
         "name": "Col Rosà",
         "regions": [
           "Eastern Alps",
@@ -13006,15 +13298,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.5667,
-          42.4667
+          13.564339,
+          42.469617
         ]
       },
       "properties": {
         "feet": 9554,
         "meters": 2912,
-        "latitude": 42.4667,
-        "longitude": 13.5667,
+        "latitude": 42.469617,
+        "longitude": 13.564339,
         "name": "Corno Grande",
         "regions": [
           "Italian Peninsula and Islands",
@@ -13060,15 +13352,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.466667,
-          45.95
+          10.455973,
+          45.955139
         ]
       },
       "properties": {
         "feet": 9317,
         "meters": 2840,
-        "latitude": 45.95,
-        "longitude": 10.466667,
+        "latitude": 45.955139,
+        "longitude": 10.455973,
         "name": "Cornone Di Blumone",
         "regions": [
           "Southern Alps",
@@ -13141,15 +13433,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.890234,
-          46.182714
+          10.870972,
+          46.155417
         ]
       },
       "properties": {
         "feet": 10285,
         "meters": 3135,
-        "latitude": 46.182714,
-        "longitude": 10.890234,
+        "latitude": 46.155417,
+        "longitude": 10.870972,
         "name": "Crozzon di Brenta",
         "regions": [
           "Eastern Alps",
@@ -13404,15 +13696,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.05,
-          46.8
+          11.044583,
+          46.801528
         ]
       },
       "properties": {
         "feet": 11384,
         "meters": 3470,
-        "latitude": 46.8,
-        "longitude": 11.05,
+        "latitude": 46.801528,
+        "longitude": 11.044583,
         "name": "Hinterer Seelenkogel",
         "regions": [
           "Eastern Alps",
@@ -13485,15 +13777,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.129057,
-          46.913681
+          12.140863,
+          46.911042
         ]
       },
       "properties": {
         "feet": 11273,
         "meters": 3436,
-        "latitude": 46.913681,
-        "longitude": 12.129057,
+        "latitude": 46.911042,
+        "longitude": 12.140863,
         "name": "Hochgall (Collalto)",
         "regions": [
           "Eastern Alps",
@@ -13593,15 +13885,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.442223,
-          46.433872
+          13.433473,
+          46.435678
         ]
       },
       "properties": {
         "feet": 9032,
         "meters": 2753,
-        "latitude": 46.433872,
-        "longitude": 13.442223,
+        "latitude": 46.435678,
+        "longitude": 13.433473,
         "name": "Jof di Montasio",
         "regions": [
           "Eastern Alps",
@@ -13674,15 +13966,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.25,
-          45.3833
+          7.184859,
+          45.402538
         ]
       },
       "properties": {
         "feet": 11663,
         "meters": 3555,
-        "latitude": 45.3833,
-        "longitude": 5.25,
+        "latitude": 45.402538,
+        "longitude": 7.184859,
         "name": "Levanna Orientale",
         "regions": [
           "Western Alps",
@@ -13726,15 +14018,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.483333,
-          44.55
+          9.489861,
+          44.550694
         ]
       },
       "properties": {
         "feet": 5915,
         "meters": 1803,
-        "latitude": 44.55,
-        "longitude": 9.483333,
+        "latitude": 44.550694,
+        "longitude": 9.489861,
         "name": "Maggiorasca",
         "regions": [
           "Italian Peninsula and Islands",
@@ -13859,15 +14151,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.865094,
-          45.817554
+          6.883288,
+          45.823248
         ]
       },
       "properties": {
         "feet": 13297,
         "meters": 4053,
-        "latitude": 45.817554,
-        "longitude": 6.865094,
+        "latitude": 45.823248,
+        "longitude": 6.883288,
         "name": "Mont Brouillard",
         "regions": [
           "Western Alps",
@@ -13965,15 +14257,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.0833,
-          42.0833
+          14.085939,
+          42.086494
         ]
       },
       "properties": {
         "feet": 9163,
         "meters": 2793,
-        "latitude": 42.0833,
-        "longitude": 14.0833,
+        "latitude": 42.086494,
+        "longitude": 14.085939,
         "name": "Monte Amaro",
         "regions": [
           "Italian Peninsula and Islands",
@@ -13992,15 +14284,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.716774,
-          42.443221
+          13.718302,
+          42.439193
         ]
       },
       "properties": {
         "feet": 8412,
         "meters": 2564,
-        "latitude": 42.443221,
-        "longitude": 13.716774,
+        "latitude": 42.439193,
+        "longitude": 13.718302,
         "name": "Monte Camicia",
         "regions": [
           "Italian Peninsula and Islands",
@@ -14106,6 +14398,29 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.820694,
+          44.111861
+        ]
+      },
+      "properties": {
+        "feet": 6171,
+        "meters": 1881,
+        "latitude": 44.111861,
+        "longitude": 10.820694,
+        "name": "Monte Cornaccio",
         "countries": [
           "Italy"
         ],
@@ -14330,15 +14645,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.467087,
-          44.561137
+          9.459448,
+          44.587387
         ]
       },
       "properties": {
         "feet": 5240,
         "meters": 1597,
-        "latitude": 44.561137,
-        "longitude": 9.467087,
+        "latitude": 44.587387,
+        "longitude": 9.459448,
         "name": "Monte Groppo Rosso",
         "regions": [
           "Italian Peninsula and Islands",
@@ -14512,15 +14827,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.04227,
-          44.383054
+          10.04295,
+          44.373972
         ]
       },
       "properties": {
         "feet": 6027,
         "meters": 1837,
-        "latitude": 44.383054,
-        "longitude": 10.04227,
+        "latitude": 44.373972,
+        "longitude": 10.04295,
         "name": "Monte Matto",
         "regions": [
           "Italian Peninsula and Islands",
@@ -14539,15 +14854,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2749,
-          40.2142
+          15.437883,
+          40.371494
         ]
       },
       "properties": {
         "feet": 5715,
         "meters": 1742,
-        "latitude": 40.2142,
-        "longitude": 15.2749,
+        "latitude": 40.371494,
+        "longitude": 15.437883,
         "name": "Monte Motola",
         "regions": [
           "Italian Peninsula and Islands",
@@ -14578,6 +14893,34 @@
         "name": "Monte Nerone",
         "countries": [
           "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.895769,
+          45.138883
+        ]
+      },
+      "properties": {
+        "feet": 11040,
+        "meters": 3365,
+        "latitude": 45.138883,
+        "longitude": 6.895769,
+        "name": "Monte Niblè",
+        "regions": [
+          "Western Alps",
+          "Cottian Alps"
+        ],
+        "countries": [
+          "Italy",
+          "France"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -14671,15 +15014,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.366667,
-          42.15
+          12.502361,
+          42.245478
+        ]
+      },
+      "properties": {
+        "feet": 2287,
+        "meters": 697,
+        "latitude": 42.245478,
+        "longitude": 12.502361,
+        "name": "Monte Soratte",
+        "regions": [
+          "Italian Peninsula and Islands",
+          "Apennines"
+        ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.381528,
+          42.147361
         ]
       },
       "properties": {
         "feet": 8159,
         "meters": 2487,
-        "latitude": 42.15,
-        "longitude": 13.366667,
+        "latitude": 42.147361,
+        "longitude": 13.381528,
         "name": "Monte Velino",
         "regions": [
           "Italian Peninsula and Islands",
@@ -14830,15 +15200,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.995456,
-          44.400971
+          9.991944,
+          44.410013
         ]
       },
       "properties": {
         "feet": 6007,
         "meters": 1831,
-        "latitude": 44.400971,
-        "longitude": 9.995456,
+        "latitude": 44.410013,
+        "longitude": 9.991944,
         "name": "Orsaro",
         "regions": [
           "Italian Peninsula and Islands",
@@ -14884,15 +15254,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.8478,
-          46.2541
+          11.875161,
+          46.251461
         ]
       },
       "properties": {
         "feet": 9800,
         "meters": 2987,
-        "latitude": 46.2541,
-        "longitude": 11.8478,
+        "latitude": 46.251461,
+        "longitude": 11.875161,
         "name": "Pala di San Martino",
         "regions": [
           "Eastern Alps",
@@ -14965,15 +15335,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.12745,
-          46.4162
+          12.134533,
+          46.419394
         ]
       },
       "properties": {
         "feet": 10394,
         "meters": 3168,
-        "latitude": 46.4162,
-        "longitude": 12.12745,
+        "latitude": 46.419394,
+        "longitude": 12.134533,
         "name": "Pelmo",
         "regions": [
           "Eastern Alps",
@@ -15178,15 +15548,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.168707,
-          44.144884
+          13.527508,
+          42.472589
+        ]
+      },
+      "properties": {
+        "feet": 8645,
+        "meters": 2635,
+        "latitude": 42.472589,
+        "longitude": 13.527508,
+        "name": "Pizzo d'Intermesoli",
+        "regions": [
+          "Italian Peninsula and Islands",
+          "Apennines"
+        ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.182861,
+          44.139861
         ]
       },
       "properties": {
         "feet": 5843,
         "meters": 1781,
-        "latitude": 44.144884,
-        "longitude": 10.168707,
+        "latitude": 44.139861,
+        "longitude": 10.182861,
         "name": "Pizzo d'Uccello",
         "regions": [
           "Italian Peninsula and Islands"
@@ -15204,16 +15601,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.533333,
-          46
+          9.532083,
+          46.010694
         ]
       },
       "properties": {
         "feet": 8376,
         "meters": 2553,
-        "latitude": 46,
-        "longitude": 9.533333,
+        "latitude": 46.010694,
+        "longitude": 9.532083,
         "name": "Pizzo dei Tre Signori",
+        "regions": [
+          "Southern Alps",
+          "Orobie Alps"
+        ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.011083,
+          46.070983
+        ]
+      },
+      "properties": {
+        "feet": 10006,
+        "meters": 3050,
+        "latitude": 46.070983,
+        "longitude": 10.011083,
+        "name": "Pizzo di Coca",
         "regions": [
           "Southern Alps",
           "Orobie Alps"
@@ -15363,15 +15787,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.863502,
-          45.815879
+          6.883363,
+          45.82324
         ]
       },
       "properties": {
         "feet": 13166,
         "meters": 4013,
-        "latitude": 45.815879,
-        "longitude": 6.863502,
+        "latitude": 45.82324,
+        "longitude": 6.883363,
         "name": "Punta Baretti",
         "regions": [
           "Western Alps",
@@ -15444,15 +15868,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.18,
-          46.24
+          8.309583,
+          46.404028
         ]
       },
       "properties": {
         "feet": 10440,
         "meters": 3182,
-        "latitude": 46.24,
-        "longitude": 8.18,
+        "latitude": 46.404028,
+        "longitude": 8.309583,
         "name": "Punta del Sabbione",
         "regions": [
           "Western Alps"
@@ -15497,15 +15921,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.41783,
-          45.67548
+          7.416101,
+          45.662261
         ]
       },
       "properties": {
         "feet": 10846,
         "meters": 3306,
-        "latitude": 45.67548,
-        "longitude": 7.41783,
+        "latitude": 45.662261,
+        "longitude": 7.416101,
         "name": "Punta di Leppe",
         "regions": [
           "Western Alps"
@@ -15738,15 +16162,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.864623,
-          44.906892
+          6.874037,
+          44.89445
         ]
       },
       "properties": {
         "feet": 10778,
         "meters": 3285,
-        "latitude": 44.906892,
-        "longitude": 6.864623,
+        "latitude": 44.89445,
+        "longitude": 6.874037,
         "name": "Roc del Boucher",
         "regions": [
           "Western Alps",
@@ -16008,15 +16432,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.265592,
-          46.350838
+          12.282361,
+          46.358483
         ]
       },
       "properties": {
         "feet": 7917,
         "meters": 2413,
-        "latitude": 46.350838,
-        "longitude": 12.265592,
+        "latitude": 46.358483,
+        "longitude": 12.282361,
         "name": "Sassolungo di Cibiana",
         "regions": [
           "Eastern Alps",
@@ -16062,15 +16486,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.95,
-          46.2667
+          9.973194,
+          46.278228
         ]
       },
       "properties": {
         "feet": 10902,
         "meters": 3323,
-        "latitude": 46.2667,
-        "longitude": 9.95,
+        "latitude": 46.278228,
+        "longitude": 9.973194,
         "name": "Scalino",
         "regions": [
           "Southern Alps",
@@ -16116,15 +16540,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.096441,
-          46.899529
+          12.08408,
+          46.905779
         ]
       },
       "properties": {
         "feet": 11017,
         "meters": 3358,
-        "latitude": 46.899529,
-        "longitude": 12.096441,
+        "latitude": 46.905779,
+        "longitude": 12.08408,
         "name": "Schneebiger Nock (Monte Nevoso)",
         "regions": [
           "Eastern Alps",
@@ -16252,15 +16676,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2,
-          38.7833
+          15.210972,
+          38.787917
         ]
       },
       "properties": {
         "feet": 3038,
         "meters": 926,
-        "latitude": 38.7833,
-        "longitude": 15.2,
+        "latitude": 38.787917,
+        "longitude": 15.210972,
         "name": "Stromboli",
         "regions": [
           "Italian Peninsula and Islands",
@@ -16434,15 +16858,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0454,
-          46.358057
+          12.026928,
+          46.366251
         ]
       },
       "properties": {
         "feet": 8064,
         "meters": 2458,
-        "latitude": 46.358057,
-        "longitude": 12.0454,
+        "latitude": 46.366251,
+        "longitude": 12.026928,
         "name": "Torre Trieste",
         "regions": [
           "Eastern Alps",
@@ -16488,15 +16912,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.625717,
-          46.470854
+          11.634306,
+          46.477639
         ]
       },
       "properties": {
         "feet": 9203,
         "meters": 2805,
-        "latitude": 46.470854,
-        "longitude": 11.625717,
+        "latitude": 46.477639,
+        "longitude": 11.634306,
         "name": "Torri del Vajolet",
         "regions": [
           "Eastern Alps",
@@ -16599,15 +17023,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.4333,
-          40.8167
+          14.429272,
+          40.822117
         ]
       },
       "properties": {
         "feet": 4202,
         "meters": 1281,
-        "latitude": 40.8167,
-        "longitude": 14.4333,
+        "latitude": 40.822117,
+        "longitude": 14.429272,
         "name": "Vesuvius",
         "regions": [
           "Italian Peninsula and Islands"
@@ -16734,15 +17158,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.16667,
-          71.0833
+          -8.176253,
+          71.08205
         ]
       },
       "properties": {
         "feet": 7470,
         "meters": 2277,
-        "latitude": 71.0833,
-        "longitude": -8.16667,
+        "latitude": 71.08205,
+        "longitude": -8.176253,
         "name": "Beerenberg",
         "regions": [
           "Scandinavia/European Arctic",
@@ -16785,15 +17209,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.95,
-          56.8666
+          25.958385,
+          56.870735
         ]
       },
       "properties": {
         "feet": 1020,
         "meters": 311,
-        "latitude": 56.8666,
-        "longitude": 25.95,
+        "latitude": 56.870735,
+        "longitude": 25.958385,
         "name": "Gaizins",
         "countries": [
           "Latvia"
@@ -17194,15 +17618,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.2132,
-          41.4543
+          21.377083,
+          41.73625
         ]
       },
       "properties": {
         "feet": 7726,
         "meters": 2355,
-        "latitude": 41.4543,
-        "longitude": 21.2132,
+        "latitude": 41.73625,
+        "longitude": 21.377083,
         "name": "Ubava",
         "regions": [
           "Balkan Peninsula",
@@ -17275,15 +17699,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0225,
-          65.4466
+          12.627833,
+          65.961631
         ]
       },
       "properties": {
         "feet": 3517,
         "meters": 1072,
-        "latitude": 65.4466,
-        "longitude": 12.0225,
+        "latitude": 65.961631,
+        "longitude": 12.627833,
         "name": "Botnkrona",
         "regions": [
           "Scandinavia/European Arctic"
@@ -17379,15 +17803,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.9167,
-          61.5185
+          7.908194,
+          61.516528
         ]
       },
       "properties": {
         "feet": 6785,
         "meters": 2068,
-        "latitude": 61.5185,
-        "longitude": 7.9167,
+        "latitude": 61.516528,
+        "longitude": 7.908194,
         "name": "Fannaraki",
         "regions": [
           "Scandinavia/European Arctic",
@@ -17432,15 +17856,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.184722,
-          68.234167
+          17.178472,
+          68.247361
         ]
       },
       "properties": {
         "feet": 5656,
         "meters": 1724,
-        "latitude": 68.234167,
-        "longitude": 17.184722,
+        "latitude": 68.247361,
+        "longitude": 17.178472,
         "name": "Frostisen",
         "countries": [
           "Norway"
@@ -17455,15 +17879,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.317,
-          61.633
+          8.312972,
+          61.636194
         ]
       },
       "properties": {
         "feet": 8100,
         "meters": 2469,
-        "latitude": 61.633,
-        "longitude": 8.317,
+        "latitude": 61.636194,
+        "longitude": 8.312972,
         "name": "Galdhøpiggen",
         "regions": [
           "Scandinavia/European Arctic",
@@ -17482,15 +17906,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.85,
-          61.4667
+          7.876528,
+          61.464339
         ]
       },
       "properties": {
         "feet": 7713,
         "meters": 2351,
-        "latitude": 61.4667,
-        "longitude": 7.85,
+        "latitude": 61.464339,
+        "longitude": 7.876528,
         "name": "Gjertvasstind",
         "regions": [
           "Scandinavia/European Arctic",
@@ -17536,15 +17960,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0225,
-          65.4466
+          12.609583,
+          65.957639
         ]
       },
       "properties": {
         "feet": 3343,
         "meters": 1019,
-        "latitude": 65.4466,
-        "longitude": 12.0225,
+        "latitude": 65.957639,
+        "longitude": 12.609583,
         "name": "Grytfoten",
         "regions": [
           "Scandinavia/European Arctic"
@@ -17562,15 +17986,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.343509,
-          69.566594
+          19.358092,
+          69.562011
         ]
       },
       "properties": {
         "feet": 4606,
         "meters": 1404,
-        "latitude": 69.566594,
-        "longitude": 19.343509,
+        "latitude": 69.562011,
+        "longitude": 19.358092,
         "name": "Hamperokken",
         "regions": [
           "Scandinavia/European Arctic"
@@ -17588,15 +18012,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.06667,
-          60.1833
+          7.068753,
+          60.193439
         ]
       },
       "properties": {
         "feet": 5545,
         "meters": 1690,
-        "latitude": 60.1833,
-        "longitude": 7.06667,
+        "latitude": 60.193439,
+        "longitude": 7.068753,
         "name": "Hårteigen",
         "regions": [
           "Scandinavia/European Arctic"
@@ -17640,15 +18064,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.9167,
-          69.4667
+          19.889061,
+          69.467394
         ]
       },
       "properties": {
         "feet": 6053,
         "meters": 1845,
-        "latitude": 69.4667,
-        "longitude": 19.9167,
+        "latitude": 69.467394,
+        "longitude": 19.889061,
         "name": "Jiehkkevarri",
         "regions": [
           "Scandinavia/European Arctic",
@@ -17667,15 +18091,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.601067,
-          59.015819
+          6.607083,
+          59.032083
         ]
       },
       "properties": {
         "feet": 3609,
         "meters": 1100,
-        "latitude": 59.015819,
-        "longitude": 6.601067,
+        "latitude": 59.032083,
+        "longitude": 6.607083,
         "name": "Kjerag",
         "countries": [
           "Norway"
@@ -17690,15 +18114,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0225,
-          65.4466
+          12.537083,
+          65.929861
         ]
       },
       "properties": {
         "feet": 3314,
         "meters": 1010,
-        "latitude": 65.4466,
-        "longitude": 12.0225,
+        "latitude": 65.929861,
+        "longitude": 12.537083,
         "name": "Kvasstinden",
         "regions": [
           "Scandinavia/European Arctic"
@@ -17766,6 +18190,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.34489,
+          61.600393
+        ]
+      },
+      "properties": {
+        "feet": 4751,
+        "meters": 1448,
+        "latitude": 61.600393,
+        "longitude": 7.34489,
+        "name": "Myrhorn",
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.450608,
           68.921623
         ]
@@ -17799,6 +18246,32 @@
         "latitude": 78.0,
         "longitude": 16.0,
         "name": "Nordenski Idtoppen",
+        "regions": [
+          "Scandinavia/European Arctic"
+        ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.520417,
+          60.089931
+        ]
+      },
+      "properties": {
+        "feet": 2310,
+        "meters": 704,
+        "latitude": 60.089931,
+        "longitude": 10.520417,
+        "name": "Oppkuven",
         "regions": [
           "Scandinavia/European Arctic"
         ],
@@ -17948,6 +18421,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.891557,
+          62.057121
+        ]
+      },
+      "properties": {
+        "feet": 4216,
+        "meters": 1285,
+        "latitude": 62.057121,
+        "longitude": 6.891557,
+        "name": "Steimsnibba",
+        "regions": [
+          "Scandinavia/European Arctic"
+        ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.591144,
           68.166725
         ]
@@ -18055,15 +18554,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.118725,
-          61.571664
+          8.137753,
+          61.548747
         ]
       },
       "properties": {
         "feet": 7244,
         "meters": 2208,
-        "latitude": 61.571664,
-        "longitude": 8.118725,
+        "latitude": 61.548747,
+        "longitude": 8.137753,
         "name": "Store Smørstabbtind",
         "regions": [
           "Scandinavia/European Arctic",
@@ -18399,15 +18898,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.033333,
-          49.231944
+          20.032961,
+          49.226506
         ]
       },
       "properties": {
         "feet": 7287,
         "meters": 2221,
-        "latitude": 49.231944,
-        "longitude": 20.033333,
+        "latitude": 49.226506,
+        "longitude": 20.032961,
         "name": "Granaty",
         "regions": [
           "Eastern Europe Ranges",
@@ -18454,15 +18953,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.0156,
-          49.225
+          20.015417,
+          49.219306
         ]
       },
       "properties": {
         "feet": 7070,
         "meters": 2155,
-        "latitude": 49.225,
-        "longitude": 20.0156,
+        "latitude": 49.219306,
+        "longitude": 20.015417,
         "name": "kościelec",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
@@ -18508,15 +19007,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.897222,
-          49.241667
+          19.909806,
+          49.231278
         ]
       },
       "properties": {
         "feet": 6962,
         "meters": 2122,
-        "latitude": 49.241667,
-        "longitude": 19.897222,
+        "latitude": 49.231278,
+        "longitude": 19.909806,
         "name": "Krzesanica",
         "regions": [
           "Eastern Europe Ranges",
@@ -18672,6 +19171,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.479906,
+          49.186506
+        ]
+      },
+      "properties": {
+        "feet": 4009,
+        "meters": 1222,
+        "latitude": 49.186506,
+        "longitude": 22.479906,
+        "name": "Smerek",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.849,
           50.207
         ]
@@ -18685,6 +19211,33 @@
         "countries": [
           "Poland",
           "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.820119,
+          49.199567
+        ]
+      },
+      "properties": {
+        "feet": 7139,
+        "meters": 2176,
+        "latitude": 49.199567,
+        "longitude": 19.820119,
+        "name": "Starorobocianski Wierch",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -18723,15 +19276,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.738056,
-          49.069444
+          22.72625,
+          49.074861
         ]
       },
       "properties": {
         "feet": 4416,
         "meters": 1346,
-        "latitude": 49.069444,
-        "longitude": 22.738056,
+        "latitude": 49.074861,
+        "longitude": 22.72625,
         "name": "Tarnica",
         "regions": [
           "Eastern Europe Ranges"
@@ -18749,15 +19302,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.1,
-          49.55
+          20.11125,
+          49.543194
         ]
       },
       "properties": {
         "feet": 4314,
         "meters": 1315,
-        "latitude": 49.55,
-        "longitude": 20.1,
+        "latitude": 49.543194,
+        "longitude": 20.11125,
         "name": "Turbacz",
         "regions": [
           "Eastern Europe Ranges",
@@ -18804,15 +19357,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.599277,
-          40.327964
+          -7.596806,
+          40.32375
         ]
       },
       "properties": {
         "feet": 6325,
         "meters": 1928,
-        "latitude": 40.327964,
-        "longitude": -7.599277,
+        "latitude": 40.32375,
+        "longitude": -7.596806,
         "name": "Cantaro Magro",
         "regions": [
           "Iberian Peninsula",
@@ -18882,15 +19435,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.158422,
-          41.766991
+          -8.133005,
+          41.762963
         ]
       },
       "properties": {
         "feet": 4058,
         "meters": 1237,
-        "latitude": 41.766991,
-        "longitude": -8.158422,
+        "latitude": 41.762963,
+        "longitude": -8.133005,
         "name": "Pé de Cabril",
         "regions": [
           "Iberian Peninsula",
@@ -18929,6 +19482,34 @@
         "continent": "Europe",
         "marker-size": "medium",
         "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.876528,
+          45.926806
+        ]
+      },
+      "properties": {
+        "feet": 14957,
+        "meters": 4559,
+        "latitude": 45.926806,
+        "longitude": 7.876528,
+        "name": "Punta Gnifetti",
+        "regions": [
+          "Southern Alps",
+          "Pennine Alps"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle",
+        "countries": [
+          "Italy",
+          "Switzerland"
+        ]
       }
     },
     {
@@ -19044,15 +19625,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.454,
-          45.44302
+          25.456361,
+          45.445937
         ]
       },
       "properties": {
         "feet": 8215,
         "meters": 2504,
-        "latitude": 45.44302,
-        "longitude": 25.454,
+        "latitude": 45.445937,
+        "longitude": 25.456361,
         "name": "Bucura",
         "regions": [
           "Eastern Europe Ranges",
@@ -19153,15 +19734,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.4889,
-          47.4368
+          25.483761,
+          47.434439
         ]
       },
       "properties": {
         "feet": 6093,
         "meters": 1857,
-        "latitude": 47.4368,
-        "longitude": 25.4889,
+        "latitude": 47.434439,
+        "longitude": 25.483761,
         "name": "Giumalau",
         "regions": [
           "Eastern Europe Ranges",
@@ -19312,15 +19893,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6667,
-          45.2833
+          22.673783,
+          45.277328
         ]
       },
       "properties": {
         "feet": 7710,
         "meters": 2350,
-        "latitude": 45.2833,
-        "longitude": 22.6667,
+        "latitude": 45.277328,
+        "longitude": 22.673783,
         "name": "Mount Retezat",
         "regions": [
           "Eastern Europe Ranges",
@@ -19366,15 +19947,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.558306,
-          45.584945
+          24.55789,
+          45.591751
         ]
       },
       "properties": {
         "feet": 8002,
         "meters": 2439,
-        "latitude": 45.584945,
-        "longitude": 24.558306,
+        "latitude": 45.591751,
+        "longitude": 24.55789,
         "name": "Negoiu",
         "regions": [
           "Eastern Europe Ranges",
@@ -19840,15 +20421,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          60.0,
-          65.0
+          60.114583,
+          65.035139
         ]
       },
       "properties": {
         "feet": 6217,
         "meters": 1895,
-        "latitude": 65.0,
-        "longitude": 60.0,
+        "latitude": 65.035139,
+        "longitude": 60.114583,
         "name": "Narodnaya",
         "countries": [
           "Russia"
@@ -19863,15 +20444,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.3156,
-          43.2019
+          20.515972,
+          44.689028
+        ]
+      },
+      "properties": {
+        "feet": 1690,
+        "meters": 515,
+        "latitude": 44.689028,
+        "longitude": 20.515972,
+        "name": "Avala",
+        "regions": [
+          "Balkan Peninsula",
+          "Balkan Mountains"
+        ],
+        "countries": [
+          "Serbia and Montenegro"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.609306,
+          43.369583
         ]
       },
       "properties": {
         "feet": 5764,
         "meters": 1757,
-        "latitude": 43.2019,
-        "longitude": 22.3156,
+        "latitude": 43.369583,
+        "longitude": 22.609306,
         "name": "Babin zub",
         "regions": [
           "Balkan Peninsula",
@@ -19890,15 +20498,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.14,
-          42.33
+          22.230417,
+          42.529583
         ]
       },
       "properties": {
         "feet": 6309,
         "meters": 1923,
-        "latitude": 42.33,
-        "longitude": 22.14,
+        "latitude": 42.529583,
+        "longitude": 22.230417,
         "name": "Besna Kobila",
         "regions": [
           "Balkan Peninsula",
@@ -19917,15 +20525,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.1333,
-          42.5333
+          19.034861,
+          43.127917
+        ]
+      },
+      "properties": {
+        "feet": 8277,
+        "meters": 2523,
+        "latitude": 43.127917,
+        "longitude": 19.034861,
+        "name": "Bobotov kuk",
+        "regions": [
+          "Balkan Peninsula",
+          "Dinaric Alps"
+        ],
+        "countries": [
+          "Serbia and Montenegro"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.140939,
+          42.532883
         ]
       },
       "properties": {
         "feet": 8714,
         "meters": 2656,
-        "latitude": 42.5333,
-        "longitude": 20.1333,
+        "latitude": 42.532883,
+        "longitude": 20.140939,
         "name": "Djeravica",
         "regions": [
           "Balkan Peninsula",
@@ -20136,15 +20771,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.7375,
-          43.3333
+          20.82375,
+          43.269306
         ]
       },
       "properties": {
         "feet": 6614,
         "meters": 2016,
-        "latitude": 43.3333,
-        "longitude": 20.7375,
+        "latitude": 43.269306,
+        "longitude": 20.82375,
         "name": "Pančićev vrh",
         "regions": [
           "Balkan Peninsula",
@@ -20245,15 +20880,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.0634,
-          43.1158
+          22.118206,
+          43.208461
         ]
       },
       "properties": {
         "feet": 4997,
         "meters": 1523,
-        "latitude": 43.1158,
-        "longitude": 22.0634,
+        "latitude": 43.208461,
+        "longitude": 22.118206,
         "name": "Sokolov kamen",
         "regions": [
           "Balkan Peninsula",
@@ -20326,15 +20961,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.16,
-          42.37
+          22.267361,
+          42.62625
         ]
       },
       "properties": {
         "feet": 6152,
         "meters": 1875,
-        "latitude": 42.37,
-        "longitude": 22.16,
+        "latitude": 42.62625,
+        "longitude": 22.267361,
         "name": "Veliki Streser",
         "regions": [
           "Balkan Peninsula",
@@ -20409,15 +21044,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.1,
-          43.0
+          43.109861,
+          42.999861
         ]
       },
       "properties": {
         "feet": 17060,
         "meters": 5200,
-        "latitude": 43.0,
-        "longitude": 43.1,
+        "latitude": 42.999861,
+        "longitude": 43.109861,
         "name": "Shkhara",
         "regions": [
           "Caucasus Mountains",
@@ -20602,15 +21237,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.144449,
-          49.177793
+          20.145417,
+          49.174583
         ]
       },
       "properties": {
         "feet": 7785,
         "meters": 2373,
-        "latitude": 49.177793,
-        "longitude": 20.144449,
+        "latitude": 49.174583,
+        "longitude": 20.145417,
         "name": "Diva veza",
         "regions": [
           "Eastern Europe Ranges",
@@ -21027,15 +21662,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.135308,
-          49.173922
+          20.145417,
+          49.174583
         ]
       },
       "properties": {
         "feet": 7605,
         "meters": 2318,
-        "latitude": 49.173922,
-        "longitude": 20.135308,
+        "latitude": 49.174583,
+        "longitude": 20.145417,
         "name": "Velicky stit",
         "regions": [
           "Eastern Europe Ranges",
@@ -21239,15 +21874,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.633789,
-          46.362093
+          14.61365,
+          46.356399
         ]
       },
       "properties": {
         "feet": 7854,
         "meters": 2394,
-        "latitude": 46.362093,
-        "longitude": 14.633789,
+        "latitude": 46.356399,
+        "longitude": 14.61365,
         "name": "Planjava",
         "regions": [
           "Eastern Alps"
@@ -21345,15 +21980,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3833,
-          46.35
+          14.404272,
+          46.349861
         ]
       },
       "properties": {
         "feet": 6995,
         "meters": 2132,
-        "latitude": 46.35,
-        "longitude": 14.3833,
+        "latitude": 46.349861,
+        "longitude": 14.404272,
         "name": "Storžiè",
         "countries": [
           "Slovenia"
@@ -21368,15 +22003,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.8333,
-          46.3833
+          13.836772,
+          46.378439
         ]
       },
       "properties": {
         "feet": 9396,
         "meters": 2864,
-        "latitude": 46.3833,
-        "longitude": 13.8333,
+        "latitude": 46.378439,
+        "longitude": 13.836772,
         "name": "Triglav",
         "regions": [
           "Eastern Alps",
@@ -21685,15 +22320,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.312866,
-          40.099084
+          -1.090554,
+          40.077487
         ]
       },
       "properties": {
         "feet": 6027,
         "meters": 1837,
-        "latitude": 40.099084,
-        "longitude": -1.312866,
+        "latitude": 40.077487,
+        "longitude": -1.090554,
         "name": "Calderón",
         "regions": [
           "Iberian Peninsula",
@@ -21739,15 +22374,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.72139,
-          40.3061
+          -5.728751,
+          40.304572
         ]
       },
       "properties": {
         "feet": 7966,
         "meters": 2428,
-        "latitude": 40.3061,
-        "longitude": -5.72139,
+        "latitude": 40.304572,
+        "longitude": -5.728751,
         "name": "Canchal de la Ceja",
         "regions": [
           "Iberian Peninsula",
@@ -21874,15 +22509,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.459538,
-          42.709182
+          -0.47051,
+          42.713765
         ]
       },
       "properties": {
         "feet": 9468,
         "meters": 2886,
-        "latitude": 42.709182,
-        "longitude": -0.459538,
+        "latitude": 42.713765,
+        "longitude": -0.47051,
         "name": "Collarada",
         "regions": [
           "Iberian Peninsula",
@@ -21955,15 +22590,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.673553,
-          42.978236
+          -4.677859,
+          42.974764
         ]
       },
       "properties": {
         "feet": 8268,
         "meters": 2520,
-        "latitude": 42.978236,
-        "longitude": -4.673553,
+        "latitude": 42.974764,
+        "longitude": -4.677859,
         "name": "Curavacas",
         "regions": [
           "Iberian Peninsula",
@@ -22190,15 +22825,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.2725,
-          42.7766
+          -0.263819,
+          42.771571
         ]
       },
       "properties": {
         "feet": 10010,
         "meters": 3051,
-        "latitude": 42.7766,
-        "longitude": -0.2725,
+        "latitude": 42.771571,
+        "longitude": -0.263819,
         "name": "Garmo Negro",
         "regions": [
           "Iberian Peninsula",
@@ -22430,15 +23065,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.724068,
-          42.922492
+          -0.727599,
+          42.919444
         ]
       },
       "properties": {
         "feet": 7985,
         "meters": 2434,
-        "latitude": 42.922492,
-        "longitude": -0.724068,
+        "latitude": 42.919444,
+        "longitude": -0.727599,
         "name": "Mesa De Los Tres Reyes",
         "regions": [
           "Iberian Peninsula",
@@ -22458,15 +23093,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.788712,
-          40.359103
+          -1.771351,
+          40.344797
         ]
       },
       "properties": {
         "feet": 6122,
         "meters": 1866,
-        "latitude": 40.359103,
-        "longitude": -1.788712,
+        "latitude": 40.344797,
+        "longitude": -1.771351,
         "name": "Mogorrita La",
         "regions": [
           "Iberian Peninsula",
@@ -22485,15 +23120,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.820297,
-          41.768239
+          -1.839839,
+          41.78731
         ]
       },
       "properties": {
         "feet": 7595,
         "meters": 2315,
-        "latitude": 41.768239,
-        "longitude": -1.820297,
+        "latitude": 41.78731,
+        "longitude": -1.839839,
         "name": "Moncayo",
         "regions": [
           "Iberian Peninsula",
@@ -22669,15 +23304,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.832096,
-          43.180271
+          -4.817919,
+          43.192639
         ]
       },
       "properties": {
         "feet": 8264,
         "meters": 2519,
-        "latitude": 43.180271,
-        "longitude": -4.832096,
+        "latitude": 43.192639,
+        "longitude": -4.817919,
         "name": "Naranjo de Bulnes",
         "regions": [
           "Iberian Peninsula",
@@ -22696,15 +23331,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.832611,
-          43.178143
+          -4.836694,
+          43.204078
         ]
       },
       "properties": {
         "feet": 8396,
         "meters": 2559,
-        "latitude": 43.178143,
-        "longitude": -4.832611,
+        "latitude": 43.204078,
+        "longitude": -4.836694,
         "name": "Neveron De Urriellu",
         "regions": [
           "Iberian Peninsula",
@@ -22966,15 +23601,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.481934,
-          42.242
+          -6.796139,
+          42.242561
         ]
       },
       "properties": {
         "feet": 6978,
         "meters": 2127,
-        "latitude": 42.242,
-        "longitude": -6.481934,
+        "latitude": 42.242561,
+        "longitude": -6.796139,
         "name": "Peña Trevinca",
         "countries": [
           "Spain"
@@ -23016,15 +23651,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.806384,
-          43.173079
+          -4.818747,
+          43.179283
         ]
       },
       "properties": {
         "feet": 8573,
         "meters": 2613,
-        "latitude": 43.173079,
-        "longitude": -4.806384,
+        "latitude": 43.179283,
+        "longitude": -4.818747,
         "name": "Peña Vieja",
         "regions": [
           "Iberian Peninsula",
@@ -23097,15 +23732,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.363579,
-          40.237212
+          -0.350662,
+          40.223184
         ]
       },
       "properties": {
         "feet": 5948,
         "meters": 1813,
-        "latitude": 40.237212,
-        "longitude": -0.363579,
+        "latitude": 40.223184,
+        "longitude": -0.350662,
         "name": "Penyagolosa",
         "regions": [
           "Iberian Peninsula",
@@ -23150,15 +23785,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.734024,
-          42.881751
+          -0.732983,
+          42.902972
         ]
       },
       "properties": {
         "feet": 7746,
         "meters": 2361,
-        "latitude": 42.881751,
-        "longitude": -0.734024,
+        "latitude": 42.902972,
+        "longitude": -0.732983,
         "name": "Petrechema",
         "regions": [
           "Iberian Peninsula",
@@ -23684,15 +24319,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.876129,
-          28.76179
+          -17.884888,
+          28.754574
         ]
       },
       "properties": {
         "feet": 7959,
         "meters": 2426,
-        "latitude": 28.76179,
-        "longitude": -17.876129,
+        "latitude": 28.754574,
+        "longitude": -17.884888,
         "name": "Roque de los Muchachos",
         "regions": [
           "Mid-Atlantic Islands",
@@ -23819,15 +24454,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.106583,
-          43.19116
+          -5.220639,
+          43.174094
         ]
       },
       "properties": {
         "feet": 6401,
         "meters": 1951,
-        "latitude": 43.19116,
-        "longitude": -5.106583,
+        "latitude": 43.174094,
+        "longitude": -5.220639,
         "name": "Tiatordos",
         "regions": [
           "Iberian Peninsula",
@@ -23926,15 +24561,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.875867,
-          43.157741
+          -4.860173,
+          43.148158
         ]
       },
       "properties": {
         "feet": 8031,
         "meters": 2448,
-        "latitude": 43.157741,
-        "longitude": -4.875867,
+        "latitude": 43.148158,
+        "longitude": -4.860173,
         "name": "Torre del Friero",
         "regions": [
           "Iberian Peninsula",
@@ -24250,15 +24885,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.044081,
-          42.996168
+          -5.054775,
+          42.993251
         ]
       },
       "properties": {
         "feet": 6444,
         "meters": 1964,
-        "latitude": 42.996168,
-        "longitude": -5.044081,
+        "latitude": 42.993251,
+        "longitude": -5.054775,
         "name": "Yordas",
         "regions": [
           "Iberian Peninsula",
@@ -24300,6 +24935,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          171.335691,
+          -42.873753
+        ]
+      },
+      "properties": {
+        "feet": 5633,
+        "meters": 1717,
+        "latitude": -42.873753,
+        "longitude": 171.335691,
+        "name": "Mount Newton (Newtontoppen)",
+        "regions": [
+          "Scandinavia/European Arctic",
+          "Svalbard"
+        ],
+        "countries": [
+          "Svalbard"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.5908,
           68.1117
         ]
@@ -24326,15 +24988,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.55,
-          67.8833
+          18.527917,
+          67.904828
         ]
       },
       "properties": {
         "feet": 6926,
         "meters": 2111,
-        "latitude": 67.8833,
-        "longitude": 18.55,
+        "latitude": 67.904828,
+        "longitude": 18.527917,
         "name": "Kebnekaise",
         "countries": [
           "Sweden"
@@ -24502,15 +25164,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.522222,
-          46.021389
+          7.521806,
+          46.018194
         ]
       },
       "properties": {
         "feet": 12034,
         "meters": 3668,
-        "latitude": 46.021389,
-        "longitude": 7.522222,
+        "latitude": 46.018194,
+        "longitude": 7.521806,
         "name": "Aiguille de la Tsa",
         "countries": [
           "Switzerland"
@@ -24525,15 +25187,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.975799,
-          45.934039
+          6.969549,
+          45.934733
         ]
       },
       "properties": {
         "feet": 13238,
         "meters": 4035,
-        "latitude": 45.934039,
-        "longitude": 6.975799,
+        "latitude": 45.934733,
+        "longitude": 6.969549,
         "name": "Aiguille du Jardin",
         "regions": [
           "Western Alps",
@@ -24552,15 +25214,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.98333,
-          46.4667
+          7.994024,
+          46.465172
         ]
       },
       "properties": {
         "feet": 13763,
         "meters": 4195,
-        "latitude": 46.4667,
-        "longitude": 7.98333,
+        "latitude": 46.465172,
+        "longitude": 7.994024,
         "name": "Aletschhorn",
         "regions": [
           "Northern Alps",
@@ -24633,15 +25295,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.371796,
-          47.239588
+          9.343879,
+          47.249449
         ]
       },
       "properties": {
         "feet": 7992,
         "meters": 2436,
-        "latitude": 47.239588,
-        "longitude": 9.371796,
+        "latitude": 47.249449,
+        "longitude": 9.343879,
         "name": "Altmann",
         "regions": [
           "Northern Alps",
@@ -24791,15 +25453,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.9,
-          46.3667
+          9.907639,
+          46.381561
         ]
       },
       "properties": {
         "feet": 13284,
         "meters": 4049,
-        "latitude": 46.3667,
-        "longitude": 9.9,
+        "latitude": 46.381561,
+        "longitude": 9.907639,
         "name": "Bernina",
         "regions": [
           "Southern Alps",
@@ -24938,15 +25600,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.73333,
-          45.9333
+          7.747917,
+          45.940972
         ]
       },
       "properties": {
         "feet": 13661,
         "meters": 4164,
-        "latitude": 45.9333,
-        "longitude": 7.73333,
+        "latitude": 45.940972,
+        "longitude": 7.747917,
         "name": "Breithorn",
         "regions": [
           "Southern Alps",
@@ -25040,15 +25702,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.26667,
-          46.6167
+          7.269028,
+          46.629861
         ]
       },
       "properties": {
         "feet": 6900,
         "meters": 2103,
-        "latitude": 46.6167,
-        "longitude": 7.26667,
+        "latitude": 46.629861,
+        "longitude": 7.269028,
         "name": "Chorblispitz",
         "countries": [
           "Switzerland"
@@ -25090,15 +25752,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.61667,
-          46.0333
+          7.611531,
+          46.033994
         ]
       },
       "properties": {
         "feet": 14291,
         "meters": 4356,
-        "latitude": 46.0333,
-        "longitude": 7.61667,
+        "latitude": 46.033994,
+        "longitude": 7.611531,
         "name": "Dent Blanche",
         "countries": [
           "Switzerland"
@@ -25188,15 +25850,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.93333,
-          46.1667
+          6.923469,
+          46.161006
         ]
       },
       "properties": {
         "feet": 10686,
         "meters": 3257,
-        "latitude": 46.1667,
-        "longitude": 6.93333,
+        "latitude": 46.161006,
+        "longitude": 6.923469,
         "name": "Dents du Midi",
         "countries": [
           "Switzerland"
@@ -25234,15 +25896,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.85,
-          46.1
+          7.859861,
+          46.095139
         ]
       },
       "properties": {
         "feet": 14911,
         "meters": 4545,
-        "latitude": 46.1,
-        "longitude": 7.85,
+        "latitude": 46.095139,
+        "longitude": 7.859861,
         "name": "Dom",
         "regions": [
           "Southern Alps",
@@ -25576,15 +26238,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.7,
-          47.0333
+          8.417096,
+          46.612482
         ]
       },
       "properties": {
         "feet": 11755,
         "meters": 3583,
-        "latitude": 47.0333,
-        "longitude": 8.7,
+        "latitude": 46.612482,
+        "longitude": 8.417096,
         "name": "Galenstock",
         "countries": [
           "Switzerland"
@@ -25653,15 +26315,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.3,
-          45.95
+          7.299028,
+          45.937917
         ]
       },
       "properties": {
         "feet": 14154,
         "meters": 4314,
-        "latitude": 45.95,
-        "longitude": 7.3,
+        "latitude": 45.937917,
+        "longitude": 7.299028,
         "name": "Grand Combin",
         "regions": [
           "Southern Alps",
@@ -25841,6 +26503,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.427086,
+          46.5467
+        ]
+      },
+      "properties": {
+        "feet": 10167,
+        "meters": 3099,
+        "latitude": 46.5467,
+        "longitude": 8.427086,
+        "name": "Gross Muttenhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.243278,
           46.592417
         ]
@@ -25949,15 +26634,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.19,
-          46.24
+          7.196806,
+          46.239861
         ]
       },
       "properties": {
         "feet": 9741,
         "meters": 2969,
-        "latitude": 46.24,
-        "longitude": 7.19,
+        "latitude": 46.239861,
+        "longitude": 7.196806,
         "name": "Haut de Cry",
         "regions": [
           "Southern Alps",
@@ -26188,15 +26873,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.96667,
-          46.5333
+          7.962087,
+          46.53705
         ]
       },
       "properties": {
         "feet": 13642,
         "meters": 4158,
-        "latitude": 46.5333,
-        "longitude": 7.96667,
+        "latitude": 46.53705,
+        "longitude": 7.962087,
         "name": "Jungfrau",
         "regions": [
           "Northern Alps",
@@ -26215,15 +26900,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.41051,
-          46.58007
+          8.406167,
+          46.585583
         ]
       },
       "properties": {
         "feet": 9928,
         "meters": 3026,
-        "latitude": 46.58007,
-        "longitude": 8.41051,
+        "latitude": 46.585583,
+        "longitude": 8.406167,
         "name": "Klein Furkahorn",
         "regions": [
           "Southern Alps",
@@ -26457,15 +27142,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.49162,
-          46.21269
+          6.821306,
+          46.357611
         ]
       },
       "properties": {
         "feet": 7126,
         "meters": 2172,
-        "latitude": 46.21269,
-        "longitude": 6.49162,
+        "latitude": 46.357611,
+        "longitude": 6.821306,
         "name": "Le Grammont",
         "regions": [
           "Southern Alps",
@@ -26565,15 +27250,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.83333,
-          46.6
+          7.83375,
+          45.92375
+        ]
+      },
+      "properties": {
+        "feet": 14852,
+        "meters": 4527,
+        "latitude": 45.92375,
+        "longitude": 7.83375,
+        "name": "Liskamm",
+        "regions": [
+          "Southern Alps",
+          "Pennine Alps"
+        ],
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.840972,
+          46.602917
         ]
       },
       "properties": {
         "feet": 8419,
         "meters": 2566,
-        "latitude": 46.6,
-        "longitude": 7.83333,
+        "latitude": 46.602917,
+        "longitude": 7.840972,
         "name": "Lobhörner",
         "countries": [
           "Switzerland"
@@ -26670,15 +27383,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.26667,
-          46.35
+          7.272642,
+          46.327917
         ]
       },
       "properties": {
         "feet": 7657,
         "meters": 2334,
-        "latitude": 46.35,
-        "longitude": 7.26667,
+        "latitude": 46.327917,
+        "longitude": 7.272642,
         "name": "Mittaghorn",
         "countries": [
           "Switzerland"
@@ -26720,15 +27433,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.9833,
-          46.5667
+          7.997361,
+          46.55875
         ]
       },
       "properties": {
         "feet": 13448,
         "meters": 4107,
-        "latitude": 46.5667,
-        "longitude": 7.9833,
+        "latitude": 46.55875,
+        "longitude": 7.997361,
         "name": "Mönch",
         "countries": [
           "Switzerland"
@@ -26743,15 +27456,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.41667,
-          45.9833
+          7.417278,
+          45.992944
         ]
       },
       "properties": {
         "feet": 12696,
         "meters": 3870,
-        "latitude": 45.9833,
-        "longitude": 7.41667,
+        "latitude": 45.992944,
+        "longitude": 7.417278,
         "name": "Mont Blanc de Cheilon",
         "regions": [
           "Southern Alps",
@@ -26797,15 +27510,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.35,
-          45.9
+          7.365676,
+          45.904239
         ]
       },
       "properties": {
         "feet": 11542,
         "meters": 3518,
-        "latitude": 45.9,
-        "longitude": 7.35,
+        "latitude": 45.904239,
+        "longitude": 7.365676,
         "name": "Mont Gele",
         "regions": [
           "Southern Alps",
@@ -26907,15 +27620,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.25,
-          46.9833
+          8.24125,
+          46.973472
         ]
       },
       "properties": {
         "feet": 6994,
         "meters": 2132,
-        "latitude": 46.9833,
-        "longitude": 8.25,
+        "latitude": 46.973472,
+        "longitude": 8.24125,
         "name": "Mount Pilatus",
         "regions": [
           "Northern Alps",
@@ -26961,15 +27674,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.113189,
-          46.594436
+          8.139161,
+          46.578742
         ]
       },
       "properties": {
         "feet": 12303,
         "meters": 3750,
-        "latitude": 46.594436,
-        "longitude": 8.113189,
+        "latitude": 46.578742,
+        "longitude": 8.139161,
         "name": "Nässihorn",
         "regions": [
           "Northern Alps",
@@ -27043,15 +27756,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.667778,
-          46.038333
+          7.688472,
+          46.064583
         ]
       },
       "properties": {
         "feet": 13330,
         "meters": 4063,
-        "latitude": 46.038333,
-        "longitude": 7.667778,
+        "latitude": 46.064583,
+        "longitude": 7.688472,
         "name": "Obergabelhorn",
         "regions": [
           "Southern Alps",
@@ -27070,15 +27783,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.8194,
-          46.0185
+          7.812594,
+          46.026972
         ]
       },
       "properties": {
         "feet": 11204,
         "meters": 3415,
-        "latitude": 46.0185,
-        "longitude": 7.8194,
+        "latitude": 46.026972,
+        "longitude": 7.812594,
         "name": "Oberrothorn",
         "regions": [
           "Southern Alps",
@@ -27282,15 +27995,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.45,
-          46.0
+          7.454861,
+          45.991528
         ]
       },
       "properties": {
         "feet": 12454,
         "meters": 3796,
-        "latitude": 46.0,
-        "longitude": 7.45,
+        "latitude": 45.991528,
+        "longitude": 7.454861,
         "name": "Pigne D'Arolla",
         "regions": [
           "Southern Alps",
@@ -27359,15 +28072,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.86667,
-          46.6167
+          9.878476,
+          46.619339
         ]
       },
       "properties": {
         "feet": 11214,
         "meters": 3418,
-        "latitude": 46.6167,
-        "longitude": 9.86667,
+        "latitude": 46.619339,
+        "longitude": 9.878476,
         "name": "Piz Kesch",
         "regions": [
           "Southern Alps",
@@ -27521,15 +28234,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.586111,
-          46.294722
+          9.601805,
+          46.294305
         ]
       },
       "properties": {
         "feet": 10853,
         "meters": 3308,
-        "latitude": 46.294722,
-        "longitude": 9.586111,
+        "latitude": 46.294305,
+        "longitude": 9.601805,
         "name": "Pizzo Badile",
         "countries": [
           "Switzerland",
@@ -27703,15 +28416,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.78333,
-          45.93333
+          7.78458,
+          45.927913
         ]
       },
       "properties": {
         "feet": 13425,
         "meters": 4092,
-        "latitude": 45.93333,
-        "longitude": 7.78333,
+        "latitude": 45.927913,
+        "longitude": 7.78458,
         "name": "Pollux",
         "regions": [
           "Southern Alps",
@@ -27772,6 +28485,33 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.871806,
+          45.932361
+        ]
+      },
+      "properties": {
+        "feet": 14964,
+        "meters": 4561,
+        "latitude": 45.932361,
+        "longitude": 7.871806,
+        "name": "Punta Zumstein",
+        "regions": [
+          "Southern Alps",
+          "Pennine Alps"
+        ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -27912,15 +28652,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.45,
-          46.3667
+          7.462278,
+          46.376333
         ]
       },
       "properties": {
         "feet": 9678,
         "meters": 2950,
-        "latitude": 46.3667,
-        "longitude": 7.45,
+        "latitude": 46.376333,
+        "longitude": 7.462278,
         "name": "Rohrbachstein",
         "regions": [
           "Northern Alps",
@@ -28074,15 +28814,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.51538,
-          46.14386
+          7.525241,
+          46.138721
         ]
       },
       "properties": {
         "feet": 10673,
         "meters": 3253,
-        "latitude": 46.14386,
-        "longitude": 7.51538,
+        "latitude": 46.138721,
+        "longitude": 7.525241,
         "name": "Sasseneire",
         "regions": [
           "Southern Alps",
@@ -28101,15 +28841,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.42178,
-          46.535
+          7.705139,
+          46.084861
         ]
       },
       "properties": {
         "feet": 13038,
         "meters": 3974,
-        "latitude": 46.535,
-        "longitude": 7.42178,
+        "latitude": 46.084861,
+        "longitude": 7.705139,
         "name": "Schalihorn",
         "regions": [
           "Southern Alps",
@@ -28155,15 +28895,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.118124,
-          46.589924
+          8.12743,
+          46.587007
         ]
       },
       "properties": {
         "feet": 13379,
         "meters": 4078,
-        "latitude": 46.589924,
-        "longitude": 8.118124,
+        "latitude": 46.587007,
+        "longitude": 8.12743,
         "name": "Schreckhorn",
         "regions": [
           "Northern Alps",
@@ -28313,15 +29053,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.859667,
-          46.111528
+          7.86425,
+          46.109444
         ]
       },
       "properties": {
         "feet": 13914,
         "meters": 4241,
-        "latitude": 46.111528,
-        "longitude": 7.859667,
+        "latitude": 46.109444,
+        "longitude": 7.86425,
         "name": "Stecknadelhorn",
         "countries": [
           "Switzerland"
@@ -28417,15 +29157,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.9,
-          46.8
+          8.915417,
+          46.812083
         ]
       },
       "properties": {
         "feet": 11857,
         "meters": 3614,
-        "latitude": 46.8,
-        "longitude": 8.9,
+        "latitude": 46.812083,
+        "longitude": 8.915417,
         "name": "Tödi",
         "regions": [
           "Northern Alps",
@@ -28571,15 +29311,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.741542,
-          46.055573
+          7.715292,
+          46.057934
         ]
       },
       "properties": {
         "feet": 11870,
         "meters": 3618,
-        "latitude": 46.055573,
-        "longitude": 7.741542,
+        "latitude": 46.057934,
+        "longitude": 7.715292,
         "name": "Unter Aschhorn",
         "regions": [
           "Southern Alps",
@@ -28648,15 +29388,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.054695,
-          46.555496
+          8.035149,
+          46.559831
         ]
       },
       "properties": {
         "feet": 12113,
         "meters": 3693,
-        "latitude": 46.555496,
-        "longitude": 8.054695,
+        "latitude": 46.559831,
+        "longitude": 8.035149,
         "name": "Walcherhorn",
         "regions": [
           "Northern Alps",
@@ -28703,15 +29443,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.71667,
-          46.1167
+          7.715976,
+          46.101839
         ]
       },
       "properties": {
         "feet": 14780,
         "meters": 4504,
-        "latitude": 46.1167,
-        "longitude": 7.71667,
+        "latitude": 46.101839,
+        "longitude": 7.715976,
         "name": "Weisshorn",
         "regions": [
           "Southern Alps",
@@ -28784,15 +29524,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.11667,
-          46.6333
+          8.115667,
+          46.639167
         ]
       },
       "properties": {
         "feet": 12142,
         "meters": 3692,
-        "latitude": 46.6333,
-        "longitude": 8.11667,
+        "latitude": 46.639167,
+        "longitude": 8.115667,
         "name": "Wetterhorn",
         "regions": [
           "Northern Alps",
@@ -28811,15 +29551,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.7421,
-          46.0976
+          7.74335,
+          46.094406
         ]
       },
       "properties": {
         "feet": 11050,
         "meters": 3368,
-        "latitude": 46.0976,
-        "longitude": 7.7421,
+        "latitude": 46.094406,
+        "longitude": 7.74335,
         "name": "Wisse Schijen",
         "regions": [
           "Southern Alps",
@@ -28953,6 +29693,60 @@
         "latitude": 48.0469,
         "longitude": 24.6277,
         "name": "Chorna Gora",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Ukraine"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.374252,
+          48.425047
+        ]
+      },
+      "properties": {
+        "feet": 5755,
+        "meters": 1754,
+        "latitude": 48.425047,
+        "longitude": 24.374252,
+        "name": "Doboshanka",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Ukraine"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.499861,
+          48.160417
+        ]
+      },
+      "properties": {
+        "feet": 6762,
+        "meters": 2061,
+        "latitude": 48.160417,
+        "longitude": 24.499861,
+        "name": "Goverla",
         "regions": [
           "Eastern Europe Ranges",
           "Carpathian Mountains"
@@ -29475,15 +30269,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.0,
-          56.0
+          -4.322514,
+          56.25852
         ]
       },
       "properties": {
         "feet": 2888,
         "meters": 880,
-        "latitude": 56.0,
-        "longitude": -4.0,
+        "latitude": 56.25852,
+        "longitude": -4.322514,
         "name": "Ben Ledi",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -30418,15 +31212,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.086811,
-          57.223011
+          -6.092505,
+          57.23315
         ]
       },
       "properties": {
         "feet": 2582,
         "meters": 787,
-        "latitude": 57.223011,
-        "longitude": -6.086811,
+        "latitude": 57.23315,
+        "longitude": -6.092505,
         "name": "Clach Glas",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -30472,15 +31266,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.0,
-          53.0
+          -4.019731,
+          52.999829
         ]
       },
       "properties": {
         "feet": 2265,
         "meters": 690,
-        "latitude": 53.0,
-        "longitude": -4.0,
+        "latitude": 52.999829,
+        "longitude": -4.019731,
         "name": "Cnicht",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -30686,15 +31480,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.5,
-          55.55
+          -3.502917,
+          55.54625
         ]
       },
       "properties": {
         "feet": 2454,
         "meters": 748,
-        "latitude": 55.55,
-        "longitude": -3.5,
+        "latitude": 55.54625,
+        "longitude": -3.502917,
         "name": "Culter Fell",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -30874,15 +31668,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.95,
-          53.2
+          -3.953469,
+          53.194089
         ]
       },
       "properties": {
         "feet": 3091,
         "meters": 942,
-        "latitude": 53.2,
-        "longitude": -3.95,
+        "latitude": 53.194089,
+        "longitude": -3.953469,
         "name": "Foel Fras",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -30982,15 +31776,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.159599,
-          54.4846
+          -3.165439,
+          54.484014
         ]
       },
       "properties": {
         "feet": 2569,
         "meters": 783,
-        "latitude": 54.4846,
-        "longitude": -3.159599,
+        "latitude": 54.484014,
+        "longitude": -3.165439,
         "name": "Glaramara",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -31870,15 +32664,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.16667,
-          53.0667
+          -4.181028,
+          53.069572
         ]
       },
       "properties": {
         "feet": 2290,
         "meters": 698,
-        "latitude": 53.0667,
-        "longitude": -4.16667,
+        "latitude": 53.069572,
+        "longitude": -4.181028,
         "name": "Mynydd Mawr",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
@@ -31922,15 +32716,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.21783,
-          54.4782
+          -3.207969,
+          54.502506
         ]
       },
       "properties": {
         "feet": 2200,
         "meters": 671,
-        "latitude": 54.4782,
-        "longitude": -3.21783,
+        "latitude": 54.502506,
+        "longitude": -3.207969,
         "name": "Napes Needle",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -32161,15 +32955,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.936096,
-          54.467444
+          -2.933053,
+          54.470478
         ]
       },
       "properties": {
         "feet": 2541,
         "meters": 774,
-        "latitude": 54.467444,
-        "longitude": -2.936096,
+        "latitude": 54.470478,
+        "longitude": -2.933053,
         "name": "Red Screes",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -32348,15 +33142,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.23448,
-          57.2282
+          -6.242063,
+          57.221054
         ]
       },
       "properties": {
         "feet": 3192,
         "meters": 973,
-        "latitude": 57.2282,
-        "longitude": -6.23448,
+        "latitude": 57.221054,
+        "longitude": -6.242063,
         "name": "Sgurr a' Ghreadaidh",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -32591,15 +33385,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.19427,
-          57.2492
+          -6.210242,
+          57.246839
         ]
       },
       "properties": {
         "feet": 3162,
         "meters": 964,
-        "latitude": 57.2492,
-        "longitude": -6.19427,
+        "latitude": 57.246839,
+        "longitude": -6.210242,
         "name": "Sgurr Nan Gillean",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -32618,15 +33412,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.22247,
-          57.2068
+          -6.234989,
+          57.213445
         ]
       },
       "properties": {
         "feet": 3208,
         "meters": 978,
-        "latitude": 57.2068,
-        "longitude": -6.22247,
+        "latitude": 57.213445,
+        "longitude": -6.234989,
         "name": "Sgurr Thearlaich",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -32888,15 +33682,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.2034,
-          58.0361
+          -5.207283,
+          58.044139
         ]
       },
       "properties": {
         "feet": 2011,
         "meters": 613,
-        "latitude": 58.0361,
-        "longitude": -5.2034,
+        "latitude": 58.044139,
+        "longitude": -5.207283,
         "name": "Stac Pollaidh",
         "regions": [
           "United Kingdom, Ireland, & Iceland",
@@ -33212,15 +34006,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.57905,
-          57.5892
+          -5.581967,
+          57.58045
         ]
       },
       "properties": {
         "feet": 3025,
         "meters": 922,
-        "latitude": 57.5892,
-        "longitude": -5.57905,
+        "latitude": 57.58045,
+        "longitude": -5.581967,
         "name": "Tom na Gruagaich",
         "regions": [
           "United Kingdom, Ireland, & Iceland",

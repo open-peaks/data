@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -19.06935,
+      63.976939
+    ]
+  },
   "properties": {
     "feet": 3094,
     "meters": 943,
+    "latitude": 63.976939,
+    "longitude": -19.06935,
     "name": "Blahnukur",
     "regions": [
       "United Kingdom, Ireland, & Iceland",

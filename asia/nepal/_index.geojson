@@ -383,15 +383,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          83.5,
-          28.7
+          83.489306,
+          28.698194
         ]
       },
       "properties": {
         "feet": 26794,
         "meters": 8167,
-        "latitude": 28.7,
-        "longitude": 83.5,
+        "latitude": 28.698194,
+        "longitude": 83.489306,
         "name": "Dhaulagiri",
         "regions": [
           "Himalaya",
@@ -491,15 +491,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.75,
-          28.1
+          86.744583,
+          28.098194
         ]
       },
       "properties": {
         "feet": 26089,
         "meters": 7952,
-        "latitude": 28.1,
-        "longitude": 86.75,
+        "latitude": 28.098194,
+        "longitude": 86.744583,
         "name": "Gyachung Kang",
         "regions": [
           "Himalaya",
@@ -519,15 +519,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.933333,
-          27.916667
+          86.935416,
+          27.920417
         ]
       },
       "properties": {
         "feet": 20275,
         "meters": 6180,
-        "latitude": 27.916667,
-        "longitude": 86.933333,
+        "latitude": 27.920417,
+        "longitude": 86.935416,
         "name": "Island Peak",
         "countries": [
           "Nepal"
@@ -944,15 +944,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.593667,
-          28.214945
+          85.57575,
+          28.223695
         ]
       },
       "properties": {
         "feet": 15157,
         "meters": 4620,
-        "latitude": 28.214945,
-        "longitude": 85.593667,
+        "latitude": 28.223695,
+        "longitude": 85.57575,
         "name": "Kyimoshung Ri",
         "regions": [
           "Himalaya",
@@ -1026,15 +1026,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.95,
-          27.9667
+          86.94375,
+          27.959028
         ]
       },
       "properties": {
         "feet": 27559,
         "meters": 8400,
-        "latitude": 27.9667,
-        "longitude": 86.95,
+        "latitude": 27.959028,
+        "longitude": 86.94375,
         "name": "Lhotse Shar",
         "regions": [
           "Himalaya",
@@ -1053,15 +1053,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.9333,
-          27.9667
+          86.932639,
+          27.961528
         ]
       },
       "properties": {
         "feet": 27940,
         "meters": 8516,
-        "latitude": 27.9667,
-        "longitude": 86.9333,
+        "latitude": 27.961528,
+        "longitude": 86.932639,
         "name": "Lhotse",
         "regions": [
           "Himalaya",
@@ -1081,15 +1081,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.7899,
-          27.9595
+          86.792737,
+          27.957384
         ]
       },
       "properties": {
         "feet": 20075,
         "meters": 6119,
-        "latitude": 27.9595,
-        "longitude": 86.7899,
+        "latitude": 27.957384,
+        "longitude": 86.792737,
         "name": "Lobuche East",
         "regions": [
           "Himalaya",
@@ -1108,16 +1108,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.8,
-          28.2
+          85.800417,
+          28.196528
         ]
       },
       "properties": {
         "feet": 23239,
         "meters": 7083,
-        "latitude": 28.2,
-        "longitude": 85.8,
+        "latitude": 28.196528,
+        "longitude": 85.800417,
         "name": "Loengpogang",
+        "regions": [
+          "Himalaya",
+          "Central Nepal Himalaya"
+        ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.945417,
+          28.498194
+        ]
+      },
+      "properties": {
+        "feet": 22966,
+        "meters": 7000,
+        "latitude": 28.498194,
+        "longitude": 83.945417,
+        "name": "Machhapuchhare",
         "regions": [
           "Himalaya",
           "Central Nepal Himalaya"
@@ -1190,15 +1217,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.866667,
-          27.7
+          86.870973,
+          27.707083
         ]
       },
       "properties": {
         "feet": 21246,
         "meters": 6476,
-        "latitude": 27.7,
-        "longitude": 86.866667,
+        "latitude": 27.707083,
+        "longitude": 86.870973,
         "name": "Mera Peak",
         "countries": [
           "Nepal"
@@ -1268,15 +1295,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          83.5481,
-          28.1786
+          85.548402,
+          28.168739
         ]
       },
       "properties": {
         "feet": 19180,
         "meters": 5846,
-        "latitude": 28.1786,
-        "longitude": 83.5481,
+        "latitude": 28.168739,
+        "longitude": 85.548402,
         "name": "Naya Kanga",
         "regions": [
           "Himalaya",
@@ -1349,15 +1376,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.883273,
-          27.968479
+          86.886806,
+          27.967361
         ]
       },
       "properties": {
         "feet": 25790,
         "meters": 7861,
-        "latitude": 27.968479,
-        "longitude": 86.883273,
+        "latitude": 27.967361,
+        "longitude": 86.886806,
         "name": "Nuptse",
         "regions": [
           "Himalaya",
@@ -1403,15 +1430,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.6667,
-          27.9167
+          86.680772,
+          27.929525
         ]
       },
       "properties": {
         "feet": 19741,
         "meters": 6017,
-        "latitude": 27.9167,
-        "longitude": 86.6667,
+        "latitude": 27.929525,
+        "longitude": 86.680772,
         "name": "Pharilapcha",
         "regions": [
           "Himalaya"
@@ -1479,15 +1506,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.8333,
-          27.9333
+          86.83375,
+          27.924861
         ]
       },
       "properties": {
         "feet": 19009,
         "meters": 5794,
-        "latitude": 27.9333,
-        "longitude": 86.8333,
+        "latitude": 27.924861,
+        "longitude": 86.83375,
         "name": "Pokhalde",
         "regions": [
           "Himalaya",
@@ -1587,15 +1614,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.419873,
-          27.813913
+          86.431274,
+          27.819542
         ]
       },
       "properties": {
         "feet": 19439,
         "meters": 5925,
-        "latitude": 27.813913,
-        "longitude": 86.419873,
+        "latitude": 27.819542,
+        "longitude": 86.431274,
         "name": "Ramdung",
         "regions": [
           "Himalaya",
@@ -1695,6 +1722,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.779583,
+          27.897917
+        ]
+      },
+      "properties": {
+        "feet": 21463,
+        "meters": 6542,
+        "latitude": 27.897917,
+        "longitude": 86.779583,
+        "name": "Tawetse",
+        "regions": [
+          "Himalaya",
+          "Central Nepal Himalaya"
+        ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           86.7875,
           27.790278
         ]
@@ -1722,15 +1776,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.5833,
-          28.25
+          85.575661,
+          28.265972
         ]
       },
       "properties": {
         "feet": 19685,
         "meters": 6000,
-        "latitude": 28.25,
-        "longitude": 85.5833,
+        "latitude": 28.265972,
+        "longitude": 85.575661,
         "name": "Thapa Peak",
         "countries": [
           "Nepal"
@@ -1825,15 +1879,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.6167,
-          28.25
+          85.628694,
+          28.228183
         ]
       },
       "properties": {
         "feet": 18110,
         "meters": 5520,
-        "latitude": 28.25,
-        "longitude": 85.6167,
+        "latitude": 28.228183,
+        "longitude": 85.628694,
         "name": "Yala Peak",
         "regions": [
           "Himalaya",

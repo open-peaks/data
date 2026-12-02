@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      35.914306,
+      -2.763472
+    ]
+  },
   "properties": {
     "feet": 9500,
     "meters": 2896,
+    "latitude": -2.763472,
+    "longitude": 35.914306,
     "name": "Ol'donyo Lengai",
     "countries": [
       "Tanzania"

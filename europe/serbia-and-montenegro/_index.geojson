@@ -6,15 +6,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.3156,
-          43.2019
+          20.515972,
+          44.689028
+        ]
+      },
+      "properties": {
+        "feet": 1690,
+        "meters": 515,
+        "latitude": 44.689028,
+        "longitude": 20.515972,
+        "name": "Avala",
+        "regions": [
+          "Balkan Peninsula",
+          "Balkan Mountains"
+        ],
+        "countries": [
+          "Serbia and Montenegro"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.609306,
+          43.369583
         ]
       },
       "properties": {
         "feet": 5764,
         "meters": 1757,
-        "latitude": 43.2019,
-        "longitude": 22.3156,
+        "latitude": 43.369583,
+        "longitude": 22.609306,
         "name": "Babin zub",
         "regions": [
           "Balkan Peninsula",
@@ -33,15 +60,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.14,
-          42.33
+          22.230417,
+          42.529583
         ]
       },
       "properties": {
         "feet": 6309,
         "meters": 1923,
-        "latitude": 42.33,
-        "longitude": 22.14,
+        "latitude": 42.529583,
+        "longitude": 22.230417,
         "name": "Besna Kobila",
         "regions": [
           "Balkan Peninsula",
@@ -60,15 +87,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.1333,
-          42.5333
+          19.034861,
+          43.127917
+        ]
+      },
+      "properties": {
+        "feet": 8277,
+        "meters": 2523,
+        "latitude": 43.127917,
+        "longitude": 19.034861,
+        "name": "Bobotov kuk",
+        "regions": [
+          "Balkan Peninsula",
+          "Dinaric Alps"
+        ],
+        "countries": [
+          "Serbia and Montenegro"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.140939,
+          42.532883
         ]
       },
       "properties": {
         "feet": 8714,
         "meters": 2656,
-        "latitude": 42.5333,
-        "longitude": 20.1333,
+        "latitude": 42.532883,
+        "longitude": 20.140939,
         "name": "Djeravica",
         "regions": [
           "Balkan Peninsula",
@@ -279,15 +333,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.7375,
-          43.3333
+          20.82375,
+          43.269306
         ]
       },
       "properties": {
         "feet": 6614,
         "meters": 2016,
-        "latitude": 43.3333,
-        "longitude": 20.7375,
+        "latitude": 43.269306,
+        "longitude": 20.82375,
         "name": "Pančićev vrh",
         "regions": [
           "Balkan Peninsula",
@@ -388,15 +442,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.0634,
-          43.1158
+          22.118206,
+          43.208461
         ]
       },
       "properties": {
         "feet": 4997,
         "meters": 1523,
-        "latitude": 43.1158,
-        "longitude": 22.0634,
+        "latitude": 43.208461,
+        "longitude": 22.118206,
         "name": "Sokolov kamen",
         "regions": [
           "Balkan Peninsula",
@@ -469,15 +523,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.16,
-          42.37
+          22.267361,
+          42.62625
         ]
       },
       "properties": {
         "feet": 6152,
         "meters": 1875,
-        "latitude": 42.37,
-        "longitude": 22.16,
+        "latitude": 42.62625,
+        "longitude": 22.267361,
         "name": "Veliki Streser",
         "regions": [
           "Balkan Peninsula",

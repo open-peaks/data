@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.891557,
+      62.057121
+    ]
+  },
   "properties": {
     "feet": 4216,
     "meters": 1285,
+    "latitude": 62.057121,
+    "longitude": 6.891557,
     "name": "Steimsnibba",
     "regions": [
       "Scandinavia/European Arctic"

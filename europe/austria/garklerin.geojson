@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.329017,
+      47.008206
+    ]
+  },
   "properties": {
     "feet": 8104,
     "meters": 2470,
+    "latitude": 47.008206,
+    "longitude": 11.329017,
     "name": "Garklerin",
     "regions": [
       "Eastern Alps",

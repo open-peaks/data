@@ -1,4 +1,32 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.335691,
+          -42.873753
+        ]
+      },
+      "properties": {
+        "feet": 5633,
+        "meters": 1717,
+        "latitude": -42.873753,
+        "longitude": 171.335691,
+        "name": "Mount Newton (Newtontoppen)",
+        "regions": [
+          "Scandinavia/European Arctic",
+          "Svalbard"
+        ],
+        "countries": [
+          "Svalbard"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
 }

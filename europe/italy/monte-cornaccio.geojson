@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.820694,
+      44.111861
+    ]
+  },
   "properties": {
     "feet": 6171,
     "meters": 1881,
+    "latitude": 44.111861,
+    "longitude": 10.820694,
     "name": "Monte Cornaccio",
     "countries": [
       "Italy"

@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.374252,
+      48.425047
+    ]
+  },
   "properties": {
     "feet": 5755,
     "meters": 1754,
+    "latitude": 48.425047,
+    "longitude": 24.374252,
     "name": "Doboshanka",
     "regions": [
       "Eastern Europe Ranges",

@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      86.779583,
+      27.897917
+    ]
+  },
   "properties": {
     "feet": 21463,
     "meters": 6542,
+    "latitude": 27.897917,
+    "longitude": 86.779583,
     "name": "Tawetse",
     "regions": [
       "Himalaya",

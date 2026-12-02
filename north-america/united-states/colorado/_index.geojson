@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.759274,
-          37.930137
+          -107.755468,
+          37.928738
         ]
       },
       "properties": {
         "feet": 12785,
         "meters": 3897,
-        "latitude": 37.930137,
-        "longitude": -107.759274,
+        "latitude": 37.928738,
+        "longitude": -107.755468,
         "name": "Ajax Peak",
         "states": [
           "Colorado"
@@ -151,15 +151,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.9,
-          38.9667
+          -104.907139,
+          38.958761
         ]
       },
       "properties": {
         "feet": 9423,
         "meters": 2872,
-        "latitude": 38.9667,
-        "longitude": -104.9,
+        "latitude": 38.958761,
+        "longitude": -104.907139,
         "name": "Blodgett Peak",
         "regions": [
           "Rocky Mountains",
@@ -600,15 +600,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.117,
-          39.9667
+          -107.126583,
+          39.97045
         ]
       },
       "properties": {
         "feet": 12186,
         "meters": 3714,
-        "latitude": 39.9667,
-        "longitude": -107.117,
+        "latitude": 39.97045,
+        "longitude": -107.126583,
         "name": "Derby Peak",
         "states": [
           "Colorado"
@@ -1282,15 +1282,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.66,
-          40.0714
+          -105.65125,
+          40.079039
         ]
       },
       "properties": {
         "feet": 11920,
         "meters": 3633,
-        "latitude": 40.0714,
-        "longitude": -105.66,
+        "latitude": 40.079039,
+        "longitude": -105.65125,
         "name": "Lone Eagle Peak",
         "regions": [
           "Rocky Mountains",
@@ -1723,15 +1723,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.067,
-          39.1667
+          -107.069028,
+          39.172083
         ]
       },
       "properties": {
         "feet": 13305,
         "meters": 4055,
-        "latitude": 39.1667,
-        "longitude": -107.067,
+        "latitude": 39.172083,
+        "longitude": -107.069028,
         "name": "Mount Daly",
         "regions": [
           "Rocky Mountains",
@@ -2083,15 +2083,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.44,
-          37.5847
+          -105.445139,
+          37.584028
         ]
       },
       "properties": {
         "feet": 14042,
         "meters": 4280,
-        "latitude": 37.5847,
-        "longitude": -105.44,
+        "latitude": 37.584028,
+        "longitude": -105.445139,
         "name": "Mount Lindsey",
         "regions": [
           "Rocky Mountains",
@@ -2562,15 +2562,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.171,
-          39.26
+          -107.175861,
+          39.263339
         ]
       },
       "properties": {
         "feet": 12953,
         "meters": 3948,
-        "latitude": 39.26,
-        "longitude": -107.171,
+        "latitude": 39.263339,
+        "longitude": -107.175861,
         "name": "Mount Sopris",
         "regions": [
           "Rocky Mountains",
@@ -2742,15 +2742,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.043,
-          40.8727
+          -107.038139,
+          40.872839
         ]
       },
       "properties": {
         "feet": 10324,
         "meters": 3147,
-        "latitude": 40.8727,
-        "longitude": -107.043,
+        "latitude": 40.872839,
+        "longitude": -107.038139,
         "name": "Nipple Peak",
         "regions": [
           "Rocky Mountains"
@@ -3092,6 +3092,36 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.704639,
+          37.90485
+        ]
+      },
+      "properties": {
+        "feet": 11018,
+        "meters": 3358,
+        "latitude": 37.90485,
+        "longitude": -107.704639,
+        "name": "Red Mountain",
+        "regions": [
+          "Rocky Mountains",
+          "San Juan Mountains"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -3691,15 +3721,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.983,
-          37.3667
+          -104.993972,
+          37.375728
         ]
       },
       "properties": {
         "feet": 13625,
         "meters": 4153,
-        "latitude": 37.3667,
-        "longitude": -104.983,
+        "latitude": 37.375728,
+        "longitude": -104.993972,
         "name": "West Spanish Peak",
         "regions": [
           "Rocky Mountains",

@@ -6,16 +6,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.5,
-          37.5167
+          -79.510417,
+          37.517117
         ]
       },
       "properties": {
         "feet": 4225,
         "meters": 1288,
-        "latitude": 37.5167,
-        "longitude": -79.5,
+        "latitude": 37.517117,
+        "longitude": -79.510417,
         "name": "Apple Orchard Mountain",
+        "regions": [
+          "Appalachian Mountains",
+          "Blue Ridge Mountains"
+        ],
+        "states": [
+          "Virginia"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.475972,
+          36.79625
+        ]
+      },
+      "properties": {
+        "feet": 3971,
+        "meters": 1210,
+        "latitude": 36.79625,
+        "longitude": -80.475972,
+        "name": "Buffalo Mountain",
         "regions": [
           "Appalachian Mountains",
           "Blue Ridge Mountains"
@@ -66,15 +96,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.4833,
-          38.7333
+          -78.487883,
+          38.74205
         ]
       },
       "properties": {
         "feet": 2560,
         "meters": 780,
-        "latitude": 38.7333,
-        "longitude": -78.4833,
+        "latitude": 38.74205,
+        "longitude": -78.487883,
         "name": "Kennedy Peak",
         "regions": [
           "Appalachian Mountains",

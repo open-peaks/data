@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      76.698194,
+      35.725139
+    ]
+  },
   "properties": {
     "feet": 26471,
     "meters": 8068,
+    "latitude": 35.725139,
+    "longitude": 76.698194,
     "name": "Hidden Peak (also known as Gasherbrum I)",
     "regions": [
       "Central Asia Ranges",

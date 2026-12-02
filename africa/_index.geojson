@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.53333,
-          23.3
+          5.534024,
+          23.28875
         ]
       },
       "properties": {
         "feet": 9573,
         "meters": 2918,
-        "latitude": 23.3,
-        "longitude": 5.53333,
+        "latitude": 23.28875,
+        "longitude": 5.534024,
         "name": "Tahat",
         "regions": [
           "Sahara Desert Ranges",
@@ -60,15 +60,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.18333,
-          4.2
+          9.17208,
+          4.215972
         ]
       },
       "properties": {
         "feet": 13354,
         "meters": 4070,
-        "latitude": 4.2,
-        "longitude": 9.18333,
+        "latitude": 4.215972,
+        "longitude": 9.17208,
         "name": "Cameroon Mountain",
         "regions": [
           "West Africa Mountains",
@@ -87,15 +87,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.5,
-          19.8333
+          18.494861,
+          19.836494
         ]
       },
       "properties": {
         "feet": 11204,
         "meters": 3415,
-        "latitude": 19.8333,
-        "longitude": 18.5,
+        "latitude": 19.836494,
+        "longitude": 18.494861,
         "name": "Emi Koussi",
         "regions": [
           "Sahara Desert Ranges",
@@ -114,8 +114,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.2,
-          11.9167
+          18.20125,
+          11.937394
         ]
       },
       "properties": {
@@ -131,8 +131,8 @@
         "marker-size": "medium",
         "marker-symbol": "triangle",
         "meters": 1448,
-        "latitude": 11.9167,
-        "longitude": 18.2
+        "latitude": 11.937394,
+        "longitude": 18.20125
       }
     },
     {
@@ -140,15 +140,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.9,
-          0.433333
+          29.899861,
+          0.42875
         ]
       },
       "properties": {
         "feet": 15740,
         "meters": 4798,
-        "latitude": 0.433333,
-        "longitude": 29.9,
+        "latitude": 0.42875,
+        "longitude": 29.899861,
         "name": "Mount Emin",
         "regions": [
           "East Africa Mountains",
@@ -221,15 +221,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.8667,
-          0.383333
+          29.872394,
+          0.385694
         ]
       },
       "properties": {
         "feet": 16763,
         "meters": 5109,
-        "latitude": 0.383333,
-        "longitude": 29.8667,
+        "latitude": 0.385694,
+        "longitude": 29.872394,
         "name": "Mount Stanley",
         "regions": [
           "East Africa Mountains",
@@ -324,15 +324,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.456944,
-          -0.915278
+          36.447083,
+          -0.91625
         ]
       },
       "properties": {
         "feet": 9111,
         "meters": 2777,
-        "latitude": -0.915278,
-        "longitude": 36.456944,
+        "latitude": -0.91625,
+        "longitude": 36.447083,
         "name": "Mount Longonot",
         "countries": [
           "Kenya"
@@ -370,15 +370,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.6333,
-          -15.9667
+          35.605106,
+          -15.946283
         ]
       },
       "properties": {
         "feet": 9852,
         "meters": 3003,
-        "latitude": -15.9667,
-        "longitude": 35.6333,
+        "latitude": -15.946283,
+        "longitude": 35.605106,
         "name": "Mulanje",
         "regions": [
           "Southern Africa",
@@ -451,15 +451,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.56972,
-          31.5111
+          -6.444306,
+          31.509028
         ]
       },
       "properties": {
         "feet": 13346,
         "meters": 4068,
-        "latitude": 31.5111,
-        "longitude": -5.56972,
+        "latitude": 31.509028,
+        "longitude": -6.444306,
         "name": "m'goun",
         "regions": [
           "Atlas Mountains",
@@ -467,6 +467,59 @@
         ],
         "countries": [
           "Morocco",
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.947361,
+          31.036528
+        ]
+      },
+      "properties": {
+        "feet": 13396,
+        "meters": 4083,
+        "latitude": 31.036528,
+        "longitude": -7.947361,
+        "name": "Ras N'ouanoukrim",
+        "regions": [
+          "Atlas Mountains"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.947361,
+          31.036528
+        ]
+      },
+      "properties": {
+        "feet": 13415,
+        "meters": 4089,
+        "latitude": 31.036528,
+        "longitude": -7.947361,
+        "name": "Timesguida",
+        "regions": [
+          "Atlas Mountains",
+          "High Atlas"
+        ],
+        "countries": [
           "Morocco"
         ],
         "continent": "Africa",
@@ -579,15 +632,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.7167,
-          -21.2333
+          55.708228,
+          -21.242883
         ]
       },
       "properties": {
         "feet": 8631,
         "meters": 2631,
-        "latitude": -21.2333,
-        "longitude": 55.7167,
+        "latitude": -21.242883,
+        "longitude": 55.708228,
         "name": "Piton de la Fournaise",
         "regions": [
           "Indian Ocean Islands",
@@ -606,15 +659,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.4833,
-          -21.0833
+          55.479861,
+          -21.09875
         ]
       },
       "properties": {
         "feet": 10072,
         "meters": 3070,
-        "latitude": -21.0833,
-        "longitude": 55.4833,
+        "latitude": -21.09875,
+        "longitude": 55.479861,
         "name": "Piton des Neiges",
         "regions": [
           "Indian Ocean Islands",
@@ -633,15 +686,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.0667,
-          -1.28333
+          29.646694,
+          -1.386606
         ]
       },
       "properties": {
         "feet": 11565,
         "meters": 3525,
-        "latitude": -1.28333,
-        "longitude": 30.0667,
+        "latitude": -1.386606,
+        "longitude": 29.646694,
         "name": "Gahinga",
         "regions": [
           "East Africa Mountains",
@@ -661,15 +714,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.45,
-          -1.5
+          29.450139,
+          -1.505972
         ]
       },
       "properties": {
         "feet": 14787,
         "meters": 4507,
-        "latitude": -1.5,
-        "longitude": 29.45,
+        "latitude": -1.505972,
+        "longitude": 29.450139,
         "name": "Mount Karisimbi",
         "regions": [
           "East Africa Mountains",
@@ -689,15 +742,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.666667,
-          -1.383333
+          29.677917,
+          -1.382916
         ]
       },
       "properties": {
         "feet": 13540,
         "meters": 4127,
-        "latitude": -1.383333,
-        "longitude": 29.666667,
+        "latitude": -1.382916,
+        "longitude": 29.677917,
         "name": "Muhabura",
         "regions": [
           "East Africa Mountains"
@@ -878,15 +931,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.946959,
-          -28.619592
+          28.934598,
+          -28.647231
         ]
       },
       "properties": {
         "feet": 7218,
         "meters": 2200,
-        "latitude": -28.619592,
-        "longitude": 28.946959,
+        "latitude": -28.647231,
+        "longitude": 28.934598,
         "name": "Hlolela",
         "regions": [
           "Southern Africa",
@@ -1059,15 +1112,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1667,
-          -32.5167
+          19.152672,
+          -32.507117
         ]
       },
       "properties": {
         "feet": 6650,
         "meters": 2027,
-        "latitude": -32.5167,
-        "longitude": 19.1667,
+        "latitude": -32.507117,
+        "longitude": 19.152672,
         "name": "Sneeuberg",
         "regions": [
           "Southern Africa",
@@ -1086,15 +1139,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4167,
-          -33.95
+          18.411714,
+          -33.962299
         ]
       },
       "properties": {
         "feet": 3566,
         "meters": 1087,
-        "latitude": -33.95,
-        "longitude": 18.4167,
+        "latitude": -33.962299,
+        "longitude": 18.411714,
         "name": "Table Mountain",
         "regions": [
           "Southern Africa",
@@ -1113,15 +1166,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.2,
-          -32.4167
+          19.205139,
+          -32.411839
         ]
       },
       "properties": {
         "feet": 6460,
         "meters": 1969,
-        "latitude": -32.4167,
-        "longitude": 19.2,
+        "latitude": -32.411839,
+        "longitude": 19.205139,
         "name": "Tafelberg",
         "regions": [
           "Southern Africa",
@@ -1140,15 +1193,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.2667,
-          -32.45
+          19.256439,
+          -32.449539
         ]
       },
       "properties": {
         "feet": 5279,
         "meters": 1609,
-        "latitude": -32.45,
-        "longitude": 19.2667,
+        "latitude": -32.449539,
+        "longitude": 19.256439,
         "name": "Wolfberg",
         "regions": [
           "Southern Africa",
@@ -1217,15 +1270,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.5833,
-          -2.83333
+          35.817083,
+          -3.05125
         ]
       },
       "properties": {
         "feet": 12080,
         "meters": 3682,
-        "latitude": -2.83333,
-        "longitude": 35.5833,
+        "latitude": -3.05125,
+        "longitude": 35.817083,
         "name": "Loolmalasin",
         "regions": [
           "East Africa Mountains",
@@ -1271,15 +1324,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.35,
-          -3.06667
+          37.362083,
+          -3.064028
         ]
       },
       "properties": {
         "feet": 19340,
         "meters": 5895,
-        "latitude": -3.06667,
-        "longitude": 37.35,
+        "latitude": -3.064028,
+        "longitude": 37.362083,
         "name": "Mount Kilimanjaro",
         "regions": [
           "East Africa Mountains",
@@ -1317,6 +1370,29 @@
         ],
         "continent": "Africa",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.914306,
+          -2.763472
+        ]
+      },
+      "properties": {
+        "feet": 9500,
+        "meters": 2896,
+        "latitude": -2.763472,
+        "longitude": 35.914306,
+        "name": "Ol'donyo Lengai",
+        "countries": [
+          "Tanzania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1377,15 +1453,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.873639,
-          0.380319
+          29.872389,
+          0.385458
         ]
       },
       "properties": {
         "feet": 16763,
         "meters": 5109,
-        "latitude": 0.380319,
-        "longitude": 29.873639,
+        "latitude": 0.385458,
+        "longitude": 29.872389,
         "name": "Margherita",
         "regions": [
           "East Africa Mountains",
@@ -1405,15 +1481,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.8833,
-          0.366667
+          29.892361,
+          0.364861
         ]
       },
       "properties": {
         "feet": 15889,
         "meters": 4843,
-        "latitude": 0.366667,
-        "longitude": 29.8833,
+        "latitude": 0.364861,
+        "longitude": 29.892361,
         "name": "Mount Baker",
         "regions": [
           "East Africa Mountains",

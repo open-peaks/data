@@ -34,15 +34,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          50.5757,
-          36.2239
+          50.960694,
+          36.375417
         ]
       },
       "properties": {
         "feet": 15912,
         "meters": 4850,
-        "latitude": 36.2239,
-        "longitude": 50.5757,
+        "latitude": 36.375417,
+        "longitude": 50.960694,
         "name": "Alam Kuh",
         "regions": [
           "Iranian Plateau",
@@ -278,6 +278,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          49.513583,
+          32.605417
+        ]
+      },
+      "properties": {
+        "feet": 12142,
+        "meters": 3701,
+        "latitude": 32.605417,
+        "longitude": 49.513583,
+        "name": "Keyno",
+        "regions": [
+          "Iranian Plateau"
+        ],
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           51.588192,
           36.108201
         ]
@@ -305,15 +331,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.273,
-          35.513
+          51.456253,
+          35.858197
         ]
       },
       "properties": {
         "feet": 10827,
         "meters": 3300,
-        "latitude": 35.513,
-        "longitude": 51.273,
+        "latitude": 35.858197,
+        "longitude": 51.456253,
         "name": "Kolakchal",
         "regions": [
           "Iranian Plateau",

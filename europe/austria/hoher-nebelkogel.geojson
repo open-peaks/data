@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.064594,
+      46.979339
+    ]
+  },
   "properties": {
     "feet": 10535,
     "meters": 3211,
+    "latitude": 46.979339,
+    "longitude": 11.064594,
     "name": "Hoher Nebelkogel",
     "regions": [
       "Eastern Alps",

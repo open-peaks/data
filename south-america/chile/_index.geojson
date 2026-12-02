@@ -33,15 +33,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.4667,
-          -21.2167
+          -68.468472,
+          -21.220694
         ]
       },
       "properties": {
         "feet": 20262,
         "meters": 6176,
-        "latitude": -21.2167,
-        "longitude": -68.4667,
+        "latitude": -21.220694,
+        "longitude": -68.468472,
         "name": "Aucanquilcha",
         "regions": [
           "Andes",
@@ -60,15 +60,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.611111,
-          -41.332778
+          -72.618472,
+          -41.332361
         ]
       },
       "properties": {
         "feet": 6611,
         "meters": 2015,
-        "latitude": -41.332778,
-        "longitude": -72.611111,
+        "latitude": -41.332361,
+        "longitude": -72.618472,
         "name": "Calbuco",
         "regions": [
           "Andes",
@@ -278,15 +278,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.7667,
-          -22.9333
+          -67.778183,
+          -22.947572
         ]
       },
       "properties": {
         "feet": 18386,
         "meters": 5604,
-        "latitude": -22.9333,
-        "longitude": -67.7667,
+        "latitude": -22.947572,
+        "longitude": -67.778183,
         "name": "Cerro Toco",
         "regions": [
           "Andes",
@@ -360,15 +360,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.212222,
-          -33.232778
+          -70.214028,
+          -33.236806
         ]
       },
       "properties": {
         "feet": 17815,
         "meters": 5430,
-        "latitude": -33.232778,
-        "longitude": -70.212222,
+        "latitude": -33.236806,
+        "longitude": -70.214028,
         "name": "El Plomo",
         "regions": [
           "Andes",
@@ -387,15 +387,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -69.083448,
-          -18.416397
+          -69.090694,
+          -18.424028
         ]
       },
       "properties": {
         "feet": 19888,
         "meters": 6063,
-        "latitude": -18.416397,
-        "longitude": -69.083448,
+        "latitude": -18.424028,
+        "longitude": -69.090694,
         "name": "Guallatiri",
         "regions": [
           "Andes",
@@ -441,15 +441,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.5667,
-          -23.3667
+          -67.739861,
+          -23.368472
         ]
       },
       "properties": {
         "feet": 18507,
         "meters": 5641,
-        "latitude": -23.3667,
-        "longitude": -68.5667,
+        "latitude": -23.368472,
+        "longitude": -67.739861,
         "name": "Lascar",
         "regions": [
           "Andes",
@@ -549,15 +549,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.033234,
-          -39.921889
+          -72.029206,
+          -39.928695
         ]
       },
       "properties": {
         "feet": 7923,
         "meters": 2415,
-        "latitude": -39.921889,
-        "longitude": -72.033234,
+        "latitude": -39.928695,
+        "longitude": -72.029206,
         "name": "Mocho-choshuenco",
         "regions": [
           "Andes",
@@ -576,15 +576,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -69.4833,
-          -54.75
+          -69.59705,
+          -54.658783
         ]
       },
       "properties": {
         "feet": 8163,
         "meters": 2488,
-        "latitude": -54.75,
-        "longitude": -69.4833,
+        "latitude": -54.658783,
+        "longitude": -69.59705,
         "name": "Monte Darwin",
         "regions": [
           "Andes",
@@ -630,15 +630,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.8333,
-          -18.0
+          -69.141472,
+          -18.165892
         ]
       },
       "properties": {
         "feet": 20807,
         "meters": 6342,
-        "latitude": -18.0,
-        "longitude": -68.8333,
+        "latitude": -18.165892,
+        "longitude": -69.141472,
         "name": "Nevado Parinacota",
         "regions": [
           "Andes",
@@ -777,6 +777,33 @@
         "latitude": -40.974044,
         "longitude": -72.266216,
         "name": "Puntiagudo",
+        "regions": [
+          "Andes",
+          "Central Argentina-Chile"
+        ],
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.11875,
+          -40.593194
+        ]
+      },
+      "properties": {
+        "feet": 7349,
+        "meters": 2240,
+        "latitude": -40.593194,
+        "longitude": -72.11875,
+        "name": "Puyehue",
         "regions": [
           "Andes",
           "Central Argentina-Chile"
@@ -957,15 +984,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.373054,
-          -27.080541
+          -109.380415,
+          -27.085402
         ]
       },
       "properties": {
         "feet": 1677,
         "meters": 511,
-        "latitude": -27.080541,
-        "longitude": -109.373054,
+        "latitude": -27.085402,
+        "longitude": -109.380415,
         "name": "Volcan Maunga Tere Vaca",
         "regions": [
           "Coastal South America",

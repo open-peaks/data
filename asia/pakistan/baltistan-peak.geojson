@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      76.552083,
+      35.417917
+    ]
+  },
   "properties": {
     "feet": 23294,
     "meters": 7100,
+    "latitude": 35.417917,
+    "longitude": 76.552083,
     "name": "Baltistan Peak",
     "regions": [
       "Himalaya"

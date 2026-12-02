@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.062361,
+      47.716806
+    ]
+  },
   "properties": {
     "feet": 8251,
     "meters": 2515,
+    "latitude": 47.716806,
+    "longitude": 14.062361,
     "name": "Grosser Priel",
     "regions": [
       "Eastern Alps",

@@ -167,15 +167,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.033333,
-          49.231944
+          20.032961,
+          49.226506
         ]
       },
       "properties": {
         "feet": 7287,
         "meters": 2221,
-        "latitude": 49.231944,
-        "longitude": 20.033333,
+        "latitude": 49.226506,
+        "longitude": 20.032961,
         "name": "Granaty",
         "regions": [
           "Eastern Europe Ranges",
@@ -222,15 +222,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.0156,
-          49.225
+          20.015417,
+          49.219306
         ]
       },
       "properties": {
         "feet": 7070,
         "meters": 2155,
-        "latitude": 49.225,
-        "longitude": 20.0156,
+        "latitude": 49.219306,
+        "longitude": 20.015417,
         "name": "kościelec",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
@@ -276,15 +276,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.897222,
-          49.241667
+          19.909806,
+          49.231278
         ]
       },
       "properties": {
         "feet": 6962,
         "meters": 2122,
-        "latitude": 49.241667,
-        "longitude": 19.897222,
+        "latitude": 49.231278,
+        "longitude": 19.909806,
         "name": "Krzesanica",
         "regions": [
           "Eastern Europe Ranges",
@@ -440,6 +440,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.479906,
+          49.186506
+        ]
+      },
+      "properties": {
+        "feet": 4009,
+        "meters": 1222,
+        "latitude": 49.186506,
+        "longitude": 22.479906,
+        "name": "Smerek",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.849,
           50.207
         ]
@@ -453,6 +480,33 @@
         "countries": [
           "Poland",
           "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.820119,
+          49.199567
+        ]
+      },
+      "properties": {
+        "feet": 7139,
+        "meters": 2176,
+        "latitude": 49.199567,
+        "longitude": 19.820119,
+        "name": "Starorobocianski Wierch",
+        "regions": [
+          "Eastern Europe Ranges",
+          "Carpathian Mountains"
+        ],
+        "countries": [
+          "Poland"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -491,15 +545,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.738056,
-          49.069444
+          22.72625,
+          49.074861
         ]
       },
       "properties": {
         "feet": 4416,
         "meters": 1346,
-        "latitude": 49.069444,
-        "longitude": 22.738056,
+        "latitude": 49.074861,
+        "longitude": 22.72625,
         "name": "Tarnica",
         "regions": [
           "Eastern Europe Ranges"
@@ -517,15 +571,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.1,
-          49.55
+          20.11125,
+          49.543194
         ]
       },
       "properties": {
         "feet": 4314,
         "meters": 1315,
-        "latitude": 49.55,
-        "longitude": 20.1,
+        "latitude": 49.543194,
+        "longitude": 20.11125,
         "name": "Turbacz",
         "regions": [
           "Eastern Europe Ranges",
