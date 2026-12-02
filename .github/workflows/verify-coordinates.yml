@@ -1,0 +1,24 @@
+name: Verify coordinates
+
+on:
+  pull_request:
+    paths:
+      - "**/*.geojson"
+      - "tools/verify_coordinates.py"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy rasterio shapely
+      - name: Check changed peaks against the elevation model
+        run: python3 tools/verify_coordinates.py --changed "origin/${{ github.base_ref }}"

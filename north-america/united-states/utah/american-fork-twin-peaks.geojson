@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.656528,
+      40.552083
+    ]
+  },
   "properties": {
     "feet": 11489,
     "meters": 3502,
+    "latitude": 40.552083,
+    "longitude": -111.656528,
     "name": "American Fork Twin Peaks",
     "regions": [
       "Rocky Mountains",

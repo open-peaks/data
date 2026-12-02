@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.11875,
+      -40.593194
+    ]
+  },
   "properties": {
     "feet": 7349,
     "meters": 2240,
+    "latitude": -40.593194,
+    "longitude": -72.11875,
     "name": "Puyehue",
     "regions": [
       "Andes",

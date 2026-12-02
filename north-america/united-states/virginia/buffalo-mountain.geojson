@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -80.475972,
+      36.79625
+    ]
+  },
   "properties": {
     "feet": 3971,
     "meters": 1210,
+    "latitude": 36.79625,
+    "longitude": -80.475972,
     "name": "Buffalo Mountain",
     "regions": [
       "Appalachian Mountains",

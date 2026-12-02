@@ -8,7 +8,7 @@ Everest to Elbert, Kilimanjaro to the Matterhorn. Open Peaks is plain GeoJSON in
 
 | | |
 |:--|:--|
-| **3,944** peaks | **3,536** with verified coordinates |
+| **3,944** peaks | **3,582** with a location, **2,975** confirmed against terrain |
 | **132** countries and territories | **797** peaks above 4,000 m |
 | **120** peaks above 7,000 m | **20** of the 8,000 m class and up |
 
@@ -97,23 +97,27 @@ Every folder also carries an `_index.geojson` with every peak beneath it, so you
 
 Indexes are rebuilt automatically whenever a peak changes.
 
-## Data you can trust
+## Data you can trust, and where it isn't
 
-- **Validated on every pull request.** `tools/validate.py` checks the schema, coordinate ranges, that feet agrees with meters, that `marker-size` matches the height, and that each peak sits under the right continent. A pull request that breaks any of it fails CI.
+- **Validated on every pull request.** `tools/validate.py` checks the schema, coordinate ranges, that feet agrees with meters, that `marker-size` matches the height, and that each peak sits under the right continent.
+- **Locations are checked against terrain.** For each peak, `tools/verify_coordinates.py` looks for a summit within 500 m of the coordinate whose height matches `meters` (within 3%) and that lies inside one of the peak's stated countries. **2,975** peaks pass. In the 2026 refresh, about 650 peaks were moved onto their true summit and 46 more were given a location for the first time, because older coordinates were rounded to the arcminute (up to 3 km off), had latitude and longitude swapped, or had a sign flipped. Passing means a summit of the right height is there, not that no neighbouring summit of similar height exists, so in dense ranges it is a strong check, not a proof.
+- **Unverified peaks are listed.** **607** peaks with a location could not be confirmed, usually because several similar summits are nearby or no summit of the listed height was found, which often means the listed height is off. They are in [`docs/coordinate-review.csv`](docs/coordinate-review.csv) with the reason and, where one exists, a suggested location. They are not fixed automatically, because a wrong guess is worse than a known gap.
+- **Some peaks have no location.** **362** peaks have `geometry: null` (valid GeoJSON) and are left out of the indexes until someone adds coordinates.
+- **Coverage is uneven.** This is a curated list, not a census. Wikidata alone holds thousands of named mountains in the Alps, the Andes and Japan that are not here, and island and tropical ranges are thin: Réunion has 2 peaks, Wikidata knows 144. Adding peaks is the most useful contribution, and every added peak goes through the terrain check.
 - **Indexes can never go stale.** CI refuses a pull request whose indexes are out of date, and a workflow rebuilds them on `master`.
-- **Coordinates checked against Wikidata.** Most peak locations were cross-checked against Wikidata and OpenStreetMap by name, country, and elevation. Disagreements too large to settle automatically are listed in [`docs/coordinate-review.csv`](docs/coordinate-review.csv) for a human look. Some of those are namesakes, not errors.
-- **Honest gaps.** About 400 peaks have no known location yet. Their `geometry` is `null` (valid GeoJSON) and they are left out of the indexes until someone adds coordinates. They are a good first contribution.
 
 ## Contribute
 
 Add or fix a mountain with a pull request. Edit the peak's file (or add one in the right folder), then run:
 
 ```sh
-python3 tools/validate.py       # check your changes
+python3 tools/validate.py       # schema, ranges, feet vs meters, marker size
 python3 tools/build_index.py    # refresh the indexes
+pip install numpy rasterio shapely
+python3 tools/verify_coordinates.py path/to/your-peak.geojson   # check the location against terrain
 ```
 
-Both scripts use only the Python standard library.
+`validate.py` and `build_index.py` use only the Python standard library. `verify_coordinates.py` downloads a small window of elevation data and fails if no summit of the peak's listed height is near the coordinate. Add `--fix` to move a peak to the single matching summit when there is exactly one. CI runs the same check on every changed peak.
 
 | field | description | required |
 |:--|:--|:--|
@@ -139,7 +143,11 @@ Both scripts use only the Python standard library.
 
 ## Sources and thanks
 
-Peak data has been contributed by the community over the years. Coordinate verification in 2026 drew on [Wikidata](https://www.wikidata.org/) (CC0) and [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
+Peak data has been contributed by the community over the years. Coordinates were checked and corrected in 2026 against these open datasets:
+
+- [Copernicus GLO-30](https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model) 30 m elevation model. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+- [Wikidata](https://www.wikidata.org/) (CC0) and [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL) for candidate locations.
+- [Natural Earth](https://www.naturalearthdata.com/) (public domain) for country and state borders.
 
 ## Questions or complaints
 

@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      151.843472,
+      -24.540694
+    ]
+  },
   "properties": {
     "feet": 1106,
     "meters": 337,
+    "latitude": -24.540694,
+    "longitude": 151.843472,
     "name": "Mount Maria",
     "regions": [
       "Great Dividing Range"

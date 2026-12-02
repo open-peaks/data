@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.83375,
+      45.92375
+    ]
+  },
   "properties": {
     "feet": 14852,
     "meters": 4527,
+    "latitude": 45.92375,
+    "longitude": 7.83375,
     "name": "Liskamm",
     "regions": [
       "Southern Alps",

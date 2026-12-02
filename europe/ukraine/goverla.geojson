@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.499861,
+      48.160417
+    ]
+  },
   "properties": {
     "feet": 6762,
     "meters": 2061,
+    "latitude": 48.160417,
+    "longitude": 24.499861,
     "name": "Goverla",
     "regions": [
       "Eastern Europe Ranges",

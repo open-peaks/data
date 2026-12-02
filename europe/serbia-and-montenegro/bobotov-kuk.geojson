@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.034861,
+      43.127917
+    ]
+  },
   "properties": {
     "feet": 8277,
     "meters": 2523,
+    "latitude": 43.127917,
+    "longitude": 19.034861,
     "name": "Bobotov kuk",
     "regions": [
       "Balkan Peninsula",

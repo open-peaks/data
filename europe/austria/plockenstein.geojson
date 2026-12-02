@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.857361,
+      48.771528
+    ]
+  },
   "properties": {
     "feet": 4524,
     "meters": 1379,
+    "latitude": 48.771528,
+    "longitude": 13.857361,
     "name": "Plöckenstein",
     "countries": [
       "Austria"

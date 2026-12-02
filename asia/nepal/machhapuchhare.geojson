@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      83.945417,
+      28.498194
+    ]
+  },
   "properties": {
     "feet": 22966,
     "meters": 7000,
+    "latitude": 28.498194,
+    "longitude": 83.945417,
     "name": "Machhapuchhare",
     "regions": [
       "Himalaya",

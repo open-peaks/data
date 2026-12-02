@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.947361,
+      31.036528
+    ]
+  },
   "properties": {
     "feet": 13415,
     "meters": 4089,
+    "latitude": 31.036528,
+    "longitude": -7.947361,
     "name": "Timesguida",
     "regions": [
       "Atlas Mountains",

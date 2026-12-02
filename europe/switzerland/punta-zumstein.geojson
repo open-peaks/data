@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.871806,
+      45.932361
+    ]
+  },
   "properties": {
     "feet": 14964,
     "meters": 4561,
+    "latitude": 45.932361,
+    "longitude": 7.871806,
     "name": "Punta Zumstein",
     "regions": [
       "Southern Alps",

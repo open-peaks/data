@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          157.061806,
+          -7.989861
+        ]
+      },
+      "properties": {
+        "feet": 5577,
+        "meters": 1700,
+        "latitude": -7.989861,
+        "longitude": 157.061806,
+        "name": "Mount Rano",
+        "regions": [
+          "Melanesia",
+          "Solomon Islands"
+        ],
+        "countries": [
+          "Solomon Islands"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           160.06219,
           -9.70359
         ]

@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.022897,
+      46.764297
+    ]
+  },
   "properties": {
     "feet": 11338,
     "meters": 3456,
+    "latitude": 46.764297,
+    "longitude": 11.022897,
     "name": "Hohe Wilde",
     "regions": [
       "Eastern Alps",

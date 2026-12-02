@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.726513,
+      46.796291
+    ]
+  },
   "properties": {
     "feet": 12267,
     "meters": 3739,
+    "latitude": 46.796291,
+    "longitude": 10.726513,
     "name": "Weisskugel",
     "regions": [
       "Eastern Alps",

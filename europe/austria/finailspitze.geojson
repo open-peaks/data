@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.832361,
+      46.780417
+    ]
+  },
   "properties": {
     "feet": 11535,
     "meters": 3516,
+    "latitude": 46.780417,
+    "longitude": 10.832361,
     "name": "Finailspitze",
     "regions": [
       "Eastern Alps",

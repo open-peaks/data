@@ -84,15 +84,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          89.2667,
-          27.8333
+          89.267672,
+          27.828161
         ]
       },
       "properties": {
         "feet": 23997,
         "meters": 7314,
-        "latitude": 27.8333,
-        "longitude": 89.2667,
+        "latitude": 27.828161,
+        "longitude": 89.267672,
         "name": "Chomolhari",
         "regions": [
           "Himalaya",
@@ -112,15 +112,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          90.27,
-          28.03
+          90.454306,
+          28.047639
         ]
       },
       "properties": {
         "feet": 24836,
         "meters": 7570,
-        "latitude": 28.03,
-        "longitude": 90.27,
+        "latitude": 28.047639,
+        "longitude": 90.454306,
         "name": "Gangkar Punsum",
         "regions": [
           "Himalaya",
@@ -168,15 +168,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          90.6,
-          28.2333
+          90.615139,
+          28.227083
         ]
       },
       "properties": {
         "feet": 24731,
         "meters": 7538,
-        "latitude": 28.2333,
-        "longitude": 90.6,
+        "latitude": 28.227083,
+        "longitude": 90.615139,
         "name": "Kula Kangri",
         "regions": [
           "Himalaya",
@@ -244,15 +244,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          88.5333,
-          43.75
+          88.335664,
+          43.802266
         ]
       },
       "properties": {
         "feet": 17864,
         "meters": 5445,
-        "latitude": 43.75,
-        "longitude": 88.5333,
+        "latitude": 43.802266,
+        "longitude": 88.335664,
         "name": "Bogda Peak",
         "regions": [
           "Tien Shan",
@@ -326,15 +326,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.35,
-          29.5333
+          103.332361,
+          29.515694
         ]
       },
       "properties": {
         "feet": 10167,
         "meters": 3099,
-        "latitude": 29.5333,
-        "longitude": 103.35,
+        "latitude": 29.515694,
+        "longitude": 103.332361,
         "name": "Emei Shan",
         "regions": [
           "West Sichuan Ranges"
@@ -402,15 +402,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.333,
-          29.1333
+          101.879028,
+          29.595139
         ]
       },
       "properties": {
         "feet": 24921,
         "meters": 7596,
-        "latitude": 29.1333,
-        "longitude": 103.333,
+        "latitude": 29.595139,
+        "longitude": 101.879028,
         "name": "Gongga Shan",
         "regions": [
           "West Sichuan Ranges"
@@ -428,15 +428,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          81.2833,
-          30.4333
+          81.296494,
+          30.438717
         ]
       },
       "properties": {
         "feet": 25242,
         "meters": 7694,
-        "latitude": 30.4333,
-        "longitude": 81.2833,
+        "latitude": 30.438717,
+        "longitude": 81.296494,
         "name": "Gurla Mandata",
         "regions": [
           "Himalaya"
@@ -454,15 +454,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          81.2833,
-          30.2833
+          81.297639,
+          30.439028
         ]
       },
       "properties": {
         "feet": 25242,
         "meters": 7694,
-        "latitude": 30.2833,
-        "longitude": 81.2833,
+        "latitude": 30.439028,
+        "longitude": 81.297639,
         "name": "Gurla Mandhata",
         "regions": [
           "Central Tibetan Plateau"
@@ -530,6 +530,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          100.356568,
+          28.356335
+        ]
+      },
+      "properties": {
+        "feet": 19521,
+        "meters": 5950,
+        "latitude": 28.356335,
+        "longitude": 100.356568,
+        "name": "Jampayang",
+        "regions": [
+          "Himalaya"
+        ],
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           81.3167,
           31.0667
         ]
@@ -556,15 +582,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          87.0,
-          28.0167
+          87.003472,
+          28.032394
         ]
       },
       "properties": {
         "feet": 21348,
         "meters": 6507,
-        "latitude": 28.0167,
-        "longitude": 87.0,
+        "latitude": 28.032394,
+        "longitude": 87.003472,
         "name": "Kartse",
         "regions": [
           "Himalaya",
@@ -583,15 +609,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.9667,
-          28.05
+          86.976561,
+          28.064028
         ]
       },
       "properties": {
         "feet": 23710,
         "meters": 7227,
-        "latitude": 28.05,
-        "longitude": 86.9667,
+        "latitude": 28.064028,
+        "longitude": 86.976561,
         "name": "Khartaphu",
         "regions": [
           "Himalaya",
@@ -610,15 +636,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.35,
-          38.6667
+          75.315139,
+          38.594306
         ]
       },
       "properties": {
         "feet": 25326,
         "meters": 7719,
-        "latitude": 38.6667,
-        "longitude": 75.35,
+        "latitude": 38.594306,
+        "longitude": 75.315139,
         "name": "Kongur",
         "regions": [
           "Kunlun"
@@ -691,15 +717,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.971389,
-          27.961111
+          86.94375,
+          27.959028
         ]
       },
       "properties": {
         "feet": 27657,
         "meters": 8430,
-        "latitude": 27.961111,
-        "longitude": 86.971389,
+        "latitude": 27.959028,
+        "longitude": 86.94375,
         "name": "Lhotse middle",
         "regions": [
           "Himalaya",
@@ -742,15 +768,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.4333,
-          27.9667
+          86.430661,
+          27.971283
         ]
       },
       "properties": {
         "feet": 23555,
         "meters": 7181,
-        "latitude": 27.9667,
-        "longitude": 86.4333,
+        "latitude": 27.971283,
+        "longitude": 86.430661,
         "name": "Melungtse",
         "countries": [
           "China",
@@ -793,15 +819,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.883,
-          29.5667
+          101.87925,
+          29.594894
         ]
       },
       "properties": {
         "feet": 24790,
         "meters": 7556,
-        "latitude": 29.5667,
-        "longitude": 101.883,
+        "latitude": 29.594894,
+        "longitude": 101.87925,
         "name": "Minya Konka",
         "regions": [
           "West Sichuan Ranges"
@@ -819,15 +845,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.1167,
-          38.2833
+          75.113506,
+          38.277328
         ]
       },
       "properties": {
         "feet": 24758,
         "meters": 7546,
-        "latitude": 38.2833,
-        "longitude": 75.1167,
+        "latitude": 38.277328,
+        "longitude": 75.113506,
         "name": "Muztagh Ata",
         "regions": [
           "Kunlun"
@@ -872,15 +898,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          90.1667,
-          28.9333
+          90.178506,
+          28.947883
         ]
       },
       "properties": {
         "feet": 23641,
         "meters": 7206,
-        "latitude": 28.9333,
-        "longitude": 90.1667,
+        "latitude": 28.947883,
+        "longitude": 90.178506,
         "name": "Nojinkangsang",
         "regions": [
           "Himalaya"
@@ -898,15 +924,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.6333,
-          28.1167
+          86.643994,
+          28.129061
         ]
       },
       "properties": {
         "feet": 23008,
         "meters": 7013,
-        "latitude": 28.1167,
-        "longitude": 86.6333,
+        "latitude": 28.129061,
+        "longitude": 86.643994,
         "name": "Palung Ri",
         "regions": [
           "Himalaya",
@@ -951,15 +977,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          84.3667,
-          28.85
+          84.374894,
+          28.864861
         ]
       },
       "properties": {
         "feet": 23080,
         "meters": 7035,
-        "latitude": 28.85,
-        "longitude": 84.3667,
+        "latitude": 28.864861,
+        "longitude": 84.374894,
         "name": "Ratna Chuli",
         "regions": [
           "Himalaya"
@@ -978,15 +1004,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          94.3,
-          31.5167
+          93.784951,
+          30.903964
         ]
       },
       "properties": {
         "feet": 22949,
         "meters": 6995,
-        "latitude": 31.5167,
-        "longitude": 94.3,
+        "latitude": 30.903964,
+        "longitude": 93.784951,
         "name": "Sepu Kangri",
         "countries": [
           "China"
@@ -1081,15 +1107,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.167,
-          22.25
+          114.145472,
+          22.27625
         ]
       },
       "properties": {
         "feet": 1811,
         "meters": 552,
-        "latitude": 22.25,
-        "longitude": 114.167,
+        "latitude": 22.27625,
+        "longitude": 114.145472,
         "name": "Victoria Peak",
         "countries": [
           "China"
@@ -1313,15 +1339,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.0666,
-          10.1666
+          77.061461,
+          10.169517
         ]
       },
       "properties": {
         "feet": 8842,
         "meters": 2695,
-        "latitude": 10.1666,
-        "longitude": 77.0666,
+        "latitude": 10.169517,
+        "longitude": 77.061461,
         "name": "Anamudi",
         "regions": [
           "Indian Subcontinent",
@@ -1367,15 +1393,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.15,
-          30.85
+          79.147639,
+          30.852917
         ]
       },
       "properties": {
         "feet": 22493,
         "meters": 6856,
-        "latitude": 30.85,
-        "longitude": 79.15,
+        "latitude": 30.852917,
+        "longitude": 79.147639,
         "name": "Bhagirathi",
         "regions": [
           "Himalaya",
@@ -1608,15 +1634,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.0167,
-          33.7833
+          74.901528,
+          34.40375
         ]
       },
       "properties": {
         "feet": 16890,
         "meters": 5148,
-        "latitude": 33.7833,
-        "longitude": 76.0167,
+        "latitude": 34.40375,
+        "longitude": 74.901528,
         "name": "Harmukh",
         "countries": [
           "India"
@@ -1658,15 +1684,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.57,
-          31.02
+          78.572639,
+          31.02625
         ]
       },
       "properties": {
         "feet": 20955,
         "meters": 6387,
-        "latitude": 31.02,
-        "longitude": 78.57,
+        "latitude": 31.02625,
+        "longitude": 78.572639,
         "name": "Kalanag",
         "regions": [
           "Himalaya",
@@ -1815,15 +1841,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.0667,
-          30.7833
+          79.065372,
+          30.798194
         ]
       },
       "properties": {
         "feet": 22769,
         "meters": 6940,
-        "latitude": 30.7833,
-        "longitude": 79.0667,
+        "latitude": 30.798194,
+        "longitude": 79.065372,
         "name": "kedarnath",
         "regions": [
           "Himalaya",
@@ -1865,15 +1891,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.7353,
-          31.8844
+          78.742383,
+          31.902039
         ]
       },
       "properties": {
         "feet": 22362,
         "meters": 6816,
-        "latitude": 31.8844,
-        "longitude": 78.7353,
+        "latitude": 31.902039,
+        "longitude": 78.742383,
         "name": "Leo Pargial",
         "regions": [
           "Himalaya",
@@ -1945,15 +1971,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.877472,
-          30.274486
+          79.871806,
+          30.271528
         ]
       },
       "properties": {
         "feet": 22320,
         "meters": 6803,
-        "latitude": 30.274486,
-        "longitude": 79.877472,
+        "latitude": 30.271528,
+        "longitude": 79.871806,
         "name": "Maiktoli",
         "regions": [
           "Himalaya",
@@ -2132,15 +2158,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.9667,
-          30.3833
+          79.970172,
+          30.375939
         ]
       },
       "properties": {
         "feet": 25645,
         "meters": 7817,
-        "latitude": 30.3833,
-        "longitude": 79.9667,
+        "latitude": 30.375939,
+        "longitude": 79.970172,
         "name": "Nanda Devi",
         "regions": [
           "Himalaya",
@@ -2159,15 +2185,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.716111,
-          30.349444
+          79.720139,
+          30.348194
         ]
       },
       "properties": {
         "feet": 20699,
         "meters": 6309,
-        "latitude": 30.349444,
-        "longitude": 79.716111,
+        "latitude": 30.348194,
+        "longitude": 79.720139,
         "name": "Nanda Ghunti",
         "regions": [
           "Himalaya",
@@ -2213,15 +2239,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          80.0666,
-          30.2666
+          80.067017,
+          30.280906
         ]
       },
       "properties": {
         "feet": 22510,
         "meters": 6861,
-        "latitude": 30.2666,
-        "longitude": 80.0666,
+        "latitude": 30.280906,
+        "longitude": 80.067017,
         "name": "Nandakot",
         "regions": [
           "Himalaya",
@@ -2240,15 +2266,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.4,
-          30.72
+          79.404306,
+          30.730972
         ]
       },
       "properties": {
         "feet": 21643,
         "meters": 6597,
-        "latitude": 30.72,
-        "longitude": 79.4,
+        "latitude": 30.730972,
+        "longitude": 79.404306,
         "name": "Nilkantha",
         "regions": [
           "Himalaya"
@@ -2266,15 +2292,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.020584,
-          33.98077
+          76.024334,
+          33.982298
         ]
       },
       "properties": {
         "feet": 23410,
         "meters": 7135,
-        "latitude": 33.98077,
-        "longitude": 76.020584,
+        "latitude": 33.982298,
+        "longitude": 76.024334,
         "name": "Nun Kun",
         "regions": [
           "Himalaya",
@@ -2293,15 +2319,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          81.034704,
-          30.198803
+          81.04901,
+          30.179497
         ]
       },
       "properties": {
         "feet": 20312,
         "meters": 6191,
-        "latitude": 30.198803,
-        "longitude": 81.034704,
+        "latitude": 30.179497,
+        "longitude": 81.04901,
         "name": "Om Parvat",
         "regions": [
           "Himalaya",
@@ -2320,15 +2346,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          80.42,
-          30.22
+          80.425417,
+          30.214306
         ]
       },
       "properties": {
         "feet": 22652,
         "meters": 6904,
-        "latitude": 30.22,
-        "longitude": 80.42,
+        "latitude": 30.214306,
+        "longitude": 80.425417,
         "name": "Panchachuli",
         "regions": [
           "Himalaya",
@@ -2348,15 +2374,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.95,
-          30.2833
+          79.954821,
+          30.290109
         ]
       },
       "properties": {
         "feet": 21860,
         "meters": 6663,
-        "latitude": 30.2833,
-        "longitude": 79.95,
+        "latitude": 30.290109,
+        "longitude": 79.954821,
         "name": "Panwali Dwar",
         "regions": [
           "Himalaya",
@@ -2448,15 +2474,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.735624,
-          31.884373
+          78.74243,
+          31.902012
         ]
       },
       "properties": {
         "feet": 22362,
         "meters": 6816,
-        "latitude": 31.884373,
-        "longitude": 78.735624,
+        "latitude": 31.902012,
+        "longitude": 78.74243,
         "name": "Reo pargil",
         "regions": [
           "Himalaya"
@@ -2682,15 +2708,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.997222,
-          30.858056
+          78.995139,
+          30.860973
         ]
       },
       "properties": {
         "feet": 22651,
         "meters": 6904,
-        "latitude": 30.858056,
-        "longitude": 78.997222,
+        "latitude": 30.860973,
+        "longitude": 78.995139,
         "name": "Thalay Sagar",
         "regions": [
           "Himalaya",
@@ -2709,15 +2735,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.7833,
-          30.3167
+          79.777606,
+          30.313228
         ]
       },
       "properties": {
         "feet": 23360,
         "meters": 7120,
-        "latitude": 30.3167,
-        "longitude": 79.7833,
+        "latitude": 30.313228,
+        "longitude": 79.777606,
         "name": "Trisul",
         "regions": [
           "Himalaya",
@@ -2818,15 +2844,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.433,
-          -7.55
+          110.446472,
+          -7.540139
         ]
       },
       "properties": {
         "feet": 9550,
         "meters": 2911,
-        "latitude": -7.55,
-        "longitude": 110.433,
+        "latitude": -7.540139,
+        "longitude": 110.446472,
         "name": "Gunung Merapi",
         "regions": [
           "Malay Archipelago",
@@ -2872,15 +2898,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.467,
-          -8.43333
+          116.457972,
+          -8.411802
         ]
       },
       "properties": {
         "feet": 12224,
         "meters": 3726,
-        "latitude": -8.43333,
-        "longitude": 116.467,
+        "latitude": -8.411802,
+        "longitude": 116.457972,
         "name": "Gunung Rinjani",
         "countries": [
           "Indonesia"
@@ -2895,15 +2921,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          98.4,
-          3.16667
+          98.390417,
+          3.171253
         ]
       },
       "properties": {
         "feet": 8041,
         "meters": 2451,
-        "latitude": 3.16667,
-        "longitude": 98.4,
+        "latitude": 3.171253,
+        "longitude": 98.390417,
         "name": "Gunung Sinabung",
         "countries": [
           "Indonesia"
@@ -2918,15 +2944,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          106.98,
-          -6.78
+          106.98375,
+          -6.789861
         ]
       },
       "properties": {
         "feet": 9705,
         "meters": 2958,
-        "latitude": -6.78,
-        "longitude": 106.98,
+        "latitude": -6.789861,
+        "longitude": 106.98375,
         "name": "Mount Gede",
         "countries": [
           "Indonesia",
@@ -2942,15 +2968,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.267,
-          -1.7
+          101.264361,
+          -1.697361
         ]
       },
       "properties": {
         "feet": 12467,
         "meters": 3800,
-        "latitude": -1.7,
-        "longitude": 101.267,
+        "latitude": -1.697361,
+        "longitude": 101.264361,
         "name": "Mount Kerinchi",
         "regions": [
           "Malay Archipelago",
@@ -3152,15 +3178,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          50.5757,
-          36.2239
+          50.960694,
+          36.375417
         ]
       },
       "properties": {
         "feet": 15912,
         "meters": 4850,
-        "latitude": 36.2239,
-        "longitude": 50.5757,
+        "latitude": 36.375417,
+        "longitude": 50.960694,
         "name": "Alam Kuh",
         "regions": [
           "Iranian Plateau",
@@ -3396,6 +3422,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          49.513583,
+          32.605417
+        ]
+      },
+      "properties": {
+        "feet": 12142,
+        "meters": 3701,
+        "latitude": 32.605417,
+        "longitude": 49.513583,
+        "name": "Keyno",
+        "regions": [
+          "Iranian Plateau"
+        ],
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           51.588192,
           36.108201
         ]
@@ -3423,15 +3475,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.273,
-          35.513
+          51.456253,
+          35.858197
         ]
       },
       "properties": {
         "feet": 10827,
         "meters": 3300,
-        "latitude": 35.513,
-        "longitude": 51.273,
+        "latitude": 35.858197,
+        "longitude": 51.456253,
         "name": "Kolakchal",
         "regions": [
           "Iranian Plateau",
@@ -3769,15 +3821,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.167496,
-          35.465284
+          138.157361,
+          35.461528
         ]
       },
       "properties": {
         "feet": 10236,
         "meters": 3120,
-        "latitude": 35.465284,
-        "longitude": 138.167496,
+        "latitude": 35.461528,
+        "longitude": 138.157361,
         "name": "Akaishidake",
         "regions": [
           "Japanese Archipelago",
@@ -3931,15 +3983,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.645,
-          36.2961
+          137.647639,
+          36.289306
         ]
       },
       "properties": {
         "feet": 10466,
         "meters": 3190,
-        "latitude": 36.2961,
-        "longitude": 137.645,
+        "latitude": 36.289306,
+        "longitude": 137.647639,
         "name": "Hotakadake",
         "regions": [
           "Japanese Archipelago",
@@ -4336,15 +4388,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.483,
-          35.8833
+          137.480639,
+          35.893161
         ]
       },
       "properties": {
         "feet": 10051,
         "meters": 3063,
-        "latitude": 35.8833,
-        "longitude": 137.483,
+        "latitude": 35.893161,
+        "longitude": 137.480639,
         "name": "Ontake",
         "regions": [
           "Japanese Archipelago",
@@ -4498,15 +4550,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.62,
-          36.6204
+          137.617083,
+          36.623317
         ]
       },
       "properties": {
         "feet": 9835,
         "meters": 2998,
-        "latitude": 36.6204,
-        "longitude": 137.62,
+        "latitude": 36.623317,
+        "longitude": 137.617083,
         "name": "Tsurugi Dake",
         "regions": [
           "Japanese Archipelago",
@@ -4525,15 +4577,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.591,
-          36.4116
+          137.605139,
+          36.402917
         ]
       },
       "properties": {
         "feet": 9593,
         "meters": 2924,
-        "latitude": 36.4116,
-        "longitude": 137.591,
+        "latitude": 36.402917,
+        "longitude": 137.605139,
         "name": "Washiba Dake",
         "regions": [
           "Japanese Archipelago",
@@ -4710,15 +4762,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          80.267658,
-          42.281881
+          80.287519,
+          42.256464
         ]
       },
       "properties": {
         "feet": 20997,
         "meters": 6400,
-        "latitude": 42.281881,
-        "longitude": 80.267658,
+        "latitude": 42.256464,
+        "longitude": 80.287519,
         "name": "Mramornaja Stena",
         "regions": [
           "Tien Shan"
@@ -4764,15 +4816,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          128.031,
-          42.0035
+          128.032528,
+          42.015861
         ]
       },
       "properties": {
         "feet": 9003,
         "meters": 2744,
-        "latitude": 42.0035,
-        "longitude": 128.031,
+        "latitude": 42.015861,
+        "longitude": 128.032528,
         "name": "Mount Baekdu",
         "regions": [
           "Korea",
@@ -4895,15 +4947,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          80.1833,
-          42.05
+          80.128019,
+          42.035356
         ]
       },
       "properties": {
         "feet": 24407,
         "meters": 7439,
-        "latitude": 42.05,
-        "longitude": 80.1833,
+        "latitude": 42.035356,
+        "longitude": 80.128019,
         "name": "Pik Pobeda",
         "regions": [
           "Tien Shan",
@@ -5027,15 +5079,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.167,
-          2.75
+          102.047917,
+          2.698472
         ]
       },
       "properties": {
         "feet": 2707,
         "meters": 825,
-        "latitude": 2.75,
-        "longitude": 102.167,
+        "latitude": 2.698472,
+        "longitude": 102.047917,
         "name": "Gunung Angsi",
         "countries": [
           "Malaysia"
@@ -5228,15 +5280,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.333,
-          1.7333
+          110.333694,
+          1.748994
         ]
       },
       "properties": {
         "feet": 2658,
         "meters": 810,
-        "latitude": 1.7333,
-        "longitude": 110.333,
+        "latitude": 1.748994,
+        "longitude": 110.333694,
         "name": "Gunung Santubong",
         "regions": [
           "Malay Archipelago",
@@ -5358,15 +5410,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.55,
-          6.08333
+          116.558194,
+          6.074861
         ]
       },
       "properties": {
         "feet": 13455,
         "meters": 4102,
-        "latitude": 6.08333,
-        "longitude": 116.55,
+        "latitude": 6.074861,
+        "longitude": 116.558194,
         "name": "Mount Kinabalu",
         "regions": [
           "Malay Archipelago",
@@ -5385,15 +5437,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.65,
-          6.21667
+          116.659583,
+          6.204028
         ]
       },
       "properties": {
         "feet": 8461,
         "meters": 2579,
-        "latitude": 6.21667,
-        "longitude": 116.65,
+        "latitude": 6.204028,
+        "longitude": 116.659583,
         "name": "Tambuyukon",
         "regions": [
           "Malay Archipelago",
@@ -5412,15 +5464,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.516667,
-          5.55
+          116.514306,
+          5.552361
         ]
       },
       "properties": {
         "feet": 8669,
         "meters": 2642,
-        "latitude": 5.55,
-        "longitude": 116.516667,
+        "latitude": 5.552361,
+        "longitude": 116.514306,
         "name": "Trusmadi",
         "regions": [
           "Malay Archipelago",
@@ -6060,15 +6112,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          83.5,
-          28.7
+          83.489306,
+          28.698194
         ]
       },
       "properties": {
         "feet": 26794,
         "meters": 8167,
-        "latitude": 28.7,
-        "longitude": 83.5,
+        "latitude": 28.698194,
+        "longitude": 83.489306,
         "name": "Dhaulagiri",
         "regions": [
           "Himalaya",
@@ -6168,15 +6220,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.75,
-          28.1
+          86.744583,
+          28.098194
         ]
       },
       "properties": {
         "feet": 26089,
         "meters": 7952,
-        "latitude": 28.1,
-        "longitude": 86.75,
+        "latitude": 28.098194,
+        "longitude": 86.744583,
         "name": "Gyachung Kang",
         "regions": [
           "Himalaya",
@@ -6196,15 +6248,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.933333,
-          27.916667
+          86.935416,
+          27.920417
         ]
       },
       "properties": {
         "feet": 20275,
         "meters": 6180,
-        "latitude": 27.916667,
-        "longitude": 86.933333,
+        "latitude": 27.920417,
+        "longitude": 86.935416,
         "name": "Island Peak",
         "countries": [
           "Nepal"
@@ -6621,15 +6673,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.593667,
-          28.214945
+          85.57575,
+          28.223695
         ]
       },
       "properties": {
         "feet": 15157,
         "meters": 4620,
-        "latitude": 28.214945,
-        "longitude": 85.593667,
+        "latitude": 28.223695,
+        "longitude": 85.57575,
         "name": "Kyimoshung Ri",
         "regions": [
           "Himalaya",
@@ -6703,15 +6755,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.95,
-          27.9667
+          86.94375,
+          27.959028
         ]
       },
       "properties": {
         "feet": 27559,
         "meters": 8400,
-        "latitude": 27.9667,
-        "longitude": 86.95,
+        "latitude": 27.959028,
+        "longitude": 86.94375,
         "name": "Lhotse Shar",
         "regions": [
           "Himalaya",
@@ -6730,15 +6782,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.9333,
-          27.9667
+          86.932639,
+          27.961528
         ]
       },
       "properties": {
         "feet": 27940,
         "meters": 8516,
-        "latitude": 27.9667,
-        "longitude": 86.9333,
+        "latitude": 27.961528,
+        "longitude": 86.932639,
         "name": "Lhotse",
         "regions": [
           "Himalaya",
@@ -6758,15 +6810,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.7899,
-          27.9595
+          86.792737,
+          27.957384
         ]
       },
       "properties": {
         "feet": 20075,
         "meters": 6119,
-        "latitude": 27.9595,
-        "longitude": 86.7899,
+        "latitude": 27.957384,
+        "longitude": 86.792737,
         "name": "Lobuche East",
         "regions": [
           "Himalaya",
@@ -6785,16 +6837,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.8,
-          28.2
+          85.800417,
+          28.196528
         ]
       },
       "properties": {
         "feet": 23239,
         "meters": 7083,
-        "latitude": 28.2,
-        "longitude": 85.8,
+        "latitude": 28.196528,
+        "longitude": 85.800417,
         "name": "Loengpogang",
+        "regions": [
+          "Himalaya",
+          "Central Nepal Himalaya"
+        ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.945417,
+          28.498194
+        ]
+      },
+      "properties": {
+        "feet": 22966,
+        "meters": 7000,
+        "latitude": 28.498194,
+        "longitude": 83.945417,
+        "name": "Machhapuchhare",
         "regions": [
           "Himalaya",
           "Central Nepal Himalaya"
@@ -6867,15 +6946,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.866667,
-          27.7
+          86.870973,
+          27.707083
         ]
       },
       "properties": {
         "feet": 21246,
         "meters": 6476,
-        "latitude": 27.7,
-        "longitude": 86.866667,
+        "latitude": 27.707083,
+        "longitude": 86.870973,
         "name": "Mera Peak",
         "countries": [
           "Nepal"
@@ -6945,15 +7024,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          83.5481,
-          28.1786
+          85.548402,
+          28.168739
         ]
       },
       "properties": {
         "feet": 19180,
         "meters": 5846,
-        "latitude": 28.1786,
-        "longitude": 83.5481,
+        "latitude": 28.168739,
+        "longitude": 85.548402,
         "name": "Naya Kanga",
         "regions": [
           "Himalaya",
@@ -7026,15 +7105,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.883273,
-          27.968479
+          86.886806,
+          27.967361
         ]
       },
       "properties": {
         "feet": 25790,
         "meters": 7861,
-        "latitude": 27.968479,
-        "longitude": 86.883273,
+        "latitude": 27.967361,
+        "longitude": 86.886806,
         "name": "Nuptse",
         "regions": [
           "Himalaya",
@@ -7080,15 +7159,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.6667,
-          27.9167
+          86.680772,
+          27.929525
         ]
       },
       "properties": {
         "feet": 19741,
         "meters": 6017,
-        "latitude": 27.9167,
-        "longitude": 86.6667,
+        "latitude": 27.929525,
+        "longitude": 86.680772,
         "name": "Pharilapcha",
         "regions": [
           "Himalaya"
@@ -7156,15 +7235,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.8333,
-          27.9333
+          86.83375,
+          27.924861
         ]
       },
       "properties": {
         "feet": 19009,
         "meters": 5794,
-        "latitude": 27.9333,
-        "longitude": 86.8333,
+        "latitude": 27.924861,
+        "longitude": 86.83375,
         "name": "Pokhalde",
         "regions": [
           "Himalaya",
@@ -7264,15 +7343,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.419873,
-          27.813913
+          86.431274,
+          27.819542
         ]
       },
       "properties": {
         "feet": 19439,
         "meters": 5925,
-        "latitude": 27.813913,
-        "longitude": 86.419873,
+        "latitude": 27.819542,
+        "longitude": 86.431274,
         "name": "Ramdung",
         "regions": [
           "Himalaya",
@@ -7372,6 +7451,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.779583,
+          27.897917
+        ]
+      },
+      "properties": {
+        "feet": 21463,
+        "meters": 6542,
+        "latitude": 27.897917,
+        "longitude": 86.779583,
+        "name": "Tawetse",
+        "regions": [
+          "Himalaya",
+          "Central Nepal Himalaya"
+        ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           86.7875,
           27.790278
         ]
@@ -7399,15 +7505,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.5833,
-          28.25
+          85.575661,
+          28.265972
         ]
       },
       "properties": {
         "feet": 19685,
         "meters": 6000,
-        "latitude": 28.25,
-        "longitude": 85.5833,
+        "latitude": 28.265972,
+        "longitude": 85.575661,
         "name": "Thapa Peak",
         "countries": [
           "Nepal"
@@ -7502,15 +7608,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.6167,
-          28.25
+          85.628694,
+          28.228183
         ]
       },
       "properties": {
         "feet": 18110,
         "meters": 5520,
-        "latitude": 28.25,
-        "longitude": 85.6167,
+        "latitude": 28.228183,
+        "longitude": 85.628694,
         "name": "Yala Peak",
         "regions": [
           "Himalaya",
@@ -7606,15 +7712,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          56.35,
-          26.2333
+          56.209959,
+          25.743966
         ]
       },
       "properties": {
         "feet": 5886,
         "meters": 1794,
-        "latitude": 26.2333,
-        "longitude": 56.35,
+        "latitude": 25.743966,
+        "longitude": 56.209959,
         "name": "Jebel Qihwi",
         "countries": [
           "Oman"
@@ -7669,6 +7775,32 @@
         "regions": [
           "Central Asia Ranges",
           "Karakoram"
+        ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.552083,
+          35.417917
+        ]
+      },
+      "properties": {
+        "feet": 23294,
+        "meters": 7100,
+        "latitude": 35.417917,
+        "longitude": 76.552083,
+        "name": "Baltistan Peak",
+        "regions": [
+          "Himalaya"
         ],
         "countries": [
           "Pakistan"
@@ -7787,15 +7919,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.5667,
-          35.8167
+          76.565417,
+          35.812917
         ]
       },
       "properties": {
         "feet": 26400,
         "meters": 8047,
-        "latitude": 35.8167,
-        "longitude": 76.5667,
+        "latitude": 35.812917,
+        "longitude": 76.565417,
         "name": "Broad Peak",
         "regions": [
           "Central Asia Ranges",
@@ -7868,15 +8000,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.6667,
-          36.1167
+          74.660172,
+          36.120728
         ]
       },
       "properties": {
         "feet": 23839,
         "meters": 7266,
-        "latitude": 36.1167,
-        "longitude": 74.6667,
+        "latitude": 36.120728,
+        "longitude": 74.660172,
         "name": "Diran Peak",
         "countries": [
           "Pakistan"
@@ -8098,6 +8230,33 @@
         ],
         "countries": [
           "Pakistan",
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.698194,
+          35.725139
+        ]
+      },
+      "properties": {
+        "feet": 26471,
+        "meters": 8068,
+        "latitude": 35.725139,
+        "longitude": 76.698194,
+        "name": "Hidden Peak (also known as Gasherbrum I)",
+        "regions": [
+          "Central Asia Ranges",
+          "Karakoram"
+        ],
+        "countries": [
           "Pakistan"
         ],
         "continent": "Asia",
@@ -8353,15 +8512,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.410298,
-          35.591645
+          76.436548,
+          35.572062
         ]
       },
       "properties": {
         "feet": 20341,
         "meters": 6200,
-        "latitude": 35.591645,
-        "longitude": 76.410298,
+        "latitude": 35.572062,
+        "longitude": 76.436548,
         "name": "Laila Peak",
         "regions": [
           "Central Asia Ranges",
@@ -8596,15 +8755,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          71.0,
-          36.0
+          72.115694,
+          36.548472
         ]
       },
       "properties": {
         "feet": 24110,
         "meters": 7349,
-        "latitude": 36.0,
-        "longitude": 71.0,
+        "latitude": 36.548472,
+        "longitude": 72.115694,
         "name": "Saraghrar",
         "regions": [
           "Central Asia Ranges",
@@ -8623,15 +8782,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.782074,
-          35.466542
+          76.784713,
+          35.463348
         ]
       },
       "properties": {
         "feet": 24213,
         "meters": 7380,
-        "latitude": 35.466542,
-        "longitude": 76.782074,
+        "latitude": 35.463348,
+        "longitude": 76.784713,
         "name": "Sherpi Kangri",
         "regions": [
           "Central Asia Ranges",
@@ -8650,15 +8809,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.653398,
-          36.423759
+          74.680759,
+          36.44112
         ]
       },
       "properties": {
         "feet": 24970,
         "meters": 7611,
-        "latitude": 36.423759,
-        "longitude": 74.653398,
+        "latitude": 36.44112,
+        "longitude": 74.680759,
         "name": "Shisper Pak",
         "regions": [
           "Himalaya"
@@ -8731,15 +8890,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.4217,
-          35.8535
+          76.428194,
+          35.850694
         ]
       },
       "properties": {
         "feet": 24147,
         "meters": 7360,
-        "latitude": 35.8535,
-        "longitude": 76.4217,
+        "latitude": 35.850694,
+        "longitude": 76.428194,
         "name": "Skil Brum",
         "regions": [
           "Himalaya"
@@ -8780,15 +8939,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          71.8333,
-          36.25
+          71.841528,
+          36.254583
         ]
       },
       "properties": {
         "feet": 25282,
         "meters": 7706,
-        "latitude": 36.25,
-        "longitude": 71.8333,
+        "latitude": 36.254583,
+        "longitude": 71.841528,
         "name": "Tirich Mir",
         "regions": [
           "Central Asia Ranges",
@@ -9419,15 +9578,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.345,
-          14.1465
+          121.365417,
+          14.149417
         ]
       },
       "properties": {
         "feet": 2251,
         "meters": 686,
-        "latitude": 14.1465,
-        "longitude": 121.345,
+        "latitude": 14.149417,
+        "longitude": 121.365417,
         "name": "Mount Kalisungan",
         "regions": [
           "Philippines",
@@ -9472,15 +9631,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.25,
-          10.65
+          123.235972,
+          10.637083
         ]
       },
       "properties": {
         "feet": 6181,
         "meters": 1884,
-        "latitude": 10.65,
-        "longitude": 123.25,
+        "latitude": 10.637083,
+        "longitude": 123.235972,
         "name": "Mount Mandalagan",
         "countries": [
           "Philippines"
@@ -9495,15 +9654,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.6,
-          13.32
+          123.597361,
+          13.310139
         ]
       },
       "properties": {
         "feet": 4357,
         "meters": 1328,
-        "latitude": 13.32,
-        "longitude": 123.6,
+        "latitude": 13.310139,
+        "longitude": 123.597361,
         "name": "Mount Masaraga",
         "regions": [
           "Philippines",
@@ -9679,15 +9838,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.451,
-          13.4511
+          123.451417,
+          13.454294
         ]
       },
       "properties": {
         "feet": 3750,
         "meters": 1143,
-        "latitude": 13.4511,
-        "longitude": 123.451,
+        "latitude": 13.454294,
+        "longitude": 123.451417,
         "name": "Mt. Asog",
         "regions": [
           "Philippines",
@@ -9732,15 +9891,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.95,
-          10.98
+          123.131528,
+          10.410972
         ]
       },
       "properties": {
         "feet": 8038,
         "meters": 2450,
-        "latitude": 10.98,
-        "longitude": 123.95,
+        "latitude": 10.410972,
+        "longitude": 123.131528,
         "name": "Mt. Canlaon",
         "countries": [
           "Philippines"
@@ -9885,15 +10044,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.65,
-          14.2167
+          120.644583,
+          14.216561
         ]
       },
       "properties": {
         "feet": 2178,
         "meters": 664,
-        "latitude": 14.2167,
-        "longitude": 120.65,
+        "latitude": 14.216561,
+        "longitude": 120.644583,
         "name": "Pico de Loro",
         "regions": [
           "Philippines",
@@ -9913,15 +10072,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          124.5075,
-          7.694444
+          124.507639,
+          7.69125
         ]
       },
       "properties": {
         "feet": 9236,
         "meters": 2815,
-        "latitude": 7.694444,
-        "longitude": 124.5075,
+        "latitude": 7.69125,
+        "longitude": 124.507639,
         "name": "Ragang",
         "countries": [
           "Philippines"
@@ -10078,15 +10237,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          87.6667,
-          50.0667
+          87.679583,
+          50.093472
         ]
       },
       "properties": {
         "feet": 13271,
         "meters": 4045,
-        "latitude": 50.0667,
-        "longitude": 87.6667,
+        "latitude": 50.093472,
+        "longitude": 87.679583,
         "name": "Aktru",
         "countries": [
           "Russia"
@@ -10101,15 +10260,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          160.6,
-          55.966667
+          160.595972,
+          55.973194
         ]
       },
       "properties": {
         "feet": 9455,
         "meters": 2882,
-        "latitude": 55.966667,
-        "longitude": 160.6,
+        "latitude": 55.973194,
+        "longitude": 160.595972,
         "name": "Bezymianny",
         "regions": [
           "Zagros Mountains",
@@ -10128,15 +10287,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.033,
-          65.1833
+          146.01175,
+          65.177328
         ]
       },
       "properties": {
         "feet": 9852,
         "meters": 3003,
-        "latitude": 65.1833,
-        "longitude": 146.033,
+        "latitude": 65.177328,
+        "longitude": 146.01175,
         "name": "Gora Pobeda",
         "regions": [
           "Siberia",
@@ -10155,15 +10314,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          160.633,
-          56.0667
+          160.643694,
+          56.057672
         ]
       },
       "properties": {
         "feet": 15584,
         "meters": 4750,
-        "latitude": 56.0667,
-        "longitude": 160.633,
+        "latitude": 56.057672,
+        "longitude": 160.643694,
         "name": "Kliuchevskoi",
         "regions": [
           "Siberia",
@@ -10209,15 +10368,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          80.7833,
-          7.0
+          80.773472,
+          7.000694
         ]
       },
       "properties": {
         "feet": 8281,
         "meters": 2524,
-        "latitude": 7.0,
-        "longitude": 80.7833,
+        "latitude": 7.000694,
+        "longitude": 80.773472,
         "name": "Piduruthalagala",
         "regions": [
           "Indian Subcontinent",
@@ -10236,15 +10395,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.95,
-          23.4667
+          120.957083,
+          23.469894
         ]
       },
       "properties": {
         "feet": 13113,
         "meters": 3997,
-        "latitude": 23.4667,
-        "longitude": 120.95,
+        "latitude": 23.469894,
+        "longitude": 120.957083,
         "name": "Yushan",
         "regions": [
           "Taiwan"
@@ -10343,15 +10502,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          72.5222,
-          37.1667
+          72.492617,
+          37.15545
         ]
       },
       "properties": {
         "feet": 21358,
         "meters": 6510,
-        "latitude": 37.1667,
-        "longitude": 72.5222,
+        "latitude": 37.15545,
+        "longitude": 72.492617,
         "name": "Pik Engels",
         "countries": [
           "Tajikistan"
@@ -10366,15 +10525,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          72.0167,
-          38.95
+          72.01545,
+          38.943194
         ]
       },
       "properties": {
         "feet": 24590,
         "meters": 7495,
-        "latitude": 38.95,
-        "longitude": 72.0167,
+        "latitude": 38.943194,
+        "longitude": 72.01545,
         "name": "Pik Imeni Ismail Samani",
         "regions": [
           "Central Asia Ranges",
@@ -10393,15 +10552,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          72.4819,
-          37.15
+          72.481206,
+          37.16125
         ]
       },
       "properties": {
         "feet": 22057,
         "meters": 6723,
-        "latitude": 37.15,
-        "longitude": 72.4819,
+        "latitude": 37.16125,
+        "longitude": 72.481206,
         "name": "Pik Karl Marx",
         "regions": [
           "Central Asia Ranges",
@@ -10528,15 +10687,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          68.2,
-          39.216667
+          68.203472,
+          39.210973
         ]
       },
       "properties": {
         "feet": 16634,
         "meters": 5070,
-        "latitude": 39.216667,
-        "longitude": 68.2,
+        "latitude": 39.210973,
+        "longitude": 68.203472,
         "name": "Zamok",
         "regions": [
           "Central Asia Ranges",
@@ -10772,15 +10931,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.4667,
-          38.5333
+          35.446839,
+          38.531772
         ]
       },
       "properties": {
         "feet": 12851,
         "meters": 3917,
-        "latitude": 38.5333,
-        "longitude": 35.4667,
+        "latitude": 38.531772,
+        "longitude": 35.446839,
         "name": "Erciyes",
         "regions": [
           "Anatolia",
@@ -10882,15 +11041,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.1667,
-          38.1333
+          34.164971,
+          38.126659
         ]
       },
       "properties": {
         "feet": 10722,
         "meters": 3268,
-        "latitude": 38.1333,
-        "longitude": 34.1667,
+        "latitude": 38.126659,
+        "longitude": 34.164971,
         "name": "Hasandag",
         "regions": [
           "Anatolia",
@@ -10909,15 +11068,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          41.154785,
-          40.830956
+          41.161313,
+          40.835539
         ]
       },
       "properties": {
         "feet": 12933,
         "meters": 3942,
-        "latitude": 40.830956,
-        "longitude": 41.154785,
+        "latitude": 40.835539,
+        "longitude": 41.161313,
         "name": "Kackar",
         "countries": [
           "Turkey"
@@ -11126,15 +11285,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          41.2842,
-          39.8489
+          41.302672,
+          39.832928
         ]
       },
       "properties": {
         "feet": 10732,
         "meters": 3271,
-        "latitude": 39.8489,
-        "longitude": 41.2842,
+        "latitude": 39.832928,
+        "longitude": 41.302672,
         "name": "Palandoken",
         "regions": [
           "Anatolia"
@@ -11313,15 +11472,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          68.172655,
-          38.947394
+          68.171683,
+          38.956977
         ]
       },
       "properties": {
         "feet": 15233,
         "meters": 4643,
-        "latitude": 38.947394,
-        "longitude": 68.172655,
+        "latitude": 38.956977,
+        "longitude": 68.171683,
         "name": "Khazret Sultan",
         "regions": [
           "Central Asia Ranges"

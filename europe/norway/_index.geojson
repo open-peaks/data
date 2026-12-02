@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0225,
-          65.4466
+          12.627833,
+          65.961631
         ]
       },
       "properties": {
         "feet": 3517,
         "meters": 1072,
-        "latitude": 65.4466,
-        "longitude": 12.0225,
+        "latitude": 65.961631,
+        "longitude": 12.627833,
         "name": "Botnkrona",
         "regions": [
           "Scandinavia/European Arctic"
@@ -110,15 +110,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.9167,
-          61.5185
+          7.908194,
+          61.516528
         ]
       },
       "properties": {
         "feet": 6785,
         "meters": 2068,
-        "latitude": 61.5185,
-        "longitude": 7.9167,
+        "latitude": 61.516528,
+        "longitude": 7.908194,
         "name": "Fannaraki",
         "regions": [
           "Scandinavia/European Arctic",
@@ -163,15 +163,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.184722,
-          68.234167
+          17.178472,
+          68.247361
         ]
       },
       "properties": {
         "feet": 5656,
         "meters": 1724,
-        "latitude": 68.234167,
-        "longitude": 17.184722,
+        "latitude": 68.247361,
+        "longitude": 17.178472,
         "name": "Frostisen",
         "countries": [
           "Norway"
@@ -186,15 +186,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.317,
-          61.633
+          8.312972,
+          61.636194
         ]
       },
       "properties": {
         "feet": 8100,
         "meters": 2469,
-        "latitude": 61.633,
-        "longitude": 8.317,
+        "latitude": 61.636194,
+        "longitude": 8.312972,
         "name": "Galdhøpiggen",
         "regions": [
           "Scandinavia/European Arctic",
@@ -213,15 +213,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.85,
-          61.4667
+          7.876528,
+          61.464339
         ]
       },
       "properties": {
         "feet": 7713,
         "meters": 2351,
-        "latitude": 61.4667,
-        "longitude": 7.85,
+        "latitude": 61.464339,
+        "longitude": 7.876528,
         "name": "Gjertvasstind",
         "regions": [
           "Scandinavia/European Arctic",
@@ -267,15 +267,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0225,
-          65.4466
+          12.609583,
+          65.957639
         ]
       },
       "properties": {
         "feet": 3343,
         "meters": 1019,
-        "latitude": 65.4466,
-        "longitude": 12.0225,
+        "latitude": 65.957639,
+        "longitude": 12.609583,
         "name": "Grytfoten",
         "regions": [
           "Scandinavia/European Arctic"
@@ -293,15 +293,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.343509,
-          69.566594
+          19.358092,
+          69.562011
         ]
       },
       "properties": {
         "feet": 4606,
         "meters": 1404,
-        "latitude": 69.566594,
-        "longitude": 19.343509,
+        "latitude": 69.562011,
+        "longitude": 19.358092,
         "name": "Hamperokken",
         "regions": [
           "Scandinavia/European Arctic"
@@ -319,15 +319,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.06667,
-          60.1833
+          7.068753,
+          60.193439
         ]
       },
       "properties": {
         "feet": 5545,
         "meters": 1690,
-        "latitude": 60.1833,
-        "longitude": 7.06667,
+        "latitude": 60.193439,
+        "longitude": 7.068753,
         "name": "Hårteigen",
         "regions": [
           "Scandinavia/European Arctic"
@@ -371,15 +371,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.9167,
-          69.4667
+          19.889061,
+          69.467394
         ]
       },
       "properties": {
         "feet": 6053,
         "meters": 1845,
-        "latitude": 69.4667,
-        "longitude": 19.9167,
+        "latitude": 69.467394,
+        "longitude": 19.889061,
         "name": "Jiehkkevarri",
         "regions": [
           "Scandinavia/European Arctic",
@@ -398,15 +398,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.601067,
-          59.015819
+          6.607083,
+          59.032083
         ]
       },
       "properties": {
         "feet": 3609,
         "meters": 1100,
-        "latitude": 59.015819,
-        "longitude": 6.601067,
+        "latitude": 59.032083,
+        "longitude": 6.607083,
         "name": "Kjerag",
         "countries": [
           "Norway"
@@ -421,15 +421,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0225,
-          65.4466
+          12.537083,
+          65.929861
         ]
       },
       "properties": {
         "feet": 3314,
         "meters": 1010,
-        "latitude": 65.4466,
-        "longitude": 12.0225,
+        "latitude": 65.929861,
+        "longitude": 12.537083,
         "name": "Kvasstinden",
         "regions": [
           "Scandinavia/European Arctic"
@@ -497,6 +497,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.34489,
+          61.600393
+        ]
+      },
+      "properties": {
+        "feet": 4751,
+        "meters": 1448,
+        "latitude": 61.600393,
+        "longitude": 7.34489,
+        "name": "Myrhorn",
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.450608,
           68.921623
         ]
@@ -530,6 +553,32 @@
         "latitude": 78.0,
         "longitude": 16.0,
         "name": "Nordenski Idtoppen",
+        "regions": [
+          "Scandinavia/European Arctic"
+        ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.520417,
+          60.089931
+        ]
+      },
+      "properties": {
+        "feet": 2310,
+        "meters": 704,
+        "latitude": 60.089931,
+        "longitude": 10.520417,
+        "name": "Oppkuven",
         "regions": [
           "Scandinavia/European Arctic"
         ],
@@ -679,6 +728,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.891557,
+          62.057121
+        ]
+      },
+      "properties": {
+        "feet": 4216,
+        "meters": 1285,
+        "latitude": 62.057121,
+        "longitude": 6.891557,
+        "name": "Steimsnibba",
+        "regions": [
+          "Scandinavia/European Arctic"
+        ],
+        "countries": [
+          "Norway"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.591144,
           68.166725
         ]
@@ -786,15 +861,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.118725,
-          61.571664
+          8.137753,
+          61.548747
         ]
       },
       "properties": {
         "feet": 7244,
         "meters": 2208,
-        "latitude": 61.571664,
-        "longitude": 8.118725,
+        "latitude": 61.548747,
+        "longitude": 8.137753,
         "name": "Store Smørstabbtind",
         "regions": [
           "Scandinavia/European Arctic",

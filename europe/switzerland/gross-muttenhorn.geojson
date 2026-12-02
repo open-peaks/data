@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.427086,
+      46.5467
+    ]
+  },
   "properties": {
     "feet": 10167,
     "meters": 3099,
+    "latitude": 46.5467,
+    "longitude": 8.427086,
     "name": "Gross Muttenhorn",
     "countries": [
       "Switzerland"

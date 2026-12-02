@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -16.925417,
+      64.069306
+    ]
+  },
   "properties": {
     "feet": 3694,
     "meters": 1126,
+    "latitude": 64.069306,
+    "longitude": -16.925417,
     "name": "Kristínartindar",
     "regions": [
       "United Kingdom, Ireland, & Iceland",

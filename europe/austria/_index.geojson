@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.335587,
-          47.55753
+          12.346559,
+          47.559058
         ]
       },
       "properties": {
         "feet": 7641,
         "meters": 2329,
-        "latitude": 47.55753,
-        "longitude": 12.335587,
+        "latitude": 47.559058,
+        "longitude": 12.346559,
         "name": "Ackerlspitze",
         "regions": [
           "Eastern Alps",
@@ -113,15 +113,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.2,
-          46.8667
+          10.203126,
+          46.862557
         ]
       },
       "properties": {
         "feet": 10590,
         "meters": 3228,
-        "latitude": 46.8667,
-        "longitude": 10.2,
+        "latitude": 46.862557,
+        "longitude": 10.203126,
         "name": "Augstenberg",
         "regions": [
           "Northern Alps"
@@ -140,15 +140,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.952778,
-          47.024444
+          10.949861,
+          47.02125
         ]
       },
       "properties": {
         "feet": 8711,
         "meters": 2655,
-        "latitude": 47.024444,
-        "longitude": 10.952778,
+        "latitude": 47.02125,
+        "longitude": 10.949861,
         "name": "Ausserer Hahlkogel",
         "regions": [
           "Eastern Alps",
@@ -167,15 +167,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.4375,
-          47.411389
+          11.430139,
+          47.412361
         ]
       },
       "properties": {
         "feet": 9019,
         "meters": 2749,
-        "latitude": 47.411389,
-        "longitude": 11.4375,
+        "latitude": 47.412361,
+        "longitude": 11.430139,
         "name": "Birkkarspitze",
         "regions": [
           "Eastern Alps"
@@ -193,15 +193,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.81667,
-          47.0167
+          9.809583,
+          47.024583
         ]
       },
       "properties": {
         "feet": 9285,
         "meters": 2830,
-        "latitude": 47.0167,
-        "longitude": 9.81667,
+        "latitude": 47.024583,
+        "longitude": 9.809583,
         "name": "Drei Türme",
         "countries": [
           "Austria"
@@ -216,15 +216,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.82937,
-          47.118154
+          12.831145,
+          47.123659
         ]
       },
       "properties": {
         "feet": 8453,
         "meters": 2576,
-        "latitude": 47.118154,
-        "longitude": 12.82937,
+        "latitude": 47.123659,
+        "longitude": 12.831145,
         "name": "Edelweißspitze",
         "regions": [
           "Central Europe Ranges"
@@ -350,19 +350,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.276634,
-          47.790209
+          11.051227,
+          46.851997
+        ]
+      },
+      "properties": {
+        "feet": 9957,
+        "meters": 3035,
+        "latitude": 46.851997,
+        "longitude": 11.051227,
+        "name": "Festkogel",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.27094,
+          47.786459
         ]
       },
       "properties": {
         "feet": 4284,
         "meters": 1306,
-        "latitude": 47.790209,
-        "longitude": 13.276634,
+        "latitude": 47.786459,
+        "longitude": 13.27094,
         "name": "Filbling",
         "regions": [
           "Northern Alps",
           "Austrian Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.832361,
+          46.780417
+        ]
+      },
+      "properties": {
+        "feet": 11535,
+        "meters": 3516,
+        "latitude": 46.780417,
+        "longitude": 10.832361,
+        "name": "Finailspitze",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
         ],
         "countries": [
           "Austria"
@@ -539,6 +593,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.329017,
+          47.008206
+        ]
+      },
+      "properties": {
+        "feet": 8104,
+        "meters": 2470,
+        "latitude": 47.008206,
+        "longitude": 11.329017,
+        "name": "Garklerin",
+        "regions": [
+          "Eastern Alps",
+          "Stubai Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.30925,
           47.674866
         ]
@@ -645,15 +726,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.35,
-          46.6667
+          13.365139,
+          46.671839
         ]
       },
       "properties": {
         "feet": 6575,
         "meters": 2004,
-        "latitude": 46.6667,
-        "longitude": 13.35,
+        "latitude": 46.671839,
+        "longitude": 13.365139,
         "name": "Golz",
         "regions": [
           "Eastern Alps"
@@ -726,15 +807,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.5167,
-          47.35
+          11.519894,
+          47.344306
         ]
       },
       "properties": {
         "feet": 8940,
         "meters": 2725,
-        "latitude": 47.35,
-        "longitude": 11.5167,
+        "latitude": 47.344306,
+        "longitude": 11.519894,
         "name": "Grosser Bettelwurf",
         "regions": [
           "Eastern Alps"
@@ -752,15 +833,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.786884,
-          47.631966
+          12.779801,
+          47.626549
         ]
       },
       "properties": {
         "feet": 6151,
         "meters": 1864,
-        "latitude": 47.631966,
-        "longitude": 12.786884,
+        "latitude": 47.626549,
+        "longitude": 12.779801,
         "name": "Großer Bruder",
         "regions": [
           "Northern Alps",
@@ -792,6 +873,33 @@
         "regions": [
           "Northern Alps",
           "Austrian Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.062361,
+          47.716806
+        ]
+      },
+      "properties": {
+        "feet": 8251,
+        "meters": 2515,
+        "latitude": 47.716806,
+        "longitude": 14.062361,
+        "name": "Grosser Priel",
+        "regions": [
+          "Eastern Alps",
+          "Salzkammergut"
         ],
         "countries": [
           "Austria"
@@ -939,15 +1047,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.35,
-          47.1
+          12.345972,
+          47.109306
         ]
       },
       "properties": {
         "feet": 12054,
         "meters": 3674,
-        "latitude": 47.1,
-        "longitude": 12.35,
+        "latitude": 47.109306,
+        "longitude": 12.345972,
         "name": "Grossvenediger",
         "regions": [
           "Eastern Alps",
@@ -1233,15 +1341,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.3167,
-          47.0
+          13.321528,
+          47.015972
         ]
       },
       "properties": {
         "feet": 11023,
         "meters": 3360,
-        "latitude": 47.0,
-        "longitude": 13.3167,
+        "latitude": 47.015972,
+        "longitude": 13.321528,
         "name": "Hochalmspitze",
         "regions": [
           "Eastern Alps",
@@ -1310,15 +1418,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.05,
-          47.4167
+          13.062194,
+          47.420667
         ]
       },
       "properties": {
         "feet": 9649,
         "meters": 2941,
-        "latitude": 47.4167,
-        "longitude": 13.05,
+        "latitude": 47.420667,
+        "longitude": 13.062194,
         "name": "Hochkönig",
         "countries": [
           "Austria"
@@ -1333,15 +1441,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.1833,
-          46.4333
+          14.174272,
+          46.433994
         ]
       },
       "properties": {
         "feet": 7336,
         "meters": 2236,
-        "latitude": 46.4333,
-        "longitude": 14.1833,
+        "latitude": 46.433994,
+        "longitude": 14.174272,
         "name": "Hochstuhl",
         "countries": [
           "Austria",
@@ -1483,16 +1591,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.0833,
-          47.3333
+          11.071639,
+          47.348728
         ]
       },
       "properties": {
         "feet": 8733,
         "meters": 2662,
-        "latitude": 47.3333,
-        "longitude": 11.0833,
+        "latitude": 47.348728,
+        "longitude": 11.071639,
         "name": "Hohe Munde",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.022897,
+          46.764297
+        ]
+      },
+      "properties": {
+        "feet": 11338,
+        "meters": 3456,
+        "latitude": 46.764297,
+        "longitude": 11.022897,
+        "name": "Hohe Wilde",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
+        ],
         "countries": [
           "Austria"
         ],
@@ -1529,15 +1664,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8,
-          47.3
+          9.778058,
+          47.306773
         ]
       },
       "properties": {
         "feet": 6575,
         "meters": 2004,
-        "latitude": 47.3,
-        "longitude": 9.8,
+        "latitude": 47.306773,
+        "longitude": 9.778058,
         "name": "Hoher Freschen",
         "countries": [
           "Austria"
@@ -1565,6 +1700,33 @@
         "regions": [
           "Northern Alps",
           "Austrian Alps"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.064594,
+          46.979339
+        ]
+      },
+      "properties": {
+        "feet": 10535,
+        "meters": 3211,
+        "latitude": 46.979339,
+        "longitude": 11.064594,
+        "name": "Hoher Nebelkogel",
+        "regions": [
+          "Eastern Alps",
+          "Stubai Alps"
         ],
         "countries": [
           "Austria"
@@ -1633,15 +1795,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.558333,
-          47.341111
+          11.577361,
+          47.362917
         ]
       },
       "properties": {
         "feet": 7358,
         "meters": 2243,
-        "latitude": 47.341111,
-        "longitude": 11.558333,
+        "latitude": 47.362917,
+        "longitude": 11.577361,
         "name": "Hundskopf",
         "regions": [
           "Northern Alps",
@@ -1660,15 +1822,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.338954,
-          47.065832
+          11.329963,
+          47.057292
         ]
       },
       "properties": {
         "feet": 8832,
         "meters": 2692,
-        "latitude": 47.065832,
-        "longitude": 11.338954,
+        "latitude": 47.057292,
+        "longitude": 11.329963,
         "name": "Ilmspitze",
         "regions": [
           "Eastern Alps",
@@ -1994,15 +2156,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.346573,
-          46.969008
+          12.354591,
+          46.976203
         ]
       },
       "properties": {
         "feet": 10164,
         "meters": 3098,
-        "latitude": 46.969008,
-        "longitude": 12.346573,
+        "latitude": 46.976203,
+        "longitude": 12.354591,
         "name": "Lasörling",
         "regions": [
           "Northern Alps",
@@ -2021,15 +2183,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.5167,
-          47.2167
+          10.52375,
+          47.220694
         ]
       },
       "properties": {
         "feet": 9022,
         "meters": 2750,
-        "latitude": 47.2167,
-        "longitude": 10.5167,
+        "latitude": 47.220694,
+        "longitude": 10.52375,
         "name": "Leiterspitze",
         "regions": [
           "Northern Alps"
@@ -2074,15 +2236,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1167,
-          47.0833
+          11.105139,
+          47.081528
         ]
       },
       "properties": {
         "feet": 10823,
         "meters": 3299,
-        "latitude": 47.0833,
-        "longitude": 11.1167,
+        "latitude": 47.081528,
+        "longitude": 11.105139,
         "name": "Lisenser Fernerkogel",
         "regions": [
           "Eastern Alps",
@@ -2101,15 +2263,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.700753,
-          47.030258
+          12.674781,
+          47.030952
         ]
       },
       "properties": {
         "feet": 8756,
         "meters": 2669,
-        "latitude": 47.030258,
-        "longitude": 12.700753,
+        "latitude": 47.030952,
+        "longitude": 12.674781,
         "name": "Medelspitze",
         "regions": [
           "Eastern Alps",
@@ -2228,15 +2390,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.95,
-          47.13
+          10.950972,
+          47.158194
         ]
       },
       "properties": {
         "feet": 7575,
         "meters": 2309,
-        "latitude": 47.13,
-        "longitude": 10.95,
+        "latitude": 47.158194,
+        "longitude": 10.950972,
         "name": "Narrenkogel",
         "regions": [
           "Eastern Alps",
@@ -2282,15 +2444,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1667,
-          47.05
+          11.182361,
+          47.063706
         ]
       },
       "properties": {
         "feet": 10174,
         "meters": 3101,
-        "latitude": 47.05,
-        "longitude": 11.1667,
+        "latitude": 47.063706,
+        "longitude": 11.182361,
         "name": "Oestliche Knotenspitze",
         "regions": [
           "Eastern Alps"
@@ -2485,6 +2647,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.857361,
+          48.771528
+        ]
+      },
+      "properties": {
+        "feet": 4524,
+        "meters": 1379,
+        "latitude": 48.771528,
+        "longitude": 13.857361,
+        "name": "Plöckenstein",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.5693,
           46.6515
         ]
@@ -2536,15 +2721,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.5,
-          47.55
+          14.514306,
+          47.553194
         ]
       },
       "properties": {
         "feet": 6909,
         "meters": 2106,
-        "latitude": 47.55,
-        "longitude": 14.5,
+        "latitude": 47.553194,
+        "longitude": 14.514306,
         "name": "Riffel",
         "regions": [
           "Eastern Alps"
@@ -2638,15 +2823,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.13333,
-          47.25
+          10.125972,
+          47.16485
         ]
       },
       "properties": {
         "feet": 8678,
         "meters": 2645,
-        "latitude": 47.25,
-        "longitude": 9.13333,
+        "latitude": 47.16485,
+        "longitude": 10.125972,
         "name": "Roggalspitze",
         "countries": [
           "Austria"
@@ -2688,15 +2873,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.608509,
-          47.499577
+          10.614481,
+          47.501383
         ]
       },
       "properties": {
         "feet": 6926,
         "meters": 2111,
-        "latitude": 47.499577,
-        "longitude": 10.608509,
+        "latitude": 47.501383,
+        "longitude": 10.614481,
         "name": "Rote Fluh",
         "countries": [
           "Austria"
@@ -2761,15 +2946,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.1,
-          47.0833
+          9.768068,
+          47.080054
         ]
       },
       "properties": {
         "feet": 8254,
         "meters": 2516,
-        "latitude": 47.0833,
-        "longitude": 9.1,
+        "latitude": 47.080054,
+        "longitude": 9.768068,
         "name": "Saulakopf",
         "countries": [
           "Austria"
@@ -2807,15 +2992,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.463745,
-          47.739323
+          13.433472,
+          47.77625
         ]
       },
       "properties": {
         "feet": 5846,
         "meters": 1782,
-        "latitude": 47.739323,
-        "longitude": 13.463745,
+        "latitude": 47.77625,
+        "longitude": 13.433472,
         "name": "Schafberg",
         "regions": [
           "Northern Alps",
@@ -3047,15 +3232,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.937946,
-          47.457925
+          12.963085,
+          47.446675
         ]
       },
       "properties": {
         "feet": 8782,
         "meters": 2653,
-        "latitude": 47.457925,
-        "longitude": 12.937946,
+        "latitude": 47.446675,
+        "longitude": 12.963085,
         "name": "Schönfeldspitze",
         "regions": [
           "Northern Alps",
@@ -3075,15 +3260,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1,
-          47.0333
+          11.09875,
+          47.044272
         ]
       },
       "properties": {
         "feet": 11473,
         "meters": 3497,
-        "latitude": 47.0333,
-        "longitude": 11.1,
+        "latitude": 47.044272,
+        "longitude": 11.09875,
         "name": "Schrankogel",
         "regions": [
           "Eastern Alps",
@@ -3210,15 +3395,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.6,
-          47.4
+          11.604583,
+          47.412361
         ]
       },
       "properties": {
         "feet": 8064,
         "meters": 2458,
-        "latitude": 47.4,
-        "longitude": 11.6,
+        "latitude": 47.412361,
+        "longitude": 11.604583,
         "name": "Sonnjoch",
         "regions": [
           "Eastern Alps"
@@ -3289,15 +3474,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.4833,
-          47.35
+          11.487361,
+          47.346261
         ]
       },
       "properties": {
         "feet": 8599,
         "meters": 2621,
-        "latitude": 47.35,
-        "longitude": 11.4833,
+        "latitude": 47.346261,
+        "longitude": 11.487361,
         "name": "Speckkarspitze",
         "regions": [
           "Eastern Alps"
@@ -3315,15 +3500,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.4,
-          46.65
+          13.410417,
+          46.655139
         ]
       },
       "properties": {
         "feet": 6952,
         "meters": 2119,
-        "latitude": 46.65,
-        "longitude": 13.4,
+        "latitude": 46.655139,
+        "longitude": 13.410417,
         "name": "Spitzegel",
         "countries": [
           "Austria"
@@ -3420,15 +3605,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8308,
-          47.0141
+          9.838111,
+          47.01275
         ]
       },
       "properties": {
         "feet": 9245,
         "meters": 2818,
-        "latitude": 47.0141,
-        "longitude": 9.8308,
+        "latitude": 47.01275,
+        "longitude": 9.838111,
         "name": "Sulzfluh",
         "regions": [
           "Northern Alps",
@@ -3448,15 +3633,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.311944,
-          47.57
+          12.314861,
+          47.567083
         ]
       },
       "properties": {
         "feet": 7185,
         "meters": 2190,
-        "latitude": 47.57,
-        "longitude": 12.311944,
+        "latitude": 47.567083,
+        "longitude": 12.314861,
         "name": "Totenkirchl",
         "regions": [
           "Northern Alps",
@@ -3655,15 +3840,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.75,
-          47.75
+          14.742839,
+          47.753861
         ]
       },
       "properties": {
         "feet": 5807,
         "meters": 1770,
-        "latitude": 47.75,
-        "longitude": 14.75,
+        "latitude": 47.753861,
+        "longitude": 14.742839,
         "name": "Voralpe",
         "countries": [
           "Austria"
@@ -3705,16 +3890,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.811944,
-          46.989444
+          10.795138,
+          46.989583
         ]
       },
       "properties": {
         "feet": 11588,
         "meters": 3532,
-        "latitude": 46.989444,
-        "longitude": 10.811944,
+        "latitude": 46.989583,
+        "longitude": 10.795138,
         "name": "Watzespitze",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.726513,
+          46.796291
+        ]
+      },
+      "properties": {
+        "feet": 12267,
+        "meters": 3739,
+        "latitude": 46.796291,
+        "longitude": 10.726513,
+        "name": "Weisskugel",
+        "regions": [
+          "Eastern Alps",
+          "Otztal Alps"
+        ],
         "countries": [
           "Austria"
         ],
@@ -3756,15 +3968,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.4,
-          47.0667
+          12.392113,
+          47.07599
         ]
       },
       "properties": {
         "feet": 10827,
         "meters": 3300,
-        "latitude": 47.0667,
-        "longitude": 12.4,
+        "latitude": 47.07599,
+        "longitude": 12.392113,
         "name": "Weissspitze",
         "countries": [
           "Austria"
@@ -3833,15 +4045,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.899639,
-          46.884483
+          10.894039,
+          46.874328
         ]
       },
       "properties": {
         "feet": 9918,
         "meters": 3023,
-        "latitude": 46.884483,
-        "longitude": 10.899639,
+        "latitude": 46.874328,
+        "longitude": 10.894039,
         "name": "Wildes Mannle",
         "regions": [
           "Northern Alps",
@@ -3887,15 +4099,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8833,
-          46.8833
+          10.867639,
+          46.886528
         ]
       },
       "properties": {
         "feet": 12375,
         "meters": 3772,
-        "latitude": 46.8833,
-        "longitude": 10.8833,
+        "latitude": 46.886528,
+        "longitude": 10.867639,
         "name": "Wildspitze",
         "regions": [
           "Eastern Alps",
@@ -3938,15 +4150,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.15,
-          46.95
+          11.15375,
+          46.964583
         ]
       },
       "properties": {
         "feet": 11499,
         "meters": 3505,
-        "latitude": 46.95,
-        "longitude": 11.15,
+        "latitude": 46.964583,
+        "longitude": 11.15375,
         "name": "Zuckerhuetl",
         "regions": [
           "Eastern Alps",

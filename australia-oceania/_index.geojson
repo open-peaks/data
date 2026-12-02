@@ -79,15 +79,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.939805,
-          -41.717527
+          145.923833,
+          -41.723777
         ]
       },
       "properties": {
         "feet": 5114,
         "meters": 1559,
-        "latitude": -41.717527,
-        "longitude": 145.939805,
+        "latitude": -41.723777,
+        "longitude": 145.923833,
         "name": "Barn Bluff",
         "countries": [
           "Australia"
@@ -316,15 +316,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.833,
-          -37.5
+          148.568839,
+          -36.833017
         ]
       },
       "properties": {
         "feet": 3609,
         "meters": 1100,
-        "latitude": -37.5,
-        "longitude": 148.833,
+        "latitude": -36.833017,
+        "longitude": 148.568839,
         "name": "Byadbo Mountain",
         "regions": [
           "Great Dividing Range",
@@ -553,15 +553,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          131.833,
-          -22.85
+          131.827583,
+          -22.85375
         ]
       },
       "properties": {
         "feet": 3501,
         "meters": 1067,
-        "latitude": -22.85,
-        "longitude": 131.833,
+        "latitude": -22.85375,
+        "longitude": 131.827583,
         "name": "Karrinyarra (Central Mount Wedge)",
         "regions": [
           "Central Australia Ranges"
@@ -633,15 +633,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.521881,
-          -53.098147
+          73.517575,
+          -53.103564
         ]
       },
       "properties": {
         "feet": 9006,
         "meters": 2745,
-        "latitude": -53.098147,
-        "longitude": 73.521881,
+        "latitude": -53.103564,
+        "longitude": 73.517575,
         "name": "Mawson Peak",
         "countries": [
           "Australia"
@@ -736,15 +736,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.817,
-          -17.3833
+          145.81825,
+          -17.399272
         ]
       },
       "properties": {
         "feet": 5321,
         "meters": 1622,
-        "latitude": -17.3833,
-        "longitude": 145.817,
+        "latitude": -17.399272,
+        "longitude": 145.81825,
         "name": "Mount Bartle Frere",
         "regions": [
           "Great Dividing Range",
@@ -763,15 +763,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.266667,
-          -37.833333
+          146.27375,
+          -37.837917
         ]
       },
       "properties": {
         "feet": 5138,
         "meters": 1566,
-        "latitude": -37.833333,
-        "longitude": 146.266667,
+        "latitude": -37.837917,
+        "longitude": 146.27375,
         "name": "Mount Baw Baw",
         "regions": [
           "Great Dividing Range"
@@ -892,15 +892,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          147.27683,
-          -36.933685
+          147.281136,
+          -36.927157
         ]
       },
       "properties": {
         "feet": 6027,
         "meters": 1837,
-        "latitude": -36.933685,
-        "longitude": 147.27683,
+        "latitude": -36.927157,
+        "longitude": 147.281136,
         "name": "Mount Cope",
         "regions": [
           "Great Dividing Range",
@@ -995,15 +995,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.681458,
-          -37.701207
+          145.68125,
+          -37.70625
         ]
       },
       "properties": {
         "feet": 4101,
         "meters": 1250,
-        "latitude": -37.701207,
-        "longitude": 145.681458,
+        "latitude": -37.70625,
+        "longitude": 145.68125,
         "name": "Mount Donna Buang",
         "regions": [
           "Great Dividing Range"
@@ -1044,19 +1044,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          147.133333,
-          -36.9
+          147.138194,
+          -36.894028
         ]
       },
       "properties": {
         "feet": 6306,
         "meters": 1922,
-        "latitude": -36.9,
-        "longitude": 147.133333,
+        "latitude": -36.894028,
+        "longitude": 147.138194,
         "name": "Mount Feathertop",
         "regions": [
           "Great Dividing Range",
           "Victoria Alps"
+        ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.803939,
+          -37.562217
+        ]
+      },
+      "properties": {
+        "feet": 5151,
+        "meters": 1570,
+        "latitude": -37.562217,
+        "longitude": 146.803939,
+        "name": "Mount Gable End",
+        "regions": [
+          "Great Dividing Range"
         ],
         "countries": [
           "Australia"
@@ -1124,15 +1150,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.267,
-          -36.45
+          148.263649,
+          -36.456247
         ]
       },
       "properties": {
         "feet": 7310,
         "meters": 2228,
-        "latitude": -36.45,
-        "longitude": 148.267,
+        "latitude": -36.456247,
+        "longitude": 148.263649,
         "name": "Mount Kosciusko",
         "regions": [
           "Great Dividing Range",
@@ -1143,6 +1169,32 @@
         ],
         "continent": "Australia/Oceania",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.843472,
+          -24.540694
+        ]
+      },
+      "properties": {
+        "feet": 1106,
+        "meters": 337,
+        "latitude": -24.540694,
+        "longitude": 151.843472,
+        "name": "Mount Maria",
+        "regions": [
+          "Great Dividing Range"
+        ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -1339,15 +1391,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.35,
-          -36.35
+          148.353472,
+          -36.353194
         ]
       },
       "properties": {
         "feet": 6785,
         "meters": 2068,
-        "latitude": -36.35,
-        "longitude": 148.35,
+        "latitude": -36.353194,
+        "longitude": 148.353472,
         "name": "Mount Tate",
         "regions": [
           "Great Dividing Range",
@@ -1389,15 +1441,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          147.3,
-          -42.6167
+          147.231806,
+          -42.899028
         ]
       },
       "properties": {
         "feet": 4170,
         "meters": 1271,
-        "latitude": -42.6167,
-        "longitude": 147.3,
+        "latitude": -42.899028,
+        "longitude": 147.231806,
         "name": "Mount Wellington",
         "regions": [
           "Tasmania"
@@ -1415,15 +1467,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.167,
-          -36.6667
+          148.118594,
+          -36.39475
         ]
       },
       "properties": {
         "feet": 4970,
         "meters": 1515,
-        "latitude": -36.6667,
-        "longitude": 148.167,
+        "latitude": -36.39475,
+        "longitude": 148.118594,
         "name": "Mount Youngal",
         "regions": [
           "Great Dividing Range",
@@ -1550,15 +1602,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.449,
-          -37.1475
+          146.426083,
+          -37.144306
         ]
       },
       "properties": {
         "feet": 5919,
         "meters": 1804,
-        "latitude": -37.1475,
-        "longitude": 146.449,
+        "latitude": -37.144306,
+        "longitude": 146.426083,
         "name": "Mt. Buller",
         "regions": [
           "South Australia Ranges"
@@ -1603,15 +1655,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.866667,
-          -35.483333
+          148.869924,
+          -35.474567
         ]
       },
       "properties": {
         "feet": 4872,
         "meters": 1485,
-        "latitude": -35.483333,
-        "longitude": 148.866667,
+        "latitude": -35.474567,
+        "longitude": 148.869924,
         "name": "Mt Domain",
         "regions": [
           "Great Dividing Range",
@@ -2051,15 +2103,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.38,
-          -28.48
+          153.365694,
+          -28.503472
         ]
       },
       "properties": {
         "feet": 2152,
         "meters": 656,
-        "latitude": -28.48,
-        "longitude": 153.38,
+        "latitude": -28.503472,
+        "longitude": 153.365694,
         "name": "Pykie's Peak",
         "regions": [
           "Great Dividing Range",
@@ -2845,15 +2897,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.067,
-          -39.3
+          174.06325,
+          -39.29625
         ]
       },
       "properties": {
         "feet": 8261,
         "meters": 2518,
-        "latitude": -39.3,
-        "longitude": 174.067,
+        "latitude": -39.29625,
+        "longitude": 174.06325,
         "name": "Mount Egmont (Taranaki)",
         "regions": [
           "New Zealand",
@@ -2872,15 +2924,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          170.312,
-          -43.495
+          170.322417,
+          -43.489583
         ]
       },
       "properties": {
         "feet": 9311,
         "meters": 2838,
-        "latitude": -43.495,
-        "longitude": 170.312,
+        "latitude": -43.489583,
+        "longitude": 170.322417,
         "name": "Mount Green",
         "regions": [
           "New Zealand",
@@ -2899,15 +2951,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          170.178,
-          -43.559
+          170.169806,
+          -43.56025
         ]
       },
       "properties": {
         "feet": 10302,
         "meters": 3140,
-        "latitude": -43.559,
-        "longitude": 170.178,
+        "latitude": -43.56025,
+        "longitude": 170.169806,
         "name": "Mount Haast",
         "regions": [
           "New Zealand",
@@ -3089,15 +3141,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          171.5,
-          -42.9167
+          171.509861,
+          -42.911839
         ]
       },
       "properties": {
         "feet": 7464,
         "meters": 2275,
-        "latitude": -42.9167,
-        "longitude": 171.5,
+        "latitude": -42.911839,
+        "longitude": 171.509861,
         "name": "Mount Rolleston",
         "regions": [
           "New Zealand",
@@ -3116,15 +3168,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          170.15,
-          -43.5667
+          170.156806,
+          -43.565728
         ]
       },
       "properties": {
         "feet": 11476,
         "meters": 3498,
-        "latitude": -43.5667,
-        "longitude": 170.15,
+        "latitude": -43.565728,
+        "longitude": 170.156806,
         "name": "Mount Tasman",
         "regions": [
           "New Zealand",
@@ -3196,15 +3248,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          170.367,
-          -43.5167
+          170.361306,
+          -43.507394
         ]
       },
       "properties": {
         "feet": 8855,
         "meters": 2699,
-        "latitude": -43.5167,
-        "longitude": 170.367,
+        "latitude": -43.507394,
+        "longitude": 170.361306,
         "name": "Mt Aylmer",
         "regions": [
           "New Zealand",
@@ -3223,15 +3275,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          173.65,
-          -41.9833
+          173.662639,
+          -41.995972
         ]
       },
       "properties": {
         "feet": 9465,
         "meters": 2885,
-        "latitude": -41.9833,
-        "longitude": 173.65,
+        "latitude": -41.995972,
+        "longitude": 173.662639,
         "name": "Mt Tapuaenuku",
         "regions": [
           "New Zealand",
@@ -3331,15 +3383,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          175.720726,
-          -37.04796
+          175.716698,
+          -37.048099
         ]
       },
       "properties": {
         "feet": 2490,
         "meters": 759,
-        "latitude": -37.04796,
-        "longitude": 175.720726,
+        "latitude": -37.048099,
+        "longitude": 175.716698,
         "name": "The Pinnacles",
         "regions": [
           "New Zealand"
@@ -3403,15 +3455,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          143.883,
-          -6.03333
+          143.88675,
+          -6.043747
         ]
       },
       "properties": {
         "feet": 14327,
         "meters": 4367,
-        "latitude": -6.03333,
-        "longitude": 143.883,
+        "latitude": -6.043747,
+        "longitude": 143.88675,
         "name": "Mount Giluwe",
         "countries": [
           "Papua New Guinea"
@@ -3515,6 +3567,33 @@
         "name": "Mt. Hagen",
         "countries": [
           "Papua New Guinea"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          157.061806,
+          -7.989861
+        ]
+      },
+      "properties": {
+        "feet": 5577,
+        "meters": 1700,
+        "latitude": -7.989861,
+        "longitude": 157.061806,
+        "name": "Mount Rano",
+        "regions": [
+          "Melanesia",
+          "Solomon Islands"
+        ],
+        "countries": [
+          "Solomon Islands"
         ],
         "continent": "Australia/Oceania",
         "marker-size": "medium",

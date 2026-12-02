@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.011083,
+      46.070983
+    ]
+  },
   "properties": {
     "feet": 10006,
     "meters": 3050,
+    "latitude": 46.070983,
+    "longitude": 10.011083,
     "name": "Pizzo di Coca",
     "regions": [
       "Southern Alps",

@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      19.820119,
+      49.199567
+    ]
+  },
   "properties": {
     "feet": 7139,
     "meters": 2176,
+    "latitude": 49.199567,
+    "longitude": 19.820119,
     "name": "Starorobocianski Wierch",
     "regions": [
       "Eastern Europe Ranges",

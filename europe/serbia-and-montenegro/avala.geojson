@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      20.515972,
+      44.689028
+    ]
+  },
   "properties": {
     "feet": 1690,
     "meters": 515,
+    "latitude": 44.689028,
+    "longitude": 20.515972,
     "name": "Avala",
     "regions": [
       "Balkan Peninsula",

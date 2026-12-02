@@ -60,15 +60,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.56972,
-          31.5111
+          -6.444306,
+          31.509028
         ]
       },
       "properties": {
         "feet": 13346,
         "meters": 4068,
-        "latitude": 31.5111,
-        "longitude": -5.56972,
+        "latitude": 31.509028,
+        "longitude": -6.444306,
         "name": "m'goun",
         "regions": [
           "Atlas Mountains",
@@ -76,6 +76,59 @@
         ],
         "countries": [
           "Morocco",
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.947361,
+          31.036528
+        ]
+      },
+      "properties": {
+        "feet": 13396,
+        "meters": 4083,
+        "latitude": 31.036528,
+        "longitude": -7.947361,
+        "name": "Ras N'ouanoukrim",
+        "regions": [
+          "Atlas Mountains"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.947361,
+          31.036528
+        ]
+      },
+      "properties": {
+        "feet": 13415,
+        "meters": 4089,
+        "latitude": 31.036528,
+        "longitude": -7.947361,
+        "name": "Timesguida",
+        "regions": [
+          "Atlas Mountains",
+          "High Atlas"
+        ],
+        "countries": [
           "Morocco"
         ],
         "continent": "Africa",

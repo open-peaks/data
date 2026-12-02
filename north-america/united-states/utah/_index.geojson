@@ -6,15 +6,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.947878,
-          37.269331
+          -111.656528,
+          40.552083
+        ]
+      },
+      "properties": {
+        "feet": 11489,
+        "meters": 3502,
+        "latitude": 40.552083,
+        "longitude": -111.656528,
+        "name": "American Fork Twin Peaks",
+        "regions": [
+          "Rocky Mountains",
+          "Wasatch Range"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "countries": [
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.953295,
+          37.283914
         ]
       },
       "properties": {
         "feet": 5790,
         "meters": 1765,
-        "latitude": 37.269331,
-        "longitude": -112.947878,
+        "latitude": 37.283914,
+        "longitude": -112.953295,
         "name": "Angels Landing",
         "regions": [
           "Intermountain West",
@@ -96,15 +126,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.015,
-          41.6356
+          -111.696229,
+          40.489905
         ]
       },
       "properties": {
         "feet": 11101,
         "meters": 3384,
-        "latitude": 41.6356,
-        "longitude": -112.015,
+        "latitude": 40.489905,
+        "longitude": -111.696229,
         "name": "Box Elder Peak",
         "regions": [
           "Rocky Mountains",
@@ -208,15 +238,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.65,
-          41.95
+          -111.661506,
+          41.975939
         ]
       },
       "properties": {
         "feet": 9873,
         "meters": 3009,
-        "latitude": 41.95,
-        "longitude": -111.65,
+        "latitude": 41.975939,
+        "longitude": -111.661506,
         "name": "Doubletop Mountain",
         "regions": [
           "Rocky Mountains",
@@ -298,15 +328,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.54,
-          39.6958
+          -109.539969,
+          38.695669
         ]
       },
       "properties": {
         "feet": 5653,
         "meters": 1723,
-        "latitude": 39.6958,
-        "longitude": -109.54,
+        "latitude": 38.695669,
+        "longitude": -109.539969,
         "name": "Elephant Butte",
         "regions": [
           "Rocky Mountains"
@@ -507,15 +537,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.367,
-          40.7833
+          -110.372639,
+          40.775972
         ]
       },
       "properties": {
         "feet": 13528,
         "meters": 4123,
-        "latitude": 40.7833,
-        "longitude": -110.367,
+        "latitude": 40.775972,
+        "longitude": -110.372639,
         "name": "Kings Peak",
         "regions": [
           "Rocky Mountains",
@@ -623,15 +653,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.607,
-          40.7569
+          -110.594861,
+          40.757639
         ]
       },
       "properties": {
         "feet": 12219,
         "meters": 3724,
-        "latitude": 40.7569,
-        "longitude": -110.607,
+        "latitude": 40.757639,
+        "longitude": -110.594861,
         "name": "Mount Lovenia",
         "regions": [
           "Rocky Mountains",
@@ -683,15 +713,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.767,
-          40.65
+          -111.771028,
+          40.657083
         ]
       },
       "properties": {
         "feet": 9026,
         "meters": 2751,
-        "latitude": 40.65,
-        "longitude": -111.767,
+        "latitude": 40.657083,
+        "longitude": -111.771028,
         "name": "Mount Olympus",
         "regions": [
           "Rocky Mountains",
@@ -743,15 +773,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.633,
-          40.4
+          -111.646361,
+          40.390419
         ]
       },
       "properties": {
         "feet": 11749,
         "meters": 3581,
-        "latitude": 40.4,
-        "longitude": -111.633,
+        "latitude": 40.390419,
+        "longitude": -111.646361,
         "name": "Mount Timpanogos",
         "regions": [
           "Rocky Mountains",
@@ -833,15 +863,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.667,
-          41.9
+          -111.675203,
+          41.911283
         ]
       },
       "properties": {
         "feet": 9986,
         "meters": 3044,
-        "latitude": 41.9,
-        "longitude": -111.667,
+        "latitude": 41.911283,
+        "longitude": -111.675203,
         "name": "Naomi Peak",
         "regions": [
           "Rocky Mountains",
@@ -889,15 +919,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.7,
-          40.5333
+          -111.705972,
+          40.534028
         ]
       },
       "properties": {
         "feet": 11326,
         "meters": 3452,
-        "latitude": 40.5333,
-        "longitude": -111.7,
+        "latitude": 40.534028,
+        "longitude": -111.705972,
         "name": "Pfeifferhorn",
         "regions": [
           "Rocky Mountains",
@@ -1100,15 +1130,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.29955,
-          38.71659
+          -109.301911,
+          38.736729
         ]
       },
       "properties": {
         "feet": 6260,
         "meters": 1908,
-        "latitude": 38.71659,
-        "longitude": -109.29955,
+        "latitude": 38.736729,
+        "longitude": -109.301911,
         "name": "The Titan",
         "regions": [
           "Intermountain West",
