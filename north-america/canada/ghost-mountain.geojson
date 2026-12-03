@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.887083,
+      52.310139
+    ]
+  },
+  "properties": {
+    "feet": 10509,
+    "meters": 3203,
+    "latitude": 52.310139,
+    "longitude": -117.887083,
+    "name": "Ghost Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

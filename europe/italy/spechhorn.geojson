@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.00125,
+      46.012083
+    ]
+  },
+  "properties": {
+    "feet": 10463,
+    "meters": 3189,
+    "latitude": 46.012083,
+    "longitude": 8.00125,
+    "name": "Spechhorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

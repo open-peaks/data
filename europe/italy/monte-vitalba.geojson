@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.601048,
+      43.414757
+    ]
+  },
+  "properties": {
+    "feet": 2211,
+    "meters": 674,
+    "latitude": 43.414757,
+    "longitude": 10.601048,
+    "name": "Monte Vitalba",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

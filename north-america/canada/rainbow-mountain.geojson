@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.053472,
+      50.180694
+    ]
+  },
+  "properties": {
+    "feet": 7592,
+    "meters": 2314,
+    "latitude": 50.180694,
+    "longitude": -123.053472,
+    "name": "Rainbow Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.093806,
+      49.412361
+    ]
+  },
+  "properties": {
+    "feet": 4934,
+    "meters": 1504,
+    "latitude": 49.412361,
+    "longitude": -123.093806,
+    "name": "Crown Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.911528,
+      46.618583
+    ]
+  },
+  "properties": {
+    "feet": 10531,
+    "meters": 3210,
+    "latitude": 46.618583,
+    "longitude": 8.911528,
+    "name": "Piz Medel",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

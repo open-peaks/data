@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.45589,
+      10.22204
+    ]
+  },
+  "properties": {
+    "feet": 1873,
+    "meters": 571,
+    "latitude": 10.22204,
+    "longitude": 1.45589,
+    "name": "Tanatouta",
+    "countries": [
+      "Benin"
+    ],
+    "continent": "Africa",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

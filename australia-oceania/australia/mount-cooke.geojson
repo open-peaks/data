@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      116.307972,
+      -32.413761
+    ]
+  },
+  "properties": {
+    "feet": 1909,
+    "meters": 582,
+    "latitude": -32.413761,
+    "longitude": 116.307972,
+    "name": "Mount Cooke",
+    "countries": [
+      "Australia"
+    ],
+    "continent": "Australia/Oceania",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

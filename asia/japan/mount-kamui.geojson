@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.442083,
+      42.159861
+    ]
+  },
+  "properties": {
+    "feet": 1916,
+    "meters": 584,
+    "latitude": 42.159861,
+    "longitude": 139.442083,
+    "name": "Mount Kamui",
+    "countries": [
+      "Japan"
+    ],
+    "continent": "Asia",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

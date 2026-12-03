@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.706667,
+      44.453426
+    ]
+  },
+  "properties": {
+    "feet": 3839,
+    "meters": 1170,
+    "latitude": 44.453426,
+    "longitude": 5.706667,
+    "name": "Rocher d'Agnielle",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

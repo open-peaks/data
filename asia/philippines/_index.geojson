@@ -57,6 +57,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          125.217639,
+          10.285417
+        ]
+      },
+      "properties": {
+        "feet": 3100,
+        "meters": 945,
+        "latitude": 10.285417,
+        "longitude": 125.217639,
+        "name": "Cabalian Volcano",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           123.201807,
           10.764448
         ]
@@ -67,6 +90,29 @@
         "latitude": 10.764448,
         "longitude": 123.201807,
         "name": "Calaptan Peak",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.861528,
+          18.833194
+        ]
+      },
+      "properties": {
+        "feet": 2336,
+        "meters": 712,
+        "latitude": 18.833194,
+        "longitude": 121.861528,
+        "name": "Camiguin de Babuyanes",
         "countries": [
           "Philippines"
         ],
@@ -517,6 +563,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          124.05625,
+          12.76875
+        ]
+      },
+      "properties": {
+        "feet": 5135,
+        "meters": 1565,
+        "latitude": 12.76875,
+        "longitude": 124.05625,
+        "name": "Mount Bulusan",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.924028,
+          8.117083
+        ]
+      },
+      "properties": {
+        "feet": 9639,
+        "meters": 2938,
+        "latitude": 8.117083,
+        "longitude": 124.924028,
+        "name": "Mount Dulang-dulang",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           123.148764,
           9.338494
         ]
@@ -567,6 +659,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          126.182083,
+          6.740139
+        ]
+      },
+      "properties": {
+        "feet": 5315,
+        "meters": 1620,
+        "latitude": 6.740139,
+        "longitude": 126.182083,
+        "name": "Mount Hamiguitan",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.67625,
+          9.199861
+        ]
+      },
+      "properties": {
+        "feet": 4370,
+        "meters": 1332,
+        "latitude": 9.199861,
+        "longitude": 124.67625,
+        "name": "Mount Hibok-Hibok",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.011806,
+          20.466528
+        ]
+      },
+      "properties": {
+        "feet": 3310,
+        "meters": 1009,
+        "latitude": 20.466528,
+        "longitude": 122.011806,
+        "name": "Mount Iraya",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.802083,
+          7.955139
+        ]
+      },
+      "properties": {
+        "feet": 9265,
+        "meters": 2824,
+        "latitude": 7.955139,
+        "longitude": 124.802083,
+        "name": "Mount Kalatungan",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           121.365417,
           14.149417
         ]
@@ -581,6 +765,52 @@
           "Philippines",
           "Luzon"
         ],
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.911528,
+          8.140417
+        ]
+      },
+      "properties": {
+        "feet": 9511,
+        "meters": 2899,
+        "latitude": 8.140417,
+        "longitude": 124.911528,
+        "name": "Mount Kitanglad",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.787639,
+          14.012917
+        ]
+      },
+      "properties": {
+        "feet": 5066,
+        "meters": 1544,
+        "latitude": 14.012917,
+        "longitude": 122.787639,
+        "name": "Mount Labo",
         "countries": [
           "Philippines"
         ],
@@ -620,6 +850,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          123.63625,
+          8.217083
+        ]
+      },
+      "properties": {
+        "feet": 7881,
+        "meters": 2402,
+        "latitude": 8.217083,
+        "longitude": 123.63625,
+        "name": "Mount Malindang",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.013472,
+          13.241528
+        ]
+      },
+      "properties": {
+        "feet": 3796,
+        "meters": 1157,
+        "latitude": 13.241528,
+        "longitude": 122.013472,
+        "name": "Mount Malindig",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           123.235972,
           10.637083
         ]
@@ -630,6 +906,29 @@
         "latitude": 10.637083,
         "longitude": 123.235972,
         "name": "Mount Mandalagan",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.675417,
+          8.818472
+        ]
+      },
+      "properties": {
+        "feet": 6841,
+        "meters": 2085,
+        "latitude": 8.818472,
+        "longitude": 117.675417,
+        "name": "Mount Mantalingajan",
         "countries": [
           "Philippines"
         ],
@@ -777,6 +1076,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          126.224306,
+          7.443473
+        ]
+      },
+      "properties": {
+        "feet": 8760,
+        "meters": 2670,
+        "latitude": 7.443473,
+        "longitude": 126.224306,
+        "name": "Mount Tagubud",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           120.76,
           14.1078
         ]
@@ -814,6 +1136,52 @@
         "latitude": 9.242761,
         "longitude": 123.17625,
         "name": "Mount Talinis",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.120628,
+          15.48205
+        ]
+      },
+      "properties": {
+        "feet": 6683,
+        "meters": 2037,
+        "latitude": 15.48205,
+        "longitude": 120.120628,
+        "name": "Mount Tapulao",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.33375,
+          9.365972
+        ]
+      },
+      "properties": {
+        "feet": 5663,
+        "meters": 1726,
+        "latitude": 9.365972,
+        "longitude": 118.33375,
+        "name": "Mount Victoria, Palawan",
         "countries": [
           "Philippines"
         ],
@@ -1144,6 +1512,29 @@
           "Philippines",
           "Luzon"
         ],
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.603194,
+          9.792639
+        ]
+      },
+      "properties": {
+        "feet": 4252,
+        "meters": 1296,
+        "latitude": 9.792639,
+        "longitude": 118.603194,
+        "name": "Thumb Peak",
         "countries": [
           "Philippines"
         ],

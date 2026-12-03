@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.944861,
+      49.393472
+    ]
+  },
+  "properties": {
+    "feet": 4754,
+    "meters": 1449,
+    "latitude": 49.393472,
+    "longitude": -122.944861,
+    "name": "Mount Seymour",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

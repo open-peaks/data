@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.282722,
+      46.496908
+    ]
+  },
+  "properties": {
+    "feet": 10758,
+    "meters": 3279,
+    "latitude": 46.496908,
+    "longitude": 9.282722,
+    "name": "Pizzo Tambò",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

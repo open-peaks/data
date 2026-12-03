@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.583641,
+      47.053692
+    ]
+  },
+  "properties": {
+    "feet": 8527,
+    "meters": 2599,
+    "latitude": 47.053692,
+    "longitude": 9.583641,
+    "name": "Grauspitz",
+    "countries": [
+      "Switzerland",
+      "Liechtenstein"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

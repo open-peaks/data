@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.594583,
+      47.703472
+    ]
+  },
+  "properties": {
+    "feet": 6243,
+    "meters": 1903,
+    "latitude": 47.703472,
+    "longitude": 15.594583,
+    "name": "Schneealpe",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

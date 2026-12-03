@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.820607,
+      47.384892
+    ]
+  },
+  "properties": {
+    "feet": 7799,
+    "meters": 2377,
+    "latitude": 47.384892,
+    "longitude": 10.820607,
+    "name": "Gartner Wand",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -140.850583,
+      60.957939
+    ]
+  },
+  "properties": {
+    "feet": 11483,
+    "meters": 3500,
+    "latitude": 60.957939,
+    "longitude": -140.850583,
+    "name": "Mount Saskatchewan",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

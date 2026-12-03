@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.514008,
+      47.521901
+    ]
+  },
+  "properties": {
+    "feet": 6122,
+    "meters": 1866,
+    "latitude": 47.521901,
+    "longitude": 10.514008,
+    "name": "Einstein",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.042361,
+      46.510139
+    ]
+  },
+  "properties": {
+    "feet": 10184,
+    "meters": 3104,
+    "latitude": 46.510139,
+    "longitude": 10.042361,
+    "name": "Munt Cotschen",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

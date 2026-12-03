@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.371839,
+      47.626217
+    ]
+  },
+  "properties": {
+    "feet": 5135,
+    "meters": 1565,
+    "latitude": 47.626217,
+    "longitude": 11.371839,
+    "name": "Jochberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

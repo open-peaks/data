@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.392639,
+      46.660694
+    ]
+  },
+  "properties": {
+    "feet": 10089,
+    "meters": 3075,
+    "latitude": 46.660694,
+    "longitude": 10.392639,
+    "name": "Piz Starlex",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

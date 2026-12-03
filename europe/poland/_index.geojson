@@ -90,6 +90,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.804293,
+          49.678943
+        ]
+      },
+      "properties": {
+        "feet": 3264,
+        "meters": 995,
+        "latitude": 49.678943,
+        "longitude": 18.804293,
+        "name": "Czantoria Wielka",
+        "countries": [
+          "Czech Republic",
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.9167,
           53.5
         ]
@@ -276,6 +300,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.988717,
+          50.657661
+        ]
+      },
+      "properties": {
+        "feet": 2890,
+        "meters": 881,
+        "latitude": 50.657661,
+        "longitude": 15.988717,
+        "name": "Královecký Špičák",
+        "countries": [
+          "Poland",
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.909806,
           49.231278
         ]
@@ -440,6 +488,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.708122,
+          50.8646
+        ]
+      },
+      "properties": {
+        "feet": 2356,
+        "meters": 718,
+        "latitude": 50.8646,
+        "longitude": 16.708122,
+        "name": "Ślęża",
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.479906,
           49.186506
         ]
@@ -586,6 +657,30 @@
           "Carpathian Mountains"
         ],
         "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.567639,
+          50.777083
+        ]
+      },
+      "properties": {
+        "feet": 4954,
+        "meters": 1510,
+        "latitude": 50.777083,
+        "longitude": 15.567639,
+        "name": "Wielki Szyszak",
+        "countries": [
+          "Czech Republic",
           "Poland"
         ],
         "continent": "Europe",

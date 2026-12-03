@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.471861,
+      51.308161
+    ]
+  },
+  "properties": {
+    "feet": 9459,
+    "meters": 2883,
+    "latitude": 51.308161,
+    "longitude": -117.471861,
+    "name": "Mount Macdonald",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

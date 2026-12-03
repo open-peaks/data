@@ -114,6 +114,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.509583,
+          34.843306
+        ]
+      },
+      "properties": {
+        "feet": 8058,
+        "meters": 2456,
+        "latitude": 34.843306,
+        "longitude": -4.509583,
+        "name": "Tidighin",
+        "countries": [
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.947361,
           31.036528
         ]

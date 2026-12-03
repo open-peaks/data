@@ -1,0 +1,166 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.391861,
+          14.961417
+        ]
+      },
+      "properties": {
+        "feet": 8832,
+        "meters": 2692,
+        "latitude": 14.961417,
+        "longitude": -24.391861,
+        "name": "Bordeira (Fogo)",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.754861,
+          16.046806
+        ]
+      },
+      "properties": {
+        "feet": 1270,
+        "meters": 387,
+        "latitude": 16.046806,
+        "longitude": -22.754861,
+        "name": "Monte Estância",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.704583,
+          14.851528
+        ]
+      },
+      "properties": {
+        "feet": 3202,
+        "meters": 976,
+        "latitude": 14.851528,
+        "longitude": -24.704583,
+        "name": "Monte Fontainhas",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.354861,
+          16.62125
+        ]
+      },
+      "properties": {
+        "feet": 4304,
+        "meters": 1312,
+        "latitude": 16.62125,
+        "longitude": -24.354861,
+        "name": "Monte Gordo",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.909967,
+          16.820817
+        ]
+      },
+      "properties": {
+        "feet": 1329,
+        "meters": 405,
+        "latitude": 16.820817,
+        "longitude": -22.909967,
+        "name": "Monte Grande (Sal), Cape Verde",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.342453,
+          14.949964
+        ]
+      },
+      "properties": {
+        "feet": 9281,
+        "meters": 2829,
+        "latitude": 14.949964,
+        "longitude": -24.342453,
+        "name": "Pico do Fogo",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.295139,
+          17.033472
+        ]
+      },
+      "properties": {
+        "feet": 6493,
+        "meters": 1979,
+        "latitude": 17.033472,
+        "longitude": -25.295139,
+        "name": "Topo da Coroa",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -29,6 +29,123 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          73.215694,
+          37.147361
+        ]
+      },
+      "properties": {
+        "feet": 20623,
+        "meters": 6286,
+        "latitude": 37.147361,
+        "longitude": 73.215694,
+        "name": "Koh-i Belandtarin",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.983194,
+          36.17875
+        ]
+      },
+      "properties": {
+        "feet": 22451,
+        "meters": 6843,
+        "latitude": 36.17875,
+        "longitude": 70.983194,
+        "name": "Kuh-e Bandaka",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.08065,
+          35.930539
+        ]
+      },
+      "properties": {
+        "feet": 20636,
+        "meters": 6290,
+        "latitude": 35.930539,
+        "longitude": 71.08065,
+        "name": "Kuh-e Shashgal",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.442917,
+          36.775139
+        ]
+      },
+      "properties": {
+        "feet": 22641,
+        "meters": 6901,
+        "latitude": 36.775139,
+        "longitude": 72.442917,
+        "name": "Lunkho e Dosare",
+        "countries": [
+          "Pakistan",
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.901806,
+          34.03875
+        ]
+      },
+      "properties": {
+        "feet": 15600,
+        "meters": 4755,
+        "latitude": 34.03875,
+        "longitude": 69.901806,
+        "name": "Mount Sikaram",
+        "countries": [
+          "Pakistan",
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           71.828333,
           36.431667
         ]
@@ -43,6 +160,99 @@
           "Central Asia Ranges",
           "Hindu Kush"
         ],
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.880461,
+          37.097039
+        ]
+      },
+      "properties": {
+        "feet": 17667,
+        "meters": 5385,
+        "latitude": 37.097039,
+        "longitude": 73.880461,
+        "name": "Peak 5385",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.320973,
+          37.40068
+        ]
+      },
+      "properties": {
+        "feet": 17677,
+        "meters": 5388,
+        "latitude": 37.40068,
+        "longitude": 74.320973,
+        "name": "Peak 5387.7",
+        "countries": [
+          "Tajikistan",
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.918739,
+          37.028161
+        ]
+      },
+      "properties": {
+        "feet": 18737,
+        "meters": 5711,
+        "latitude": 37.028161,
+        "longitude": 72.918739,
+        "name": "Peak 5711",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.872661,
+          37.132661
+        ]
+      },
+      "properties": {
+        "feet": 18770,
+        "meters": 5721,
+        "latitude": 37.132661,
+        "longitude": 72.872661,
+        "name": "Peak 5721",
         "countries": [
           "Afghanistan"
         ],

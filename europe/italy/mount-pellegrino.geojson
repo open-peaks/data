@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.354028,
+      38.165972
+    ]
+  },
+  "properties": {
+    "feet": 1988,
+    "meters": 606,
+    "latitude": 38.165972,
+    "longitude": 13.354028,
+    "name": "Mount Pellegrino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

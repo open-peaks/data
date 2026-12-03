@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.361521,
+      42.807482
+    ]
+  },
+  "properties": {
+    "feet": 6243,
+    "meters": 1903,
+    "latitude": 42.807482,
+    "longitude": 1.361521,
+    "name": "Mont Béas",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.109306,
+      46.826944
+    ]
+  },
+  "properties": {
+    "feet": 10764,
+    "meters": 3281,
+    "latitude": 46.826944,
+    "longitude": 10.109306,
+    "name": "Piz Fliana",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

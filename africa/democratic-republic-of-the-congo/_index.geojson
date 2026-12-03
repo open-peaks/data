@@ -1,0 +1,52 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.407361,
+          -4.877914
+        ]
+      },
+      "properties": {
+        "feet": 2657,
+        "meters": 810,
+        "latitude": -4.877914,
+        "longitude": 13.407361,
+        "name": "Bouloukombo",
+        "countries": [
+          "Democratic Republic of the Congo",
+          "Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.420012,
+          -1.463463
+        ]
+      },
+      "properties": {
+        "feet": 14557,
+        "meters": 4437,
+        "latitude": -1.463463,
+        "longitude": 29.420012,
+        "name": "Mount Mikeno",
+        "countries": [
+          "Democratic Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

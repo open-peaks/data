@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -78.142361,
+          -0.484861
+        ]
+      },
+      "properties": {
+        "feet": 18891,
+        "meters": 5758,
+        "latitude": -0.484861,
+        "longitude": -78.142361,
+        "name": "Antisana volcano",
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.141,
           -0.481
         ]
@@ -128,6 +151,29 @@
           "Andes",
           "Ecuador Andes"
         ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.349583,
+          0.360417
+        ]
+      },
+      "properties": {
+        "feet": 16191,
+        "meters": 4935,
+        "latitude": 0.360417,
+        "longitude": -78.349583,
+        "name": "Cotacachi",
         "countries": [
           "Ecuador"
         ],
@@ -513,6 +559,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.327083,
+          0.034861
+        ]
+      },
+      "properties": {
+        "feet": 5600,
+        "meters": 1707,
+        "latitude": 0.034861,
+        "longitude": -91.327083,
+        "name": "Volcán Wolf",
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

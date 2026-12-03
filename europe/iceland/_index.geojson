@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -17.52125,
+          64.642917
+        ]
+      },
+      "properties": {
+        "feet": 6594,
+        "meters": 2010,
+        "latitude": 64.642917,
+        "longitude": -17.52125,
+        "name": "Bárðarbunga",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -19.06935,
           63.976939
         ]
@@ -47,6 +70,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Iceland"
         ],
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.645139,
+          65.551806
+        ]
+      },
+      "properties": {
+        "feet": 3127,
+        "meters": 953,
+        "latitude": 65.551806,
+        "longitude": -16.645139,
+        "name": "Búrfell á Mývatnsöræfum",
         "countries": [
           "Iceland"
         ],

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -10.254139,
+      52.234972
+    ]
+  },
+  "properties": {
+    "feet": 3123,
+    "meters": 952,
+    "latitude": 52.234972,
+    "longitude": -10.254139,
+    "name": "Mount Brandon",
+    "countries": [
+      "Ireland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

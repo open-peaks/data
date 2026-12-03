@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -134.382083,
+      59.039306
+    ]
+  },
+  "properties": {
+    "feet": 7631,
+    "meters": 2326,
+    "latitude": 59.039306,
+    "longitude": -134.382083,
+    "name": "Mount London",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

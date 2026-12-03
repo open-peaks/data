@@ -61,6 +61,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          48.486528,
+          34.664306
+        ]
+      },
+      "properties": {
+        "feet": 11745,
+        "meters": 3580,
+        "latitude": 34.664306,
+        "longitude": 48.486528,
+        "name": "Alvand",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           54.2065,
           34.2708
         ]
@@ -358,6 +381,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          57.27125,
+          29.511806
+        ]
+      },
+      "properties": {
+        "feet": 14764,
+        "meters": 4500,
+        "latitude": 29.511806,
+        "longitude": 57.27125,
+        "name": "Kūh-e Hezār",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.01125,
+          28.07625
+        ]
+      },
+      "properties": {
+        "feet": 11450,
+        "meters": 3490,
+        "latitude": 28.07625,
+        "longitude": 60.01125,
+        "name": "Kūh-e Zendeh",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.004028,
+          36.550417
+        ]
+      },
+      "properties": {
+        "feet": 11768,
+        "meters": 3587,
+        "latitude": 36.550417,
+        "longitude": 45.004028,
+        "name": "Kuhe Haji Ebrahim",
+        "countries": [
+          "Iran",
+          "Iraq"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           46.0,
           37.0
         ]
@@ -372,6 +465,98 @@
           "Iranian Plateau",
           "Northwest Iran Ranges"
         ],
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.381922,
+          29.695129
+        ]
+      },
+      "properties": {
+        "feet": 9514,
+        "meters": 2900,
+        "latitude": 29.695129,
+        "longitude": 52.381922,
+        "name": "Mount Derak",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.481806,
+          33.959306
+        ]
+      },
+      "properties": {
+        "feet": 11909,
+        "meters": 3630,
+        "latitude": 33.959306,
+        "longitude": 48.481806,
+        "name": "Mount Garrin",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.068194,
+          31.605972
+        ]
+      },
+      "properties": {
+        "feet": 13304,
+        "meters": 4055,
+        "latitude": 31.605972,
+        "longitude": 54.068194,
+        "name": "Mount Shir",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.134583,
+          28.600694
+        ]
+      },
+      "properties": {
+        "feet": 12930,
+        "meters": 3941,
+        "latitude": 28.600694,
+        "longitude": 61.134583,
+        "name": "Mount Taftan",
         "countries": [
           "Iran"
         ],
@@ -566,6 +751,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.077361,
+          32.364583
+        ]
+      },
+      "properties": {
+        "feet": 13848,
+        "meters": 4221,
+        "latitude": 32.364583,
+        "longitude": 50.077361,
+        "name": "Zard Kuh",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },

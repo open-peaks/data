@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.384306,
+      45.67875
+    ]
+  },
   "properties": {
     "feet": 11676,
     "meters": 3559,
+    "latitude": 45.67875,
+    "longitude": 7.384306,
     "name": "Monte Emilius",
     "regions": [
       "Southern Alps",

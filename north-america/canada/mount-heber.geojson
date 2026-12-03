@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -125.917139,
+      49.896761
+    ]
+  },
+  "properties": {
+    "feet": 5522,
+    "meters": 1683,
+    "latitude": 49.896761,
+    "longitude": -125.917139,
+    "name": "Mount Heber",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

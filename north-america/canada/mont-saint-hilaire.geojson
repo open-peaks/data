@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.164028,
+      45.556806
+    ]
+  },
+  "properties": {
+    "feet": 1339,
+    "meters": 408,
+    "latitude": 45.556806,
+    "longitude": -73.164028,
+    "name": "Mont Saint-Hilaire",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

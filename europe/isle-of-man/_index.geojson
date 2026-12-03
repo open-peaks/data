@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.669306,
+          54.149417
+        ]
+      },
+      "properties": {
+        "feet": 1585,
+        "meters": 483,
+        "latitude": 54.149417,
+        "longitude": -4.669306,
+        "name": "South Barrule",
+        "countries": [
+          "Isle of Man"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

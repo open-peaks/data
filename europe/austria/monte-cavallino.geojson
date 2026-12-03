@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.52375,
+      46.676528
+    ]
+  },
+  "properties": {
+    "feet": 8822,
+    "meters": 2689,
+    "latitude": 46.676528,
+    "longitude": 12.52375,
+    "name": "Monte Cavallino",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -2.486806,
+      54.703194
+    ]
+  },
   "properties": {
     "feet": 2902,
     "meters": 885,
+    "latitude": 54.703194,
+    "longitude": -2.486806,
     "name": "Cross Fell",
     "regions": [
       "United Kingdom, Ireland, & Iceland"

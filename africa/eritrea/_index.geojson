@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.411806,
+          14.900972
+        ]
+      },
+      "properties": {
+        "feet": 8704,
+        "meters": 2653,
+        "latitude": 14.900972,
+        "longitude": 39.411806,
+        "name": "Alil'",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.530417,
+          14.76125
+        ]
+      },
+      "properties": {
+        "feet": 9997,
+        "meters": 3047,
+        "latitude": 14.76125,
+        "longitude": 39.530417,
+        "name": "Dega",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.533472,
+          14.758472
+        ]
+      },
+      "properties": {
+        "feet": 9902,
+        "meters": 3018,
+        "latitude": 14.758472,
+        "longitude": 39.533472,
+        "name": "Emba Soira",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.414028,
+          14.847361
+        ]
+      },
+      "properties": {
+        "feet": 8642,
+        "meters": 2634,
+        "latitude": 14.847361,
+        "longitude": 39.414028,
+        "name": "Li-Aleo",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

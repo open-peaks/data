@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      86.759789,
+      28.034651
+    ]
+  },
+  "properties": {
+    "feet": 23061,
+    "meters": 7029,
+    "latitude": 28.034651,
+    "longitude": 86.759789,
+    "name": "Hungchi",
+    "countries": [
+      "China",
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

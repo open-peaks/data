@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.247083,
+      47.710972
+    ]
+  },
+  "properties": {
+    "feet": 5243,
+    "meters": 1598,
+    "latitude": 47.710972,
+    "longitude": 12.247083,
+    "name": "Spitzstein",
+    "countries": [
+      "Austria",
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

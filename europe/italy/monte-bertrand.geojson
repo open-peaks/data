@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.674406,
+      44.118039
+    ]
+  },
+  "properties": {
+    "feet": 8150,
+    "meters": 2484,
+    "latitude": 44.118039,
+    "longitude": 7.674406,
+    "name": "Monte Bertrand",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

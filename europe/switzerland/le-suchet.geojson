@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.466528,
+      46.7725
+    ]
+  },
+  "properties": {
+    "feet": 5210,
+    "meters": 1588,
+    "latitude": 46.7725,
+    "longitude": 6.466528,
+    "name": "Le Suchet",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

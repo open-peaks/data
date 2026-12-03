@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      24.584583,
+      69.819028
+    ]
+  },
+  "properties": {
+    "feet": 3360,
+    "meters": 1024,
+    "latitude": 69.819028,
+    "longitude": 24.584583,
+    "name": "Vuorji",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

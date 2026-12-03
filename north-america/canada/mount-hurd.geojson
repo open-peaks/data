@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.537083,
+      51.285139
+    ]
+  },
+  "properties": {
+    "feet": 9843,
+    "meters": 3000,
+    "latitude": 51.285139,
+    "longitude": -116.537083,
+    "name": "Mount Hurd",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

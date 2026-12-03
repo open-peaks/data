@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.949583,
+      45.91375
+    ]
+  },
+  "properties": {
+    "feet": 3599,
+    "meters": 1097,
+    "latitude": 45.91375,
+    "longitude": 8.949583,
+    "name": "Monte San Giorgio",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

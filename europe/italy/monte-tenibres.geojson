@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.972084,
+      44.283761
+    ]
+  },
+  "properties": {
+    "feet": 9944,
+    "meters": 3031,
+    "latitude": 44.283761,
+    "longitude": 6.972084,
+    "name": "Monte Tenibres",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

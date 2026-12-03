@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.169989,
+      44.691106
+    ]
+  },
+  "properties": {
+    "feet": 5577,
+    "meters": 1700,
+    "latitude": 44.691106,
+    "longitude": 9.169989,
+    "name": "Monte Ebro",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

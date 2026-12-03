@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.199194,
+      46.230739
+    ]
+  },
+  "properties": {
+    "feet": 8415,
+    "meters": 2565,
+    "latitude": 46.230739,
+    "longitude": 12.199194,
+    "name": "Mount Schiara",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

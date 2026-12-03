@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      72.877758,
+      39.342983
+    ]
+  },
+  "properties": {
+    "feet": 23406,
+    "meters": 7134,
+    "latitude": 39.342983,
+    "longitude": 72.877758,
+    "name": "Lenin Peak",
+    "countries": [
+      "Tajikistan",
+      "Kyrgyzstan",
+      "Soviet Union"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

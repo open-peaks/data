@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      35.969372,
+      35.952183
+    ]
+  },
+  "properties": {
+    "feet": 5696,
+    "meters": 1736,
+    "latitude": 35.952183,
+    "longitude": 35.969372,
+    "name": "Hazzi",
+    "countries": [
+      "Turkey",
+      "Syria"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

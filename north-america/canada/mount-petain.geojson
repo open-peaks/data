@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.185139,
+      50.544583
+    ]
+  },
+  "properties": {
+    "feet": 10486,
+    "meters": 3196,
+    "latitude": 50.544583,
+    "longitude": -115.185139,
+    "name": "Mount Pétain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

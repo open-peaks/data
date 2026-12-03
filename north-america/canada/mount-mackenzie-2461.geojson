@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.089306,
+      50.963472
+    ]
+  },
+  "properties": {
+    "feet": 8074,
+    "meters": 2461,
+    "latitude": 50.963472,
+    "longitude": -118.089306,
+    "name": "Mount Mackenzie",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

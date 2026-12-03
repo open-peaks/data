@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.751972,
+      52.776217
+    ]
+  },
+  "properties": {
+    "feet": 10610,
+    "meters": 3234,
+    "latitude": 52.776217,
+    "longitude": -119.751972,
+    "name": "Mount Mackenzie King",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

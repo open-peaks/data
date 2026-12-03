@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.831804,
+      48.677143
+    ]
+  },
+  "properties": {
+    "feet": 2408,
+    "meters": 734,
+    "latitude": 48.677143,
+    "longitude": -122.831804,
+    "name": "Mount Constitution",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

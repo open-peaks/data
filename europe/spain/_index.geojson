@@ -33,6 +33,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.325403,
+          42.951498
+        ]
+      },
+      "properties": {
+        "feet": 4948,
+        "meters": 1508,
+        "latitude": 42.951498,
+        "longitude": -2.325403,
+        "name": "Aitxuri",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.330104,
+          42.958917
+        ]
+      },
+      "properties": {
+        "feet": 5089,
+        "meters": 1551,
+        "latitude": 42.958917,
+        "longitude": -2.330104,
+        "name": "Aketegi",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.300833,
           37.067778
         ]
@@ -218,6 +264,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.482913,
+          37.80455
+        ]
+      },
+      "properties": {
+        "feet": 5725,
+        "meters": 1745,
+        "latitude": 37.80455,
+        "longitude": -3.482913,
+        "name": "Aznaitín",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.290966,
           42.838717
         ]
@@ -260,6 +329,75 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.117694,
+          42.180028
+        ]
+      },
+      "properties": {
+        "feet": 4747,
+        "meters": 1447,
+        "latitude": 42.180028,
+        "longitude": 1.117694,
+        "name": "Bony de Calama",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.597686,
+          42.264532
+        ]
+      },
+      "properties": {
+        "feet": 6932,
+        "meters": 2113,
+        "latitude": 42.264532,
+        "longitude": 1.597686,
+        "name": "Cadinell",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.545972,
+          37.223194
+        ]
+      },
+      "properties": {
+        "feet": 7113,
+        "meters": 2168,
+        "latitude": 37.223194,
+        "longitude": -2.545972,
+        "name": "Calar Alto",
         "countries": [
           "Spain"
         ],
@@ -408,6 +546,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.134823,
+          42.234871
+        ]
+      },
+      "properties": {
+        "feet": 6814,
+        "meters": 2077,
+        "latitude": 42.234871,
+        "longitude": 1.134823,
+        "name": "Cap de Boumort",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.738177,
+          42.189573
+        ]
+      },
+      "properties": {
+        "feet": 7615,
+        "meters": 2321,
+        "latitude": 42.189573,
+        "longitude": 1.738177,
+        "name": "Cap de la Gallina Pelada",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.266881,
+          42.275664
+        ]
+      },
+      "properties": {
+        "feet": 6056,
+        "meters": 1846,
+        "latitude": 42.275664,
+        "longitude": 1.266881,
+        "name": "Cap de Pla Redon",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.613845,
+          42.201231
+        ]
+      },
+      "properties": {
+        "feet": 7493,
+        "meters": 2284,
+        "latitude": 42.201231,
+        "longitude": 1.613845,
+        "name": "Cap del Verd",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.668146,
+          42.822385
+        ]
+      },
+      "properties": {
+        "feet": 7822,
+        "meters": 2384,
+        "latitude": 42.822385,
+        "longitude": -0.668146,
+        "name": "Castillo d'Acher",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -6.321879,
           42.801438
         ]
@@ -422,6 +675,52 @@
           "Iberian Peninsula",
           "Cordillera Cantabrica"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.980691,
+          40.655694
+        ]
+      },
+      "properties": {
+        "feet": 5604,
+        "meters": 1708,
+        "latitude": 40.655694,
+        "longitude": -4.980691,
+        "name": "Cerro de Gorría",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71015,
+          40.729419
+        ]
+      },
+      "properties": {
+        "feet": 4675,
+        "meters": 1425,
+        "latitude": 40.729419,
+        "longitude": -3.71015,
+        "name": "cerro de San Pedro",
         "countries": [
           "Spain"
         ],
@@ -462,6 +761,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.040531,
+          42.041339
+        ]
+      },
+      "properties": {
+        "feet": 3530,
+        "meters": 1076,
+        "latitude": 42.041339,
+        "longitude": 1.040531,
+        "name": "Cinglo Alt",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.47051,
           42.713765
         ]
@@ -476,6 +798,29 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.827973,
+          42.591521
+        ]
+      },
+      "properties": {
+        "feet": 9938,
+        "meters": 3029,
+        "latitude": 42.591521,
+        "longitude": 0.827973,
+        "name": "Comaloforno",
         "countries": [
           "Spain"
         ],
@@ -516,6 +861,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.586158,
+          40.94055
+        ]
+      },
+      "properties": {
+        "feet": 3091,
+        "meters": 942,
+        "latitude": 40.94055,
+        "longitude": 0.586158,
+        "name": "Creu de Santos",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.59793,
           43.225239
         ]
@@ -530,6 +898,29 @@
           "Iberian Peninsula",
           "Cordillera Cantabrica"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.837361,
+          28.569306
+        ]
+      },
+      "properties": {
+        "feet": 6378,
+        "meters": 1944,
+        "latitude": 28.569306,
+        "longitude": -17.837361,
+        "name": "Cumbre Vieja",
         "countries": [
           "Spain"
         ],
@@ -570,6 +961,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.97755,
+          41.153798
+        ]
+      },
+      "properties": {
+        "feet": 1722,
+        "meters": 525,
+        "latitude": 41.153798,
+        "longitude": 0.97755,
+        "name": "El Bres",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.868997,
+          42.102739
+        ]
+      },
+      "properties": {
+        "feet": 2562,
+        "meters": 781,
+        "latitude": 42.102739,
+        "longitude": 0.868997,
+        "name": "el Cogulló",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.998175,
+          42.363867
+        ]
+      },
+      "properties": {
+        "feet": 5148,
+        "meters": 1569,
+        "latitude": 42.363867,
+        "longitude": 0.998175,
+        "name": "El Cogulló",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.267096,
+          42.114005
+        ]
+      },
+      "properties": {
+        "feet": 5282,
+        "meters": 1610,
+        "latitude": 42.114005,
+        "longitude": 1.267096,
+        "name": "El Coscollet",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.778667,
+          42.147417
+        ]
+      },
+      "properties": {
+        "feet": 6824,
+        "meters": 2080,
+        "latitude": 42.147417,
+        "longitude": 1.778667,
+        "name": "El Pedró (Cercs)",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.9624,
           43.016823
         ]
@@ -584,6 +1090,52 @@
           "Iberian Peninsula",
           "Cordillera Cantabrica"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.114028,
+          39.985417
+        ]
+      },
+      "properties": {
+        "feet": 1145,
+        "meters": 349,
+        "latitude": 39.985417,
+        "longitude": 4.114028,
+        "name": "El Toro",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.505694,
+          42.417361
+        ]
+      },
+      "properties": {
+        "feet": 8176,
+        "meters": 2492,
+        "latitude": 42.417361,
+        "longitude": 0.505694,
+        "name": "El Turbón",
         "countries": [
           "Spain"
         ],
@@ -647,6 +1199,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.886903,
+          42.376739
+        ]
+      },
+      "properties": {
+        "feet": 4656,
+        "meters": 1419,
+        "latitude": 42.376739,
+        "longitude": 0.886903,
+        "name": "Els Tossalets",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.797592,
           42.945366
         ]
@@ -661,6 +1236,75 @@
           "Iberian Peninsula",
           "Cordillera Cantabrica"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.664861,
+          42.85625
+        ]
+      },
+      "properties": {
+        "feet": 2936,
+        "meters": 895,
+        "latitude": 42.85625,
+        "longitude": -1.664861,
+        "name": "Ezkaba-San Cristobal",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.520833,
+          29.120072
+        ]
+      },
+      "properties": {
+        "feet": 2201,
+        "meters": 671,
+        "latitude": 29.120072,
+        "longitude": -13.520833,
+        "name": "Famara",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.551264,
+          39.649564
+        ]
+      },
+      "properties": {
+        "feet": 2733,
+        "meters": 833,
+        "latitude": 39.649564,
+        "longitude": 2.551264,
+        "name": "Fita del Ram",
         "countries": [
           "Spain"
         ],
@@ -778,6 +1422,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.979861,
+          43.202361
+        ]
+      },
+      "properties": {
+        "feet": 3278,
+        "meters": 999,
+        "latitude": 43.202361,
+        "longitude": -2.979861,
+        "name": "Ganekogorta",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.865564,
+          43.260383
+        ]
+      },
+      "properties": {
+        "feet": 1565,
+        "meters": 477,
+        "latitude": 43.260383,
+        "longitude": -2.865564,
+        "name": "Ganguren",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.263819,
           42.771571
         ]
@@ -832,6 +1522,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.924241,
+          42.509351
+        ]
+      },
+      "properties": {
+        "feet": 9495,
+        "meters": 2894,
+        "latitude": 42.509351,
+        "longitude": 0.924241,
+        "name": "Gran Pic del Pessó",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.61154,
           28.21661
         ]
@@ -846,6 +1559,98 @@
           "Mid-Atlantic Islands",
           "Canary Islands"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.419963,
+          43.15151
+        ]
+      },
+      "properties": {
+        "feet": 4278,
+        "meters": 1304,
+        "latitude": 43.15151,
+        "longitude": -1.419963,
+        "name": "Hauza",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.152831,
+          43.170414
+        ]
+      },
+      "properties": {
+        "feet": 3527,
+        "meters": 1075,
+        "latitude": 43.170414,
+        "longitude": -2.152831,
+        "name": "Hernio",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.839861,
+          43.100972
+        ]
+      },
+      "properties": {
+        "feet": 3747,
+        "meters": 1142,
+        "latitude": 43.100972,
+        "longitude": -1.839861,
+        "name": "Irakurri",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.755694,
+          40.23875
+        ]
+      },
+      "properties": {
+        "feet": 4895,
+        "meters": 1492,
+        "latitude": 40.23875,
+        "longitude": -6.755694,
+        "name": "Jálama",
         "countries": [
           "Spain"
         ],
@@ -882,6 +1687,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.193472,
+          42.85375
+        ]
+      },
+      "properties": {
+        "feet": 5240,
+        "meters": 1597,
+        "latitude": 42.85375,
+        "longitude": -5.193472,
+        "name": "La Camperona",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.056259,
           42.039859
         ]
@@ -896,6 +1724,29 @@
           "Iberian Peninsula",
           "Sistema Iberico"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.017811,
+          41.641013
+        ]
+      },
+      "properties": {
+        "feet": 3619,
+        "meters": 1103,
+        "latitude": 41.641013,
+        "longitude": 2.017811,
+        "name": "La Mola",
         "countries": [
           "Spain"
         ],
@@ -964,6 +1815,351 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.094306,
+          40.810139
+        ]
+      },
+      "properties": {
+        "feet": 7208,
+        "meters": 2197,
+        "latitude": 40.810139,
+        "longitude": -4.094306,
+        "name": "La Pinareja",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8928,
+          42.320436
+        ]
+      },
+      "properties": {
+        "feet": 8320,
+        "meters": 2536,
+        "latitude": 42.320436,
+        "longitude": 1.8928,
+        "name": "La Tossa d'Alp",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.972356,
+          42.378464
+        ]
+      },
+      "properties": {
+        "feet": 3629,
+        "meters": 1106,
+        "latitude": 42.378464,
+        "longitude": 0.972356,
+        "name": "La Tossa",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.787636,
+          37.91295
+        ]
+      },
+      "properties": {
+        "feet": 6909,
+        "meters": 2106,
+        "latitude": 37.91295,
+        "longitude": -2.787636,
+        "name": "Las Empanadas",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.748811,
+          42.062539
+        ]
+      },
+      "properties": {
+        "feet": 4203,
+        "meters": 1281,
+        "latitude": 42.062539,
+        "longitude": 0.748811,
+        "name": "Les Forques",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.175707,
+          42.321105
+        ]
+      },
+      "properties": {
+        "feet": 6460,
+        "meters": 1969,
+        "latitude": 42.321105,
+        "longitude": 1.175707,
+        "name": "Les Piques",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.695694,
+          43.145417
+        ]
+      },
+      "properties": {
+        "feet": 3310,
+        "meters": 1009,
+        "latitude": 43.145417,
+        "longitude": -2.695694,
+        "name": "Leungane",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.792886,
+          42.139947
+        ]
+      },
+      "properties": {
+        "feet": 3688,
+        "meters": 1124,
+        "latitude": 42.139947,
+        "longitude": 0.792886,
+        "name": "Lo Puiol",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.019552,
+          42.434772
+        ]
+      },
+      "properties": {
+        "feet": 8182,
+        "meters": 2494,
+        "latitude": 42.434772,
+        "longitude": 1.019552,
+        "name": "Lo Tossal",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.952706,
+          42.146081
+        ]
+      },
+      "properties": {
+        "feet": 1693,
+        "meters": 516,
+        "latitude": 42.146081,
+        "longitude": 0.952706,
+        "name": "Lo Tossal",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.827961,
+          42.155339
+        ]
+      },
+      "properties": {
+        "feet": 2411,
+        "meters": 735,
+        "latitude": 42.155339,
+        "longitude": 0.827961,
+        "name": "Lo Tossal",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.729631,
+          42.220439
+        ]
+      },
+      "properties": {
+        "feet": 2644,
+        "meters": 806,
+        "latitude": 42.220439,
+        "longitude": 0.729631,
+        "name": "Lo Tossal",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.830439,
+          42.194389
+        ]
+      },
+      "properties": {
+        "feet": 3084,
+        "meters": 940,
+        "latitude": 42.194389,
+        "longitude": 0.830439,
+        "name": "Lo Tossal",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.721186,
+          42.196769
+        ]
+      },
+      "properties": {
+        "feet": 2431,
+        "meters": 741,
+        "latitude": 42.196769,
+        "longitude": 0.721186,
+        "name": "Lo Tossalet",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.719352,
+          42.082139
+        ]
+      },
+      "properties": {
+        "feet": 2805,
+        "meters": 855,
+        "latitude": 42.082139,
+        "longitude": 0.719352,
+        "name": "Lo Tossalet",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.7264,
           42.3507
         ]
@@ -1005,6 +2201,29 @@
           "Iberian Peninsula",
           "Cordillera Cantabrica"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.382479,
+          41.808956
+        ]
+      },
+      "properties": {
+        "feet": 5568,
+        "meters": 1697,
+        "latitude": 41.808956,
+        "longitude": 2.382479,
+        "name": "Matagalls",
         "countries": [
           "Spain"
         ],
@@ -1073,6 +2292,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.873823,
+          41.107604
+        ]
+      },
+      "properties": {
+        "feet": 3025,
+        "meters": 922,
+        "latitude": 41.107604,
+        "longitude": 0.873823,
+        "name": "Mola de Colldejou",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.839839,
           41.78731
         ]
@@ -1087,6 +2329,29 @@
           "Iberian Peninsula",
           "Sistema Iberico"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.875492,
+          42.633467
+        ]
+      },
+      "properties": {
+        "feet": 9295,
+        "meters": 2833,
+        "latitude": 42.633467,
+        "longitude": 0.875492,
+        "name": "Montardo",
         "countries": [
           "Spain"
         ],
@@ -1154,6 +2419,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.361561,
+          42.601561
+        ]
+      },
+      "properties": {
+        "feet": 9531,
+        "meters": 2905,
+        "latitude": 42.601561,
+        "longitude": 1.361561,
+        "name": "Monteixo",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.045417,
+          42.629583
+        ]
+      },
+      "properties": {
+        "feet": 3432,
+        "meters": 1046,
+        "latitude": 42.629583,
+        "longitude": -2.045417,
+        "name": "Montejurra",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.853136,
+          41.863
+        ]
+      },
+      "properties": {
+        "feet": 1883,
+        "meters": 574,
+        "latitude": 41.863,
+        "longitude": 0.853136,
+        "name": "Monteró",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.128059,
           38.806273
         ]
@@ -1164,6 +2498,52 @@
         "latitude": 38.806273,
         "longitude": 0.128059,
         "name": "Montgó",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.758576,
+          42.7854
+        ]
+      },
+      "properties": {
+        "feet": 8261,
+        "meters": 2518,
+        "latitude": 42.7854,
+        "longitude": 0.758576,
+        "name": "Montlude",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.482911,
+          42.268922
+        ]
+      },
+      "properties": {
+        "feet": 3524,
+        "meters": 1074,
+        "latitude": 42.268922,
+        "longitude": 2.482911,
+        "name": "Montmajor",
         "countries": [
           "Spain"
         ],
@@ -1230,6 +2610,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.795847,
+          42.209361
+        ]
+      },
+      "properties": {
+        "feet": 4006,
+        "meters": 1221,
+        "latitude": 42.209361,
+        "longitude": 0.795847,
+        "name": "Morral de Penafel",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.783311,
+          42.213067
+        ]
+      },
+      "properties": {
+        "feet": 3914,
+        "meters": 1193,
+        "latitude": 42.213067,
+        "longitude": 0.783311,
+        "name": "Morral del Pas de Soler",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.297944,
+          42.256833
+        ]
+      },
+      "properties": {
+        "feet": 5843,
+        "meters": 1781,
+        "latitude": 42.256833,
+        "longitude": -7.297944,
+        "name": "Mount Cabeza de Manzaneda",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.062917,
+          43.334583
+        ]
+      },
+      "properties": {
+        "feet": 1483,
+        "meters": 452,
+        "latitude": 43.334583,
+        "longitude": -3.062917,
+        "name": "Mount Serantes",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.311389,
           37.053333
         ]
@@ -1244,6 +2716,29 @@
           "Iberian Peninsula",
           "Andalucian Ranges"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.338467,
+          40.957025
+        ]
+      },
+      "properties": {
+        "feet": 2467,
+        "meters": 752,
+        "latitude": 40.957025,
+        "longitude": 0.338467,
+        "name": "Muntanya de Santa Bàrbara",
         "countries": [
           "Spain"
         ],
@@ -1392,6 +2887,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.27625,
+          43.021806
+        ]
+      },
+      "properties": {
+        "feet": 5141,
+        "meters": 1567,
+        "latitude": 43.021806,
+        "longitude": -1.27625,
+        "name": "Orzanzurieta",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.809064,
+          42.317272
+        ]
+      },
+      "properties": {
+        "feet": 6198,
+        "meters": 1889,
+        "latitude": 42.317272,
+        "longitude": 0.809064,
+        "name": "Pala del Teller",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.702108,
           42.240655
         ]
@@ -1406,6 +2947,75 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.049706,
+          42.220335
+        ]
+      },
+      "properties": {
+        "feet": 5062,
+        "meters": 1543,
+        "latitude": 42.220335,
+        "longitude": 2.049706,
+        "name": "Pedró de Tubau",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.520771,
+          42.184657
+        ]
+      },
+      "properties": {
+        "feet": 7831,
+        "meters": 2387,
+        "latitude": 42.184657,
+        "longitude": 1.520771,
+        "name": "Pedró dels Quatre Batlles",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.840469,
+          42.852939
+        ]
+      },
+      "properties": {
+        "feet": 6709,
+        "meters": 2045,
+        "latitude": 42.852939,
+        "longitude": -0.840469,
+        "name": "Peña Ezkaurre",
         "countries": [
           "Spain"
         ],
@@ -1792,6 +3402,123 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.339646,
+          42.71061
+        ]
+      },
+      "properties": {
+        "feet": 9954,
+        "meters": 3034,
+        "latitude": 42.71061,
+        "longitude": 0.339646,
+        "name": "pic de Batoua",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.27758,
+          42.711827
+        ]
+      },
+      "properties": {
+        "feet": 9360,
+        "meters": 2853,
+        "latitude": 42.711827,
+        "longitude": 1.27758,
+        "name": "Pic de Certascan",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.656978,
+          42.468067
+        ]
+      },
+      "properties": {
+        "feet": 9531,
+        "meters": 2905,
+        "latitude": 42.468067,
+        "longitude": 1.656978,
+        "name": "Pic de la Portelleta",
+        "countries": [
+          "Spain",
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.012097,
+          42.540958
+        ]
+      },
+      "properties": {
+        "feet": 9787,
+        "meters": 2983,
+        "latitude": 42.540958,
+        "longitude": 1.012097,
+        "name": "Pic de Peguera",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.384999,
+          42.51431
+        ]
+      },
+      "properties": {
+        "feet": 9150,
+        "meters": 2789,
+        "latitude": 42.51431,
+        "longitude": 1.384999,
+        "name": "Pic de Salòria",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.396551,
           42.6683
         ]
@@ -1819,6 +3546,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.879087,
+          42.452804
+        ]
+      },
+      "properties": {
+        "feet": 9032,
+        "meters": 2753,
+        "latitude": 42.452804,
+        "longitude": 0.879087,
+        "name": "Pica de Cerví",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.448753,
+          38.545939
+        ]
+      },
+      "properties": {
+        "feet": 5892,
+        "meters": 1796,
+        "latitude": 38.545939,
+        "longitude": -2.448753,
+        "name": "Pico Almenara",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.951528,
+          37.820139
+        ]
+      },
+      "properties": {
+        "feet": 6647,
+        "meters": 2026,
+        "latitude": 37.820139,
+        "longitude": -2.951528,
+        "name": "Pico Cabañas",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.9653,
           43.2753
         ]
@@ -1829,6 +3625,29 @@
         "latitude": 43.2753,
         "longitude": -4.9653,
         "name": "Pico Cotalba",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.880244,
+          41.154061
+        ]
+      },
+      "properties": {
+        "feet": 4619,
+        "meters": 1408,
+        "latitude": 41.154061,
+        "longitude": -2.880244,
+        "name": "Pico de La Bodera",
         "countries": [
           "Spain"
         ],
@@ -1920,6 +3739,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.049792,
+          42.719078
+        ]
+      },
+      "properties": {
+        "feet": 9075,
+        "meters": 2766,
+        "latitude": 42.719078,
+        "longitude": 1.049792,
+        "name": "Pico de Moredo",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.003969,
+          27.725622
+        ]
+      },
+      "properties": {
+        "feet": 4111,
+        "meters": 1253,
+        "latitude": 27.725622,
+        "longitude": -18.003969,
+        "name": "Pico de Tenerife",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.654448,
+          42.593491
+        ]
+      },
+      "properties": {
+        "feet": 10062,
+        "meters": 3067,
+        "latitude": 42.593491,
+        "longitude": 0.654448,
+        "name": "Pico de Vallibierna",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.765283,
+          42.52169
+        ]
+      },
+      "properties": {
+        "feet": 8035,
+        "meters": 2449,
+        "latitude": 42.52169,
+        "longitude": 0.765283,
+        "name": "Pico Gelada",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.993684,
           37.869527
         ]
@@ -1934,6 +3845,98 @@
           "Iberian Peninsula",
           "Andalucian Ranges"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.700056,
+          43.11725
+        ]
+      },
+      "properties": {
+        "feet": 4744,
+        "meters": 1446,
+        "latitude": 43.11725,
+        "longitude": -4.700056,
+        "name": "Pico Jano",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.466809,
+          37.725694
+        ]
+      },
+      "properties": {
+        "feet": 7103,
+        "meters": 2165,
+        "latitude": 37.725694,
+        "longitude": -3.466809,
+        "name": "Pico Mágina",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.246759,
+          39.51741
+        ]
+      },
+      "properties": {
+        "feet": 4652,
+        "meters": 1418,
+        "latitude": 39.51741,
+        "longitude": -4.246759,
+        "name": "pico Peñafiel",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.206467,
+          42.231983
+        ]
+      },
+      "properties": {
+        "feet": 6991,
+        "meters": 2131,
+        "latitude": 42.231983,
+        "longitude": -3.206467,
+        "name": "Pico San Millán",
         "countries": [
           "Spain"
         ],
@@ -2001,6 +4004,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.814564,
+          42.232239
+        ]
+      },
+      "properties": {
+        "feet": 4606,
+        "meters": 1404,
+        "latitude": 42.232239,
+        "longitude": 0.814564,
+        "name": "Pico-xic",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.265045,
           42.783811
         ]
@@ -2015,6 +4041,29 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.997179,
+          42.606259
+        ]
+      },
+      "properties": {
+        "feet": 9524,
+        "meters": 2903,
+        "latitude": 42.606259,
+        "longitude": 0.997179,
+        "name": "Pics de Bassiero",
         "countries": [
           "Spain"
         ],
@@ -2082,6 +4131,237 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.248448,
+          42.471324
+        ]
+      },
+      "properties": {
+        "feet": 7303,
+        "meters": 2226,
+        "latitude": 42.471324,
+        "longitude": 1.248448,
+        "name": "Pui d'Urdosa",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.815826,
+          42.208442
+        ]
+      },
+      "properties": {
+        "feet": 4193,
+        "meters": 1278,
+        "latitude": 42.208442,
+        "longitude": 0.815826,
+        "name": "Pui de Boix",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.054411,
+          42.110211
+        ]
+      },
+      "properties": {
+        "feet": 2238,
+        "meters": 682,
+        "latitude": 42.110211,
+        "longitude": 1.054411,
+        "name": "Pui de Juli",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.888042,
+          42.321361
+        ]
+      },
+      "properties": {
+        "feet": 4469,
+        "meters": 1362,
+        "latitude": 42.321361,
+        "longitude": 0.888042,
+        "name": "Pui de les Canals",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.994715,
+          41.888867
+        ]
+      },
+      "properties": {
+        "feet": 1749,
+        "meters": 533,
+        "latitude": 41.888867,
+        "longitude": 2.994715,
+        "name": "Puig d'Arques",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.082189,
+          42.427897
+        ]
+      },
+      "properties": {
+        "feet": 2474,
+        "meters": 754,
+        "latitude": 42.427897,
+        "longitude": 3.082189,
+        "name": "Puig d'en Jordà",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.630867,
+          42.312661
+        ]
+      },
+      "properties": {
+        "feet": 4505,
+        "meters": 1373,
+        "latitude": 42.312661,
+        "longitude": 2.630867,
+        "name": "Puig de Bassegoda",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.515285,
+          42.294452
+        ]
+      },
+      "properties": {
+        "feet": 3465,
+        "meters": 1056,
+        "latitude": 42.294452,
+        "longitude": 2.515285,
+        "name": "Puig de Bestracà",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.895189,
+          41.053579
+        ]
+      },
+      "properties": {
+        "feet": 2014,
+        "meters": 614,
+        "latitude": 41.053579,
+        "longitude": 0.895189,
+        "name": "Puig de la Cabrafiga",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.928349,
+          41.75747
+        ]
+      },
+      "properties": {
+        "feet": 1703,
+        "meters": 519,
+        "latitude": 41.75747,
+        "longitude": 2.928349,
+        "name": "Puig de les Cadiretes",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.852154,
           39.805635
         ]
@@ -2136,6 +4416,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.928472,
+          39.527083
+        ]
+      },
+      "properties": {
+        "feet": 1778,
+        "meters": 542,
+        "latitude": 39.527083,
+        "longitude": 2.928472,
+        "name": "Puig de Randa",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.185972,
+          39.455422
+        ]
+      },
+      "properties": {
+        "feet": 1673,
+        "meters": 510,
+        "latitude": 39.455422,
+        "longitude": 3.185972,
+        "name": "Puig de Sant Salvador",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.925625,
           39.842846
         ]
@@ -2150,6 +4476,52 @@
           "Iberian Peninsula",
           "Balearic Islands"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.820291,
+          39.783889
+        ]
+      },
+      "properties": {
+        "feet": 3668,
+        "meters": 1118,
+        "latitude": 39.783889,
+        "longitude": 2.820291,
+        "name": "Puig des Tossals Verds",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.965629,
+          39.901483
+        ]
+      },
+      "properties": {
+        "feet": 2749,
+        "meters": 838,
+        "latitude": 39.901483,
+        "longitude": 2.965629,
+        "name": "Puig Gros de Ternelles",
         "countries": [
           "Spain"
         ],
@@ -2190,6 +4562,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.860964,
+          39.860875
+        ]
+      },
+      "properties": {
+        "feet": 3287,
+        "meters": 1002,
+        "latitude": 39.860875,
+        "longitude": 2.860964,
+        "name": "Puig Roig",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.935674,
+          42.300622
+        ]
+      },
+      "properties": {
+        "feet": 7904,
+        "meters": 2409,
+        "latitude": 42.300622,
+        "longitude": 1.935674,
+        "name": "Puigllançada massif",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.116585,
           42.383148
         ]
@@ -2207,6 +4625,29 @@
         "countries": [
           "Spain",
           "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.581889,
+          42.114652
+        ]
+      },
+      "properties": {
+        "feet": 3369,
+        "meters": 1027,
+        "latitude": 42.114652,
+        "longitude": 2.581889,
+        "name": "Puigsallança",
+        "countries": [
+          "Spain"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -2259,6 +4700,144 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.766225,
+          42.177439
+        ]
+      },
+      "properties": {
+        "feet": 3356,
+        "meters": 1023,
+        "latitude": 42.177439,
+        "longitude": 0.766225,
+        "name": "Puny del Moro",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.974107,
+          42.307372
+        ]
+      },
+      "properties": {
+        "feet": 4856,
+        "meters": 1480,
+        "latitude": 42.307372,
+        "longitude": 0.974107,
+        "name": "Roc de Sant Aventí",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.891371,
+          41.288731
+        ]
+      },
+      "properties": {
+        "feet": 3816,
+        "meters": 1163,
+        "latitude": 41.288731,
+        "longitude": 0.891371,
+        "name": "Roca Corbatera",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.939219,
+          42.31659
+        ]
+      },
+      "properties": {
+        "feet": 3051,
+        "meters": 930,
+        "latitude": 42.31659,
+        "longitude": 0.939219,
+        "name": "Roca de Sant Isidre",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.884831,
+          42.390039
+        ]
+      },
+      "properties": {
+        "feet": 4409,
+        "meters": 1344,
+        "latitude": 42.390039,
+        "longitude": 0.884831,
+        "name": "Roca Espader",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.824714,
+          42.239567
+        ]
+      },
+      "properties": {
+        "feet": 4514,
+        "meters": 1376,
+        "latitude": 42.239567,
+        "longitude": 0.824714,
+        "name": "Rocs de la Serra",
         "countries": [
           "Spain"
         ],
@@ -2326,6 +4905,259 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.766706,
+          42.039997
+        ]
+      },
+      "properties": {
+        "feet": 5495,
+        "meters": 1675,
+        "latitude": 42.039997,
+        "longitude": 0.766706,
+        "name": "Sant Alís",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.811643,
+          41.604689
+        ]
+      },
+      "properties": {
+        "feet": 4058,
+        "meters": 1237,
+        "latitude": 41.604689,
+        "longitude": 1.811643,
+        "name": "Sant Jeroni",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.941448,
+          41.977676
+        ]
+      },
+      "properties": {
+        "feet": 4564,
+        "meters": 1391,
+        "latitude": 41.977676,
+        "longitude": 0.941448,
+        "name": "Sant Mamet",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.53289,
+          41.923261
+        ]
+      },
+      "properties": {
+        "feet": 3947,
+        "meters": 1203,
+        "latitude": 41.923261,
+        "longitude": 2.53289,
+        "name": "Sant Miquel de Solterra",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.92875,
+          42.266778
+        ]
+      },
+      "properties": {
+        "feet": 3205,
+        "meters": 977,
+        "latitude": 42.266778,
+        "longitude": 0.92875,
+        "name": "Saviner",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.844878,
+          42.058239
+        ]
+      },
+      "properties": {
+        "feet": 2851,
+        "meters": 869,
+        "latitude": 42.058239,
+        "longitude": 0.844878,
+        "name": "Serrat Alt",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.933703,
+          42.138511
+        ]
+      },
+      "properties": {
+        "feet": 1611,
+        "meters": 491,
+        "latitude": 42.138511,
+        "longitude": 0.933703,
+        "name": "Serrat de l'Aspre",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.994167,
+          42.408761
+        ]
+      },
+      "properties": {
+        "feet": 4869,
+        "meters": 1484,
+        "latitude": 42.408761,
+        "longitude": 0.994167,
+        "name": "Serrat de Pui",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.873058,
+          42.115139
+        ]
+      },
+      "properties": {
+        "feet": 2303,
+        "meters": 702,
+        "latitude": 42.115139,
+        "longitude": 0.873058,
+        "name": "Serrat del Pui",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.56542,
+          37.950139
+        ]
+      },
+      "properties": {
+        "feet": 7818,
+        "meters": 2383,
+        "latitude": 37.950139,
+        "longitude": -2.56542,
+        "name": "Sierra de La Sagra",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.763753,
+          43.370976
+        ]
+      },
+      "properties": {
+        "feet": 2244,
+        "meters": 684,
+        "latitude": 43.370976,
+        "longitude": -2.763753,
+        "name": "Sollube",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.978727,
           42.555736
         ]
@@ -2380,6 +5212,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.83875,
+          36.826528
+        ]
+      },
+      "properties": {
+        "feet": 4967,
+        "meters": 1514,
+        "latitude": 36.826528,
+        "longitude": -3.83875,
+        "name": "Tajo del Almendrón",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.17375,
+          39.865972
+        ]
+      },
+      "properties": {
+        "feet": 1457,
+        "meters": 444,
+        "latitude": 39.865972,
+        "longitude": 3.17375,
+        "name": "Talaia d'Alcúdia",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.333279,
+          39.753517
+        ]
+      },
+      "properties": {
+        "feet": 1844,
+        "meters": 562,
+        "latitude": 39.753517,
+        "longitude": 3.333279,
+        "name": "Talaia Freda",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.64257,
           28.272335
         ]
@@ -2394,6 +5295,75 @@
           "Mid-Atlantic Islands",
           "Canary Islands"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.664619,
+          39.731986
+        ]
+      },
+      "properties": {
+        "feet": 3491,
+        "meters": 1064,
+        "latitude": 39.731986,
+        "longitude": 2.664619,
+        "name": "Teix",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.393748,
+          42.345928
+        ]
+      },
+      "properties": {
+        "feet": 7178,
+        "meters": 2188,
+        "latitude": 42.345928,
+        "longitude": -6.393748,
+        "name": "Teleno",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.19947,
+          42.680028
+        ]
+      },
+      "properties": {
+        "feet": 9360,
+        "meters": 2853,
+        "latitude": 42.680028,
+        "longitude": -0.19947,
+        "name": "Tendeñera",
         "countries": [
           "Spain"
         ],
@@ -2501,6 +5471,29 @@
           "Iberian Peninsula",
           "Castile Ranges"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.845972,
+          36.819028
+        ]
+      },
+      "properties": {
+        "feet": 4380,
+        "meters": 1335,
+        "latitude": 36.819028,
+        "longitude": -3.845972,
+        "name": "Torre del Almendrón",
         "countries": [
           "Spain"
         ],
@@ -2703,6 +5696,581 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.214839,
+          42.408869
+        ]
+      },
+      "properties": {
+        "feet": 7999,
+        "meters": 2438,
+        "latitude": 42.408869,
+        "longitude": 1.214839,
+        "name": "Torreta de l'Orri",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.53047,
+          40.61378
+        ]
+      },
+      "properties": {
+        "feet": 2503,
+        "meters": 763,
+        "latitude": 40.61378,
+        "longitude": 0.53047,
+        "name": "torreta de Montsià",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.977167,
+          42.373639
+        ]
+      },
+      "properties": {
+        "feet": 4206,
+        "meters": 1282,
+        "latitude": 42.373639,
+        "longitude": 0.977167,
+        "name": "Tossal de Beranui",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.762167,
+          42.366403
+        ]
+      },
+      "properties": {
+        "feet": 4321,
+        "meters": 1317,
+        "latitude": 42.366403,
+        "longitude": 0.762167,
+        "name": "Tossal de Cabosi",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.859472,
+          42.189794
+        ]
+      },
+      "properties": {
+        "feet": 2628,
+        "meters": 801,
+        "latitude": 42.189794,
+        "longitude": 0.859472,
+        "name": "Tossal de Farga",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.734273,
+          42.128278
+        ]
+      },
+      "properties": {
+        "feet": 2848,
+        "meters": 868,
+        "latitude": 42.128278,
+        "longitude": 0.734273,
+        "name": "Tossal de l'Aleixó",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.004333,
+          41.326143
+        ]
+      },
+      "properties": {
+        "feet": 3940,
+        "meters": 1201,
+        "latitude": 41.326143,
+        "longitude": 1.004333,
+        "name": "Tossal de la Baltasana",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.034559,
+          42.135261
+        ]
+      },
+      "properties": {
+        "feet": 2201,
+        "meters": 671,
+        "latitude": 42.135261,
+        "longitude": 1.034559,
+        "name": "Tossal de la Collada",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.844792,
+          42.037961
+        ]
+      },
+      "properties": {
+        "feet": 4639,
+        "meters": 1414,
+        "latitude": 42.037961,
+        "longitude": 0.844792,
+        "name": "Tossal de la Cova dels Pobres",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.182192,
+          42.164044
+        ]
+      },
+      "properties": {
+        "feet": 4442,
+        "meters": 1354,
+        "latitude": 42.164044,
+        "longitude": 1.182192,
+        "name": "Tossal de la Devesa",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.828253,
+          42.276786
+        ]
+      },
+      "properties": {
+        "feet": 3944,
+        "meters": 1202,
+        "latitude": 42.276786,
+        "longitude": 0.828253,
+        "name": "Tossal de la Marina",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.938275,
+          42.022149
+        ]
+      },
+      "properties": {
+        "feet": 5499,
+        "meters": 1676,
+        "latitude": 42.022149,
+        "longitude": 0.938275,
+        "name": "Tossal de les Torretes",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.86655,
+          42.395061
+        ]
+      },
+      "properties": {
+        "feet": 4180,
+        "meters": 1274,
+        "latitude": 42.395061,
+        "longitude": 0.86655,
+        "name": "Tossal de Montarroi",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.8389,
+          42.388139
+        ]
+      },
+      "properties": {
+        "feet": 5010,
+        "meters": 1527,
+        "latitude": 42.388139,
+        "longitude": 0.8389,
+        "name": "Tossal de Prat d'Hort",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.803297,
+          42.28382
+        ]
+      },
+      "properties": {
+        "feet": 3360,
+        "meters": 1024,
+        "latitude": 42.28382,
+        "longitude": 0.803297,
+        "name": "Tossal de Torogó",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.828642,
+          42.393847
+        ]
+      },
+      "properties": {
+        "feet": 4951,
+        "meters": 1509,
+        "latitude": 42.393847,
+        "longitude": 0.828642,
+        "name": "Tossal de Tous",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.840522,
+          42.16925
+        ]
+      },
+      "properties": {
+        "feet": 2336,
+        "meters": 712,
+        "latitude": 42.16925,
+        "longitude": 0.840522,
+        "name": "Tossal de Velart",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.018985,
+          42.277833
+        ]
+      },
+      "properties": {
+        "feet": 3199,
+        "meters": 975,
+        "latitude": 42.277833,
+        "longitude": 1.018985,
+        "name": "Tossal del Cap",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.801321,
+          42.150656
+        ]
+      },
+      "properties": {
+        "feet": 3442,
+        "meters": 1049,
+        "latitude": 42.150656,
+        "longitude": 0.801321,
+        "name": "Tossal del Castell",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.008439,
+          42.274539
+        ]
+      },
+      "properties": {
+        "feet": 3340,
+        "meters": 1018,
+        "latitude": 42.274539,
+        "longitude": 1.008439,
+        "name": "Tossal del Graell",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.915569,
+          42.392878
+        ]
+      },
+      "properties": {
+        "feet": 5138,
+        "meters": 1566,
+        "latitude": 42.392878,
+        "longitude": 0.915569,
+        "name": "Tossal del Portell",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.971922,
+          42.388011
+        ]
+      },
+      "properties": {
+        "feet": 4032,
+        "meters": 1229,
+        "latitude": 42.388011,
+        "longitude": 0.971922,
+        "name": "Tossal dels Moros",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.930881,
+          42.341561
+        ]
+      },
+      "properties": {
+        "feet": 3409,
+        "meters": 1039,
+        "latitude": 42.341561,
+        "longitude": 0.930881,
+        "name": "Tossal Gros",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.802928,
+          42.219539
+        ]
+      },
+      "properties": {
+        "feet": 4360,
+        "meters": 1329,
+        "latitude": 42.219539,
+        "longitude": 0.802928,
+        "name": "Tossal Ras",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.740411,
+          42.136431
+        ]
+      },
+      "properties": {
+        "feet": 2808,
+        "meters": 856,
+        "latitude": 42.136431,
+        "longitude": 0.740411,
+        "name": "Tossalet del Morral",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.48157,
           37.07819
         ]
@@ -2717,6 +6285,190 @@
           "Iberian Peninsula",
           "Andalucian Ranges"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.875545,
+          42.743002
+        ]
+      },
+      "properties": {
+        "feet": 8320,
+        "meters": 2536,
+        "latitude": 42.743002,
+        "longitude": 0.875545,
+        "name": "tuc dera Pincèla",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.877048,
+          42.781107
+        ]
+      },
+      "properties": {
+        "feet": 8314,
+        "meters": 2534,
+        "latitude": 42.781107,
+        "longitude": 0.877048,
+        "name": "tuc des Armèros",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.680134,
+          42.668739
+        ]
+      },
+      "properties": {
+        "feet": 8848,
+        "meters": 2697,
+        "latitude": 42.668739,
+        "longitude": 0.680134,
+        "name": "Tuca Blanca de Pomèro",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.091361,
+          42.18
+        ]
+      },
+      "properties": {
+        "feet": 3970,
+        "meters": 1210,
+        "latitude": 42.18,
+        "longitude": 1.091361,
+        "name": "Turó de l'Espluga Redona",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.434952,
+          41.776627
+        ]
+      },
+      "properties": {
+        "feet": 5597,
+        "meters": 1706,
+        "latitude": 41.776627,
+        "longitude": 2.434952,
+        "name": "Turó de l'Home",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.857533,
+          42.307975
+        ]
+      },
+      "properties": {
+        "feet": 5190,
+        "meters": 1582,
+        "latitude": 42.307975,
+        "longitude": 0.857533,
+        "name": "Turó de la Guàrdia",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.992492,
+          42.275933
+        ]
+      },
+      "properties": {
+        "feet": 3579,
+        "meters": 1091,
+        "latitude": 42.275933,
+        "longitude": 0.992492,
+        "name": "Turó de la Llosa",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.816862,
+          42.902145
+        ]
+      },
+      "properties": {
+        "feet": 6368,
+        "meters": 1941,
+        "latitude": 42.902145,
+        "longitude": -0.816862,
+        "name": "Txamantxoia",
         "countries": [
           "Spain"
         ],
@@ -2757,6 +6509,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.51375,
+          43.090139
+        ]
+      },
+      "properties": {
+        "feet": 3665,
+        "meters": 1117,
+        "latitude": 43.090139,
+        "longitude": -2.51375,
+        "name": "Udalatx",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.645497,
+          43.128144
+        ]
+      },
+      "properties": {
+        "feet": 3064,
+        "meters": 934,
+        "latitude": 43.128144,
+        "longitude": -2.645497,
+        "name": "Untxillaitz",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.878485,
           42.01144
         ]
@@ -2771,6 +6569,52 @@
           "Iberian Peninsula",
           "Sistema Iberico"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.487288,
+          43.201356
+        ]
+      },
+      "properties": {
+        "feet": 2602,
+        "meters": 793,
+        "latitude": 43.201356,
+        "longitude": -2.487288,
+        "name": "Urko",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.837361,
+          28.569306
+        ]
+      },
+      "properties": {
+        "feet": 6378,
+        "meters": 1944,
+        "latitude": 28.569306,
+        "longitude": -17.837361,
+        "name": "Volcán de la Deseada",
         "countries": [
           "Spain"
         ],
@@ -2838,6 +6682,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.636291,
+          42.285919
+        ]
+      },
+      "properties": {
+        "feet": 8691,
+        "meters": 2649,
+        "latitude": 42.285919,
+        "longitude": 1.636291,
+        "name": "Vulturó",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.054775,
           42.993251
         ]
@@ -2852,6 +6719,29 @@
           "Iberian Peninsula",
           "Cordillera Cantabrica"
         ],
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.415417,
+          43.134028
+        ]
+      },
+      "properties": {
+        "feet": 4383,
+        "meters": 1336,
+        "latitude": 43.134028,
+        "longitude": -3.415417,
+        "name": "Zalama",
         "countries": [
           "Spain"
         ],

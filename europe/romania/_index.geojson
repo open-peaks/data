@@ -169,6 +169,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.589417,
+          45.462139
+        ]
+      },
+      "properties": {
+        "feet": 4987,
+        "meters": 1520,
+        "latitude": 45.462139,
+        "longitude": 25.589417,
+        "name": "Clăbucetul Taurului",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.4854,
           45.427
         ]
@@ -300,6 +323,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.211564,
+          45.527047
+        ]
+      },
+      "properties": {
+        "feet": 7343,
+        "meters": 2238,
+        "latitude": 45.527047,
+        "longitude": 25.211564,
+        "name": "La Om",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.736211,
           45.599439
         ]
@@ -395,6 +441,29 @@
           "Eastern Europe Ranges",
           "Transylvanian Alps"
         ],
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.539306,
+          45.340417
+        ]
+      },
+      "properties": {
+        "feet": 8264,
+        "meters": 2519,
+        "latitude": 45.340417,
+        "longitude": 23.539306,
+        "name": "Parângu Mare",
         "countries": [
           "Romania"
         ],

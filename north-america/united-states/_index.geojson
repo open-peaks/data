@@ -36,6 +36,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -141.899139,
+          61.364883
+        ]
+      },
+      "properties": {
+        "feet": 14442,
+        "meters": 4402,
+        "latitude": 61.364883,
+        "longitude": -141.899139,
+        "name": "Aello Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -163.150694,
+          55.422917
+        ]
+      },
+      "properties": {
+        "feet": 1601,
+        "meters": 488,
+        "latitude": 55.422917,
+        "longitude": -163.150694,
+        "name": "Amak Volcano",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -158.208889,
           56.905833
         ]
@@ -55,6 +107,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.240417,
+          61.750094
+        ]
+      },
+      "properties": {
+        "feet": 13862,
+        "meters": 4225,
+        "latitude": 61.750094,
+        "longitude": -143.240417,
+        "name": "Atna Peaks",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.429306,
+          59.36125
+        ]
+      },
+      "properties": {
+        "feet": 4134,
+        "meters": 1260,
+        "latitude": 59.36125,
+        "longitude": -153.429306,
+        "name": "Augustine Volcano",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -270,6 +374,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -161.31125,
+          68.495383
+        ]
+      },
+      "properties": {
+        "feet": 4249,
+        "meters": 1295,
+        "latitude": 68.495383,
+        "longitude": -161.31125,
+        "name": "Copter Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.147583,
+          61.466242
+        ]
+      },
+      "properties": {
+        "feet": 6955,
+        "meters": 2120,
+        "latitude": 61.466242,
+        "longitude": -143.147583,
+        "name": "Fireweed Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.195452,
           61.744653
         ]
@@ -330,6 +486,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -178.794583,
+          51.788472
+        ]
+      },
+      "properties": {
+        "feet": 5161,
+        "meters": 1573,
+        "latitude": 51.788472,
+        "longitude": -178.794583,
+        "name": "Gareloi Volcano",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -154.173889,
           61.659084
         ]
@@ -349,6 +531,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.111528,
+          52.07625
+        ]
+      },
+      "properties": {
+        "feet": 5709,
+        "meters": 1740,
+        "latitude": 52.07625,
+        "longitude": -176.111528,
+        "name": "Great Sitkin Volcano",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -539,6 +747,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -166.911537,
+          53.886457
+        ]
+      },
+      "properties": {
+        "feet": 5906,
+        "meters": 1800,
+        "latitude": 53.886457,
+        "longitude": -166.911537,
+        "name": "Makushin Volcano",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -148.885139,
           61.603517
         ]
@@ -629,6 +863,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -165.985417,
+          54.133194
+        ]
+      },
+      "properties": {
+        "feet": 4275,
+        "meters": 1303,
+        "latitude": 54.133194,
+        "longitude": -165.985417,
+        "name": "Mount Akutan",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.277694,
           60.134828
         ]
@@ -678,6 +938,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -171.255417,
+          52.497917
+        ]
+      },
+      "properties": {
+        "feet": 3497,
+        "meters": 1066,
+        "latitude": 52.497917,
+        "longitude": -171.255417,
+        "name": "Mount Amukta",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -771,6 +1057,136 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.05775,
+          52.891261
+        ]
+      },
+      "properties": {
+        "feet": 5315,
+        "meters": 1620,
+        "latitude": 52.891261,
+        "longitude": -170.05775,
+        "name": "Mount Carlisle",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -144.911417,
+          69.277917
+        ]
+      },
+      "properties": {
+        "feet": 9019,
+        "meters": 2749,
+        "latitude": 69.277917,
+        "longitude": -144.911417,
+        "name": "Mount Chamberlin",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.991528,
+          57.133472
+        ]
+      },
+      "properties": {
+        "feet": 7001,
+        "meters": 2134,
+        "latitude": 57.133472,
+        "longitude": -156.991528,
+        "name": "Mount Chiginagak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -141.715139,
+          61.418472
+        ]
+      },
+      "properties": {
+        "feet": 15636,
+        "meters": 4766,
+        "latitude": 61.418472,
+        "longitude": -141.715139,
+        "name": "Mount Churchill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.946528,
+          52.822917
+        ]
+      },
+      "properties": {
+        "feet": 5676,
+        "meters": 1730,
+        "latitude": 52.822917,
+        "longitude": -169.946528,
+        "name": "Mount Cleveland",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -960,6 +1376,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -131.900694,
+          56.753472
+        ]
+      },
+      "properties": {
+        "feet": 5007,
+        "meters": 1526,
+        "latitude": 56.753472,
+        "longitude": -131.900694,
+        "name": "Mount Gallatin",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -147.985972,
           61.327361
         ]
@@ -979,6 +1422,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.08875,
+          62.131806
+        ]
+      },
+      "properties": {
+        "feet": 9039,
+        "meters": 2755,
+        "latitude": 62.131806,
+        "longitude": -143.08875,
+        "name": "Mount Gordon",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.092361,
+          58.352361
+        ]
+      },
+      "properties": {
+        "feet": 7657,
+        "meters": 2334,
+        "latitude": 58.352361,
+        "longitude": -155.092361,
+        "name": "Mount Griggs",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1020,6 +1515,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -130.286528,
+          55.750972
+        ]
+      },
+      "properties": {
+        "feet": 6119,
+        "meters": 1865,
+        "latitude": 55.750972,
+        "longitude": -130.286528,
+        "name": "Mount Hayford",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -141.0614,
           60.7036
         ]
@@ -1042,6 +1563,33 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.071233,
+          60.319744
+        ]
+      },
+      "properties": {
+        "feet": 14951,
+        "meters": 4557,
+        "latitude": 60.319744,
+        "longitude": -139.071233,
+        "name": "Mount Hubbard",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -1110,6 +1658,111 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -154.965028,
+          67.412683
+        ]
+      },
+      "properties": {
+        "feet": 8278,
+        "meters": 2523,
+        "latitude": 67.412683,
+        "longitude": -154.965028,
+        "name": "Mount Igikpak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.091583,
+          60.031867
+        ]
+      },
+      "properties": {
+        "feet": 10016,
+        "meters": 3053,
+        "latitude": 60.031867,
+        "longitude": -153.091583,
+        "name": "Mount Iliamna",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.620194,
+          62.023314
+        ]
+      },
+      "properties": {
+        "feet": 13422,
+        "meters": 4091,
+        "latitude": 62.023314,
+        "longitude": -143.620194,
+        "name": "Mount Jarvis",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.053928,
+          59.994439
+        ]
+      },
+      "properties": {
+        "feet": 8422,
+        "meters": 2567,
+        "latitude": 59.994439,
+        "longitude": -139.053928,
+        "name": "Mount Jetté",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -134.407528,
           58.319539
         ]
@@ -1128,6 +1781,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.165139,
+          51.924306
+        ]
+      },
+      "properties": {
+        "feet": 4288,
+        "meters": 1307,
+        "latitude": 51.924306,
+        "longitude": -177.165139,
+        "name": "Mount Kanaga",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1199,6 +1878,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -144.641917,
+          63.239294
+        ]
+      },
+      "properties": {
+        "feet": 10299,
+        "meters": 3139,
+        "latitude": 63.239294,
+        "longitude": -144.641917,
+        "name": "Mount Kimball (Alaska)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -147.751528,
           61.437606
         ]
@@ -1218,6 +1923,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.231404,
+          60.115617
+        ]
+      },
+      "properties": {
+        "feet": 4820,
+        "meters": 1469,
+        "latitude": 60.115617,
+        "longitude": -149.231404,
+        "name": "Mount Mary",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1315,6 +2046,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -176.741861,
+          51.93705
+        ]
+      },
+      "properties": {
+        "feet": 3924,
+        "meters": 1196,
+        "latitude": 51.93705,
+        "longitude": -176.741861,
+        "name": "Mount Moffett",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -141.101417,
+          61.522039
+        ]
+      },
+      "properties": {
+        "feet": 13435,
+        "meters": 4095,
+        "latitude": 61.522039,
+        "longitude": -141.101417,
+        "name": "Mount Natazhat",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -161.89375,
+          55.417361
+        ]
+      },
+      "properties": {
+        "feet": 8264,
+        "meters": 2519,
+        "latitude": 55.417361,
+        "longitude": -161.89375,
+        "name": "Mount Pavlof",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.713,
           63.4125
         ]
@@ -1363,6 +2172,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -163.590816,
+          54.80041
+        ]
+      },
+      "properties": {
+        "feet": 6138,
+        "meters": 1871,
+        "latitude": 54.80041,
+        "longitude": -163.590816,
+        "name": "Mount Roundtop",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.884917,
+          62.798206
+        ]
+      },
+      "properties": {
+        "feet": 11670,
+        "meters": 3557,
+        "latitude": 62.798206,
+        "longitude": -151.884917,
+        "name": "Mount Russell",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1434,6 +2295,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -139.199306,
+          60.087639
+        ]
+      },
+      "properties": {
+        "feet": 10335,
+        "meters": 3150,
+        "latitude": 60.087639,
+        "longitude": -139.199306,
+        "name": "Mount Seattle",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -163.970694,
+          54.755417
+        ]
+      },
+      "properties": {
+        "feet": 9373,
+        "meters": 2857,
+        "latitude": 54.755417,
+        "longitude": -163.970694,
+        "name": "Mount Shishaldin",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -145.607,
           63.4898
         ]
@@ -1453,6 +2367,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.251528,
+          61.29875
+        ]
+      },
+      "properties": {
+        "feet": 11070,
+        "meters": 3374,
+        "latitude": 61.29875,
+        "longitude": -152.251528,
+        "name": "Mount Spurr",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.695142,
+          60.653325
+        ]
+      },
+      "properties": {
+        "feet": 11191,
+        "meters": 3411,
+        "latitude": 60.653325,
+        "longitude": -143.695142,
+        "name": "Mount Tom White",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -2084,6 +3050,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -142.868194,
+          61.743783
+        ]
+      },
+      "properties": {
+        "feet": 13845,
+        "meters": 4220,
+        "latitude": 61.743783,
+        "longitude": -142.868194,
+        "name": "Regal Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.496806,
           61.245417
         ]
@@ -2264,6 +3256,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -178.144028,
+          51.883194
+        ]
+      },
+      "properties": {
+        "feet": 5925,
+        "meters": 1806,
+        "latitude": 51.883194,
+        "longitude": -178.144028,
+        "name": "Tanaga",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.259361,
           60.183639
         ]
@@ -2346,6 +3364,32 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -141.785972,
+          61.327339
+        ]
+      },
+      "properties": {
+        "feet": 14469,
+        "meters": 4410,
+        "latitude": 61.327339,
+        "longitude": -141.785972,
+        "name": "University Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Alaska"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -2709,6 +3753,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.599419,
+          31.964661
+        ]
+      },
+      "properties": {
+        "feet": 6880,
+        "meters": 2097,
+        "latitude": 31.964661,
+        "longitude": -111.599419,
+        "name": "Kitt Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.304528,
+          31.41315
+        ]
+      },
+      "properties": {
+        "feet": 9446,
+        "meters": 2879,
+        "latitude": 31.41315,
+        "longitude": -110.304528,
+        "name": "Miller Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.562659,
           33.906005
         ]
@@ -2809,6 +3905,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.260781,
+          33.073811
+        ]
+      },
+      "properties": {
+        "feet": 8291,
+        "meters": 2527,
+        "latitude": 33.073811,
+        "longitude": -110.260781,
+        "name": "Mount Turnbull",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3041,6 +4163,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.375139,
+          36.860939
+        ]
+      },
+      "properties": {
+        "feet": 13182,
+        "meters": 4018,
+        "latitude": 36.860939,
+        "longitude": -118.375139,
+        "name": "Acrodectes Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.815694,
           38.457361
         ]
@@ -3090,6 +4238,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.227083,
+          37.464861
+        ]
+      },
+      "properties": {
+        "feet": 6880,
+        "meters": 2097,
+        "latitude": 37.464861,
+        "longitude": -119.227083,
+        "name": "Balloon Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3341,6 +4515,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.325861,
+          34.137139
+        ]
+      },
+      "properties": {
+        "feet": 1821,
+        "meters": 555,
+        "latitude": 34.137139,
+        "longitude": -118.325861,
+        "name": "Cahuenga Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.124028,
           37.747639
         ]
@@ -3581,6 +4781,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.031861,
+          32.812661
+        ]
+      },
+      "properties": {
+        "feet": 1594,
+        "meters": 486,
+        "latitude": 32.812661,
+        "longitude": -117.031861,
+        "name": "Cowles Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.606694,
+          32.946839
+        ]
+      },
+      "properties": {
+        "feet": 6516,
+        "meters": 1986,
+        "latitude": 32.946839,
+        "longitude": -116.606694,
+        "name": "Cuyamaca Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.945552,
           34.290938
         ]
@@ -3810,6 +5062,32 @@
         "countries": [
           "United States",
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.287139,
+          39.198439
+        ]
+      },
+      "properties": {
+        "feet": 9006,
+        "meters": 2745,
+        "latitude": 39.198439,
+        "longitude": -120.287139,
+        "name": "Granite Chief",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -4147,6 +5425,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -121.844139,
+          37.111139
+        ]
+      },
+      "properties": {
+        "feet": 3789,
+        "meters": 1155,
+        "latitude": 37.111139,
+        "longitude": -121.844139,
+        "name": "Loma Prieta",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.224,
           36.5617
         ]
@@ -4257,6 +5561,32 @@
         "countries": [
           "United States",
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.394583,
+          37.635061
+        ]
+      },
+      "properties": {
+        "feet": 11703,
+        "meters": 3567,
+        "latitude": 37.635061,
+        "longitude": -119.394583,
+        "name": "Merced Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -4467,6 +5797,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.446694,
+          36.833161
+        ]
+      },
+      "properties": {
+        "feet": 12861,
+        "meters": 3920,
+        "latitude": 36.833161,
+        "longitude": -118.446694,
+        "name": "Mount Clarence King",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -4954,6 +6310,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.779861,
+          37.511439
+        ]
+      },
+      "properties": {
+        "feet": 12992,
+        "meters": 3960,
+        "latitude": 37.511439,
+        "longitude": -118.779861,
+        "name": "Mount Morgan",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.291253,
           36.564743
         ]
@@ -5066,6 +6448,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.633411,
+          38.669194
+        ]
+      },
+      "properties": {
+        "feet": 4327,
+        "meters": 1319,
+        "latitude": 38.669194,
+        "longitude": -122.633411,
+        "name": "Mount Saint Helena",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -5669,6 +7077,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.264306,
+          37.48125
+        ]
+      },
+      "properties": {
+        "feet": 7808,
+        "meters": 2380,
+        "latitude": 37.48125,
+        "longitude": -119.264306,
+        "name": "Piyau Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.625562,
           37.140542
         ]
@@ -5759,6 +7193,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -116.241417,
+          34.005672
+        ]
+      },
+      "properties": {
+        "feet": 5814,
+        "meters": 1772,
+        "latitude": 34.005672,
+        "longitude": -116.241417,
+        "name": "Quail Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.987,
           38.7141
         ]
@@ -5778,6 +7238,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.869444,
+          37.507417
+        ]
+      },
+      "properties": {
+        "feet": 13166,
+        "meters": 4013,
+        "latitude": 37.507417,
+        "longitude": -118.869444,
+        "name": "Red Slate Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -5879,6 +7365,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.931861,
+          34.120439
+        ]
+      },
+      "properties": {
+        "feet": 3114,
+        "meters": 949,
+        "latitude": 34.120439,
+        "longitude": -118.931861,
+        "name": "Sandstone Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.533,
           33.7103
         ]
@@ -5953,6 +7465,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.017361,
+          34.333472
+        ]
+      },
+      "properties": {
+        "feet": 2365,
+        "meters": 721,
+        "latitude": 34.333472,
+        "longitude": -119.017361,
+        "name": "South Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -6805,6 +8343,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.880861,
+          38.737056
+        ]
+      },
+      "properties": {
+        "feet": 9564,
+        "meters": 2915,
+        "latitude": 38.737056,
+        "longitude": -104.880861,
+        "name": "Cheyenne Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -9164,6 +10728,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -106.663139,
+          40.832628
+        ]
+      },
+      "properties": {
+        "feet": 12178,
+        "meters": 3712,
+        "latitude": 40.832628,
+        "longitude": -106.663139,
+        "name": "Mount Zirkel",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.646515,
           40.053507
         ]
@@ -10930,6 +12520,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -115.407639,
+          46.735694
+        ]
+      },
+      "properties": {
+        "feet": 7139,
+        "meters": 2176,
+        "latitude": 46.735694,
+        "longitude": -115.407639,
+        "name": "Pot Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Idaho"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -114.175,
           43.4802
         ]
@@ -11325,6 +12941,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.622961,
+          45.429839
+        ]
+      },
+      "properties": {
+        "feet": 3642,
+        "meters": 1110,
+        "latitude": 45.429839,
+        "longitude": -70.622961,
+        "name": "Caribou Mountain",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.216257,
           44.355892
         ]
@@ -11556,6 +13199,32 @@
         ],
         "continent": "North America",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.432361,
+          42.102039
+        ]
+      },
+      "properties": {
+        "feet": 2602,
+        "meters": 793,
+        "latitude": 42.102039,
+        "longitude": -73.432361,
+        "name": "Mount Everett",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -11891,6 +13560,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.023861,
+          48.962683
+        ]
+      },
+      "properties": {
+        "feet": 9380,
+        "meters": 2859,
+        "latitude": 48.962683,
+        "longitude": -114.023861,
+        "name": "Chapman Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.61213,
+          48.93425
+        ]
+      },
+      "properties": {
+        "feet": 9081,
+        "meters": 2768,
+        "latitude": 48.93425,
+        "longitude": -113.61213,
+        "name": "Chief Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -12500,6 +14221,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -113.817861,
+          48.638161
+        ]
+      },
+      "properties": {
+        "feet": 8533,
+        "meters": 2601,
+        "latitude": 48.638161,
+        "longitude": -113.817861,
+        "name": "Mount Brown",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -113.7748,
           48.692405
         ]
@@ -12549,6 +14296,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.139861,
+          45.306839
+        ]
+      },
+      "properties": {
+        "feet": 11286,
+        "meters": 3440,
+        "latitude": 45.306839,
+        "longitude": -110.139861,
+        "name": "Mount Douglas",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -12740,6 +14513,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -113.595417,
+          48.495183
+        ]
+      },
+      "properties": {
+        "feet": 9311,
+        "meters": 2838,
+        "latitude": 48.495183,
+        "longitude": -113.595417,
+        "name": "Mount Pinchot",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.525452,
           45.051453
         ]
@@ -12819,6 +14618,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.610417,
+          48.514261
+        ]
+      },
+      "properties": {
+        "feet": 10141,
+        "meters": 3091,
+        "latitude": 48.514261,
+        "longitude": -113.610417,
+        "name": "Mount Stimson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -13327,6 +15152,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -115.394863,
+          36.102331
+        ]
+      },
+      "properties": {
+        "feet": 4954,
+        "meters": 1510,
+        "latitude": 36.102331,
+        "longitude": -115.394863,
+        "name": "Blue Diamond Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.351139,
           37.846239
         ]
@@ -13372,6 +15223,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.150139,
+          36.965161
+        ]
+      },
+      "properties": {
+        "feet": 8737,
+        "meters": 2663,
+        "latitude": 36.965161,
+        "longitude": -117.150139,
+        "name": "Grapevine Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -13462,6 +15339,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.475472,
+          40.621733
+        ]
+      },
+      "properties": {
+        "feet": 11388,
+        "meters": 3471,
+        "latitude": 40.621733,
+        "longitude": -115.475472,
+        "name": "Ruby Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -13611,6 +15514,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.414561,
+          44.506122
+        ]
+      },
+      "properties": {
+        "feet": 4167,
+        "meters": 1270,
+        "latitude": 44.506122,
+        "longitude": -71.414561,
+        "name": "Mount Cabot",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -14270,6 +16199,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.214806,
+          44.043028
+        ]
+      },
+      "properties": {
+        "feet": 3196,
+        "meters": 974,
+        "latitude": 44.043028,
+        "longitude": -71.214806,
+        "name": "North Moat Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.865633,
           42.886195
         ]
@@ -14319,6 +16274,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.037972,
+          43.825528
+        ]
+      },
+      "properties": {
+        "feet": 3238,
+        "meters": 987,
+        "latitude": 43.825528,
+        "longitude": -72.037972,
+        "name": "Smarts Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -14572,6 +16553,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.085339,
+          34.434661
+        ]
+      },
+      "properties": {
+        "feet": 9209,
+        "meters": 2807,
+        "latitude": 34.434661,
+        "longitude": -107.085339,
+        "name": "Ladron Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Mexico"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -15047,6 +17054,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.809028,
+          33.374306
+        ]
+      },
+      "properties": {
+        "feet": 11972,
+        "meters": 3649,
+        "latitude": 33.374306,
+        "longitude": -105.809028,
+        "name": "Sierra Blanca Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Mexico"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -15619,6 +17652,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.864739,
+          44.703839
+        ]
+      },
+      "properties": {
+        "feet": 3839,
+        "meters": 1170,
+        "latitude": 44.703839,
+        "longitude": -73.864739,
+        "name": "Lyon Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New York"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.9239,
           44.1125
         ]
@@ -15668,6 +17727,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.816439,
+          44.089061
+        ]
+      },
+      "properties": {
+        "feet": 4610,
+        "meters": 1405,
+        "latitude": 44.089061,
+        "longitude": -73.816439,
+        "name": "Nippletop",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New York"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -16914,6 +18999,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.635694,
+          44.399839
+        ]
+      },
+      "properties": {
+        "feet": 6440,
+        "meters": 1963,
+        "latitude": 44.399839,
+        "longitude": -121.635694,
+        "name": "Black Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -20013,6 +22124,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.4623,
+          37.839669
+        ]
+      },
+      "properties": {
+        "feet": 11368,
+        "meters": 3465,
+        "latitude": 37.839669,
+        "longitude": -109.4623,
+        "name": "Abajo Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -111.656528,
           40.552083
         ]
@@ -20630,6 +22767,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.813583,
+          38.108939
+        ]
+      },
+      "properties": {
+        "feet": 11506,
+        "meters": 3507,
+        "latitude": 38.108939,
+        "longitude": -110.813583,
+        "name": "Mount Ellen",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.594861,
           40.757639
         ]
@@ -20870,6 +23033,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.869583,
+          37.034031
+        ]
+      },
+      "properties": {
+        "feet": 10387,
+        "meters": 3166,
+        "latitude": 37.034031,
+        "longitude": -110.869583,
+        "name": "Navajo Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.187639,
+          40.614028
+        ]
+      },
+      "properties": {
+        "feet": 9360,
+        "meters": 2853,
+        "latitude": 40.614028,
+        "longitude": -112.187639,
+        "name": "Nelson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -113.409,
           39.1433
         ]
@@ -20945,6 +23160,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.261528,
+          38.40125
+        ]
+      },
+      "properties": {
+        "feet": 11818,
+        "meters": 3602,
+        "latitude": 38.40125,
+        "longitude": -109.261528,
+        "name": "South Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -21212,6 +23453,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.116355,
+          43.166049
+        ]
+      },
+      "properties": {
+        "feet": 3816,
+        "meters": 1163,
+        "latitude": 43.166049,
+        "longitude": -73.116355,
+        "name": "Equinox Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Vermont"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -21541,6 +23808,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.604583,
+          36.639306
+        ]
+      },
+      "properties": {
+        "feet": 5518,
+        "meters": 1682,
+        "latitude": 36.639306,
+        "longitude": -81.604583,
+        "name": "Whitetop Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Virginia"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -22381,6 +24674,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.612861,
+          48.102939
+        ]
+      },
+      "properties": {
+        "feet": 8596,
+        "meters": 2620,
+        "latitude": 48.102939,
+        "longitude": -120.612861,
+        "name": "Cardinal Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Washington"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -25932,6 +28251,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.545139,
+          47.697861
+        ]
+      },
+      "properties": {
+        "feet": 6181,
+        "meters": 1884,
+        "latitude": 47.697861,
+        "longitude": -123.545139,
+        "name": "Mount Christie",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Washington"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.424589,
           47.680963
         ]
@@ -25981,6 +28326,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.831804,
+          48.677143
+        ]
+      },
+      "properties": {
+        "feet": 2408,
+        "meters": 734,
+        "latitude": 48.677143,
+        "longitude": -122.831804,
+        "name": "Mount Constitution",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Washington"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -30271,6 +32642,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.140048,
+          44.489531
+        ]
+      },
+      "properties": {
+        "feet": 10568,
+        "meters": 3221,
+        "latitude": 44.489531,
+        "longitude": -110.140048,
+        "name": "Avalanche Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",

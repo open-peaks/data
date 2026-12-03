@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.175417,
+      42.842361
+    ]
+  },
+  "properties": {
+    "feet": 6378,
+    "meters": 1944,
+    "latitude": 42.842361,
+    "longitude": 13.175417,
+    "name": "Monte Lieto",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

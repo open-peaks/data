@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      35.395139,
+      29.575136
+    ]
+  },
+  "properties": {
+    "feet": 5689,
+    "meters": 1734,
+    "latitude": 29.575136,
+    "longitude": 35.395139,
+    "name": "Jabal Ram",
+    "countries": [
+      "Jordan"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

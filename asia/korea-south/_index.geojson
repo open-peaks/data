@@ -1,4 +1,120 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.964306,
+          37.445139
+        ]
+      },
+      "properties": {
+        "feet": 2073,
+        "meters": 632,
+        "latitude": 37.445139,
+        "longitude": 126.964306,
+        "name": "Gwanaksan",
+        "countries": [
+          "Korea, South"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.034583,
+          37.345139
+        ]
+      },
+      "properties": {
+        "feet": 1909,
+        "meters": 582,
+        "latitude": 37.345139,
+        "longitude": 127.034583,
+        "name": "Gwanggyosan",
+        "countries": [
+          "Korea, South"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.730694,
+          35.337083
+        ]
+      },
+      "properties": {
+        "feet": 6283,
+        "meters": 1915,
+        "latitude": 35.337083,
+        "longitude": 127.730694,
+        "name": "Jirisan",
+        "countries": [
+          "Korea, South"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.429861,
+          37.615417
+        ]
+      },
+      "properties": {
+        "feet": 1539,
+        "meters": 469,
+        "latitude": 37.615417,
+        "longitude": 126.429861,
+        "name": "Manisan",
+        "countries": [
+          "Korea, South"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.863194,
+          37.495139
+        ]
+      },
+      "properties": {
+        "feet": 3228,
+        "meters": 984,
+        "latitude": 37.495139,
+        "longitude": 130.863194,
+        "name": "Seonginbong",
+        "countries": [
+          "Korea, South"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
 }

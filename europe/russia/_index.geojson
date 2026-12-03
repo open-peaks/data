@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          40.481806,
+          43.548472
+        ]
+      },
+      "properties": {
+        "feet": 10686,
+        "meters": 3257,
+        "latitude": 43.548472,
+        "longitude": 40.481806,
+        "name": "Agepsta",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.21125,
+          43.797361
+        ]
+      },
+      "properties": {
+        "feet": 10623,
+        "meters": 3238,
+        "latitude": 43.797361,
+        "longitude": 40.21125,
+        "name": "Chugush",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.776528,
+          42.489028
+        ]
+      },
+      "properties": {
+        "feet": 14058,
+        "meters": 4285,
+        "latitude": 42.489028,
+        "longitude": 45.776528,
+        "name": "Diklosmta",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           43.1333,
           43.05
         ]
@@ -33,6 +102,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          42.709877,
+          43.178082
+        ]
+      },
+      "properties": {
+        "feet": 14114,
+        "meters": 4302,
+        "latitude": 43.178082,
+        "longitude": 42.709877,
+        "name": "Gora Ullukara",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.079784,
+          43.204874
+        ]
+      },
+      "properties": {
+        "feet": 13074,
+        "meters": 3985,
+        "latitude": 43.204874,
+        "longitude": 42.079784,
+        "name": "Gvandra",
+        "countries": [
+          "Georgia",
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           42.539133,
           43.26866
         ]
@@ -47,6 +163,52 @@
           "Caucasus Mountains",
           "Central Caucasus"
         ],
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.727814,
+          43.241613
+        ]
+      },
+      "properties": {
+        "feet": 13271,
+        "meters": 4045,
+        "latitude": 43.241613,
+        "longitude": 42.727814,
+        "name": "Kurmutau",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.893472,
+          43.411528
+        ]
+      },
+      "properties": {
+        "feet": 12388,
+        "meters": 3776,
+        "latitude": 43.411528,
+        "longitude": 41.893472,
+        "name": "Kyshkadzher",
         "countries": [
           "Russia"
         ],
@@ -87,6 +249,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          46.249583,
+          42.339306
+        ]
+      },
+      "properties": {
+        "feet": 13622,
+        "meters": 4152,
+        "latitude": 42.339306,
+        "longitude": 46.249583,
+        "name": "Mount Addala-Shukhgelmeer",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           42.4392,
           43.355
         ]
@@ -106,6 +291,98 @@
         ],
         "continent": "Europe",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.83625,
+          42.598472
+        ]
+      },
+      "properties": {
+        "feet": 12920,
+        "meters": 3938,
+        "latitude": 42.598472,
+        "longitude": 43.83625,
+        "name": "Mount Khalatsa",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.825256,
+          75.17591
+        ]
+      },
+      "properties": {
+        "feet": 5075,
+        "meters": 1547,
+        "latitude": 75.17591,
+        "longitude": 57.825256,
+        "name": "Mount Kruzenshtern",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.13125,
+          42.734028
+        ]
+      },
+      "properties": {
+        "feet": 14537,
+        "meters": 4431,
+        "latitude": 42.734028,
+        "longitude": 44.13125,
+        "name": "Mount Tepli",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.104083,
+          54.255139
+        ]
+      },
+      "properties": {
+        "feet": 5381,
+        "meters": 1640,
+        "latitude": 54.255139,
+        "longitude": 58.104083,
+        "name": "Mount Yamantau",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -152,6 +429,144 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.054861,
+          43.089306
+        ]
+      },
+      "properties": {
+        "feet": 14787,
+        "meters": 4507,
+        "latitude": 43.089306,
+        "longitude": 43.054861,
+        "name": "Salinan",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.44375,
+          42.97375
+        ]
+      },
+      "properties": {
+        "feet": 14721,
+        "meters": 4487,
+        "latitude": 42.97375,
+        "longitude": 43.44375,
+        "name": "Sugan",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.315694,
+          42.575139
+        ]
+      },
+      "properties": {
+        "feet": 14741,
+        "meters": 4493,
+        "latitude": 42.575139,
+        "longitude": 45.315694,
+        "name": "Tebulosmta",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.989934,
+          43.118984
+        ]
+      },
+      "properties": {
+        "feet": 15148,
+        "meters": 4617,
+        "latitude": 43.118984,
+        "longitude": 42.989934,
+        "name": "Tikhtengeni",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.805311,
+          42.775125
+        ]
+      },
+      "properties": {
+        "feet": 15253,
+        "meters": 4649,
+        "latitude": 42.775125,
+        "longitude": 43.805311,
+        "name": "Uilpata",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.824583,
+          43.173472
+        ]
+      },
+      "properties": {
+        "feet": 14032,
+        "meters": 4277,
+        "latitude": 43.173472,
+        "longitude": 42.824583,
+        "name": "Ullu-Tau",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     }

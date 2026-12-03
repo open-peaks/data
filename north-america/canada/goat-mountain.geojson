@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.078583,
+      49.403739
+    ]
+  },
+  "properties": {
+    "feet": 4596,
+    "meters": 1401,
+    "latitude": 49.403739,
+    "longitude": -123.078583,
+    "name": "Goat Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

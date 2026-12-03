@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      69.901806,
+      34.03875
+    ]
+  },
+  "properties": {
+    "feet": 15600,
+    "meters": 4755,
+    "latitude": 34.03875,
+    "longitude": 69.901806,
+    "name": "Mount Sikaram",
+    "countries": [
+      "Pakistan",
+      "Afghanistan"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

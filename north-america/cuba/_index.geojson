@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.83625,
+          19.989583
+        ]
+      },
+      "properties": {
+        "feet": 6476,
+        "meters": 1974,
+        "latitude": 19.989583,
+        "longitude": -76.83625,
+        "name": "Pico Turquino",
+        "countries": [
+          "Cuba"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

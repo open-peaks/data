@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -4.660133,
+      56.789529
+    ]
+  },
+  "properties": {
+    "feet": 3068,
+    "meters": 935,
+    "latitude": 56.789529,
+    "longitude": -4.660133,
+    "name": "Beinn na Lap",
+    "countries": [
+      "United Kingdom"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

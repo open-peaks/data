@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.960417,
+      50.870161
+    ]
+  },
+  "properties": {
+    "feet": 8642,
+    "meters": 2634,
+    "latitude": 50.870161,
+    "longitude": -122.960417,
+    "name": "Mount Penrose",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

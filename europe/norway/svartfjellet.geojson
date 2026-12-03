@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.859861,
+      70.584583
+    ]
+  },
+  "properties": {
+    "feet": 2064,
+    "meters": 629,
+    "latitude": 70.584583,
+    "longitude": 23.859861,
+    "name": "Svartfjellet",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

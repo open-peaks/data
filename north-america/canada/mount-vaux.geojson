@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.530139,
+      51.25875
+    ]
+  },
+  "properties": {
+    "feet": 10860,
+    "meters": 3310,
+    "latitude": 51.25875,
+    "longitude": -116.530139,
+    "name": "Mount Vaux",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

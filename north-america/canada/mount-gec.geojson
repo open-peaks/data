@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.449583,
+      52.33625
+    ]
+  },
+  "properties": {
+    "feet": 10564,
+    "meters": 3220,
+    "latitude": 52.33625,
+    "longitude": -117.449583,
+    "name": "Mount GEC",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

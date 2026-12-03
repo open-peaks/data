@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.123079,
+      47.185839
+    ]
+  },
+  "properties": {
+    "feet": 6398,
+    "meters": 1950,
+    "latitude": 47.185839,
+    "longitude": 9.123079,
+    "name": "Speer",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

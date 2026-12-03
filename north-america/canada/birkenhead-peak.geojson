@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.62125,
+      50.510972
+    ]
+  },
+  "properties": {
+    "feet": 8222,
+    "meters": 2506,
+    "latitude": 50.510972,
+    "longitude": -122.62125,
+    "name": "Birkenhead Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

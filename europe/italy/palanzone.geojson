@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.201766,
+      45.86194
+    ]
+  },
+  "properties": {
+    "feet": 4711,
+    "meters": 1436,
+    "latitude": 45.86194,
+    "longitude": 9.201766,
+    "name": "Palanzone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

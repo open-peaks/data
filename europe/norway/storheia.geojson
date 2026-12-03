@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.200972,
+      63.402361
+    ]
+  },
+  "properties": {
+    "feet": 1857,
+    "meters": 566,
+    "latitude": 63.402361,
+    "longitude": 10.200972,
+    "name": "Storheia",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      90.074583,
+      28.156528
+    ]
+  },
+  "properties": {
+    "feet": 23688,
+    "meters": 7220,
+    "latitude": 28.156528,
+    "longitude": 90.074583,
+    "name": "Kangphu Kang",
+    "countries": [
+      "Bhutan",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

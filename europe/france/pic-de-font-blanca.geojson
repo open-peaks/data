@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.534262,
+      42.649858
+    ]
+  },
+  "properties": {
+    "feet": 9524,
+    "meters": 2903,
+    "latitude": 42.649858,
+    "longitude": 1.534262,
+    "name": "Pic de Font Blanca",
+    "countries": [
+      "France",
+      "Andorra"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.355472,
+      53.019583
+    ]
+  },
+  "properties": {
+    "feet": 9400,
+    "meters": 2865,
+    "latitude": 53.019583,
+    "longitude": -118.355472,
+    "name": "Mount Oliver",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

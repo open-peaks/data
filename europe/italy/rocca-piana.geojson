@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.13261,
+      46.25867
+    ]
+  },
+  "properties": {
+    "feet": 6145,
+    "meters": 1873,
+    "latitude": 46.25867,
+    "longitude": 11.13261,
+    "name": "Rocca Piana",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

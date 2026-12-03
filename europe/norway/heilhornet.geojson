@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.139167,
+      65.077278
+    ]
+  },
+  "properties": {
+    "feet": 3471,
+    "meters": 1058,
+    "latitude": 65.077278,
+    "longitude": 12.139167,
+    "name": "Heilhornet",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

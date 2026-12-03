@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.13569,
+      45.260383
+    ]
+  },
+  "properties": {
+    "feet": 11699,
+    "meters": 3566,
+    "latitude": 45.260383,
+    "longitude": 7.13569,
+    "name": "Croce Rossa",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

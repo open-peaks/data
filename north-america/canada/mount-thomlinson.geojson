@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -127.48625,
+      55.54375
+    ]
+  },
+  "properties": {
+    "feet": 8041,
+    "meters": 2451,
+    "latitude": 55.54375,
+    "longitude": -127.48625,
+    "name": "Mount Thomlinson",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

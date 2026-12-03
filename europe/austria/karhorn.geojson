@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.151341,
+      47.248017
+    ]
+  },
+  "properties": {
+    "feet": 7927,
+    "meters": 2416,
+    "latitude": 47.248017,
+    "longitude": 10.151341,
+    "name": "Karhorn",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

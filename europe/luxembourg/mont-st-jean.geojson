@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.060712,
+      49.489873
+    ]
+  },
+  "properties": {
+    "feet": 1345,
+    "meters": 410,
+    "latitude": 49.489873,
+    "longitude": 6.060712,
+    "name": "Mont St. Jean",
+    "countries": [
+      "Luxembourg"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

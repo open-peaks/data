@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.078285,
+      47.432809
+    ]
+  },
+  "properties": {
+    "feet": 5397,
+    "meters": 1645,
+    "latitude": 47.432809,
+    "longitude": 10.078285,
+    "name": "Feuerstätterkopf",
+    "countries": [
+      "Germany",
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

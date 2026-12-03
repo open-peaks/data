@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.673275,
+      43.250368
+    ]
+  },
+  "properties": {
+    "feet": 2031,
+    "meters": 619,
+    "latitude": 43.250368,
+    "longitude": 10.673275,
+    "name": "Poggio al Pruno",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

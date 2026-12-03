@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.062917,
+          43.902361
+        ]
+      },
+      "properties": {
+        "feet": 6581,
+        "meters": 2006,
+        "latitude": 43.902361,
+        "longitude": 17.062917,
+        "name": "Cincar",
+        "countries": [
+          "Bosnia and Herzegovina"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.163472,
           43.695694
         ]
@@ -115,6 +138,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.460694,
+          43.81875
+        ]
+      },
+      "properties": {
+        "feet": 5344,
+        "meters": 1629,
+        "latitude": 43.81875,
+        "longitude": 18.460694,
+        "name": "Trebević",
+        "countries": [
+          "Bosnia and Herzegovina"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.593988,
+          43.94686
+        ]
+      },
+      "properties": {
+        "feet": 6276,
+        "meters": 1913,
+        "latitude": 43.94686,
+        "longitude": 16.593988,
+        "name": "Troglav",
+        "countries": [
+          "Bosnia and Herzegovina"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.507623,
           44.432087
         ]
@@ -157,6 +226,29 @@
           "Balkan Peninsula",
           "Dinaric Alps"
         ],
+        "countries": [
+          "Bosnia and Herzegovina"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.505409,
+          43.668268
+        ]
+      },
+      "properties": {
+        "feet": 6804,
+        "meters": 2074,
+        "latitude": 43.668268,
+        "longitude": 17.505409,
+        "name": "Veliki Vran",
         "countries": [
           "Bosnia and Herzegovina"
         ],

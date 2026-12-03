@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.766528,
+          6.799028
+        ]
+      },
+      "properties": {
+        "feet": 7858,
+        "meters": 2395,
+        "latitude": 6.799028,
+        "longitude": 80.766528,
+        "name": "Kirigalpoththa",
+        "countries": [
+          "Sri Lanka"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           80.773472,
           7.000694
         ]
@@ -47,6 +70,29 @@
           "Indian Subcontinent",
           "Sri Lanka"
         ],
+        "countries": [
+          "Sri Lanka"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.820139,
+          6.833194
+        ]
+      },
+      "properties": {
+        "feet": 7733,
+        "meters": 2357,
+        "latitude": 6.833194,
+        "longitude": 80.820139,
+        "name": "Totapolakanda",
         "countries": [
           "Sri Lanka"
         ],

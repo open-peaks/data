@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      0.765283,
+      42.52169
+    ]
+  },
+  "properties": {
+    "feet": 8035,
+    "meters": 2449,
+    "latitude": 42.52169,
+    "longitude": 0.765283,
+    "name": "Pico Gelada",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

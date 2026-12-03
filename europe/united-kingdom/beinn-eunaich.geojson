@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -5.0265,
+      56.450491
+    ]
+  },
+  "properties": {
+    "feet": 3245,
+    "meters": 989,
+    "latitude": 56.450491,
+    "longitude": -5.0265,
+    "name": "Beinn Eunaich",
+    "countries": [
+      "United Kingdom"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

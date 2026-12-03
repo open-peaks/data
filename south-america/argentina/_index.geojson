@@ -168,6 +168,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -67.88125,
+          -25.562639
+        ]
+      },
+      "properties": {
+        "feet": 21027,
+        "meters": 6409,
+        "latitude": -25.562639,
+        "longitude": -67.88125,
+        "name": "Antofalla",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.783439,
+          -24.289861
+        ]
+      },
+      "properties": {
+        "feet": 19954,
+        "meters": 6082,
+        "latitude": -24.289861,
+        "longitude": -67.783439,
+        "name": "Aracar",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.425957,
           -32.898847
         ]
@@ -314,6 +360,145 @@
           "Central Argentina-Chile"
         ],
         "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.780972,
+          -30.419861
+        ]
+      },
+      "properties": {
+        "feet": 20604,
+        "meters": 6280,
+        "latitude": -30.419861,
+        "longitude": -69.780972,
+        "name": "Cerro de la Majadita",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.094028,
+          -27.213472
+        ]
+      },
+      "properties": {
+        "feet": 18215,
+        "meters": 5552,
+        "latitude": -27.213472,
+        "longitude": -66.094028,
+        "name": "Cerro del Bolsón",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.524839,
+          -27.281217
+        ]
+      },
+      "properties": {
+        "feet": 21115,
+        "meters": 6436,
+        "latitude": -27.281217,
+        "longitude": -68.524839,
+        "name": "Cerro del Nacimiento",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.037906,
+          -28.257372
+        ]
+      },
+      "properties": {
+        "feet": 15010,
+        "meters": 4575,
+        "latitude": -28.257372,
+        "longitude": -66.037906,
+        "name": "Cerro El Manchao",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.454889,
+          -33.015944
+        ]
+      },
+      "properties": {
+        "feet": 19580,
+        "meters": 5968,
+        "latitude": -33.015944,
+        "longitude": -69.454889,
+        "name": "Cerro El Plata",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.786806,
+          -29.129861
+        ]
+      },
+      "properties": {
+        "feet": 20236,
+        "meters": 6168,
+        "latitude": -29.129861,
+        "longitude": -69.786806,
+        "name": "Cerro El Toro",
+        "countries": [
+          "Chile",
           "Argentina"
         ],
         "continent": "South America",
@@ -760,6 +945,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.379739,
+          -27.048761
+        ]
+      },
+      "properties": {
+        "feet": 19908,
+        "meters": 6068,
+        "latitude": -27.048761,
+        "longitude": -68.379739,
+        "name": "El Fraile",
+        "countries": [
+          "Argentina",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.127083,
+          -28.867083
+        ]
+      },
+      "properties": {
+        "feet": 13615,
+        "meters": 4150,
+        "latitude": -28.867083,
+        "longitude": -67.127083,
+        "name": "El Mela",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.405006,
           -32.913619
         ]
@@ -787,6 +1019,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.296806,
+          -27.03375
+        ]
+      },
+      "properties": {
+        "feet": 21722,
+        "meters": 6621,
+        "latitude": -27.03375,
+        "longitude": -68.296806,
+        "name": "Incahuasi",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.536806,
           -24.719861
         ]
@@ -802,6 +1058,30 @@
           "Central Argentina-Chile"
         ],
         "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.80875,
+          -27.301528
+        ]
+      },
+      "properties": {
+        "feet": 20469,
+        "meters": 6239,
+        "latitude": -27.301528,
+        "longitude": -68.80875,
+        "name": "Los Patos",
+        "countries": [
+          "Chile",
           "Argentina"
         ],
         "continent": "South America",
@@ -947,6 +1227,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -65.745972,
+          -24.063194
+        ]
+      },
+      "properties": {
+        "feet": 19518,
+        "meters": 5949,
+        "latitude": -24.063194,
+        "longitude": -65.745972,
+        "name": "Nevado de Chañi",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.06614,
+          -33.10374
+        ]
+      },
+      "properties": {
+        "feet": 19915,
+        "meters": 6070,
+        "latitude": -33.10374,
+        "longitude": -70.06614,
+        "name": "Nevado del Plomo",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.732639,
+          -24.308194
+        ]
+      },
+      "properties": {
+        "feet": 20144,
+        "meters": 6140,
+        "latitude": -24.308194,
+        "longitude": -66.732639,
+        "name": "Nevado Queva",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.8167,
           -29.0333
         ]
@@ -1067,6 +1417,53 @@
           "Central Argentina-Chile"
         ],
         "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.994306,
+          -34.91875
+        ]
+      },
+      "properties": {
+        "feet": 16401,
+        "meters": 4999,
+        "latitude": -34.91875,
+        "longitude": -69.994306,
+        "name": "Risco Plateado",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.245694,
+          -24.39625
+        ]
+      },
+      "properties": {
+        "feet": 19852,
+        "meters": 6051,
+        "latitude": -24.39625,
+        "longitude": -68.245694,
+        "name": "Socompa",
+        "countries": [
+          "Chile",
           "Argentina"
         ],
         "continent": "South America",

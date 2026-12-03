@@ -60,6 +60,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -97.012869,
+          18.857859
+        ]
+      },
+      "properties": {
+        "feet": 5131,
+        "meters": 1564,
+        "latitude": 18.857859,
+        "longitude": -97.012869,
+        "name": "Cerro Chicahuaxtla",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -100.234,
           25.6327
         ]
@@ -74,6 +97,144 @@
           "Mexican Ranges",
           "Sierra Madre Oriental"
         ],
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.714841,
+          23.993211
+        ]
+      },
+      "properties": {
+        "feet": 11549,
+        "meters": 3520,
+        "latitude": 23.993211,
+        "longitude": -99.714841,
+        "name": "Cerro El Viejo",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.047639,
+          25.95625
+        ]
+      },
+      "properties": {
+        "feet": 10853,
+        "meters": 3308,
+        "latitude": 25.95625,
+        "longitude": -107.047639,
+        "name": "Cerro Mohinora",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.181953,
+          16.214714
+        ]
+      },
+      "properties": {
+        "feet": 12205,
+        "meters": 3720,
+        "latitude": 16.214714,
+        "longitude": -96.181953,
+        "name": "Cerro Nube Flane",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.861189,
+          23.770523
+        ]
+      },
+      "properties": {
+        "feet": 11690,
+        "meters": 3563,
+        "latitude": 23.770523,
+        "longitude": -99.861189,
+        "name": "Cerro Peña Nevada",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.556528,
+          26.119583
+        ]
+      },
+      "properties": {
+        "feet": 8612,
+        "meters": 2625,
+        "latitude": 26.119583,
+        "longitude": -100.556528,
+        "name": "Cerro Tía Chena",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.617639,
+          19.512639
+        ]
+      },
+      "properties": {
+        "feet": 12631,
+        "meters": 3850,
+        "latitude": 19.512639,
+        "longitude": -103.617639,
+        "name": "Colima",
         "countries": [
           "Mexico"
         ],
@@ -126,6 +287,56 @@
         "name": "El Gigante",
         "regions": [
           "Mexican Ranges"
+        ],
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.907083,
+          19.14125
+        ]
+      },
+      "properties": {
+        "feet": 10761,
+        "meters": 3280,
+        "latitude": 19.14125,
+        "longitude": -97.907083,
+        "name": "El Pinal",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.232917,
+          24.871528
+        ]
+      },
+      "properties": {
+        "feet": 11975,
+        "meters": 3650,
+        "latitude": 24.871528,
+        "longitude": -100.232917,
+        "name": "El Potosi",
+        "regions": [
+          "Mexican Ranges",
+          "Sierra Madre Oriental"
         ],
         "countries": [
           "Mexico"
@@ -204,6 +415,29 @@
         "latitude": 19.230833,
         "longitude": -98.031944,
         "name": "Malinche",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.608417,
+          19.562906
+        ]
+      },
+      "properties": {
+        "feet": 14236,
+        "meters": 4339,
+        "latitude": 19.562906,
+        "longitude": -103.608417,
+        "name": "Nevado de Colima",
         "countries": [
           "Mexico"
         ],
@@ -429,6 +663,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -100.467987,
+          26.300851
+        ]
+      },
+      "properties": {
+        "feet": 7257,
+        "meters": 2212,
+        "latitude": 26.300851,
+        "longitude": -100.467987,
+        "name": "Sierra Gomas",
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -92.1058,
           15.1334
         ]
@@ -548,6 +805,29 @@
           "Mexican Ranges",
           "Cordillera Neovolcanica"
         ],
+        "countries": [
+          "Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.591972,
+          27.470117
+        ]
+      },
+      "properties": {
+        "feet": 6365,
+        "meters": 1940,
+        "latitude": 27.470117,
+        "longitude": -112.591972,
+        "name": "Tres Vírgenes",
         "countries": [
           "Mexico"
         ],

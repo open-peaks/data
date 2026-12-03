@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.467659,
+      47.389619
+    ]
+  },
+  "properties": {
+    "feet": 7730,
+    "meters": 2356,
+    "latitude": 47.389619,
+    "longitude": 10.467659,
+    "name": "Großer Rosszahn",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

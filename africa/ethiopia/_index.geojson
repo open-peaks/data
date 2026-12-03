@@ -6,6 +6,144 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          39.183472,
+          12.141806
+        ]
+      },
+      "properties": {
+        "feet": 13976,
+        "meters": 4260,
+        "latitude": 12.141806,
+        "longitude": 39.183472,
+        "name": "Mount Abuna Yosef",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.217383,
+          13.243483
+        ]
+      },
+      "properties": {
+        "feet": 14557,
+        "meters": 4437,
+        "latitude": 13.243483,
+        "longitude": 38.217383,
+        "name": "Mount Bwahit",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.849583,
+          10.714306
+        ]
+      },
+      "properties": {
+        "feet": 13451,
+        "meters": 4100,
+        "latitude": 10.714306,
+        "longitude": 37.849583,
+        "name": "Mount Choqa",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.238228,
+          11.711772
+        ]
+      },
+      "properties": {
+        "feet": 13881,
+        "meters": 4231,
+        "latitude": 11.711772,
+        "longitude": 38.238228,
+        "name": "Mount Guna",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.818983,
+          6.826639
+        ]
+      },
+      "properties": {
+        "feet": 14400,
+        "meters": 4389,
+        "latitude": 6.826639,
+        "longitude": 39.818983,
+        "name": "Mount Tullu Demtu",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.812917,
+          8.877917
+        ]
+      },
+      "properties": {
+        "feet": 10830,
+        "meters": 3301,
+        "latitude": 8.877917,
+        "longitude": 34.812917,
+        "name": "Mount Welel",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           38.3725,
           13.236667
         ]

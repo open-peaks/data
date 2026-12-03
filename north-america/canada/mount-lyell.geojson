@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.104583,
+      51.957361
+    ]
+  },
+  "properties": {
+    "feet": 11476,
+    "meters": 3498,
+    "latitude": 51.957361,
+    "longitude": -117.104583,
+    "name": "Mount Lyell",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

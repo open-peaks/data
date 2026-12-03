@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.709739,
+      43.877239
+    ]
+  },
+  "properties": {
+    "feet": 5440,
+    "meters": 1658,
+    "latitude": 43.877239,
+    "longitude": 11.709739,
+    "name": "Monte Falco",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

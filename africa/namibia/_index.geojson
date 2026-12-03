@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.577361,
+          -21.149639
+        ]
+      },
+      "properties": {
+        "feet": 8442,
+        "meters": 2573,
+        "latitude": -21.149639,
+        "longitude": 14.577361,
+        "name": "Brandberg",
+        "countries": [
+          "Namibia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.0,
           -22.0
         ]

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      71.08375,
+      39.449583
+    ]
+  },
+  "properties": {
+    "feet": 18189,
+    "meters": 5544,
+    "latitude": 39.449583,
+    "longitude": 71.08375,
+    "name": "Pik Tandykul",
+    "countries": [
+      "Tajikistan",
+      "Kyrgyzstan"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

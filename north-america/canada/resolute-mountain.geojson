@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.660417,
+      52.073194
+    ]
+  },
+  "properties": {
+    "feet": 10335,
+    "meters": 3150,
+    "latitude": 52.073194,
+    "longitude": -116.660417,
+    "name": "Resolute Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

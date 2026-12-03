@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      101.007083,
+      17.730972
+    ]
+  },
+  "properties": {
+    "feet": 6955,
+    "meters": 2120,
+    "latitude": 17.730972,
+    "longitude": 101.007083,
+    "name": "Phu Soi Dao",
+    "countries": [
+      "Thailand",
+      "Laos"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

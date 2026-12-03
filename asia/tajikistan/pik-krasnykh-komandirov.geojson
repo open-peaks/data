@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      73.535938,
+      39.276666
+    ]
+  },
+  "properties": {
+    "feet": 19101,
+    "meters": 5822,
+    "latitude": 39.276666,
+    "longitude": 73.535938,
+    "name": "Pik Krasnykh Komandirov",
+    "countries": [
+      "Tajikistan",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

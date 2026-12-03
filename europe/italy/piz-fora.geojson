@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.785417,
+      46.340972
+    ]
+  },
+  "properties": {
+    "feet": 11033,
+    "meters": 3363,
+    "latitude": 46.340972,
+    "longitude": 9.785417,
+    "name": "Piz Fora",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

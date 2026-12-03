@@ -301,6 +301,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.599419,
+          31.964661
+        ]
+      },
+      "properties": {
+        "feet": 6880,
+        "meters": 2097,
+        "latitude": 31.964661,
+        "longitude": -111.599419,
+        "name": "Kitt Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.304528,
+          31.41315
+        ]
+      },
+      "properties": {
+        "feet": 9446,
+        "meters": 2879,
+        "latitude": 31.41315,
+        "longitude": -110.304528,
+        "name": "Miller Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.562659,
           33.906005
         ]
@@ -401,6 +453,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.260781,
+          33.073811
+        ]
+      },
+      "properties": {
+        "feet": 8291,
+        "meters": 2527,
+        "latitude": 33.073811,
+        "longitude": -110.260781,
+        "name": "Mount Turnbull",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
         ],
         "continent": "North America",
         "marker-size": "medium",

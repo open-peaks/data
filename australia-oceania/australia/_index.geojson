@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.824725,
+          -43.350294
+        ]
+      },
+      "properties": {
+        "feet": 4019,
+        "meters": 1225,
+        "latitude": -43.350294,
+        "longitude": 146.824725,
+        "name": "Adamsons Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           159.251,
           -31.7558
         ]
@@ -323,6 +346,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.092083,
+          -42.962917
+        ]
+      },
+      "properties": {
+        "feet": 3104,
+        "meters": 946,
+        "latitude": -42.962917,
+        "longitude": 146.092083,
+        "name": "Cleft Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           145.952125,
           -41.684323
         ]
@@ -402,6 +448,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.146806,
+          -42.987361
+        ]
+      },
+      "properties": {
+        "feet": 3553,
+        "meters": 1083,
+        "latitude": -42.987361,
+        "longitude": 146.146806,
+        "name": "Frankland Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           145.828528,
           -42.269116
         ]
@@ -468,6 +537,29 @@
           "Great Dividing Range",
           "South NSW Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.107083,
+          -42.971806
+        ]
+      },
+      "properties": {
+        "feet": 2946,
+        "meters": 898,
+        "latitude": -42.971806,
+        "longitude": 146.107083,
+        "name": "Greycap",
         "countries": [
           "Australia"
         ],
@@ -611,6 +703,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          147.744861,
+          -20.099306
+        ]
+      },
+      "properties": {
+        "feet": 3461,
+        "meters": 1055,
+        "latitude": -20.099306,
+        "longitude": 147.744861,
+        "name": "Monte Abbot",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.304861,
+          -36.997361
+        ]
+      },
+      "properties": {
+        "feet": 2441,
+        "meters": 744,
+        "latitude": -36.997361,
+        "longitude": 144.304861,
+        "name": "Mount Alexander",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           116.835,
           -24.3103
         ]
@@ -651,6 +789,29 @@
           "Great Dividing Range",
           "North NSW Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.418194,
+          -41.376528
+        ]
+      },
+      "properties": {
+        "feet": 4636,
+        "meters": 1413,
+        "latitude": -41.376528,
+        "longitude": 147.418194,
+        "name": "Mount Barrow",
         "countries": [
           "Australia"
         ],
@@ -794,6 +955,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.767139,
+          -36.776306
+        ]
+      },
+      "properties": {
+        "feet": 5653,
+        "meters": 1723,
+        "latitude": -36.776306,
+        "longitude": 146.767139,
+        "name": "Mount Buffalo",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           153.49,
           -28.53
         ]
@@ -807,6 +991,29 @@
         "regions": [
           "Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.307972,
+          -32.413761
+        ]
+      },
+      "properties": {
+        "feet": 1909,
+        "meters": 582,
+        "latitude": -32.413761,
+        "longitude": 116.307972,
+        "name": "Mount Cooke",
         "countries": [
           "Australia"
         ],
@@ -923,6 +1130,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          145.354351,
+          -37.826741
+        ]
+      },
+      "properties": {
+        "feet": 2037,
+        "meters": 621,
+        "latitude": -37.826741,
+        "longitude": 145.354351,
+        "name": "Mount Dandenong",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           145.68125,
           -37.70625
         ]
@@ -999,6 +1229,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.515614,
+          -42.653126
+        ]
+      },
+      "properties": {
+        "feet": 4705,
+        "meters": 1434,
+        "latitude": -42.653126,
+        "longitude": 146.515614,
+        "name": "Mount Field West",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           146.803939,
           -37.562217
         ]
@@ -1012,6 +1265,75 @@
         "regions": [
           "Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.053694,
+          -41.923861
+        ]
+      },
+      "properties": {
+        "feet": 4951,
+        "meters": 1509,
+        "latitude": -41.923861,
+        "longitude": 146.053694,
+        "name": "Mount Geryon",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.779583,
+          -35.576528
+        ]
+      },
+      "properties": {
+        "feet": 6093,
+        "meters": 1857,
+        "latitude": -35.576528,
+        "longitude": 148.779583,
+        "name": "Mount Gingera",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.590972,
+          -42.50375
+        ]
+      },
+      "properties": {
+        "feet": 2707,
+        "meters": 825,
+        "latitude": -42.50375,
+        "longitude": 147.590972,
+        "name": "Mount Hobbs",
         "countries": [
           "Australia"
         ],
@@ -1078,6 +1400,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          148.877639,
+          -35.714861
+        ]
+      },
+      "properties": {
+        "feet": 6001,
+        "meters": 1829,
+        "latitude": -35.714861,
+        "longitude": 148.877639,
+        "name": "Mount Kelly",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           148.263649,
           -36.456247
         ]
@@ -1092,6 +1437,29 @@
           "Great Dividing Range",
           "South NSW Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.170417,
+          -42.98125
+        ]
+      },
+      "properties": {
+        "feet": 3222,
+        "meters": 982,
+        "latitude": -42.98125,
+        "longitude": 146.170417,
+        "name": "Mount Lloyd Jones",
         "countries": [
           "Australia"
         ],
@@ -1186,6 +1554,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          148.117161,
+          -40.370494
+        ]
+      },
+      "properties": {
+        "feet": 2346,
+        "meters": 715,
+        "latitude": -40.370494,
+        "longitude": 148.117161,
+        "name": "Mount Munro",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.037083,
+          -41.799617
+        ]
+      },
+      "properties": {
+        "feet": 4219,
+        "meters": 1286,
+        "latitude": -41.799617,
+        "longitude": 146.037083,
+        "name": "Mount Oakleigh",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           146.033344,
           -41.871025
         ]
@@ -1199,6 +1613,75 @@
         "regions": [
           "Tasmania"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.60376,
+          -42.097639
+        ]
+      },
+      "properties": {
+        "feet": 3760,
+        "meters": 1146,
+        "latitude": -42.097639,
+        "longitude": 145.60376,
+        "name": "Mount Owen",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.067544,
+          -41.8571
+        ]
+      },
+      "properties": {
+        "feet": 4793,
+        "meters": 1461,
+        "latitude": -41.8571,
+        "longitude": 146.067544,
+        "name": "Mount Pelion East",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.976375,
+          -41.830983
+        ]
+      },
+      "properties": {
+        "feet": 5118,
+        "meters": 1560,
+        "latitude": -41.830983,
+        "longitude": 145.976375,
+        "name": "Mount Pelion West",
         "countries": [
           "Australia"
         ],
@@ -1253,6 +1736,29 @@
           "Great Dividing Range",
           "South NSW Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.542361,
+          -42.270417
+        ]
+      },
+      "properties": {
+        "feet": 3753,
+        "meters": 1144,
+        "latitude": -42.270417,
+        "longitude": 145.542361,
+        "name": "Mount Sorell",
         "countries": [
           "Australia"
         ],
@@ -1330,6 +1836,29 @@
         "latitude": -36.416667,
         "longitude": 148.266667,
         "name": "Mount Townsend",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.837139,
+          -41.330661
+        ]
+      },
+      "properties": {
+        "feet": 3960,
+        "meters": 1207,
+        "latitude": -41.330661,
+        "longitude": 147.837139,
+        "name": "Mount Victoria",
         "countries": [
           "Australia"
         ],
@@ -1931,6 +2460,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          146.079861,
+          -42.955417
+        ]
+      },
+      "properties": {
+        "feet": 2890,
+        "meters": 881,
+        "latitude": -42.955417,
+        "longitude": 146.079861,
+        "name": "Murpheys Bluff",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.580694,
+          -10.483472
+        ]
+      },
+      "properties": {
+        "feet": 1184,
+        "meters": 361,
+        "latitude": -10.483472,
+        "longitude": 105.580694,
+        "name": "Murray Hill, Christmas Island",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.837817,
+          -32.588417
+        ]
+      },
+      "properties": {
+        "feet": 2313,
+        "meters": 705,
+        "latitude": -32.588417,
+        "longitude": 139.837817,
+        "name": "Oulnina Hill",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           152.407905,
           -30.488687
         ]
@@ -1972,6 +2570,98 @@
           "Great Dividing Range",
           "North NSW Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.696583,
+          -41.652928
+        ]
+      },
+      "properties": {
+        "feet": 4029,
+        "meters": 1228,
+        "latitude": -41.652928,
+        "longitude": 146.696583,
+        "name": "Quamby Bluff",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.037361,
+          -42.937917
+        ]
+      },
+      "properties": {
+        "feet": 3068,
+        "meters": 935,
+        "latitude": -42.937917,
+        "longitude": 146.037361,
+        "name": "Redtop Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.141806,
+          -42.995694
+        ]
+      },
+      "properties": {
+        "feet": 3130,
+        "meters": 954,
+        "latitude": -42.995694,
+        "longitude": 146.141806,
+        "name": "Right Angle Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.154861,
+          -42.988472
+        ]
+      },
+      "properties": {
+        "feet": 3504,
+        "meters": 1068,
+        "latitude": -42.988472,
+        "longitude": 146.154861,
+        "name": "Secheron Peak",
         "countries": [
           "Australia"
         ],
@@ -2053,6 +2743,121 @@
           "Great Dividing Range",
           "South Queensland Great Dividing Range"
         ],
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.19125,
+          -42.977639
+        ]
+      },
+      "properties": {
+        "feet": 2575,
+        "meters": 785,
+        "latitude": -42.977639,
+        "longitude": 146.19125,
+        "name": "Terminal Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.062694,
+          -42.958794
+        ]
+      },
+      "properties": {
+        "feet": 3048,
+        "meters": 929,
+        "latitude": -42.958794,
+        "longitude": 146.062694,
+        "name": "The Citadel",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.052528,
+          -42.938217
+        ]
+      },
+      "properties": {
+        "feet": 3182,
+        "meters": 970,
+        "latitude": -42.938217,
+        "longitude": 146.052528,
+        "name": "The Cupola",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.965417,
+          -32.319861
+        ]
+      },
+      "properties": {
+        "feet": 2779,
+        "meters": 847,
+        "latitude": -32.319861,
+        "longitude": 137.965417,
+        "name": "The Dutchman Peak",
+        "countries": [
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.053694,
+          -42.949883
+        ]
+      },
+      "properties": {
+        "feet": 3241,
+        "meters": 988,
+        "latitude": -42.949883,
+        "longitude": 146.053694,
+        "name": "The Lion",
         "countries": [
           "Australia"
         ],

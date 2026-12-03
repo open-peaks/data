@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.354861,
+      52.551528
+    ]
+  },
+  "properties": {
+    "feet": 11385,
+    "meters": 3470,
+    "latitude": 52.551528,
+    "longitude": -117.354861,
+    "name": "Mount Brazeau",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

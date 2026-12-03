@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.734583,
+      46.469306
+    ]
+  },
   "properties": {
     "feet": 11952,
     "meters": 3643,
+    "latitude": 46.469306,
+    "longitude": 7.734583,
     "name": "Doldenhorn",
     "countries": [
       "Switzerland"

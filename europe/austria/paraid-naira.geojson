@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.240333,
+      46.931194
+    ]
+  },
+  "properties": {
+    "feet": 9888,
+    "meters": 3014,
+    "latitude": 46.931194,
+    "longitude": 10.240333,
+    "name": "Paraid Naira",
+    "countries": [
+      "Switzerland",
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

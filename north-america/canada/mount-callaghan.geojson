@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.266139,
+      50.227661
+    ]
+  },
+  "properties": {
+    "feet": 7904,
+    "meters": 2409,
+    "latitude": 50.227661,
+    "longitude": -123.266139,
+    "name": "Mount Callaghan",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

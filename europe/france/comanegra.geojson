@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.528178,
+      42.333446
+    ]
+  },
+  "properties": {
+    "feet": 5108,
+    "meters": 1557,
+    "latitude": 42.333446,
+    "longitude": 2.528178,
+    "name": "Comanegra",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

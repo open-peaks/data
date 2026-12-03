@@ -6,6 +6,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -63.237361,
+          17.635417
+        ]
+      },
+      "properties": {
+        "feet": 2854,
+        "meters": 870,
+        "latitude": 17.635417,
+        "longitude": -63.237361,
+        "name": "Mount Scenery",
+        "countries": [
+          "Netherlands"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.959861,
+          17.476806
+        ]
+      },
+      "properties": {
+        "feet": 1972,
+        "meters": 601,
+        "latitude": 17.476806,
+        "longitude": -62.959861,
+        "name": "The Quill",
+        "countries": [
+          "Netherlands"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.020833,
           50.754667
         ]

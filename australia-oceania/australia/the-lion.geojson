@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      146.053694,
+      -42.949883
+    ]
+  },
+  "properties": {
+    "feet": 3241,
+    "meters": 988,
+    "latitude": -42.949883,
+    "longitude": 146.053694,
+    "name": "The Lion",
+    "countries": [
+      "Australia"
+    ],
+    "continent": "Australia/Oceania",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

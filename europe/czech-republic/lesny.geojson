@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.615383,
+      50.035439
+    ]
+  },
+  "properties": {
+    "feet": 3225,
+    "meters": 983,
+    "latitude": 50.035439,
+    "longitude": 12.615383,
+    "name": "Lesný",
+    "countries": [
+      "Czech Republic"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

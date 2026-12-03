@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.896781,
+          -12.214182
+        ]
+      },
+      "properties": {
+        "feet": 8379,
+        "meters": 2554,
+        "latitude": -12.214182,
+        "longitude": 14.896781,
+        "name": "Lupangue",
+        "countries": [
+          "Angola"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.17375,
+          -12.462917
+        ]
+      },
+      "properties": {
+        "feet": 8593,
+        "meters": 2619,
+        "latitude": -12.462917,
+        "longitude": 15.17375,
+        "name": "Mount Moco",
+        "countries": [
+          "Angola"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

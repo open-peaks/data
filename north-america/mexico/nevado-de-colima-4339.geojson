@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -103.608417,
+      19.562906
+    ]
+  },
+  "properties": {
+    "feet": 14236,
+    "meters": 4339,
+    "latitude": 19.562906,
+    "longitude": -103.608417,
+    "name": "Nevado de Colima",
+    "countries": [
+      "Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

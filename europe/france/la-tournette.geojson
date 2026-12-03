@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.285972,
+      45.827083
+    ]
+  },
+  "properties": {
+    "feet": 7710,
+    "meters": 2350,
+    "latitude": 45.827083,
+    "longitude": 6.285972,
+    "name": "La Tournette",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.852338,
+      45.127713
+    ]
+  },
+  "properties": {
+    "feet": 10935,
+    "meters": 3333,
+    "latitude": 45.127713,
+    "longitude": 6.852338,
+    "name": "Punta Sommeiller",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.355861,
+      52.632961
+    ]
+  },
+  "properties": {
+    "feet": 9882,
+    "meters": 3012,
+    "latitude": 52.632961,
+    "longitude": -118.355861,
+    "name": "Scarp Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

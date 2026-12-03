@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.247606,
+          -33.916772
+        ]
+      },
+      "properties": {
+        "feet": 814,
+        "meters": 248,
+        "latitude": -33.916772,
+        "longitude": -55.247606,
+        "name": "Asperezas de Polanco",
+        "countries": [
+          "Uruguay"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.706283,
+          -31.774617
+        ]
+      },
+      "properties": {
+        "feet": 886,
+        "meters": 270,
+        "latitude": -31.774617,
+        "longitude": -54.706283,
+        "name": "Cerro Vichadero",
+        "countries": [
+          "Uruguay"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.362917,
+          -34.265417
+        ]
+      },
+      "properties": {
+        "feet": 820,
+        "meters": 250,
+        "latitude": -34.265417,
+        "longitude": -54.362917,
+        "name": "Siete Cerros",
+        "countries": [
+          "Uruguay"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

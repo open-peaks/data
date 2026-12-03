@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.473472,
+      51.23375
+    ]
+  },
+  "properties": {
+    "feet": 10049,
+    "meters": 3063,
+    "latitude": 51.23375,
+    "longitude": -123.473472,
+    "name": "Taseko Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

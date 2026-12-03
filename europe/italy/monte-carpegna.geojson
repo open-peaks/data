@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.320417,
+      43.80125
+    ]
+  },
+  "properties": {
+    "feet": 4642,
+    "meters": 1415,
+    "latitude": 43.80125,
+    "longitude": 12.320417,
+    "name": "Monte Carpegna",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

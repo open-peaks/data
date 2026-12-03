@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.356972,
+      46.727417
+    ]
+  },
+  "properties": {
+    "feet": 4800,
+    "meters": 1463,
+    "latitude": 46.727417,
+    "longitude": 6.356972,
+    "name": "Mont d'Or",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

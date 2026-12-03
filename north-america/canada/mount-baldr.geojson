@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.683906,
+      49.863961
+    ]
+  },
+  "properties": {
+    "feet": 9150,
+    "meters": 2789,
+    "latitude": 49.863961,
+    "longitude": -116.683906,
+    "name": "Mount Baldr",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

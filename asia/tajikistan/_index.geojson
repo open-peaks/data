@@ -6,6 +6,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          74.665786,
+          37.549012
+        ]
+      },
+      "properties": {
+        "feet": 17382,
+        "meters": 5298,
+        "latitude": 37.549012,
+        "longitude": 74.665786,
+        "name": "Aksay",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.522398,
+          38.565208
+        ]
+      },
+      "properties": {
+        "feet": 19659,
+        "meters": 5992,
+        "latitude": 38.565208,
+        "longitude": 71.522398,
+        "name": "Arnavad Peak",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           68.718359,
           38.924795
         ]
@@ -33,6 +79,80 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          70.34375,
+          40.849028
+        ]
+      },
+      "properties": {
+        "feet": 12369,
+        "meters": 3770,
+        "latitude": 40.849028,
+        "longitude": 70.34375,
+        "name": "Boboiob",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.195139,
+          39.198194
+        ]
+      },
+      "properties": {
+        "feet": 18002,
+        "meters": 5487,
+        "latitude": 39.198194,
+        "longitude": 68.195139,
+        "name": "Chim Targa",
+        "regions": [
+          "Central Asia Ranges",
+          "Pamir"
+        ],
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.784761,
+          39.346364
+        ]
+      },
+      "properties": {
+        "feet": 22037,
+        "meters": 6717,
+        "latitude": 39.346364,
+        "longitude": 72.784761,
+        "name": "Dzerzhinsky Peak",
+        "countries": [
+          "Tajikistan",
+          "Kyrgyzstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           68.199556,
           39.18204
         ]
@@ -47,6 +167,145 @@
           "Central Asia Ranges",
           "Central Turkestan Ranges"
         ],
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.073475,
+          37.703177
+        ]
+      },
+      "properties": {
+        "feet": 15659,
+        "meters": 4773,
+        "latitude": 37.703177,
+        "longitude": 73.073475,
+        "name": "Gan",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.708287,
+          37.666167
+        ]
+      },
+      "properties": {
+        "feet": 18963,
+        "meters": 5780,
+        "latitude": 37.666167,
+        "longitude": 72.708287,
+        "name": "Gora Bakchigir",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.417704,
+          37.585732
+        ]
+      },
+      "properties": {
+        "feet": 17126,
+        "meters": 5220,
+        "latitude": 37.585732,
+        "longitude": 72.417704,
+        "name": "Gora Duzakhdara",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.791639,
+          36.915229
+        ]
+      },
+      "properties": {
+        "feet": 19987,
+        "meters": 6092,
+        "latitude": 36.915229,
+        "longitude": 71.791639,
+        "name": "Gora Khirskhavol",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.565762,
+          39.456072
+        ]
+      },
+      "properties": {
+        "feet": 21699,
+        "meters": 6614,
+        "latitude": 39.456072,
+        "longitude": 73.565762,
+        "name": "Gora Kurumdy",
+        "countries": [
+          "Tajikistan",
+          "Kyrgyzstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.84294,
+          37.401056
+        ]
+      },
+      "properties": {
+        "feet": 18714,
+        "meters": 5704,
+        "latitude": 37.401056,
+        "longitude": 72.84294,
+        "name": "Gora Kyzyldangi",
         "countries": [
           "Tajikistan"
         ],
@@ -87,6 +346,446 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          72.877758,
+          39.342983
+        ]
+      },
+      "properties": {
+        "feet": 23406,
+        "meters": 7134,
+        "latitude": 39.342983,
+        "longitude": 72.877758,
+        "name": "Lenin Peak",
+        "countries": [
+          "Tajikistan",
+          "Kyrgyzstan",
+          "Soviet Union"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.833861,
+          38.948772
+        ]
+      },
+      "properties": {
+        "feet": 22260,
+        "meters": 6785,
+        "latitude": 38.948772,
+        "longitude": 71.833861,
+        "name": "Moscow Peak",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.187875,
+          37.888525
+        ]
+      },
+      "properties": {
+        "feet": 19957,
+        "meters": 6083,
+        "latitude": 37.888525,
+        "longitude": 72.187875,
+        "name": "Patkhor Peak",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.887961,
+          37.779839
+        ]
+      },
+      "properties": {
+        "feet": 16699,
+        "meters": 5090,
+        "latitude": 37.779839,
+        "longitude": 73.887961,
+        "name": "Peak 5090.1",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.049839,
+          37.774839
+        ]
+      },
+      "properties": {
+        "feet": 17044,
+        "meters": 5195,
+        "latitude": 37.774839,
+        "longitude": 74.049839,
+        "name": "Peak 5194.7",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.070161,
+          37.997039
+        ]
+      },
+      "properties": {
+        "feet": 17106,
+        "meters": 5214,
+        "latitude": 37.997039,
+        "longitude": 74.070161,
+        "name": "Peak 5214.1",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.054061,
+          37.506261
+        ]
+      },
+      "properties": {
+        "feet": 17169,
+        "meters": 5233,
+        "latitude": 37.506261,
+        "longitude": 73.054061,
+        "name": "Peak 5232.6",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.629061,
+          37.632639
+        ]
+      },
+      "properties": {
+        "feet": 17313,
+        "meters": 5277,
+        "latitude": 37.632639,
+        "longitude": 74.629061,
+        "name": "Peak 5276.6",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.544061,
+          37.456561
+        ]
+      },
+      "properties": {
+        "feet": 17572,
+        "meters": 5356,
+        "latitude": 37.456561,
+        "longitude": 74.544061,
+        "name": "Peak 5356",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.015161,
+          37.662039
+        ]
+      },
+      "properties": {
+        "feet": 17789,
+        "meters": 5422,
+        "latitude": 37.662039,
+        "longitude": 72.015161,
+        "name": "Peak 5422.2",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.367187,
+          39.118286
+        ]
+      },
+      "properties": {
+        "feet": 18120,
+        "meters": 5523,
+        "latitude": 39.118286,
+        "longitude": 72.367187,
+        "name": "Peak 5523",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.396561,
+          37.628761
+        ]
+      },
+      "properties": {
+        "feet": 18235,
+        "meters": 5558,
+        "latitude": 37.628761,
+        "longitude": 73.396561,
+        "name": "Peak 5558",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.689339,
+          37.243739
+        ]
+      },
+      "properties": {
+        "feet": 18294,
+        "meters": 5576,
+        "latitude": 37.243739,
+        "longitude": 72.689339,
+        "name": "Peak 5575.7",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.686861,
+          37.254061
+        ]
+      },
+      "properties": {
+        "feet": 19009,
+        "meters": 5794,
+        "latitude": 37.254061,
+        "longitude": 73.686861,
+        "name": "Peak 5794",
+        "countries": [
+          "Tajikistan",
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.713437,
+          38.267387
+        ]
+      },
+      "properties": {
+        "feet": 19222,
+        "meters": 5859,
+        "latitude": 38.267387,
+        "longitude": 72.713437,
+        "name": "Peak 5859",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.953739,
+          36.932339
+        ]
+      },
+      "properties": {
+        "feet": 19298,
+        "meters": 5882,
+        "latitude": 36.932339,
+        "longitude": 71.953739,
+        "name": "Peak 5882",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3662,
+          38.473996
+        ]
+      },
+      "properties": {
+        "feet": 20089,
+        "meters": 6123,
+        "latitude": 38.473996,
+        "longitude": 73.3662,
+        "name": "Peak 6123",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.49875,
+          39.012917
+        ]
+      },
+      "properties": {
+        "feet": 19281,
+        "meters": 5877,
+        "latitude": 39.012917,
+        "longitude": 71.49875,
+        "name": "Pik Agasis",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.76589,
+          39.172968
+        ]
+      },
+      "properties": {
+        "feet": 19898,
+        "meters": 6065,
+        "latitude": 39.172968,
+        "longitude": 72.76589,
+        "name": "Pik Beleuli",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.492617,
           37.15545
         ]
@@ -97,6 +796,29 @@
         "latitude": 37.15545,
         "longitude": 72.492617,
         "name": "Pik Engels",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.071698,
+          38.810991
+        ]
+      },
+      "properties": {
+        "feet": 21637,
+        "meters": 6595,
+        "latitude": 38.810991,
+        "longitude": 72.071698,
+        "name": "Pik Garmo",
         "countries": [
           "Tajikistan"
         ],
@@ -191,6 +913,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          73.535938,
+          39.276666
+        ]
+      },
+      "properties": {
+        "feet": 19101,
+        "meters": 5822,
+        "latitude": 39.276666,
+        "longitude": 73.535938,
+        "name": "Pik Krasnykh Komandirov",
+        "countries": [
+          "Tajikistan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.9167,
           39.3333
         ]
@@ -245,6 +991,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          71.715417,
+          37.020972
+        ]
+      },
+      "properties": {
+        "feet": 19997,
+        "meters": 6095,
+        "latitude": 37.020972,
+        "longitude": 71.715417,
+        "name": "Pik Mayakovskiy",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.550419,
+          37.127892
+        ]
+      },
+      "properties": {
+        "feet": 19931,
+        "meters": 6075,
+        "latitude": 37.127892,
+        "longitude": 72.550419,
+        "name": "Pik Moskovskoy Pravdy",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.3542,
           38.5111
         ]
@@ -259,6 +1051,214 @@
           "Central Asia Ranges",
           "Pamir"
         ],
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.883439,
+          37.289061
+        ]
+      },
+      "properties": {
+        "feet": 17316,
+        "meters": 5278,
+        "latitude": 37.289061,
+        "longitude": 71.883439,
+        "name": "Pik Roshtqal'a",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.030287,
+          38.8963
+        ]
+      },
+      "properties": {
+        "feet": 22556,
+        "meters": 6875,
+        "latitude": 38.8963,
+        "longitude": 72.030287,
+        "name": "Pik Russia",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.732961,
+          36.821239
+        ]
+      },
+      "properties": {
+        "feet": 19239,
+        "meters": 5864,
+        "latitude": 36.821239,
+        "longitude": 71.732961,
+        "name": "Pik Saparkhodzha",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.228632,
+          37.600229
+        ]
+      },
+      "properties": {
+        "feet": 18727,
+        "meters": 5708,
+        "latitude": 37.600229,
+        "longitude": 72.228632,
+        "name": "Pik Skalisty",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.300877,
+          38.423482
+        ]
+      },
+      "properties": {
+        "feet": 20449,
+        "meters": 6233,
+        "latitude": 38.423482,
+        "longitude": 73.300877,
+        "name": "Pik Sovetskikh Ofitserov",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.083761,
+          37.025161
+        ]
+      },
+      "properties": {
+        "feet": 20138,
+        "meters": 6138,
+        "latitude": 37.025161,
+        "longitude": 72.083761,
+        "name": "Pik Sovyetskoy Armiy",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.08375,
+          39.449583
+        ]
+      },
+      "properties": {
+        "feet": 18189,
+        "meters": 5544,
+        "latitude": 39.449583,
+        "longitude": 71.08375,
+        "name": "Pik Tandykul",
+        "countries": [
+          "Tajikistan",
+          "Kyrgyzstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.910234,
+          39.235541
+        ]
+      },
+      "properties": {
+        "feet": 19426,
+        "meters": 5921,
+        "latitude": 39.235541,
+        "longitude": 71.910234,
+        "name": "Sat Peak",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.801766,
+          38.234473
+        ]
+      },
+      "properties": {
+        "feet": 20118,
+        "meters": 6132,
+        "latitude": 38.234473,
+        "longitude": 71.801766,
+        "name": "Vudor Peak",
         "countries": [
           "Tajikistan"
         ],

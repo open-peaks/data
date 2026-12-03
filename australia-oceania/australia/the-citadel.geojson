@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      146.062694,
+      -42.958794
+    ]
+  },
+  "properties": {
+    "feet": 3048,
+    "meters": 929,
+    "latitude": -42.958794,
+    "longitude": 146.062694,
+    "name": "The Citadel",
+    "countries": [
+      "Australia"
+    ],
+    "continent": "Australia/Oceania",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

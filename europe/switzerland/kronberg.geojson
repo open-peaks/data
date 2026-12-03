@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.329469,
+      47.291361
+    ]
+  },
+  "properties": {
+    "feet": 5456,
+    "meters": 1663,
+    "latitude": 47.291361,
+    "longitude": 9.329469,
+    "name": "Kronberg",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

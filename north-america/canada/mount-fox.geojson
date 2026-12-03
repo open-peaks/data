@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.421806,
+      51.16875
+    ]
+  },
+  "properties": {
+    "feet": 10486,
+    "meters": 3196,
+    "latitude": 51.16875,
+    "longitude": -117.421806,
+    "name": "Mount Fox",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

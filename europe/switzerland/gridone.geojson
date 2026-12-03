@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.647056,
+      46.1235
+    ]
+  },
+  "properties": {
+    "feet": 7178,
+    "meters": 2188,
+    "latitude": 46.1235,
+    "longitude": 8.647056,
+    "name": "Gridone",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

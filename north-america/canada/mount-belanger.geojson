@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.923195,
+      52.511806
+    ]
+  },
+  "properties": {
+    "feet": 10200,
+    "meters": 3109,
+    "latitude": 52.511806,
+    "longitude": -117.923195,
+    "name": "Mount Belanger",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

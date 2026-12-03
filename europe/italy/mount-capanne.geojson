@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.167886,
+      42.771287
+    ]
+  },
+  "properties": {
+    "feet": 3343,
+    "meters": 1019,
+    "latitude": 42.771287,
+    "longitude": 10.167886,
+    "name": "Mount Capanne",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

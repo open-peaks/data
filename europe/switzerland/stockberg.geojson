@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.242919,
+      47.228483
+    ]
+  },
+  "properties": {
+    "feet": 5846,
+    "meters": 1782,
+    "latitude": 47.228483,
+    "longitude": 9.242919,
+    "name": "Stockberg",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,4 +1,166 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.812083,
+          42.442361
+        ]
+      },
+      "properties": {
+        "feet": 8839,
+        "meters": 2694,
+        "latitude": 42.442361,
+        "longitude": 19.812083,
+        "name": "Jezercë",
+        "countries": [
+          "Albania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.850139,
+          40.28625
+        ]
+      },
+      "properties": {
+        "feet": 6962,
+        "meters": 2122,
+        "latitude": 40.28625,
+        "longitude": 19.850139,
+        "name": "Maja e Këndrevicës",
+        "countries": [
+          "Albania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.242636,
+          40.139302
+        ]
+      },
+      "properties": {
+        "feet": 7070,
+        "meters": 2155,
+        "latitude": 40.139302,
+        "longitude": 20.242636,
+        "name": "Mali i Lunxhërisë",
+        "countries": [
+          "Albania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.924306,
+          41.366806
+        ]
+      },
+      "properties": {
+        "feet": 5292,
+        "meters": 1613,
+        "latitude": 41.366806,
+        "longitude": 19.924306,
+        "name": "Mount Dajti",
+        "countries": [
+          "Albania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.145275,
+          40.709783
+        ]
+      },
+      "properties": {
+        "feet": 7923,
+        "meters": 2415,
+        "latitude": 40.709783,
+        "longitude": 20.145275,
+        "name": "Mount Tomorr",
+        "countries": [
+          "Albania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.432361,
+          40.124306
+        ]
+      },
+      "properties": {
+        "feet": 8143,
+        "meters": 2482,
+        "latitude": 40.124306,
+        "longitude": 20.432361,
+        "name": "Papingu",
+        "countries": [
+          "Albania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.464861,
+          40.794028
+        ]
+      },
+      "properties": {
+        "feet": 7785,
+        "meters": 2373,
+        "latitude": 40.794028,
+        "longitude": 20.464861,
+        "name": "Valamara",
+        "countries": [
+          "Albania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
 }

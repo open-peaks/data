@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.96375,
+      45.920417
+    ]
+  },
+  "properties": {
+    "feet": 6755,
+    "meters": 2059,
+    "latitude": 45.920417,
+    "longitude": 10.96375,
+    "name": "Monte Stivo",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

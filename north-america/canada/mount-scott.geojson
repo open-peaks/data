@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.055694,
+      52.448439
+    ]
+  },
+  "properties": {
+    "feet": 10827,
+    "meters": 3300,
+    "latitude": 52.448439,
+    "longitude": -118.055694,
+    "name": "Mount Scott",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

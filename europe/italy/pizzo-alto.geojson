@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.456583,
+      46.077583
+    ]
+  },
+  "properties": {
+    "feet": 8241,
+    "meters": 2512,
+    "latitude": 46.077583,
+    "longitude": 9.456583,
+    "name": "Pizzo Alto",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

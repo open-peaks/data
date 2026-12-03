@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.427361,
+      43.774028
+    ]
+  },
+  "properties": {
+    "feet": 3766,
+    "meters": 1148,
+    "latitude": 43.774028,
+    "longitude": 7.427361,
+    "name": "Mont Agel",
+    "countries": [
+      "France",
+      "Monaco"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

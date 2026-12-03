@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.80875,
+      -27.301528
+    ]
+  },
+  "properties": {
+    "feet": 20469,
+    "meters": 6239,
+    "latitude": -27.301528,
+    "longitude": -68.80875,
+    "name": "Los Patos",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

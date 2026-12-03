@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.062359,
+          11.755139
+        ]
+      },
+      "properties": {
+        "feet": 4341,
+        "meters": 1323,
+        "latitude": 11.755139,
+        "longitude": 42.062359,
+        "name": "Data San",
+        "countries": [
+          "Djibouti"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.248472,
+          11.837361
+        ]
+      },
+      "properties": {
+        "feet": 5512,
+        "meters": 1680,
+        "latitude": 11.837361,
+        "longitude": 42.248472,
+        "name": "Garbi",
+        "countries": [
+          "Djibouti"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.404028,
+          12.469028
+        ]
+      },
+      "properties": {
+        "feet": 6654,
+        "meters": 2028,
+        "latitude": 12.469028,
+        "longitude": 42.404028,
+        "name": "Mousa Ali",
+        "countries": [
+          "Djibouti",
+          "Eritrea",
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

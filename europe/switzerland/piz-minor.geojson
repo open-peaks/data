@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.028472,
+      46.45125
+    ]
+  },
+  "properties": {
+    "feet": 10003,
+    "meters": 3049,
+    "latitude": 46.45125,
+    "longitude": 10.028472,
+    "name": "Piz Minor",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

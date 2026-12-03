@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -125.529417,
+      49.756261
+    ]
+  },
+  "properties": {
+    "feet": 6135,
+    "meters": 1870,
+    "latitude": 49.756261,
+    "longitude": -125.529417,
+    "name": "Mount Adrian",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

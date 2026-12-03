@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.239851,
+          -25.01528
+        ]
+      },
+      "properties": {
+        "feet": 4718,
+        "meters": 1438,
+        "latitude": -25.01528,
+        "longitude": 25.239851,
+        "name": "Ditshilo Hills",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.692217,
+          -24.867194
+        ]
+      },
+      "properties": {
+        "feet": 4606,
+        "meters": 1404,
+        "latitude": -24.867194,
+        "longitude": 25.692217,
+        "name": "Mmamotshwane Hill",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.664306,
+          -24.84125
+        ]
+      },
+      "properties": {
+        "feet": 4902,
+        "meters": 1494,
+        "latitude": -24.84125,
+        "longitude": 25.664306,
+        "name": "Monalanong Hill",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.725694,
+          -25.01875
+        ]
+      },
+      "properties": {
+        "feet": 4892,
+        "meters": 1491,
+        "latitude": -25.01875,
+        "longitude": 25.725694,
+        "name": "Otse Hill",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

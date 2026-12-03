@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      74.966178,
+      36.057458
+    ]
+  },
   "properties": {
     "feet": 23054,
     "meters": 7027,
+    "latitude": 36.057458,
+    "longitude": 74.966178,
     "name": "Spantik Peak",
     "countries": [
       "Pakistan"

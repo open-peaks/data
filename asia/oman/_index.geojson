@@ -6,6 +6,99 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          56.232083,
+          25.975983
+        ]
+      },
+      "properties": {
+        "feet": 6847,
+        "meters": 2087,
+        "latitude": 25.975983,
+        "longitude": 56.232083,
+        "name": "Jabal Al Harim",
+        "countries": [
+          "Oman"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.191579,
+          25.971851
+        ]
+      },
+      "properties": {
+        "feet": 5728,
+        "meters": 1746,
+        "latitude": 25.971851,
+        "longitude": 56.191579,
+        "name": "Jabal as Sayḩ",
+        "countries": [
+          "Oman",
+          "United Arab Emirates"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.184549,
+          25.953239
+        ]
+      },
+      "properties": {
+        "feet": 6270,
+        "meters": 1911,
+        "latitude": 25.953239,
+        "longitude": 56.184549,
+        "name": "Jebel Jais",
+        "countries": [
+          "Oman"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.013932,
+          23.138571
+        ]
+      },
+      "properties": {
+        "feet": 8957,
+        "meters": 2730,
+        "latitude": 23.138571,
+        "longitude": 57.013932,
+        "name": "Jebel Kawr (peak)",
+        "countries": [
+          "Oman"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           56.99939,
           23.25627
         ]

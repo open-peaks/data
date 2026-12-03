@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.915146,
+      45.633355
+    ]
+  },
+  "properties": {
+    "feet": 8530,
+    "meters": 2600,
+    "latitude": 45.633355,
+    "longitude": 7.915146,
+    "name": "Mont Mars",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

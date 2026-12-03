@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.139306,
+          -14.270972
+        ]
+      },
+      "properties": {
+        "feet": 1719,
+        "meters": 524,
+        "latitude": -14.270972,
+        "longitude": -178.139306,
+        "name": "Mont Puke",
+        "countries": [
+          "Wallis and Futuna",
+          "France"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.804293,
+      49.678943
+    ]
+  },
+  "properties": {
+    "feet": 3264,
+    "meters": 995,
+    "latitude": 49.678943,
+    "longitude": 18.804293,
+    "name": "Czantoria Wielka",
+    "countries": [
+      "Czech Republic",
+      "Poland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

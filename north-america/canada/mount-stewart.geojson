@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.945694,
+      52.220139
+    ]
+  },
+  "properties": {
+    "feet": 10866,
+    "meters": 3312,
+    "latitude": 52.220139,
+    "longitude": -116.945694,
+    "name": "Mount Stewart",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

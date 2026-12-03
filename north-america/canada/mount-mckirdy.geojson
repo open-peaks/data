@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.133472,
+      52.843472
+    ]
+  },
+  "properties": {
+    "feet": 8484,
+    "meters": 2586,
+    "latitude": 52.843472,
+    "longitude": -119.133472,
+    "name": "Mount McKirdy",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

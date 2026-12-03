@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -28.713194,
+          38.57625
+        ]
+      },
+      "properties": {
+        "feet": 3422,
+        "meters": 1043,
+        "latitude": 38.57625,
+        "longitude": -28.713194,
+        "name": "Cabeço Gordo",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.596806,
           40.32375
         ]
@@ -33,6 +56,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.596447,
+          37.315506
+        ]
+      },
+      "properties": {
+        "feet": 2959,
+        "meters": 902,
+        "latitude": 37.315506,
+        "longitude": -8.596447,
+        "name": "Fóia",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -28.399167,
           38.468611
         ]
@@ -43,6 +89,52 @@
         "latitude": 38.468611,
         "longitude": -28.399167,
         "name": "Montanha Do Pico",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -31.220139,
+          39.463472
+        ]
+      },
+      "properties": {
+        "feet": 2999,
+        "meters": 914,
+        "latitude": 39.463472,
+        "longitude": -31.220139,
+        "name": "Morro Alto",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -31.115417,
+          39.699556
+        ]
+      },
+      "properties": {
+        "feet": 2356,
+        "meters": 718,
+        "latitude": 39.699556,
+        "longitude": -31.115417,
+        "name": "Morro dos Homens",
         "countries": [
           "Portugal"
         ],
@@ -103,6 +195,144 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.090742,
+          36.983122
+        ]
+      },
+      "properties": {
+        "feet": 1926,
+        "meters": 587,
+        "latitude": 36.983122,
+        "longitude": -25.090742,
+        "name": "Pico Alto",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28.086806,
+          38.655972
+        ]
+      },
+      "properties": {
+        "feet": 3455,
+        "meters": 1053,
+        "latitude": 38.655972,
+        "longitude": -28.086806,
+        "name": "Pico da Esperança",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.210972,
+          37.809861
+        ]
+      },
+      "properties": {
+        "feet": 3619,
+        "meters": 1103,
+        "latitude": 37.809861,
+        "longitude": -25.210972,
+        "name": "Pico da Vara",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.942672,
+          32.758872
+        ]
+      },
+      "properties": {
+        "feet": 6109,
+        "meters": 1862,
+        "latitude": 32.758872,
+        "longitude": -16.942672,
+        "name": "Pico Ruivo",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.318194,
+          38.730139
+        ]
+      },
+      "properties": {
+        "feet": 3350,
+        "meters": 1021,
+        "latitude": 38.730139,
+        "longitude": -27.318194,
+        "name": "Serra de Santa Bárbara",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28.651806,
+          38.599581
+        ]
+      },
+      "properties": {
+        "feet": 1631,
+        "meters": 497,
+        "latitude": 38.599581,
+        "longitude": -28.651806,
+        "name": "Tambroso",
+        "countries": [
+          "Portugal"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },

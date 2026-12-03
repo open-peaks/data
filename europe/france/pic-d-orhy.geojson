@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.005647,
+      42.987544
+    ]
+  },
+  "properties": {
+    "feet": 6617,
+    "meters": 2017,
+    "latitude": 42.987544,
+    "longitude": -1.005647,
+    "name": "Pic d'Orhy",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -89,6 +89,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          34.707917,
+          1.760972
+        ]
+      },
+      "properties": {
+        "feet": 10049,
+        "meters": 3063,
+        "latitude": 1.760972,
+        "longitude": 34.707917,
+        "name": "Mount Kadam",
+        "countries": [
+          "Uganda"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.8833,
           0.333333
         ]
@@ -108,6 +131,29 @@
         ],
         "continent": "Africa",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.772083,
+          2.525417
+        ]
+      },
+      "properties": {
+        "feet": 10115,
+        "meters": 3083,
+        "latitude": 2.525417,
+        "longitude": 34.772083,
+        "name": "Mount Moroto",
+        "countries": [
+          "Uganda"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

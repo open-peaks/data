@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.339083,
+      43.994983
+    ]
+  },
+  "properties": {
+    "feet": 4321,
+    "meters": 1317,
+    "latitude": 43.994983,
+    "longitude": 10.339083,
+    "name": "Monte Matanna",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

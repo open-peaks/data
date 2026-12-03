@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.172083,
+          4.215972
+        ]
+      },
+      "properties": {
+        "feet": 12933,
+        "meters": 3942,
+        "latitude": 4.215972,
+        "longitude": 9.172083,
+        "name": "Bottle Peak",
+        "countries": [
+          "Cameroon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.17208,
           4.215972
         ]
@@ -20,6 +43,53 @@
           "West Africa Mountains",
           "Cameroon Mountains"
         ],
+        "countries": [
+          "Cameroon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.958194,
+          6.746806
+        ]
+      },
+      "properties": {
+        "feet": 4626,
+        "meters": 1410,
+        "latitude": 6.746806,
+        "longitude": 14.958194,
+        "name": "Mont Ngaoui",
+        "countries": [
+          "Cameroon",
+          "Central African Republic"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.51875,
+          6.200139
+        ]
+      },
+      "properties": {
+        "feet": 9879,
+        "meters": 3011,
+        "latitude": 6.200139,
+        "longitude": 10.51875,
+        "name": "Mount Oku",
         "countries": [
           "Cameroon"
         ],

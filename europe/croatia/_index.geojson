@@ -6,6 +6,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.485037,
+          43.790469
+        ]
+      },
+      "properties": {
+        "feet": 4948,
+        "meters": 1508,
+        "latitude": 43.790469,
+        "longitude": 16.485037,
+        "name": "Bat",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.835972,
+          44.252361
+        ]
+      },
+      "properties": {
+        "feet": 4606,
+        "meters": 1404,
+        "latitude": 44.252361,
+        "longitude": 15.835972,
+        "name": "Crnopac",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.382909,
           44.062476
         ]
@@ -20,6 +66,29 @@
           "Balkan Peninsula",
           "Dinaric Alps"
         ],
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.346176,
+          45.077936
+        ]
+      },
+      "properties": {
+        "feet": 2126,
+        "meters": 648,
+        "latitude": 45.077936,
+        "longitude": 14.346176,
+        "name": "Gorice",
         "countries": [
           "Croatia"
         ],
@@ -48,6 +117,98 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.789786,
+          44.772933
+        ]
+      },
+      "properties": {
+        "feet": 1345,
+        "meters": 410,
+        "latitude": 44.772933,
+        "longitude": 14.789786,
+        "name": "Kamenjak",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.113725,
+          43.029494
+        ]
+      },
+      "properties": {
+        "feet": 1926,
+        "meters": 587,
+        "latitude": 43.029494,
+        "longitude": 16.113725,
+        "name": "Mount Hum",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.160417,
+          42.995417
+        ]
+      },
+      "properties": {
+        "feet": 3153,
+        "meters": 961,
+        "latitude": 42.995417,
+        "longitude": 17.160417,
+        "name": "Mount of St. Ilija, Pelješac",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.68732,
+          44.994234
+        ]
+      },
+      "properties": {
+        "feet": 1864,
+        "meters": 568,
+        "latitude": 44.994234,
+        "longitude": 14.68732,
+        "name": "Obzova",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -183,6 +344,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.597639,
+          43.144583
+        ]
+      },
+      "properties": {
+        "feet": 2054,
+        "meters": 626,
+        "latitude": 43.144583,
+        "longitude": 16.597639,
+        "name": "Sveti Nikola",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.995273,
+          44.47668
+        ]
+      },
+      "properties": {
+        "feet": 1145,
+        "meters": 349,
+        "latitude": 44.47668,
+        "longitude": 14.995273,
+        "name": "Sveti Vid",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.361907,
+          44.671701
+        ]
+      },
+      "properties": {
+        "feet": 1929,
+        "meters": 588,
+        "latitude": 44.671701,
+        "longitude": 14.361907,
+        "name": "Televrina",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.658278,
           44.264625
         ]
@@ -233,6 +463,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.059227,
+          43.99018
+        ]
+      },
+      "properties": {
+        "feet": 1106,
+        "meters": 337,
+        "latitude": 43.99018,
+        "longitude": 15.059227,
+        "name": "Vela Straža",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.169938,
+          43.924784
+        ]
+      },
+      "properties": {
+        "feet": 3766,
+        "meters": 1148,
+        "latitude": 43.924784,
+        "longitude": 16.169938,
+        "name": "Velika Promina",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.6203,
           43.279677
         ]
@@ -247,6 +523,52 @@
           "Balkan Peninsula",
           "Balkan Mountains"
         ],
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.371274,
+          44.429784
+        ]
+      },
+      "properties": {
+        "feet": 5312,
+        "meters": 1619,
+        "latitude": 44.429784,
+        "longitude": 15.371274,
+        "name": "Visočica",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.202104,
+          45.285367
+        ]
+      },
+      "properties": {
+        "feet": 4596,
+        "meters": 1401,
+        "latitude": 45.285367,
+        "longitude": 14.202104,
+        "name": "Vojak",
         "countries": [
           "Croatia"
         ],

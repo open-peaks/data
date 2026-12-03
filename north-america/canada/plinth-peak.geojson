@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.513361,
+      50.645894
+    ]
+  },
+  "properties": {
+    "feet": 8783,
+    "meters": 2677,
+    "latitude": 50.645894,
+    "longitude": -123.513361,
+    "name": "Plinth Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

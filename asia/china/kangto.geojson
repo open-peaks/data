@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      92.530972,
+      27.86625
+    ]
+  },
+  "properties": {
+    "feet": 23261,
+    "meters": 7090,
+    "latitude": 27.86625,
+    "longitude": 92.530972,
+    "name": "Kangto",
+    "countries": [
+      "India",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

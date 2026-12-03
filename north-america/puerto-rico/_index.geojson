@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.591806,
+          18.172361
+        ]
+      },
+      "properties": {
+        "feet": 4390,
+        "meters": 1338,
+        "latitude": 18.172361,
+        "longitude": -66.591806,
+        "name": "Cerro de Punta",
+        "countries": [
+          "Puerto Rico",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.480772,
+          18.171641
+        ]
+      },
+      "properties": {
+        "feet": 3471,
+        "meters": 1058,
+        "latitude": 18.171641,
+        "longitude": -66.480772,
+        "name": "Cerro Doña Juana",
+        "countries": [
+          "Puerto Rico",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.480972,
+          18.171764
+        ]
+      },
+      "properties": {
+        "feet": 3527,
+        "meters": 1075,
+        "latitude": 18.171764,
+        "longitude": -66.480972,
+        "name": "Cerro El Bolo",
+        "countries": [
+          "Puerto Rico",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.532361,
+          18.177917
+        ]
+      },
+      "properties": {
+        "feet": 4157,
+        "meters": 1267,
+        "latitude": 18.177917,
+        "longitude": -66.532361,
+        "name": "Cerro Rosa",
+        "countries": [
+          "Puerto Rico",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.175707,
+      42.321105
+    ]
+  },
+  "properties": {
+    "feet": 6460,
+    "meters": 1969,
+    "latitude": 42.321105,
+    "longitude": 1.175707,
+    "name": "Les Piques",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.355541,
+      43.952556
+    ]
+  },
+  "properties": {
+    "feet": 3996,
+    "meters": 1218,
+    "latitude": 43.952556,
+    "longitude": 10.355541,
+    "name": "Monte Prana",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

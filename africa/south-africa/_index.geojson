@@ -87,6 +87,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.18875,
+          -33.75375
+        ]
+      },
+      "properties": {
+        "feet": 6545,
+        "meters": 1995,
+        "latitude": -33.75375,
+        "longitude": 19.18875,
+        "name": "Du Toits Peak",
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.48364,
           -29.34608
         ]
@@ -309,6 +332,29 @@
           "Southern Africa",
           "Cape Ranges"
         ],
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.206528,
+          -33.418194
+        ]
+      },
+      "properties": {
+        "feet": 7182,
+        "meters": 2189,
+        "latitude": -33.418194,
+        "longitude": 21.206528,
+        "name": "Towerkop",
         "countries": [
           "South Africa"
         ],

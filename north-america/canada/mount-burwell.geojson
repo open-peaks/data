@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.015044,
+      49.442587
+    ]
+  },
+  "properties": {
+    "feet": 5056,
+    "meters": 1541,
+    "latitude": 49.442587,
+    "longitude": -123.015044,
+    "name": "Mount Burwell",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

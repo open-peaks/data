@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.680139,
+          14.534028
+        ]
+      },
+      "properties": {
+        "feet": 9347,
+        "meters": 2849,
+        "latitude": 14.534028,
+        "longitude": -88.680139,
+        "name": "Cerro Las Minas",
+        "countries": [
+          "Honduras"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -87.641,
           13.272
         ]

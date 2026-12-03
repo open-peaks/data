@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.242361,
+      46.592639
+    ]
+  },
+  "properties": {
+    "feet": 8809,
+    "meters": 2685,
+    "latitude": 46.592639,
+    "longitude": 10.242361,
+    "name": "Cima del Serraglio",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.95498,
+      43.158148
+    ]
+  },
+  "properties": {
+    "feet": 3478,
+    "meters": 1060,
+    "latitude": 43.158148,
+    "longitude": 10.95498,
+    "name": "Le Cornate",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

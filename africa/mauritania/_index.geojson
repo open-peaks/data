@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.773139,
+          20.539861
+        ]
+      },
+      "properties": {
+        "feet": 2264,
+        "meters": 690,
+        "latitude": 20.539861,
+        "longitude": -12.773139,
+        "name": "Goûr Amogjâr",
+        "countries": [
+          "Mauritania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.575694,
+          22.654861
+        ]
+      },
+      "properties": {
+        "feet": 3002,
+        "meters": 915,
+        "latitude": 22.654861,
+        "longitude": -12.575694,
+        "name": "Kediet ej Jill",
+        "countries": [
+          "Mauritania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.739583,
+          16.342083
+        ]
+      },
+      "properties": {
+        "feet": 1378,
+        "meters": 420,
+        "latitude": 16.342083,
+        "longitude": -11.739583,
+        "name": "Tarf Boû Hofra",
+        "countries": [
+          "Mauritania"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.731167,
+          20.349583
+        ]
+      },
+      "properties": {
+        "feet": 2526,
+        "meters": 770,
+        "latitude": 20.349583,
+        "longitude": -12.731167,
+        "name": "Zarga mountains",
+        "countries": [
+          "Mauritania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

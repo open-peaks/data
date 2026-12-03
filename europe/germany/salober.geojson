@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.613436,
+      47.565616
+    ]
+  },
+  "properties": {
+    "feet": 4242,
+    "meters": 1293,
+    "latitude": 47.565616,
+    "longitude": 10.613436,
+    "name": "Salober",
+    "countries": [
+      "Austria",
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

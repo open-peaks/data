@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -85.865694,
+      -78.409306
+    ]
+  },
+  "properties": {
+    "feet": 15919,
+    "meters": 4852,
+    "latitude": -78.409306,
+    "longitude": -85.865694,
+    "name": "Mount Tyree",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

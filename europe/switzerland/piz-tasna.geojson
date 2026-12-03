@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.252111,
+      46.859222
+    ]
+  },
+  "properties": {
+    "feet": 10430,
+    "meters": 3179,
+    "latitude": 46.859222,
+    "longitude": 10.252111,
+    "name": "Piz Tasna",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

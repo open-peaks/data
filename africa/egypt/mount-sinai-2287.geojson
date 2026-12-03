@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      33.975061,
+      28.538539
+    ]
+  },
+  "properties": {
+    "feet": 7503,
+    "meters": 2287,
+    "latitude": 28.538539,
+    "longitude": 33.975061,
+    "name": "Mount Sinai",
+    "countries": [
+      "Egypt"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

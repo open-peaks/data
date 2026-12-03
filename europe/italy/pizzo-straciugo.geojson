@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.120694,
+      46.132361
+    ]
+  },
+  "properties": {
+    "feet": 8901,
+    "meters": 2713,
+    "latitude": 46.132361,
+    "longitude": 8.120694,
+    "name": "Pizzo Straciugo",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

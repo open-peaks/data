@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.733556,
+      42.5887
+    ]
+  },
+  "properties": {
+    "feet": 9341,
+    "meters": 2847,
+    "latitude": 42.5887,
+    "longitude": 1.733556,
+    "name": "pic de la Cabanetta",
+    "countries": [
+      "France",
+      "Andorra"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

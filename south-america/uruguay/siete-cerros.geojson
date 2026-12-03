@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -54.362917,
+      -34.265417
+    ]
+  },
+  "properties": {
+    "feet": 820,
+    "meters": 250,
+    "latitude": -34.265417,
+    "longitude": -54.362917,
+    "name": "Siete Cerros",
+    "countries": [
+      "Uruguay"
+    ],
+    "continent": "South America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

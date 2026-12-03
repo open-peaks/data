@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.085644,
+      47.560061
+    ]
+  },
+  "properties": {
+    "feet": 6020,
+    "meters": 1835,
+    "latitude": 47.560061,
+    "longitude": 15.085644,
+    "name": "Messnerin",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

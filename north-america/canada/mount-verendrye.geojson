@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.07625,
+      51.005417
+    ]
+  },
+  "properties": {
+    "feet": 10125,
+    "meters": 3086,
+    "latitude": 51.005417,
+    "longitude": -116.07625,
+    "name": "Mount Verendrye",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

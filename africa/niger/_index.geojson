@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.932361,
+          18.969583
+        ]
+      },
+      "properties": {
+        "feet": 6109,
+        "meters": 1862,
+        "latitude": 18.969583,
+        "longitude": 8.932361,
+        "name": "Imaghlane",
+        "countries": [
+          "Niger"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.589596,
+          19.991089
+        ]
+      },
+      "properties": {
+        "feet": 6378,
+        "meters": 1944,
+        "latitude": 19.991089,
+        "longitude": 8.589596,
+        "name": "Mont Gréboun",
+        "countries": [
+          "Niger"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.720694,
+          17.839306
+        ]
+      },
+      "properties": {
+        "feet": 6634,
+        "meters": 2022,
+        "latitude": 17.839306,
+        "longitude": 8.720694,
+        "name": "Mont Idoukal-n-Taghès",
+        "countries": [
+          "Niger"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

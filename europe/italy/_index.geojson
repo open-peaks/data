@@ -141,6 +141,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.195694,
+          44.332917
+        ]
+      },
+      "properties": {
+        "feet": 6617,
+        "meters": 2017,
+        "latitude": 44.332917,
+        "longitude": 10.195694,
+        "name": "Alpe di Succiso",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.6323,
           44.1149
         ]
@@ -151,6 +174,29 @@
         "latitude": 44.1149,
         "longitude": 10.6323,
         "name": "Alpe Tre Potenze",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.574106,
+          44.236028
+        ]
+      },
+      "properties": {
+        "feet": 5387,
+        "meters": 1642,
+        "latitude": 44.236028,
+        "longitude": 10.574106,
+        "name": "Alpesigola",
         "countries": [
           "Italy"
         ],
@@ -218,6 +264,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.443,
+          45.930444
+        ]
+      },
+      "properties": {
+        "feet": 11660,
+        "meters": 3554,
+        "latitude": 45.930444,
+        "longitude": 7.443,
+        "name": "Aouille Tseuque",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.305417,
           44.179617
         ]
@@ -232,6 +302,29 @@
           "Western Alps",
           "Maritime Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.311253,
+          44.205161
+        ]
+      },
+      "properties": {
+        "feet": 9744,
+        "meters": 2970,
+        "latitude": 44.205161,
+        "longitude": 7.311253,
+        "name": "Asta Soprana",
         "countries": [
           "Italy"
         ],
@@ -380,6 +473,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.791869,
+          45.691333
+        ]
+      },
+      "properties": {
+        "feet": 9948,
+        "meters": 3032,
+        "latitude": 45.691333,
+        "longitude": 7.791869,
+        "name": "Becca di Vlou",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.19375,
+          45.963472
+        ]
+      },
+      "properties": {
+        "feet": 7054,
+        "meters": 2150,
+        "latitude": 45.963472,
+        "longitude": 11.19375,
+        "name": "Becco di Filadonna",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.37823,
           45.507826
         ]
@@ -421,6 +560,53 @@
           "Western Alps",
           "Graian Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.119186,
+          45.301631
+        ]
+      },
+      "properties": {
+        "feet": 11785,
+        "meters": 3592,
+        "latitude": 45.301631,
+        "longitude": 7.119186,
+        "name": "Bessanèse",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.257361,
+          46.680139
+        ]
+      },
+      "properties": {
+        "feet": 9587,
+        "meters": 2922,
+        "latitude": 46.680139,
+        "longitude": 12.257361,
+        "name": "Birkenkofel",
         "countries": [
           "Italy"
         ],
@@ -476,6 +662,121 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.820861,
+          44.116139
+        ]
+      },
+      "properties": {
+        "feet": 5066,
+        "meters": 1544,
+        "latitude": 44.116139,
+        "longitude": 7.820861,
+        "name": "Bric Cornia",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.599933,
+          44.250501
+        ]
+      },
+      "properties": {
+        "feet": 7884,
+        "meters": 2403,
+        "latitude": 44.250501,
+        "longitude": 7.599933,
+        "name": "Bric Costa Rossa",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.990891,
+          44.951717
+        ]
+      },
+      "properties": {
+        "feet": 9964,
+        "meters": 3037,
+        "latitude": 44.951717,
+        "longitude": 6.990891,
+        "name": "Bric Ghinivert",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.954351,
+          44.236617
+        ]
+      },
+      "properties": {
+        "feet": 6165,
+        "meters": 1879,
+        "latitude": 44.236617,
+        "longitude": 7.954351,
+        "name": "Bric Mindino",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.446464,
+          44.406145
+        ]
+      },
+      "properties": {
+        "feet": 2923,
+        "meters": 891,
+        "latitude": 44.406145,
+        "longitude": 8.446464,
+        "name": "Bric Sportiole",
         "countries": [
           "Italy"
         ],
@@ -647,6 +948,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.011522,
+          45.94575
+        ]
+      },
+      "properties": {
+        "feet": 5151,
+        "meters": 1570,
+        "latitude": 45.94575,
+        "longitude": 12.011522,
+        "name": "Cesen",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.620833,
           46.448055
         ]
@@ -724,6 +1048,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.752672,
+          46.354261
+        ]
+      },
+      "properties": {
+        "feet": 9006,
+        "meters": 2745,
+        "latitude": 46.354261,
+        "longitude": 11.752672,
+        "name": "Cima Bocche",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.899861,
+          46.179861
+        ]
+      },
+      "properties": {
+        "feet": 10338,
+        "meters": 3151,
+        "latitude": 46.179861,
+        "longitude": 10.899861,
+        "name": "Cima Brenta",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.130628,
+          45.724606
+        ]
+      },
+      "properties": {
+        "feet": 7411,
+        "meters": 2259,
+        "latitude": 45.724606,
+        "longitude": 11.130628,
+        "name": "Cima Carega",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.012919,
+          45.072339
+        ]
+      },
+      "properties": {
+        "feet": 9347,
+        "meters": 2849,
+        "latitude": 45.072339,
+        "longitude": 7.012919,
+        "name": "Cima Ciantiplagna",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.605597,
           46.17677
         ]
@@ -738,6 +1154,76 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26375,
+          46.420528
+        ]
+      },
+      "properties": {
+        "feet": 9390,
+        "meters": 2862,
+        "latitude": 46.420528,
+        "longitude": 9.26375,
+        "name": "Cima de Barna",
+        "countries": [
+          "Italy",
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.421269,
+          46.341975
+        ]
+      },
+      "properties": {
+        "feet": 8878,
+        "meters": 2706,
+        "latitude": 46.341975,
+        "longitude": 12.421269,
+        "name": "Cima dei Preti",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.147393,
+          45.527394
+        ]
+      },
+      "properties": {
+        "feet": 11302,
+        "meters": 3445,
+        "latitude": 45.527394,
+        "longitude": 7.147393,
+        "name": "Cima dell'Aouillé",
         "countries": [
           "Italy"
         ],
@@ -832,6 +1318,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.926496,
+          44.369161
+        ]
+      },
+      "properties": {
+        "feet": 9229,
+        "meters": 2813,
+        "latitude": 44.369161,
+        "longitude": 6.926496,
+        "name": "Cima delle Lose",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.072361,
+          46.0625
+        ]
+      },
+      "properties": {
+        "feet": 5938,
+        "meters": 1810,
+        "latitude": 46.0625,
+        "longitude": 9.072361,
+        "name": "Cima di Fojorina",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.894694,
           45.981083
         ]
@@ -870,6 +1403,29 @@
           "Southern Alps",
           "Orobie Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.468053,
+          45.997544
+        ]
+      },
+      "properties": {
+        "feet": 7664,
+        "meters": 2336,
+        "latitude": 45.997544,
+        "longitude": 11.468053,
+        "name": "Cima Dodici",
         "countries": [
           "Italy"
         ],
@@ -964,6 +1520,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.656629,
+          44.018061
+        ]
+      },
+      "properties": {
+        "feet": 7014,
+        "meters": 2138,
+        "latitude": 44.018061,
+        "longitude": 7.656629,
+        "name": "Cima Marta",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.544306,
           46.508228
         ]
@@ -1004,6 +1583,29 @@
         "regions": [
           "Western Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.284922,
+          46.416944
+        ]
+      },
+      "properties": {
+        "feet": 11283,
+        "meters": 3439,
+        "latitude": 46.416944,
+        "longitude": 10.284922,
+        "name": "Cima Piazzi",
         "countries": [
           "Italy"
         ],
@@ -1071,6 +1673,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.8438,
+          45.726331
+        ]
+      },
+      "properties": {
+        "feet": 7277,
+        "meters": 2218,
+        "latitude": 45.726331,
+        "longitude": 10.8438,
+        "name": "Cima Valdritta",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.55453,
           46.36953
         ]
@@ -1085,6 +1710,29 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.196806,
+          46.384306
+        ]
+      },
+      "properties": {
+        "feet": 11070,
+        "meters": 3374,
+        "latitude": 46.384306,
+        "longitude": 10.196806,
+        "name": "Cima Viola",
         "countries": [
           "Italy"
         ],
@@ -1171,6 +1819,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.717083,
+          40.048472
+        ]
+      },
+      "properties": {
+        "feet": 4938,
+        "meters": 1505,
+        "latitude": 40.048472,
+        "longitude": 15.717083,
+        "name": "Coccovello",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.88254,
           46.607191
         ]
@@ -1185,6 +1856,29 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.044406,
+          46.607866
+        ]
+      },
+      "properties": {
+        "feet": 9167,
+        "meters": 2794,
+        "latitude": 46.607866,
+        "longitude": 12.044406,
+        "name": "Col Bechei",
         "countries": [
           "Italy"
         ],
@@ -1252,6 +1946,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.721531,
+          45.030961
+        ]
+      },
+      "properties": {
+        "feet": 2346,
+        "meters": 715,
+        "latitude": 45.030961,
+        "longitude": 7.721531,
+        "name": "Colle della Maddalena",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.279444,
           46.011389
         ]
@@ -1262,6 +1979,121 @@
         "latitude": 46.011389,
         "longitude": 10.279444,
         "name": "Concarena",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.068861,
+          45.79955
+        ]
+      },
+      "properties": {
+        "feet": 6119,
+        "meters": 1865,
+        "latitude": 45.79955,
+        "longitude": 11.068861,
+        "name": "Coni Zugna",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.584817,
+          46.312039
+        ]
+      },
+      "properties": {
+        "feet": 7621,
+        "meters": 2323,
+        "latitude": 46.312039,
+        "longitude": 12.584817,
+        "name": "Cornaget",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.327917,
+          45.862358
+        ]
+      },
+      "properties": {
+        "feet": 4505,
+        "meters": 1373,
+        "latitude": 45.862358,
+        "longitude": 9.327917,
+        "name": "Corni di Canzo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.874095,
+          45.825747
+        ]
+      },
+      "properties": {
+        "feet": 10892,
+        "meters": 3320,
+        "latitude": 45.825747,
+        "longitude": 7.874095,
+        "name": "Corno Bianco",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.736517,
+          45.795441
+        ]
+      },
+      "properties": {
+        "feet": 9918,
+        "meters": 3023,
+        "latitude": 45.795441,
+        "longitude": 7.736517,
+        "name": "Corno Bussola",
         "countries": [
           "Italy"
         ],
@@ -1289,6 +2121,29 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.169583,
+          46.407639
+        ]
+      },
+      "properties": {
+        "feet": 10604,
+        "meters": 3232,
+        "latitude": 46.407639,
+        "longitude": 10.169583,
+        "name": "Corno di Dosdè",
         "countries": [
           "Italy"
         ],
@@ -1383,6 +2238,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.788041,
+          44.550241
+        ]
+      },
+      "properties": {
+        "feet": 3547,
+        "meters": 1081,
+        "latitude": 44.550241,
+        "longitude": 8.788041,
+        "name": "Costa Lavezzara",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.232433,
           45.456814
         ]
@@ -1410,6 +2288,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.011522,
+          39.742088
+        ]
+      },
+      "properties": {
+        "feet": 6519,
+        "meters": 1987,
+        "latitude": 39.742088,
+        "longitude": 16.011522,
+        "name": "Cozzo del Pellegrino",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.73625,
+          46.542639
+        ]
+      },
+      "properties": {
+        "feet": 8077,
+        "meters": 2462,
+        "latitude": 46.542639,
+        "longitude": 12.73625,
+        "name": "Creta Forata",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.13569,
+          45.260383
+        ]
+      },
+      "properties": {
+        "feet": 11699,
+        "meters": 3566,
+        "latitude": 45.260383,
+        "longitude": 7.13569,
+        "name": "Croce Rossa",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.960893,
           46.622385
         ]
@@ -1424,6 +2372,29 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.319861,
+          46.629583
+        ]
+      },
+      "properties": {
+        "feet": 8921,
+        "meters": 2719,
+        "latitude": 46.629583,
+        "longitude": 12.319861,
+        "name": "Croda Passaporto",
         "countries": [
           "Italy"
         ],
@@ -1491,6 +2462,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.800694,
+          45.815383
+        ]
+      },
+      "properties": {
+        "feet": 12051,
+        "meters": 3673,
+        "latitude": 45.815383,
+        "longitude": 6.800694,
+        "name": "Dômes de Miage",
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.240522,
           47.070231
         ]
@@ -1508,6 +2503,75 @@
         "countries": [
           "Italy",
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.028769,
+          46.961358
+        ]
+      },
+      "properties": {
+        "feet": 10285,
+        "meters": 3135,
+        "latitude": 46.961358,
+        "longitude": 12.028769,
+        "name": "Durreck",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.185698,
+          46.672262
+        ]
+      },
+      "properties": {
+        "feet": 9314,
+        "meters": 2839,
+        "latitude": 46.672262,
+        "longitude": 12.185698,
+        "name": "Dürrenstein",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.887917,
+          44.367361
+        ]
+      },
+      "properties": {
+        "feet": 9695,
+        "meters": 2955,
+        "latitude": 44.367361,
+        "longitude": 6.887917,
+        "name": "Enciastraia",
+        "countries": [
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -1587,6 +2651,77 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.101056,
+          45.859111
+        ]
+      },
+      "properties": {
+        "feet": 10623,
+        "meters": 3238,
+        "latitude": 45.859111,
+        "longitude": 7.101056,
+        "name": "Grand Golliat",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.109516,
+          45.432773
+        ]
+      },
+      "properties": {
+        "feet": 11424,
+        "meters": 3482,
+        "latitude": 45.432773,
+        "longitude": 7.109516,
+        "name": "Grande Aiguille Rousse",
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.06125,
+          45.814028
+        ]
+      },
+      "properties": {
+        "feet": 10912,
+        "meters": 3326,
+        "latitude": 45.814028,
+        "longitude": 7.06125,
+        "name": "Grande Rochère",
         "countries": [
           "Italy"
         ],
@@ -1700,6 +2835,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.64474,
+          45.045828
+        ]
+      },
+      "properties": {
+        "feet": 8350,
+        "meters": 2545,
+        "latitude": 45.045828,
+        "longitude": 6.64474,
+        "name": "Guglia Rossa",
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.277083,
+          46.68875
+        ]
+      },
+      "properties": {
+        "feet": 9731,
+        "meters": 2966,
+        "latitude": 46.68875,
+        "longitude": 12.277083,
+        "name": "Haunold",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.191806,
+          46.304861
+        ]
+      },
+      "properties": {
+        "feet": 10735,
+        "meters": 3272,
+        "latitude": 46.304861,
+        "longitude": 8.191806,
+        "name": "Helsenhorn",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.770417,
+          46.478472
+        ]
+      },
+      "properties": {
+        "feet": 11296,
+        "meters": 3443,
+        "latitude": 46.478472,
+        "longitude": 10.770417,
+        "name": "Hintere Eggenspitze",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.044583,
           46.801528
         ]
@@ -1781,6 +3010,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.080417,
+          46.826592
+        ]
+      },
+      "properties": {
+        "feet": 11165,
+        "meters": 3403,
+        "latitude": 46.826592,
+        "longitude": 11.080417,
+        "name": "Hochfirst",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.140863,
           46.911042
         ]
@@ -1822,6 +3075,29 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.036528,
+          46.746528
+        ]
+      },
+      "properties": {
+        "feet": 10764,
+        "meters": 3281,
+        "latitude": 46.746528,
+        "longitude": 11.036528,
+        "name": "Hohe Weisse",
         "countries": [
           "Italy"
         ],
@@ -1889,6 +3165,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.491806,
+          46.763194
+        ]
+      },
+      "properties": {
+        "feet": 8993,
+        "meters": 2741,
+        "latitude": 46.763194,
+        "longitude": 11.491806,
+        "name": "Jakobsspitze",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.433473,
           46.435678
         ]
@@ -1943,6 +3242,145 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.147639,
+          46.772639
+        ]
+      },
+      "properties": {
+        "feet": 9409,
+        "meters": 2868,
+        "latitude": 46.772639,
+        "longitude": 11.147639,
+        "name": "Kolbenspitze",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.959583,
+          46.740139
+        ]
+      },
+      "properties": {
+        "feet": 7464,
+        "meters": 2275,
+        "latitude": 46.740139,
+        "longitude": 11.959583,
+        "name": "Kronplatz",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.421741,
+          41.434246
+        ]
+      },
+      "properties": {
+        "feet": 6309,
+        "meters": 1923,
+        "latitude": 41.434246,
+        "longitude": 14.421741,
+        "name": "La Gallinola",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.037408,
+          46.143379
+        ]
+      },
+      "properties": {
+        "feet": 6972,
+        "meters": 2125,
+        "latitude": 46.143379,
+        "longitude": 11.037408,
+        "name": "La Roda",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.471389,
+          45.946917
+        ]
+      },
+      "properties": {
+        "feet": 12185,
+        "meters": 3714,
+        "latitude": 45.946917,
+        "longitude": 7.471389,
+        "name": "La Singla",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.739306,
+          46.739306
+        ]
+      },
+      "properties": {
+        "feet": 11280,
+        "meters": 3438,
+        "latitude": 46.739306,
+        "longitude": 10.739306,
+        "name": "Lagaunspitze",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.735278,
           46.524722
         ]
@@ -1957,6 +3395,29 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.95498,
+          43.158148
+        ]
+      },
+      "properties": {
+        "feet": 3478,
+        "meters": 1060,
+        "latitude": 43.158148,
+        "longitude": 10.95498,
+        "name": "Le Cornate",
         "countries": [
           "Italy"
         ],
@@ -2129,6 +3590,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.170444,
+          46.17175
+        ]
+      },
+      "properties": {
+        "feet": 7598,
+        "meters": 2316,
+        "latitude": 46.17175,
+        "longitude": 9.170444,
+        "name": "Marmontana",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.801992,
+          46.693121
+        ]
+      },
+      "properties": {
+        "feet": 10499,
+        "meters": 3200,
+        "latitude": 46.693121,
+        "longitude": 10.801992,
+        "name": "Mastaunspitze",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.22793,
           46.09113
         ]
@@ -2142,6 +3650,29 @@
         "regions": [
           "Western Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.618193,
+          45.520937
+        ]
+      },
+      "properties": {
+        "feet": 9252,
+        "meters": 2820,
+        "latitude": 45.520937,
+        "longitude": 7.618193,
+        "name": "Monfandì",
         "countries": [
           "Italy"
         ],
@@ -2182,6 +3713,77 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.538222,
+          45.953694
+        ]
+      },
+      "properties": {
+        "feet": 11716,
+        "meters": 3571,
+        "latitude": 45.953694,
+        "longitude": 7.538222,
+        "name": "Mont Brûlé",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.751171,
+          44.96471
+        ]
+      },
+      "properties": {
+        "feet": 10276,
+        "meters": 3132,
+        "latitude": 44.96471,
+        "longitude": 6.751171,
+        "name": "Mont Chaberton",
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.94877,
+          45.799861
+        ]
+      },
+      "properties": {
+        "feet": 7687,
+        "meters": 2343,
+        "latitude": 45.799861,
+        "longitude": 6.94877,
+        "name": "Mont Chétif",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.528806,
           45.624018
         ]
@@ -2208,6 +3810,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.194316,
+          45.775361
+        ]
+      },
+      "properties": {
+        "feet": 10043,
+        "meters": 3061,
+        "latitude": 45.775361,
+        "longitude": 7.194316,
+        "name": "Mont Fallère",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.540136,
           45.63134
         ]
@@ -2221,6 +3846,191 @@
         "regions": [
           "Western Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.915146,
+          45.633355
+        ]
+      },
+      "properties": {
+        "feet": 8530,
+        "meters": 2600,
+        "latitude": 45.633355,
+        "longitude": 7.915146,
+        "name": "Mont Mars",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.819306,
+          45.716017
+        ]
+      },
+      "properties": {
+        "feet": 10089,
+        "meters": 3075,
+        "latitude": 45.716017,
+        "longitude": 7.819306,
+        "name": "Mont Néry",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.866094,
+          45.730686
+        ]
+      },
+      "properties": {
+        "feet": 10167,
+        "meters": 3099,
+        "latitude": 45.730686,
+        "longitude": 6.866094,
+        "name": "mont Ouille",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.251334,
+          45.891906
+        ]
+      },
+      "properties": {
+        "feet": 12205,
+        "meters": 3720,
+        "latitude": 45.891906,
+        "longitude": 7.251334,
+        "name": "Mont Vélan",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.610107,
+          42.72988
+        ]
+      },
+      "properties": {
+        "feet": 5636,
+        "meters": 1718,
+        "latitude": 42.72988,
+        "longitude": 13.610107,
+        "name": "Montagna di Campli",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.824617,
+          41.898717
+        ]
+      },
+      "properties": {
+        "feet": 7244,
+        "meters": 2208,
+        "latitude": 41.898717,
+        "longitude": 13.824617,
+        "name": "Montagna Grande",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.920972,
+          38.159028
+        ]
+      },
+      "properties": {
+        "feet": 6414,
+        "meters": 1955,
+        "latitude": 38.159028,
+        "longitude": 15.920972,
+        "name": "Montalto",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.002917,
+          40.77875
+        ]
+      },
+      "properties": {
+        "feet": 5446,
+        "meters": 1660,
+        "latitude": 40.77875,
+        "longitude": 15.002917,
+        "name": "Monte Acellica",
         "countries": [
           "Italy"
         ],
@@ -2261,6 +4071,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.8993,
+          43.195083
+        ]
+      },
+      "properties": {
+        "feet": 2805,
+        "meters": 855,
+        "latitude": 43.195083,
+        "longitude": 10.8993,
+        "name": "Monte Aia dei Diavoli",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.992861,
+          45.007028
+        ]
+      },
+      "properties": {
+        "feet": 9977,
+        "meters": 3041,
+        "latitude": 45.007028,
+        "longitude": 6.992861,
+        "name": "Monte Albergian",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.974583,
+          40.120972
+        ]
+      },
+      "properties": {
+        "feet": 6234,
+        "meters": 1900,
+        "latitude": 40.120972,
+        "longitude": 15.974583,
+        "name": "Monte Alpi",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.234705,
+          44.052635
+        ]
+      },
+      "properties": {
+        "feet": 5213,
+        "meters": 1589,
+        "latitude": 44.052635,
+        "longitude": 10.234705,
+        "name": "Monte Altissimo (Alpi Apuane)",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.173631,
+          45.914514
+        ]
+      },
+      "properties": {
+        "feet": 5587,
+        "meters": 1703,
+        "latitude": 45.914514,
+        "longitude": 10.173631,
+        "name": "Monte Altissimo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.085939,
           42.086494
         ]
@@ -2275,6 +4200,491 @@
           "Italian Peninsula and Islands",
           "Apennines"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.939669,
+          44.136761
+        ]
+      },
+      "properties": {
+        "feet": 5705,
+        "meters": 1739,
+        "latitude": 44.136761,
+        "longitude": 7.939669,
+        "name": "Monte Armetta",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.467229,
+          44.700003
+        ]
+      },
+      "properties": {
+        "feet": 4698,
+        "meters": 1432,
+        "latitude": 44.700003,
+        "longitude": 9.467229,
+        "name": "Monte Aserei",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.894428,
+          42.634239
+        ]
+      },
+      "properties": {
+        "feet": 5486,
+        "meters": 1672,
+        "latitude": 42.634239,
+        "longitude": 12.894428,
+        "name": "Monte Aspra",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.154306,
+          45.737361
+        ]
+      },
+      "properties": {
+        "feet": 6706,
+        "meters": 2044,
+        "latitude": 45.737361,
+        "longitude": 8.154306,
+        "name": "Monte Barone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.380417,
+          45.830972
+        ]
+      },
+      "properties": {
+        "feet": 3025,
+        "meters": 922,
+        "latitude": 45.830972,
+        "longitude": 9.380417,
+        "name": "Monte Barro",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.565972,
+          44.43375
+        ]
+      },
+      "properties": {
+        "feet": 4219,
+        "meters": 1286,
+        "latitude": 44.43375,
+        "longitude": 8.565972,
+        "name": "Monte Beigua",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.674406,
+          44.118039
+        ]
+      },
+      "properties": {
+        "feet": 8150,
+        "meters": 2484,
+        "latitude": 44.118039,
+        "longitude": 7.674406,
+        "name": "Monte Bertrand",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.734306,
+          43.87375
+        ]
+      },
+      "properties": {
+        "feet": 4262,
+        "meters": 1299,
+        "latitude": 43.87375,
+        "longitude": 7.734306,
+        "name": "Monte Bignone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.251809,
+          44.542339
+        ]
+      },
+      "properties": {
+        "feet": 6991,
+        "meters": 2131,
+        "latitude": 44.542339,
+        "longitude": 7.251809,
+        "name": "Monte Birrone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.641851,
+          46.441489
+        ]
+      },
+      "properties": {
+        "feet": 8117,
+        "meters": 2474,
+        "latitude": 46.441489,
+        "longitude": 12.641851,
+        "name": "Monte Bìvera",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.998952,
+          45.714215
+        ]
+      },
+      "properties": {
+        "feet": 8386,
+        "meters": 2556,
+        "latitude": 45.714215,
+        "longitude": 7.998952,
+        "name": "Monte Bo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.007383,
+          46.029642
+        ]
+      },
+      "properties": {
+        "feet": 4974,
+        "meters": 1516,
+        "latitude": 46.029642,
+        "longitude": 9.007383,
+        "name": "Monte Boglia",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.031806,
+          45.987917
+        ]
+      },
+      "properties": {
+        "feet": 7152,
+        "meters": 2180,
+        "latitude": 45.987917,
+        "longitude": 11.031806,
+        "name": "Monte Bondone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.447894,
+          39.283172
+        ]
+      },
+      "properties": {
+        "feet": 6325,
+        "meters": 1928,
+        "latitude": 39.283172,
+        "longitude": 16.447894,
+        "name": "Monte Botte Donato",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.337917,
+          44.68125
+        ]
+      },
+      "properties": {
+        "feet": 4288,
+        "meters": 1307,
+        "latitude": 44.68125,
+        "longitude": 7.337917,
+        "name": "Monte Bracco",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.140592,
+          44.067156
+        ]
+      },
+      "properties": {
+        "feet": 3150,
+        "meters": 960,
+        "latitude": 44.067156,
+        "longitude": 10.140592,
+        "name": "Monte Brugiana",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.698717,
+          45.938503
+        ]
+      },
+      "properties": {
+        "feet": 7395,
+        "meters": 2254,
+        "latitude": 45.938503,
+        "longitude": 10.698717,
+        "name": "Monte Cadria",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.149194,
+          44.468672
+        ]
+      },
+      "properties": {
+        "feet": 5197,
+        "meters": 1584,
+        "latitude": 44.468672,
+        "longitude": 10.149194,
+        "name": "Monte Caio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.624423,
+          43.09452
+        ]
+      },
+      "properties": {
+        "feet": 2119,
+        "meters": 646,
+        "latitude": 43.09452,
+        "longitude": 10.624423,
+        "name": "Monte Calvi",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.071561,
+          44.101839
+        ]
+      },
+      "properties": {
+        "feet": 4209,
+        "meters": 1283,
+        "latitude": 44.101839,
+        "longitude": 11.071561,
+        "name": "Monte Calvi",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.445006,
+          41.467106
+        ]
+      },
+      "properties": {
+        "feet": 3661,
+        "meters": 1116,
+        "latitude": 41.467106,
+        "longitude": 13.445006,
+        "name": "Monte Calvilli",
         "countries": [
           "Italy"
         ],
@@ -2315,6 +4725,144 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.078917,
+          44.474028
+        ]
+      },
+      "properties": {
+        "feet": 3399,
+        "meters": 1036,
+        "latitude": 44.474028,
+        "longitude": 9.078917,
+        "name": "Monte Candelozzo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.208861,
+          45.945139
+        ]
+      },
+      "properties": {
+        "feet": 7943,
+        "meters": 2421,
+        "latitude": 45.945139,
+        "longitude": 8.208861,
+        "name": "Monte Capezzone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.641528,
+          45.802361
+        ]
+      },
+      "properties": {
+        "feet": 6483,
+        "meters": 1976,
+        "latitude": 45.802361,
+        "longitude": 10.641528,
+        "name": "Monte Caplone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.127917,
+          42.886806
+        ]
+      },
+      "properties": {
+        "feet": 5965,
+        "meters": 1818,
+        "latitude": 42.886806,
+        "longitude": 13.127917,
+        "name": "Monte Cardosa",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.187917,
+          44.177361
+        ]
+      },
+      "properties": {
+        "feet": 4557,
+        "meters": 1389,
+        "latitude": 44.177361,
+        "longitude": 8.187917,
+        "name": "Monte Carmo di Loano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.320417,
+          43.80125
+        ]
+      },
+      "properties": {
+        "feet": 4642,
+        "meters": 1415,
+        "latitude": 43.80125,
+        "longitude": 12.320417,
+        "name": "Monte Carpegna",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.92889,
           46.03306
         ]
@@ -2338,6 +4886,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.704583,
+          43.460972
+        ]
+      },
+      "properties": {
+        "feet": 5584,
+        "meters": 1702,
+        "latitude": 43.460972,
+        "longitude": 12.704583,
+        "name": "Monte Catria",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.287917,
+          42.234617
+        ]
+      },
+      "properties": {
+        "feet": 6562,
+        "meters": 2000,
+        "latitude": 42.234617,
+        "longitude": 13.287917,
+        "name": "Monte Cava",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.496528,
+          46.133472
+        ]
+      },
+      "properties": {
+        "feet": 7385,
+        "meters": 2251,
+        "latitude": 46.133472,
+        "longitude": 12.496528,
+        "name": "Monte Cavallo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.202,
           44.653
         ]
@@ -2348,6 +4965,75 @@
         "latitude": 44.653,
         "longitude": 9.202,
         "name": "Monte Cavalmurone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.875945,
+          42.930098
+        ]
+      },
+      "properties": {
+        "feet": 3766,
+        "meters": 1148,
+        "latitude": 42.930098,
+        "longitude": 11.875945,
+        "name": "Monte Cetona",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.200694,
+          44.686528
+        ]
+      },
+      "properties": {
+        "feet": 5574,
+        "meters": 1699,
+        "latitude": 44.686528,
+        "longitude": 9.200694,
+        "name": "Monte Chiappo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.201085,
+          42.407383
+        ]
+      },
+      "properties": {
+        "feet": 3455,
+        "meters": 1053,
+        "latitude": 42.407383,
+        "longitude": 12.201085,
+        "name": "Monte Cimino",
         "countries": [
           "Italy"
         ],
@@ -2415,6 +5101,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.327365,
+          45.191923
+        ]
+      },
+      "properties": {
+        "feet": 7552,
+        "meters": 2302,
+        "latitude": 45.191923,
+        "longitude": 7.327365,
+        "name": "Monte Civrari",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.431259,
+          45.199791
+        ]
+      },
+      "properties": {
+        "feet": 5440,
+        "meters": 1658,
+        "latitude": 45.199791,
+        "longitude": 7.431259,
+        "name": "Monte Colombano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.605061,
+          43.551639
+        ]
+      },
+      "properties": {
+        "feet": 1877,
+        "meters": 572,
+        "latitude": 43.551639,
+        "longitude": 13.605061,
+        "name": "Monte Conero",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.63995,
+          41.805261
+        ]
+      },
+      "properties": {
+        "feet": 6572,
+        "meters": 2003,
+        "latitude": 41.805261,
+        "longitude": 13.63995,
+        "name": "Monte Cornacchia",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.820694,
           44.111861
         ]
@@ -2425,6 +5203,75 @@
         "latitude": 44.111861,
         "longitude": 10.820694,
         "name": "Monte Cornaccio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.319029,
+          46.287079
+        ]
+      },
+      "properties": {
+        "feet": 5843,
+        "meters": 1781,
+        "latitude": 46.287079,
+        "longitude": 11.319029,
+        "name": "Monte Corno",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.189994,
+          44.115761
+        ]
+      },
+      "properties": {
+        "feet": 3835,
+        "meters": 1169,
+        "latitude": 44.115761,
+        "longitude": 11.189994,
+        "name": "Monte Coroncina",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.909828,
+          45.680961
+        ]
+      },
+      "properties": {
+        "feet": 8360,
+        "meters": 2548,
+        "latitude": 45.680961,
+        "longitude": 7.909828,
+        "name": "Monte Cresto",
         "countries": [
           "Italy"
         ],
@@ -2452,6 +5299,283 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.743417,
+          40.016417
+        ]
+      },
+      "properties": {
+        "feet": 4190,
+        "meters": 1277,
+        "latitude": 40.016417,
+        "longitude": 15.743417,
+        "name": "Monte Crivo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.101457,
+          44.424383
+        ]
+      },
+      "properties": {
+        "feet": 3202,
+        "meters": 976,
+        "latitude": 44.424383,
+        "longitude": 9.101457,
+        "name": "Monte Croce dei Fo'",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.357199,
+          46.050899
+        ]
+      },
+      "properties": {
+        "feet": 5902,
+        "meters": 1799,
+        "latitude": 46.050899,
+        "longitude": 9.357199,
+        "name": "Monte Croce di Muggio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.74563,
+          43.368363
+        ]
+      },
+      "properties": {
+        "feet": 5138,
+        "meters": 1566,
+        "latitude": 43.368363,
+        "longitude": 12.74563,
+        "name": "Monte Cucco",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.965043,
+          37.874423
+        ]
+      },
+      "properties": {
+        "feet": 5886,
+        "meters": 1794,
+        "latitude": 37.874423,
+        "longitude": 13.965043,
+        "name": "Monte dei Cervi",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.815447,
+          38.565327
+        ]
+      },
+      "properties": {
+        "feet": 2822,
+        "meters": 860,
+        "latitude": 38.565327,
+        "longitude": 14.815447,
+        "name": "Monte dei Porri",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.725417,
+          46.338194
+        ]
+      },
+      "properties": {
+        "feet": 10545,
+        "meters": 3214,
+        "latitude": 46.338194,
+        "longitude": 9.725417,
+        "name": "Monte del Forno",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.483903,
+          41.802839
+        ]
+      },
+      "properties": {
+        "feet": 6772,
+        "meters": 2064,
+        "latitude": 41.802839,
+        "longitude": 13.483903,
+        "name": "Monte del Passeggio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.835417,
+          44.562917
+        ]
+      },
+      "properties": {
+        "feet": 3845,
+        "meters": 1172,
+        "latitude": 44.562917,
+        "longitude": 8.835417,
+        "name": "Monte delle Figne",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.024709,
+          42.512493
+        ]
+      },
+      "properties": {
+        "feet": 6827,
+        "meters": 2081,
+        "latitude": 42.512493,
+        "longitude": 13.024709,
+        "name": "Monte di Cambio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.168228,
+          44.327306
+        ]
+      },
+      "properties": {
+        "feet": 2001,
+        "meters": 610,
+        "latitude": 44.327306,
+        "longitude": 9.168228,
+        "name": "Monte di Portofino",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.185139,
+          46.001806
+        ]
+      },
+      "properties": {
+        "feet": 5577,
+        "meters": 1700,
+        "latitude": 46.001806,
+        "longitude": 9.185139,
+        "name": "Monte di Tremezzo",
         "countries": [
           "Italy"
         ],
@@ -2518,6 +5642,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.169989,
+          44.691106
+        ]
+      },
+      "properties": {
+        "feet": 5577,
+        "meters": 1700,
+        "latitude": 44.691106,
+        "longitude": 9.169989,
+        "name": "Monte Ebro",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.384306,
+          45.67875
+        ]
+      },
+      "properties": {
+        "feet": 11676,
+        "meters": 3559,
+        "latitude": 45.67875,
+        "longitude": 7.384306,
+        "name": "Monte Emilius",
+        "regions": [
+          "Southern Alps",
+          "Pennine Alps"
+        ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.0,
           37.75
         ]
@@ -2545,6 +5719,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.709739,
+          43.877239
+        ]
+      },
+      "properties": {
+        "feet": 5440,
+        "meters": 1658,
+        "latitude": 43.877239,
+        "longitude": 11.709739,
+        "name": "Monte Falco",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.316512,
+          45.710234
+        ]
+      },
+      "properties": {
+        "feet": 2949,
+        "meters": 899,
+        "latitude": 45.710234,
+        "longitude": 8.316512,
+        "name": "Monte Fenera",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.116328,
+          45.900261
+        ]
+      },
+      "properties": {
+        "feet": 5259,
+        "meters": 1603,
+        "latitude": 45.900261,
+        "longitude": 11.116328,
+        "name": "Monte Finonchio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.335278,
           44.014167
         ]
@@ -2555,6 +5798,167 @@
         "latitude": 44.014167,
         "longitude": 10.335278,
         "name": "Monte Forato",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.26565,
+          37.272061
+        ]
+      },
+      "properties": {
+        "feet": 2096,
+        "meters": 639,
+        "latitude": 37.272061,
+        "longitude": 14.26565,
+        "name": "Monte Formaggio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.845918,
+          38.556851
+        ]
+      },
+      "properties": {
+        "feet": 3156,
+        "meters": 962,
+        "latitude": 38.556851,
+        "longitude": 14.845918,
+        "name": "Monte Fossa delle Felci",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.479682,
+          41.793395
+        ]
+      },
+      "properties": {
+        "feet": 6578,
+        "meters": 2005,
+        "latitude": 41.793395,
+        "longitude": 13.479682,
+        "name": "Monte Fragara",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.860806,
+          44.976694
+        ]
+      },
+      "properties": {
+        "feet": 8865,
+        "meters": 2702,
+        "latitude": 44.976694,
+        "longitude": 6.860806,
+        "name": "Monte Fraiteve",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.294776,
+          43.966549
+        ]
+      },
+      "properties": {
+        "feet": 3635,
+        "meters": 1108,
+        "latitude": 43.966549,
+        "longitude": 10.294776,
+        "name": "Monte Gabberi",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.015694,
+          44.15625
+        ]
+      },
+      "properties": {
+        "feet": 5604,
+        "meters": 1708,
+        "latitude": 44.15625,
+        "longitude": 8.015694,
+        "name": "Monte Galero",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.017372,
+          44.740494
+        ]
+      },
+      "properties": {
+        "feet": 2989,
+        "meters": 911,
+        "latitude": 44.740494,
+        "longitude": 9.017372,
+        "name": "Monte Gavasa",
         "countries": [
           "Italy"
         ],
@@ -2595,6 +5999,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.175111,
+          37.689553
+        ]
+      },
+      "properties": {
+        "feet": 3871,
+        "meters": 1180,
+        "latitude": 37.689553,
+        "longitude": 13.175111,
+        "name": "Monte Genuardo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.3864,
           46.36159
         ]
@@ -2609,6 +6036,145 @@
           "Southern Alps",
           "Lepontine Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.57625,
+          44.132083
+        ]
+      },
+      "properties": {
+        "feet": 6532,
+        "meters": 1991,
+        "latitude": 44.132083,
+        "longitude": 10.57625,
+        "name": "Monte Giovo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.395694,
+          42.618194
+        ]
+      },
+      "properties": {
+        "feet": 8064,
+        "meters": 2458,
+        "latitude": 42.618194,
+        "longitude": 13.395694,
+        "name": "Monte Gorzano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.67875,
+          44.363194
+        ]
+      },
+      "properties": {
+        "feet": 5377,
+        "meters": 1639,
+        "latitude": 44.363194,
+        "longitude": 9.67875,
+        "name": "Monte Gottero",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.508472,
+          43.841528
+        ]
+      },
+      "properties": {
+        "feet": 4521,
+        "meters": 1378,
+        "latitude": 43.841528,
+        "longitude": 7.508472,
+        "name": "Monte Grammondo",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.994717,
+          41.797994
+        ]
+      },
+      "properties": {
+        "feet": 7497,
+        "meters": 2285,
+        "latitude": 41.797994,
+        "longitude": 13.994717,
+        "name": "Monte Greco",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.574929,
+          44.264553
+        ]
+      },
+      "properties": {
+        "feet": 2848,
+        "meters": 868,
+        "latitude": 44.264553,
+        "longitude": 9.574929,
+        "name": "Monte Groppi",
         "countries": [
           "Italy"
         ],
@@ -2723,6 +6289,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.259583,
+          44.679861
+        ]
+      },
+      "properties": {
+        "feet": 5656,
+        "meters": 1724,
+        "latitude": 44.679861,
+        "longitude": 9.259583,
+        "name": "Monte Lesima",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.175417,
+          42.842361
+        ]
+      },
+      "properties": {
+        "feet": 6378,
+        "meters": 1944,
+        "latitude": 42.842361,
+        "longitude": 13.175417,
+        "name": "Monte Lieto",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.886111,
           46.011667
         ]
@@ -2737,6 +6349,52 @@
           "Southern Alps",
           "Orobie Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.151417,
+          41.605417
+        ]
+      },
+      "properties": {
+        "feet": 4856,
+        "meters": 1480,
+        "latitude": 41.605417,
+        "longitude": 13.151417,
+        "name": "Monte Malaina",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.207471,
+          44.394186
+        ]
+      },
+      "properties": {
+        "feet": 2628,
+        "meters": 801,
+        "latitude": 44.394186,
+        "longitude": 9.207471,
+        "name": "Monte Manico del Lume",
         "countries": [
           "Italy"
         ],
@@ -2804,6 +6462,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.860139,
+          41.802833
+        ]
+      },
+      "properties": {
+        "feet": 7365,
+        "meters": 2245,
+        "latitude": 41.802833,
+        "longitude": 13.860139,
+        "name": "Monte Marsicano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.816061,
+          45.887439
+        ]
+      },
+      "properties": {
+        "feet": 3386,
+        "meters": 1032,
+        "latitude": 45.887439,
+        "longitude": 8.816061,
+        "name": "Monte Martica",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.337972,
+          45.946583
+        ]
+      },
+      "properties": {
+        "feet": 7090,
+        "meters": 2161,
+        "latitude": 45.946583,
+        "longitude": 8.337972,
+        "name": "Monte Massone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.339083,
+          43.994983
+        ]
+      },
+      "properties": {
+        "feet": 4321,
+        "meters": 1317,
+        "latitude": 43.994983,
+        "longitude": 10.339083,
+        "name": "Monte Matanna",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.256039,
+          44.226517
+        ]
+      },
+      "properties": {
+        "feet": 10161,
+        "meters": 3097,
+        "latitude": 44.226517,
+        "longitude": 7.256039,
+        "name": "Monte Matto",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.04295,
           44.373972
         ]
@@ -2831,6 +6604,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.34875,
+          46.053472
+        ]
+      },
+      "properties": {
+        "feet": 5187,
+        "meters": 1581,
+        "latitude": 46.053472,
+        "longitude": 12.34875,
+        "name": "Monte Millifret",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.864903,
+          44.470839
+        ]
+      },
+      "properties": {
+        "feet": 5082,
+        "meters": 1549,
+        "latitude": 44.470839,
+        "longitude": 9.864903,
+        "name": "Monte Molinatico",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.785139,
+          44.174272
+        ]
+      },
+      "properties": {
+        "feet": 8632,
+        "meters": 2631,
+        "latitude": 44.174272,
+        "longitude": 7.785139,
+        "name": "Monte Mongioie",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.437883,
           40.371494
         ]
@@ -2845,6 +6687,52 @@
           "Italian Peninsula and Islands",
           "Apennines"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.94508,
+          45.620495
+        ]
+      },
+      "properties": {
+        "feet": 7661,
+        "meters": 2335,
+        "latitude": 45.620495,
+        "longitude": 7.94508,
+        "name": "Monte Mucrone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.522639,
+          41.385417
+        ]
+      },
+      "properties": {
+        "feet": 5981,
+        "meters": 1823,
+        "latitude": 41.385417,
+        "longitude": 14.522639,
+        "name": "monte Mutria",
         "countries": [
           "Italy"
         ],
@@ -2909,6 +6797,466 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.689583,
+          45.922639
+        ]
+      },
+      "properties": {
+        "feet": 4058,
+        "meters": 1237,
+        "latitude": 45.922639,
+        "longitude": 8.689583,
+        "name": "Monte Nudo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.381777,
+          44.576917
+        ]
+      },
+      "properties": {
+        "feet": 4993,
+        "meters": 1522,
+        "latitude": 44.576917,
+        "longitude": 9.381777,
+        "name": "Monte Oramara",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.106806,
+          45.062639
+        ]
+      },
+      "properties": {
+        "feet": 9482,
+        "meters": 2890,
+        "latitude": 45.062639,
+        "longitude": 7.106806,
+        "name": "Monte Orsiera",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.448661,
+          44.540139
+        ]
+      },
+      "properties": {
+        "feet": 3245,
+        "meters": 989,
+        "latitude": 44.540139,
+        "longitude": 7.448661,
+        "name": "Monte Pagliano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.81062,
+          41.844417
+        ]
+      },
+      "properties": {
+        "feet": 6604,
+        "meters": 2013,
+        "latitude": 41.844417,
+        "longitude": 13.81062,
+        "name": "Monte Palombo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.65125,
+          44.545694
+        ]
+      },
+      "properties": {
+        "feet": 4856,
+        "meters": 1480,
+        "latitude": 44.545694,
+        "longitude": 9.65125,
+        "name": "Monte Pelpi",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.492639,
+          44.480972
+        ]
+      },
+      "properties": {
+        "feet": 5692,
+        "meters": 1735,
+        "latitude": 44.480972,
+        "longitude": 9.492639,
+        "name": "Monte Penna",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.052274,
+          44.097593
+        ]
+      },
+      "properties": {
+        "feet": 3583,
+        "meters": 1092,
+        "latitude": 44.097593,
+        "longitude": 8.052274,
+        "name": "Monte Peso Grande",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.918228,
+          41.727394
+        ]
+      },
+      "properties": {
+        "feet": 7379,
+        "meters": 2249,
+        "latitude": 41.727394,
+        "longitude": 13.918228,
+        "name": "Monte Petroso",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.852361,
+          45.922361
+        ]
+      },
+      "properties": {
+        "feet": 3691,
+        "meters": 1125,
+        "latitude": 45.922361,
+        "longitude": 8.852361,
+        "name": "Monte Piambello",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.242639,
+          46.615694
+        ]
+      },
+      "properties": {
+        "feet": 7625,
+        "meters": 2324,
+        "latitude": 46.615694,
+        "longitude": 12.242639,
+        "name": "Monte Piana",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.421676,
+          45.021443
+        ]
+      },
+      "properties": {
+        "feet": 3038,
+        "meters": 926,
+        "latitude": 45.021443,
+        "longitude": 7.421676,
+        "name": "Monte Pietraborga",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.062499,
+          41.943936
+        ]
+      },
+      "properties": {
+        "feet": 6457,
+        "meters": 1968,
+        "latitude": 41.943936,
+        "longitude": 14.062499,
+        "name": "Monte Pizzalto",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.784649,
+          44.531228
+        ]
+      },
+      "properties": {
+        "feet": 3547,
+        "meters": 1081,
+        "latitude": 44.531228,
+        "longitude": 8.784649,
+        "name": "Monte Poggio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.018293,
+          44.991061
+        ]
+      },
+      "properties": {
+        "feet": 9928,
+        "meters": 3026,
+        "latitude": 44.991061,
+        "longitude": 7.018293,
+        "name": "Monte Politri",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.096139,
+          41.965839
+        ]
+      },
+      "properties": {
+        "feet": 7011,
+        "meters": 2137,
+        "latitude": 41.965839,
+        "longitude": 14.096139,
+        "name": "Monte Porrara",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.355541,
+          43.952556
+        ]
+      },
+      "properties": {
+        "feet": 3996,
+        "meters": 1218,
+        "latitude": 43.952556,
+        "longitude": 10.355541,
+        "name": "Monte Prana",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.240972,
+          42.932361
+        ]
+      },
+      "properties": {
+        "feet": 7651,
+        "meters": 2332,
+        "latitude": 42.932361,
+        "longitude": 13.240972,
+        "name": "Monte Priora",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.004839,
+          40.421769
+        ]
+      },
+      "properties": {
+        "feet": 4131,
+        "meters": 1259,
+        "latitude": 40.421769,
+        "longitude": 9.004839,
+        "name": "Monte Rasu",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.257361,
+          46.384583
+        ]
+      },
+      "properties": {
+        "feet": 7162,
+        "meters": 2183,
+        "latitude": 46.384583,
+        "longitude": 12.257361,
+        "name": "Monte Rite",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.866757,
           45.936924
         ]
@@ -2937,6 +7285,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.010915,
+          41.925566
+        ]
+      },
+      "properties": {
+        "feet": 6985,
+        "meters": 2129,
+        "latitude": 41.925566,
+        "longitude": 14.010915,
+        "name": "Monte Rotella",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.19541,
+          42.965688
+        ]
+      },
+      "properties": {
+        "feet": 6893,
+        "meters": 2101,
+        "latitude": 42.965688,
+        "longitude": 13.19541,
+        "name": "Monte Rotondo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.209583,
+          45.915417
+        ]
+      },
+      "properties": {
+        "feet": 5531,
+        "meters": 1686,
+        "latitude": 45.915417,
+        "longitude": 9.209583,
+        "name": "Monte San Primo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.061031,
+          43.332077
+        ]
+      },
+      "properties": {
+        "feet": 4869,
+        "meters": 1484,
+        "latitude": 43.332077,
+        "longitude": 13.061031,
+        "name": "Monte San Vicino",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.44238,
           46.52178
         ]
@@ -2951,6 +7391,167 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.09163,
+          41.569779
+        ]
+      },
+      "properties": {
+        "feet": 5039,
+        "meters": 1536,
+        "latitude": 41.569779,
+        "longitude": 13.09163,
+        "name": "Monte Semprevisa",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.800061,
+          42.866006
+        ]
+      },
+      "properties": {
+        "feet": 4688,
+        "meters": 1429,
+        "latitude": 42.866006,
+        "longitude": 12.800061,
+        "name": "Monte Serano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.138087,
+          46.474861
+        ]
+      },
+      "properties": {
+        "feet": 7175,
+        "meters": 2187,
+        "latitude": 46.474861,
+        "longitude": 13.138087,
+        "name": "Monte Sernio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.553561,
+          43.750352
+        ]
+      },
+      "properties": {
+        "feet": 3009,
+        "meters": 917,
+        "latitude": 43.750352,
+        "longitude": 10.553561,
+        "name": "Monte Serra",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.197639,
+          44.245694
+        ]
+      },
+      "properties": {
+        "feet": 4547,
+        "meters": 1386,
+        "latitude": 44.245694,
+        "longitude": 8.197639,
+        "name": "Monte Settepani",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.610694,
+          42.145417
+        ]
+      },
+      "properties": {
+        "feet": 7707,
+        "meters": 2349,
+        "latitude": 42.145417,
+        "longitude": 13.610694,
+        "name": "Monte Sirente",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.437278,
+          46.397472
+        ]
+      },
+      "properties": {
+        "feet": 10814,
+        "meters": 3296,
+        "latitude": 46.397472,
+        "longitude": 10.437278,
+        "name": "Monte Sobretta",
         "countries": [
           "Italy"
         ],
@@ -3018,6 +7619,260 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.694306,
+          37.93125
+        ]
+      },
+      "properties": {
+        "feet": 6060,
+        "meters": 1847,
+        "latitude": 37.93125,
+        "longitude": 14.694306,
+        "name": "Monte Soro",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.360272,
+          39.919361
+        ]
+      },
+      "properties": {
+        "feet": 5620,
+        "meters": 1713,
+        "latitude": 39.919361,
+        "longitude": 16.360272,
+        "name": "Monte Sparviere",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.068849,
+          44.227421
+        ]
+      },
+      "properties": {
+        "feet": 4452,
+        "meters": 1357,
+        "latitude": 44.227421,
+        "longitude": 8.068849,
+        "name": "Monte Spinarda",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.96375,
+          45.920417
+        ]
+      },
+      "properties": {
+        "feet": 6755,
+        "meters": 2059,
+        "latitude": 45.920417,
+        "longitude": 10.96375,
+        "name": "Monte Stivo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.780321,
+          43.449736
+        ]
+      },
+      "properties": {
+        "feet": 4193,
+        "meters": 1278,
+        "latitude": 43.449736,
+        "longitude": 12.780321,
+        "name": "Monte Strega",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.970594,
+          45.872464
+        ]
+      },
+      "properties": {
+        "feet": 9724,
+        "meters": 2964,
+        "latitude": 45.872464,
+        "longitude": 7.970594,
+        "name": "Monte Tagliaferro",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.972084,
+          44.283761
+        ]
+      },
+      "properties": {
+        "feet": 9944,
+        "meters": 3031,
+        "latitude": 44.283761,
+        "longitude": 6.972084,
+        "name": "Monte Tenibres",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.998014,
+          42.473964
+        ]
+      },
+      "properties": {
+        "feet": 7274,
+        "meters": 2217,
+        "latitude": 42.473964,
+        "longitude": 12.998014,
+        "name": "Monte Terminillo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.394571,
+          46.089661
+        ]
+      },
+      "properties": {
+        "feet": 7549,
+        "meters": 2301,
+        "latitude": 46.089661,
+        "longitude": 8.394571,
+        "name": "Monte Togano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.699583,
+          45.842083
+        ]
+      },
+      "properties": {
+        "feet": 6480,
+        "meters": 1975,
+        "latitude": 45.842083,
+        "longitude": 10.699583,
+        "name": "Monte Tremalzo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.607639,
+          40.143749
+        ]
+      },
+      "properties": {
+        "feet": 3445,
+        "meters": 1050,
+        "latitude": 40.143749,
+        "longitude": 8.607639,
+        "name": "Monte Urtigu",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.381528,
           42.147361
         ]
@@ -3032,6 +7887,98 @@
           "Italian Peninsula and Islands",
           "Apennines"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.288439,
+          44.376439
+        ]
+      },
+      "properties": {
+        "feet": 5666,
+        "meters": 1727,
+        "latitude": 44.376439,
+        "longitude": 10.288439,
+        "name": "Monte Ventasso",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.905782,
+          46.363019
+        ]
+      },
+      "properties": {
+        "feet": 6280,
+        "meters": 1914,
+        "latitude": 46.363019,
+        "longitude": 12.905782,
+        "name": "Monte Verzegnis",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.25875,
+          42.818472
+        ]
+      },
+      "properties": {
+        "feet": 8123,
+        "meters": 2476,
+        "latitude": 42.818472,
+        "longitude": 13.25875,
+        "name": "Monte Vettore",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.374017,
+          41.884639
+        ]
+      },
+      "properties": {
+        "feet": 7073,
+        "meters": 2156,
+        "latitude": 41.884639,
+        "longitude": 13.374017,
+        "name": "Monte Viglio",
         "countries": [
           "Italy"
         ],
@@ -3073,6 +8020,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.601048,
+          43.414757
+        ]
+      },
+      "properties": {
+        "feet": 2211,
+        "meters": 674,
+        "latitude": 43.414757,
+        "longitude": 10.601048,
+        "name": "Monte Vitalba",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.809861,
+          40.412361
+        ]
+      },
+      "properties": {
+        "feet": 6020,
+        "meters": 1835,
+        "latitude": 40.412361,
+        "longitude": 15.809861,
+        "name": "Monte Volturino",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.635417,
+          40.950972
+        ]
+      },
+      "properties": {
+        "feet": 4350,
+        "meters": 1326,
+        "latitude": 40.950972,
+        "longitude": 15.635417,
+        "name": "Monte Vulture",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.460892,
+          44.401627
+        ]
+      },
+      "properties": {
+        "feet": 4606,
+        "meters": 1404,
+        "latitude": 44.401627,
+        "longitude": 9.460892,
+        "name": "Monte Zatta",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.53576,
           46.04498
         ]
@@ -3100,6 +8139,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.663732,
+          45.78824
+        ]
+      },
+      "properties": {
+        "feet": 8930,
+        "meters": 2722,
+        "latitude": 45.78824,
+        "longitude": 7.663732,
+        "name": "Monte Zerbion",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.452978,
+          45.945678
+        ]
+      },
+      "properties": {
+        "feet": 2605,
+        "meters": 794,
+        "latitude": 45.945678,
+        "longitude": 8.452978,
+        "name": "Montorfano",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.091667,
           44.6675
         ]
@@ -3110,6 +8195,375 @@
         "latitude": 44.6675,
         "longitude": 7.091667,
         "name": "Monviso",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.454028,
+          45.881806
+        ]
+      },
+      "properties": {
+        "feet": 4892,
+        "meters": 1491,
+        "latitude": 45.881806,
+        "longitude": 8.454028,
+        "name": "Mottarone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.779294,
+          41.727672
+        ]
+      },
+      "properties": {
+        "feet": 3117,
+        "meters": 950,
+        "latitude": 41.727672,
+        "longitude": 12.779294,
+        "name": "Mount Algidus",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.623953,
+          42.887611
+        ]
+      },
+      "properties": {
+        "feet": 5702,
+        "meters": 1738,
+        "latitude": 42.887611,
+        "longitude": 11.623953,
+        "name": "Mount Amiata",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.167886,
+          42.771287
+        ]
+      },
+      "properties": {
+        "feet": 3343,
+        "meters": 1019,
+        "latitude": 42.771287,
+        "longitude": 10.167886,
+        "name": "Mount Capanne",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.395139,
+          45.811061
+        ]
+      },
+      "properties": {
+        "feet": 4442,
+        "meters": 1354,
+        "latitude": 45.811061,
+        "longitude": 11.395139,
+        "name": "mount Cengio",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.156281,
+          41.362219
+        ]
+      },
+      "properties": {
+        "feet": 3776,
+        "meters": 1151,
+        "latitude": 41.362219,
+        "longitude": 15.156281,
+        "name": "Mount Cornacchia",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.886135,
+          42.717175
+        ]
+      },
+      "properties": {
+        "feet": 5525,
+        "meters": 1684,
+        "latitude": 42.717175,
+        "longitude": 12.886135,
+        "name": "Mount Coscerno",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.895834,
+          40.730545
+        ]
+      },
+      "properties": {
+        "feet": 2582,
+        "meters": 787,
+        "latitude": 40.730545,
+        "longitude": 13.895834,
+        "name": "Mount Epomeo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.074569,
+          43.791028
+        ]
+      },
+      "properties": {
+        "feet": 4616,
+        "meters": 1407,
+        "latitude": 43.791028,
+        "longitude": 12.074569,
+        "name": "Mount Fumaiolo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.799306,
+          45.873472
+        ]
+      },
+      "properties": {
+        "feet": 5827,
+        "meters": 1776,
+        "latitude": 45.873472,
+        "longitude": 11.799306,
+        "name": "Mount Grappa",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.174861,
+          40.849306
+        ]
+      },
+      "properties": {
+        "feet": 4472,
+        "meters": 1363,
+        "latitude": 40.849306,
+        "longitude": 9.174861,
+        "name": "Mount Limbara",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.354028,
+          38.165972
+        ]
+      },
+      "properties": {
+        "feet": 1988,
+        "meters": 606,
+        "latitude": 38.165972,
+        "longitude": 13.354028,
+        "name": "Mount Pellegrino",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.199194,
+          46.230739
+        ]
+      },
+      "properties": {
+        "feet": 8415,
+        "meters": 2565,
+        "latitude": 46.230739,
+        "longitude": 12.199194,
+        "name": "Mount Schiara",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.41375,
+          45.930972
+        ]
+      },
+      "properties": {
+        "feet": 6611,
+        "meters": 2015,
+        "latitude": 45.930972,
+        "longitude": 11.41375,
+        "name": "mount Verena",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.042361,
+          46.510139
+        ]
+      },
+      "properties": {
+        "feet": 10184,
+        "meters": 3104,
+        "latitude": 46.510139,
+        "longitude": 10.042361,
+        "name": "Munt Cotschen",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.019117,
+          46.671707
+        ]
+      },
+      "properties": {
+        "feet": 9144,
+        "meters": 2787,
+        "latitude": 46.671707,
+        "longitude": 12.019117,
+        "name": "Muntejela de Senes",
         "countries": [
           "Italy"
         ],
@@ -3231,6 +8685,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.244658,
+          46.972088
+        ]
+      },
+      "properties": {
+        "feet": 10722,
+        "meters": 3268,
+        "latitude": 46.972088,
+        "longitude": 11.244658,
+        "name": "Östlicher Feuerstein",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.875161,
           46.251461
         ]
@@ -3258,6 +8736,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.512219,
+          46.345871
+        ]
+      },
+      "properties": {
+        "feet": 8176,
+        "meters": 2492,
+        "latitude": 46.345871,
+        "longitude": 11.512219,
+        "name": "Pala di Santa",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.201766,
+          45.86194
+        ]
+      },
+      "properties": {
+        "feet": 4711,
+        "meters": 1436,
+        "latitude": 45.86194,
+        "longitude": 9.201766,
+        "name": "Palanzone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.617222,
           46.417222
         ]
@@ -3272,6 +8796,29 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.323472,
+          44.037361
+        ]
+      },
+      "properties": {
+        "feet": 6096,
+        "meters": 1858,
+        "latitude": 44.037361,
+        "longitude": 10.323472,
+        "name": "Pania della Croce",
         "countries": [
           "Italy"
         ],
@@ -3326,6 +8873,52 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.427088,
+          45.618483
+        ]
+      },
+      "properties": {
+        "feet": 10676,
+        "meters": 3254,
+        "latitude": 45.618483,
+        "longitude": 7.427088,
+        "name": "Penne Blanche",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.395694,
+          46.802361
+        ]
+      },
+      "properties": {
+        "feet": 8875,
+        "meters": 2705,
+        "latitude": 46.802361,
+        "longitude": 11.395694,
+        "name": "Penser Weißhorn",
         "countries": [
           "Italy"
         ],
@@ -3420,6 +9013,315 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.279583,
+          46.379583
+        ]
+      },
+      "properties": {
+        "feet": 9925,
+        "meters": 3025,
+        "latitude": 46.379583,
+        "longitude": 9.279583,
+        "name": "Piz Corbet",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.139704,
+          46.611159
+        ]
+      },
+      "properties": {
+        "feet": 10256,
+        "meters": 3126,
+        "latitude": 46.611159,
+        "longitude": 10.139704,
+        "name": "Piz da l'Acqua",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.980067,
+          46.711601
+        ]
+      },
+      "properties": {
+        "feet": 8225,
+        "meters": 2507,
+        "latitude": 46.711601,
+        "longitude": 11.980067,
+        "name": "Piz da Peres",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.294564,
+          46.316699
+        ]
+      },
+      "properties": {
+        "feet": 8773,
+        "meters": 2674,
+        "latitude": 46.316699,
+        "longitude": 9.294564,
+        "name": "Piz della Forcola",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.036194,
+          46.218961
+        ]
+      },
+      "properties": {
+        "feet": 7349,
+        "meters": 2240,
+        "latitude": 46.218961,
+        "longitude": 12.036194,
+        "name": "Piz Di Mezzodi",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.112639,
+          46.322639
+        ]
+      },
+      "properties": {
+        "feet": 9367,
+        "meters": 2855,
+        "latitude": 46.322639,
+        "longitude": 10.112639,
+        "name": "Piz di Sassiglion",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.982077,
+          46.576677
+        ]
+      },
+      "properties": {
+        "feet": 10052,
+        "meters": 3064,
+        "latitude": 46.576677,
+        "longitude": 11.982077,
+        "name": "Piz dles Cunturines",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.785417,
+          46.340972
+        ]
+      },
+      "properties": {
+        "feet": 11033,
+        "meters": 3363,
+        "latitude": 46.340972,
+        "longitude": 9.785417,
+        "name": "Piz Fora",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.044861,
+          46.476806
+        ]
+      },
+      "properties": {
+        "feet": 10184,
+        "meters": 3104,
+        "latitude": 46.476806,
+        "longitude": 10.044861,
+        "name": "Piz la Stretta",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.118472,
+          46.427083
+        ]
+      },
+      "properties": {
+        "feet": 10833,
+        "meters": 3302,
+        "latitude": 46.427083,
+        "longitude": 10.118472,
+        "name": "Piz Paradisin",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.338472,
+          46.542917
+        ]
+      },
+      "properties": {
+        "feet": 10253,
+        "meters": 3125,
+        "latitude": 46.542917,
+        "longitude": 10.338472,
+        "name": "Piz Schumbraida",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.109583,
+          46.353194
+        ]
+      },
+      "properties": {
+        "feet": 10089,
+        "meters": 3075,
+        "latitude": 46.353194,
+        "longitude": 10.109583,
+        "name": "Piz Sena",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.392639,
+          46.660694
+        ]
+      },
+      "properties": {
+        "feet": 10089,
+        "meters": 3075,
+        "latitude": 46.660694,
+        "longitude": 10.392639,
+        "name": "Piz Starlex",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.409444,
           46.466944
         ]
@@ -3430,6 +9332,99 @@
         "latitude": 46.466944,
         "longitude": 9.409444,
         "name": "Piz Timun",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.822917,
+          46.352639
+        ]
+      },
+      "properties": {
+        "feet": 11289,
+        "meters": 3441,
+        "latitude": 46.352639,
+        "longitude": 9.822917,
+        "name": "Piz Tremoggia",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.815186,
+          46.598309
+        ]
+      },
+      "properties": {
+        "feet": 9573,
+        "meters": 2918,
+        "latitude": 46.598309,
+        "longitude": 11.815186,
+        "name": "Pizes de Puez",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.456583,
+          46.077583
+        ]
+      },
+      "properties": {
+        "feet": 8241,
+        "meters": 2512,
+        "latitude": 46.077583,
+        "longitude": 9.456583,
+        "name": "Pizzo Alto",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.816197,
+          45.93445
+        ]
+      },
+      "properties": {
+        "feet": 8241,
+        "meters": 2512,
+        "latitude": 45.93445,
+        "longitude": 9.816197,
+        "name": "Pizzo Arera",
         "countries": [
           "Italy"
         ],
@@ -3514,6 +9509,29 @@
         "countries": [
           "Italy",
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.016981,
+          43.979519
+        ]
+      },
+      "properties": {
+        "feet": 3245,
+        "meters": 989,
+        "latitude": 43.979519,
+        "longitude": 8.016981,
+        "name": "Pizzo d'Evigno",
+        "countries": [
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -3632,6 +9650,144 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.144583,
+          46.12375
+        ]
+      },
+      "properties": {
+        "feet": 7365,
+        "meters": 2245,
+        "latitude": 46.12375,
+        "longitude": 9.144583,
+        "name": "Pizzo di Gino",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.347199,
+          42.669009
+        ]
+      },
+      "properties": {
+        "feet": 7936,
+        "meters": 2419,
+        "latitude": 42.669009,
+        "longitude": 13.347199,
+        "name": "Pizzo di Sevo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.237919,
+          46.264606
+        ]
+      },
+      "properties": {
+        "feet": 9534,
+        "meters": 2906,
+        "latitude": 46.264606,
+        "longitude": 8.237919,
+        "name": "Pizzo Diei",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.979557,
+          37.946916
+        ]
+      },
+      "properties": {
+        "feet": 4544,
+        "meters": 1385,
+        "latitude": 37.946916,
+        "longitude": 13.979557,
+        "name": "Pizzo Dipilo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.132979,
+          46.097761
+        ]
+      },
+      "properties": {
+        "feet": 8875,
+        "meters": 2705,
+        "latitude": 46.097761,
+        "longitude": 8.132979,
+        "name": "Pizzo Montalto",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.395362,
+          46.024701
+        ]
+      },
+      "properties": {
+        "feet": 6883,
+        "meters": 2098,
+        "latitude": 46.024701,
+        "longitude": 8.395362,
+        "name": "Pizzo Proman",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.204912,
           47.026965
         ]
@@ -3671,6 +9827,196 @@
         "longitude": 9.421389,
         "name": "Pizzo Stella",
         "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.120694,
+          46.132361
+        ]
+      },
+      "properties": {
+        "feet": 8901,
+        "meters": 2713,
+        "latitude": 46.132361,
+        "longitude": 8.120694,
+        "name": "Pizzo Straciugo",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.282722,
+          46.496908
+        ]
+      },
+      "properties": {
+        "feet": 10758,
+        "meters": 3279,
+        "latitude": 46.496908,
+        "longitude": 9.282722,
+        "name": "Pizzo Tambò",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.673275,
+          43.250368
+        ]
+      },
+      "properties": {
+        "feet": 2031,
+        "meters": 619,
+        "latitude": 43.250368,
+        "longitude": 10.673275,
+        "name": "Poggio al Pruno",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.004329,
+          43.126637
+        ]
+      },
+      "properties": {
+        "feet": 3448,
+        "meters": 1051,
+        "latitude": 43.126637,
+        "longitude": 11.004329,
+        "name": "Poggio di Montieri",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.728472,
+          45.139028
+        ]
+      },
+      "properties": {
+        "feet": 10404,
+        "meters": 3171,
+        "latitude": 45.139028,
+        "longitude": 6.728472,
+        "name": "Pointe de Paumont",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.735619,
+          44.987252
+        ]
+      },
+      "properties": {
+        "feet": 10043,
+        "meters": 3061,
+        "latitude": 44.987252,
+        "longitude": 6.735619,
+        "name": "Pointe des Rochers Charniers",
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.898748,
+          44.573772
+        ]
+      },
+      "properties": {
+        "feet": 10538,
+        "meters": 3212,
+        "latitude": 44.573772,
+        "longitude": 6.898748,
+        "name": "Pointe Haute de Mary",
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.814429,
+          45.733488
+        ]
+      },
+      "properties": {
+        "feet": 10262,
+        "meters": 3128,
+        "latitude": 45.733488,
+        "longitude": 6.814429,
+        "name": "Pointe Léchaud",
+        "countries": [
+          "France",
           "Italy"
         ],
         "continent": "Europe",
@@ -3818,6 +10164,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.747784,
+          45.006766
+        ]
+      },
+      "properties": {
+        "feet": 9423,
+        "meters": 2872,
+        "latitude": 45.006766,
+        "longitude": 6.747784,
+        "name": "Punta Clotesse",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.45757,
           46.50835
         ]
@@ -3951,6 +10321,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.324583,
+          39.987917
+        ]
+      },
+      "properties": {
+        "feet": 6017,
+        "meters": 1834,
+        "latitude": 39.987917,
+        "longitude": 9.324583,
+        "name": "Punta La Marmora",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.215813,
+          45.196861
+        ]
+      },
+      "properties": {
+        "feet": 9094,
+        "meters": 2772,
+        "latitude": 45.196861,
+        "longitude": 7.215813,
+        "name": "Punta Lunella",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.684583,
+          44.174028
+        ]
+      },
+      "properties": {
+        "feet": 8698,
+        "meters": 2651,
+        "latitude": 44.174028,
+        "longitude": 7.684583,
+        "name": "Punta Marguareis",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.658719,
+          45.122171
+        ]
+      },
+      "properties": {
+        "feet": 9997,
+        "meters": 3047,
+        "latitude": 45.122171,
+        "longitude": 6.658719,
+        "name": "Punta Nera",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.19177,
           46.516589
         ]
@@ -4005,6 +10469,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.93125,
+          44.864028
+        ]
+      },
+      "properties": {
+        "feet": 10837,
+        "meters": 3303,
+        "latitude": 44.864028,
+        "longitude": 6.93125,
+        "name": "Punta Ramiere",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.27881,
           45.5915
         ]
@@ -4046,6 +10534,76 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.852338,
+          45.127713
+        ]
+      },
+      "properties": {
+        "feet": 10935,
+        "meters": 3333,
+        "latitude": 45.127713,
+        "longitude": 6.852338,
+        "name": "Punta Sommeiller",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.137417,
+          45.230583
+        ]
+      },
+      "properties": {
+        "feet": 11102,
+        "meters": 3384,
+        "latitude": 45.230583,
+        "longitude": 7.137417,
+        "name": "Punta Sulè",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.138981,
+          44.4217
+        ]
+      },
+      "properties": {
+        "feet": 8789,
+        "meters": 2679,
+        "latitude": 44.4217,
+        "longitude": 7.138981,
+        "name": "Punta Tempesta",
         "countries": [
           "Italy"
         ],
@@ -4166,6 +10724,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.131983,
+          44.156794
+        ]
+      },
+      "properties": {
+        "feet": 3747,
+        "meters": 1142,
+        "latitude": 44.156794,
+        "longitude": 8.131983,
+        "name": "Rocca Barbena",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.627361,
+          45.10125
+        ]
+      },
+      "properties": {
+        "feet": 10581,
+        "meters": 3225,
+        "latitude": 45.10125,
+        "longitude": 6.627361,
+        "name": "Rocca Bernauda",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.862594,
+          44.499772
+        ]
+      },
+      "properties": {
+        "feet": 10476,
+        "meters": 3193,
+        "latitude": 44.499772,
+        "longitude": 6.862594,
+        "name": "Rocca Blancia",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.13261,
+          46.25867
+        ]
+      },
+      "properties": {
+        "feet": 6145,
+        "meters": 1873,
+        "latitude": 46.25867,
+        "longitude": 11.13261,
+        "name": "Rocca Piana",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.921869,
           44.505423
         ]
@@ -4247,6 +10899,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.076761,
+          45.204017
+        ]
+      },
+      "properties": {
+        "feet": 11608,
+        "meters": 3538,
+        "latitude": 45.204017,
+        "longitude": 7.076761,
+        "name": "Rocciamelone",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.191806,
+          46.359028
+        ]
+      },
+      "properties": {
+        "feet": 6942,
+        "meters": 2116,
+        "latitude": 46.359028,
+        "longitude": 11.191806,
+        "name": "Roen",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.930697,
+          44.934272
+        ]
+      },
+      "properties": {
+        "feet": 10761,
+        "meters": 3280,
+        "latitude": 44.934272,
+        "longitude": 6.930697,
+        "name": "Rognosa di Sestriere",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.074962,
           44.688259
         ]
@@ -4264,6 +10985,29 @@
         "countries": [
           "Italy",
           "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.222113,
+          44.294839
+        ]
+      },
+      "properties": {
+        "feet": 3638,
+        "meters": 1109,
+        "latitude": 44.294839,
+        "longitude": 8.222113,
+        "name": "Ronco di Maglio",
+        "countries": [
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -4368,6 +11112,52 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.64375,
+          45.911806
+        ]
+      },
+      "properties": {
+        "feet": 3484,
+        "meters": 1062,
+        "latitude": 45.911806,
+        "longitude": 8.64375,
+        "name": "Sasso del Ferro",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.080972,
+          45.911806
+        ]
+      },
+      "properties": {
+        "feet": 4626,
+        "meters": 1410,
+        "latitude": 45.911806,
+        "longitude": 9.080972,
+        "name": "Sasso Gordona",
         "countries": [
           "Italy"
         ],
@@ -4517,6 +11307,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.223472,
+          46.324583
+        ]
+      },
+      "properties": {
+        "feet": 10535,
+        "meters": 3211,
+        "latitude": 46.324583,
+        "longitude": 8.223472,
+        "name": "Scherbadung",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.08408,
           46.905779
         ]
@@ -4531,6 +11345,29 @@
           "Eastern Alps",
           "Noric Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.454617,
+          46.334828
+        ]
+      },
+      "properties": {
+        "feet": 8002,
+        "meters": 2439,
+        "latitude": 46.334828,
+        "longitude": 11.454617,
+        "name": "Schwarzhorn",
         "countries": [
           "Italy"
         ],
@@ -4571,6 +11408,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.159194,
+          46.385972
+        ]
+      },
+      "properties": {
+        "feet": 10709,
+        "meters": 3264,
+        "latitude": 46.385972,
+        "longitude": 10.159194,
+        "name": "Scima da Saoseo",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.006662,
           46.555173
         ]
@@ -4585,6 +11446,52 @@
           "Eastern Alps",
           "Dolomites"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.07375,
+          46.674806
+        ]
+      },
+      "properties": {
+        "feet": 9219,
+        "meters": 2810,
+        "latitude": 46.674806,
+        "longitude": 12.07375,
+        "name": "Seekofel",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.215483,
+          39.894439
+        ]
+      },
+      "properties": {
+        "feet": 7438,
+        "meters": 2267,
+        "latitude": 39.894439,
+        "longitude": 16.215483,
+        "name": "Serra Dolcedorme",
         "countries": [
           "Italy"
         ],
@@ -4626,6 +11533,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.993472,
+          45.968472
+        ]
+      },
+      "properties": {
+        "feet": 4311,
+        "meters": 1314,
+        "latitude": 45.968472,
+        "longitude": 8.993472,
+        "name": "Sighignola",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.063889,
           44.368611
         ]
@@ -4641,6 +11572,54 @@
           "Apennines"
         ],
         "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.022857,
+          46.074607
+        ]
+      },
+      "properties": {
+        "feet": 11440,
+        "meters": 3487,
+        "latitude": 46.074607,
+        "longitude": 8.022857,
+        "name": "Sonnighorn",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.00125,
+          46.012083
+        ]
+      },
+      "properties": {
+        "feet": 10463,
+        "meters": 3189,
+        "latitude": 46.012083,
+        "longitude": 8.00125,
+        "name": "Spechhorn",
+        "countries": [
+          "Switzerland",
           "Italy"
         ],
         "continent": "Europe",
@@ -4733,6 +11712,122 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.622294,
+          46.527594
+        ]
+      },
+      "properties": {
+        "feet": 8484,
+        "meters": 2586,
+        "latitude": 46.527594,
+        "longitude": 12.622294,
+        "name": "Terza Grande",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.014861,
+          45.630694
+        ]
+      },
+      "properties": {
+        "feet": 11437,
+        "meters": 3486,
+        "latitude": 45.630694,
+        "longitude": 7.014861,
+        "name": "Testa del Rutor",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.722294,
+          45.74478
+        ]
+      },
+      "properties": {
+        "feet": 6909,
+        "meters": 2106,
+        "latitude": 45.74478,
+        "longitude": 7.722294,
+        "name": "Testa di Comagna",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.787364,
+          45.830383
+        ]
+      },
+      "properties": {
+        "feet": 10876,
+        "meters": 3315,
+        "latitude": 45.830383,
+        "longitude": 7.787364,
+        "name": "Testa Grigia",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.189317,
+          44.199294
+        ]
+      },
+      "properties": {
+        "feet": 9642,
+        "meters": 2939,
+        "latitude": 44.199294,
+        "longitude": 7.189317,
+        "name": "Testa Malinvern",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.336073,
           45.66794
         ]
@@ -4786,6 +11881,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.524861,
+          46.495417
+        ]
+      },
+      "properties": {
+        "feet": 11982,
+        "meters": 3652,
+        "latitude": 46.495417,
+        "longitude": 10.524861,
+        "name": "Thurwieserspitze",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.051111,
           46.536944
         ]
@@ -4796,6 +11914,52 @@
         "latitude": 46.536944,
         "longitude": 12.051111,
         "name": "Tofana Di Rozes",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.359032,
+          45.52795
+        ]
+      },
+      "properties": {
+        "feet": 12113,
+        "meters": 3692,
+        "latitude": 45.52795,
+        "longitude": 7.359032,
+        "name": "Torre del Gran San Pietro",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.448197,
+          45.555706
+        ]
+      },
+      "properties": {
+        "feet": 10853,
+        "meters": 3308,
+        "latitude": 45.555706,
+        "longitude": 7.448197,
+        "name": "Torre di Lavina",
         "countries": [
           "Italy"
         ],
@@ -4972,6 +12136,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.144861,
+          45.328194
+        ]
+      },
+      "properties": {
+        "feet": 12060,
+        "meters": 3676,
+        "latitude": 45.328194,
+        "longitude": 7.144861,
+        "name": "Uia di Ciamarella",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.387639,
+          45.259339
+        ]
+      },
+      "properties": {
+        "feet": 5295,
+        "meters": 1614,
+        "latitude": 45.259339,
+        "longitude": 7.387639,
+        "name": "Uja di Calcante",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.1667,
           45.5
         ]
@@ -5054,6 +12264,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.419306,
+          46.658472
+        ]
+      },
+      "properties": {
+        "feet": 8232,
+        "meters": 2509,
+        "latitude": 46.658472,
+        "longitude": 11.419306,
+        "name": "Villanderer Berg",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.860374,
           45.908585
         ]
@@ -5095,6 +12328,52 @@
           "Southern Alps",
           "Ortler Alps"
         ],
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.109581,
+          44.674839
+        ]
+      },
+      "properties": {
+        "feet": 9905,
+        "meters": 3019,
+        "latitude": 44.674839,
+        "longitude": 7.109581,
+        "name": "Viso Mozzo",
+        "countries": [
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.593472,
+          46.912361
+        ]
+      },
+      "properties": {
+        "feet": 10285,
+        "meters": 3135,
+        "latitude": 46.912361,
+        "longitude": 11.593472,
+        "name": "Wilde Kreuzspitze",
         "countries": [
           "Italy"
         ],

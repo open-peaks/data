@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.960139,
+      53.041528
+    ]
+  },
+  "properties": {
+    "feet": 8540,
+    "meters": 2603,
+    "latitude": 53.041528,
+    "longitude": -117.960139,
+    "name": "Roche Jacques",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

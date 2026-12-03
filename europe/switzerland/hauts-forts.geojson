@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.777083,
+      46.168472
+    ]
+  },
+  "properties": {
+    "feet": 8091,
+    "meters": 2466,
+    "latitude": 46.168472,
+    "longitude": 6.777083,
+    "name": "Hauts-Forts",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

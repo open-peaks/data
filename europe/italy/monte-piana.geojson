@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.242639,
+      46.615694
+    ]
+  },
+  "properties": {
+    "feet": 7625,
+    "meters": 2324,
+    "latitude": 46.615694,
+    "longitude": 12.242639,
+    "name": "Monte Piana",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

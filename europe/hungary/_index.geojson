@@ -6,6 +6,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.432723,
+          47.352669
+        ]
+      },
+      "properties": {
+        "feet": 2900,
+        "meters": 884,
+        "latitude": 47.352669,
+        "longitude": 16.432723,
+        "name": "Geschriebenstein",
+        "countries": [
+          "Austria",
+          "Hungary"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.434306,
+          48.07125
+        ]
+      },
+      "properties": {
+        "feet": 3143,
+        "meters": 958,
+        "latitude": 48.07125,
+        "longitude": 20.434306,
+        "name": "Istállós-kő",
+        "countries": [
+          "Hungary"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.009408,
           47.872518
         ]
@@ -39,6 +86,29 @@
         "latitude": 47.872432,
         "longitude": 20.009708,
         "name": "Kékestetõ",
+        "countries": [
+          "Hungary"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.872778,
+          47.688939
+        ]
+      },
+      "properties": {
+        "feet": 2480,
+        "meters": 756,
+        "latitude": 47.688939,
+        "longitude": 18.872778,
+        "name": "Pilis",
         "countries": [
           "Hungary"
         ],

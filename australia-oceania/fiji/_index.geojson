@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.397083,
+          -16.626806
+        ]
+      },
+      "properties": {
+        "feet": 3386,
+        "meters": 1032,
+        "latitude": -16.626806,
+        "longitude": 179.397083,
+        "name": "Mount Nasorolevu",
+        "countries": [
+          "Fiji"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

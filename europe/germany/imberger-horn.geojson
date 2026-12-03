@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.357139,
+      47.484359
+    ]
+  },
+  "properties": {
+    "feet": 5430,
+    "meters": 1655,
+    "latitude": 47.484359,
+    "longitude": 10.357139,
+    "name": "Imberger Horn",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

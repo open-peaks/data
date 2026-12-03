@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.126806,
+          -25.921528
+        ]
+      },
+      "properties": {
+        "feet": 6109,
+        "meters": 1862,
+        "latitude": -25.921528,
+        "longitude": 31.126806,
+        "name": "Emlembe",
+        "countries": [
+          "Eswatini"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.261283,
+          -25.882672
+        ]
+      },
+      "properties": {
+        "feet": 3901,
+        "meters": 1189,
+        "latitude": -25.882672,
+        "longitude": 31.261283,
+        "name": "Kobolondo Peak",
+        "countries": [
+          "Eswatini"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.264617,
+          -25.974061
+        ]
+      },
+      "properties": {
+        "feet": 3599,
+        "meters": 1097,
+        "latitude": -25.974061,
+        "longitude": 31.264617,
+        "name": "Piggs Peak",
+        "countries": [
+          "Eswatini"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.333917,
+      66.111444
+    ]
+  },
+  "properties": {
+    "feet": 3264,
+    "meters": 995,
+    "latitude": 66.111444,
+    "longitude": 13.333917,
+    "name": "Nordtoven",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.620417,
+      47.151528
+    ]
+  },
+  "properties": {
+    "feet": 7211,
+    "meters": 2198,
+    "latitude": 47.151528,
+    "longitude": 9.620417,
+    "name": "Galinakopf",
+    "countries": [
+      "Austria",
+      "Liechtenstein"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

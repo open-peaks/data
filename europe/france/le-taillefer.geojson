@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.924078,
+      45.039341
+    ]
+  },
+  "properties": {
+    "feet": 9373,
+    "meters": 2857,
+    "latitude": 45.039341,
+    "longitude": 5.924078,
+    "name": "Le Taillefer",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.567239,
+      49.607483
+    ]
+  },
+  "properties": {
+    "feet": 5705,
+    "meters": 1739,
+    "latitude": 49.607483,
+    "longitude": -123.567239,
+    "name": "Tetrahedron Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

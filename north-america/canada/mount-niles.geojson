@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.420417,
+      51.505694
+    ]
+  },
+  "properties": {
+    "feet": 9734,
+    "meters": 2967,
+    "latitude": 51.505694,
+    "longitude": -116.420417,
+    "name": "Mount Niles",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

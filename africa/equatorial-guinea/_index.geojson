@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.762361,
+          3.587917
+        ]
+      },
+      "properties": {
+        "feet": 9879,
+        "meters": 3011,
+        "latitude": 3.587917,
+        "longitude": 8.762361,
+        "name": "Pico Basilé",
+        "countries": [
+          "Equatorial Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.632917,
+          -1.440417
+        ]
+      },
+      "properties": {
+        "feet": 1962,
+        "meters": 598,
+        "latitude": -1.440417,
+        "longitude": 5.632917,
+        "name": "Quioveo",
+        "countries": [
+          "Equatorial Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

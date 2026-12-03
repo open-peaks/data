@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.118472,
+      46.427083
+    ]
+  },
+  "properties": {
+    "feet": 10833,
+    "meters": 3302,
+    "latitude": 46.427083,
+    "longitude": 10.118472,
+    "name": "Piz Paradisin",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

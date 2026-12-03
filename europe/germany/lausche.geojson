@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.647083,
+      50.849028
+    ]
+  },
+  "properties": {
+    "feet": 2598,
+    "meters": 792,
+    "latitude": 50.849028,
+    "longitude": 14.647083,
+    "name": "Lausche",
+    "countries": [
+      "Germany",
+      "Czech Republic"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

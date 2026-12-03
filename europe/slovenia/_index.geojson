@@ -33,6 +33,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.229861,
+          46.421528
+        ]
+      },
+      "properties": {
+        "feet": 6759,
+        "meters": 2060,
+        "latitude": 46.421528,
+        "longitude": 14.229861,
+        "name": "Begunjščica",
+        "countries": [
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.234433,
+          46.486675
+        ]
+      },
+      "properties": {
+        "feet": 5062,
+        "meters": 1543,
+        "latitude": 46.486675,
+        "longitude": 15.234433,
+        "name": "Black Peak",
+        "countries": [
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.535843,
+          46.356994
+        ]
+      },
+      "properties": {
+        "feet": 8392,
+        "meters": 2558,
+        "latitude": 46.356994,
+        "longitude": 14.535843,
+        "name": "Grintovec",
+        "countries": [
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.6333,
           46.2934
         ]
@@ -47,6 +116,53 @@
           "Eastern Alps",
           "Julian Alps"
         ],
+        "countries": [
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.565117,
+          46.397983
+        ]
+      },
+      "properties": {
+        "feet": 6972,
+        "meters": 2125,
+        "latitude": 46.397983,
+        "longitude": 13.565117,
+        "name": "Jerebica",
+        "countries": [
+          "Slovenia",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.810022,
+          46.35997
+        ]
+      },
+      "properties": {
+        "feet": 8425,
+        "meters": 2568,
+        "latitude": 46.35997,
+        "longitude": 13.810022,
+        "name": "Kanjavec",
         "countries": [
           "Slovenia"
         ],
@@ -138,6 +254,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.529583,
+          46.212361
+        ]
+      },
+      "properties": {
+        "feet": 5387,
+        "meters": 1642,
+        "latitude": 46.212361,
+        "longitude": 13.529583,
+        "name": "Matajur",
+        "countries": [
+          "Slovenia",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.639626,
           46.366121
         ]
@@ -177,6 +317,29 @@
         "regions": [
           "Eastern Alps"
         ],
+        "countries": [
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.974583,
+          46.177361
+        ]
+      },
+      "properties": {
+        "feet": 5348,
+        "meters": 1630,
+        "latitude": 46.177361,
+        "longitude": 13.974583,
+        "name": "Porezen",
         "countries": [
           "Slovenia"
         ],
@@ -270,6 +433,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.818639,
+          46.40766
+        ]
+      },
+      "properties": {
+        "feet": 8205,
+        "meters": 2501,
+        "latitude": 46.40766,
+        "longitude": 13.818639,
+        "name": "Stenar",
+        "countries": [
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.404272,
           46.349861
         ]
@@ -280,6 +466,29 @@
         "latitude": 46.349861,
         "longitude": 14.404272,
         "name": "Storžiè",
+        "countries": [
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.868261,
+          46.356283
+        ]
+      },
+      "properties": {
+        "feet": 7464,
+        "meters": 2275,
+        "latitude": 46.356283,
+        "longitude": 13.868261,
+        "name": "Tosc",
         "countries": [
           "Slovenia"
         ],

@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.880139,
+          -15.82125
+        ]
+      },
+      "properties": {
+        "feet": 20630,
+        "meters": 6288,
+        "latitude": -15.82125,
+        "longitude": -71.880139,
+        "name": "Ampato",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -74.53125,
           -14.604847
         ]
@@ -708,6 +731,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -76.24635,
+          -11.541892
+        ]
+      },
+      "properties": {
+        "feet": 18143,
+        "meters": 5530,
+        "latitude": -11.541892,
+        "longitude": -76.24635,
+        "name": "Rajuntay",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.4175,
           -9.4097
         ]
@@ -735,6 +781,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.988472,
+          -13.21375
+        ]
+      },
+      "properties": {
+        "feet": 19088,
+        "meters": 5818,
+        "latitude": -13.21375,
+        "longitude": -71.988472,
+        "name": "Sahuasiray",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.545214,
           -13.333085
         ]
@@ -749,6 +818,29 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.447278,
+          -15.323944
+        ]
+      },
+      "properties": {
+        "feet": 18061,
+        "meters": 5505,
+        "latitude": -15.323944,
+        "longitude": -73.447278,
+        "name": "Sara Sara",
         "countries": [
           "Peru"
         ],

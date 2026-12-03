@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      92.66625,
+      27.937083
+    ]
+  },
+  "properties": {
+    "feet": 23120,
+    "meters": 7047,
+    "latitude": 27.937083,
+    "longitude": 92.66625,
+    "name": "Nyegyi Kansang",
+    "countries": [
+      "China",
+      "India"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

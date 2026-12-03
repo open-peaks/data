@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.860139,
+      41.802833
+    ]
+  },
+  "properties": {
+    "feet": 7365,
+    "meters": 2245,
+    "latitude": 41.802833,
+    "longitude": 13.860139,
+    "name": "Monte Marsicano",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

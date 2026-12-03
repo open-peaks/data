@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.485196,
+      43.979673
+    ]
+  },
+  "properties": {
+    "feet": 4121,
+    "meters": 1256,
+    "latitude": 43.979673,
+    "longitude": 5.485196,
+    "name": "Saint-Pierre",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -391,6 +391,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.864739,
+          44.703839
+        ]
+      },
+      "properties": {
+        "feet": 3839,
+        "meters": 1170,
+        "latitude": 44.703839,
+        "longitude": -73.864739,
+        "name": "Lyon Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New York"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.9239,
           44.1125
         ]
@@ -440,6 +466,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.816439,
+          44.089061
+        ]
+      },
+      "properties": {
+        "feet": 4610,
+        "meters": 1405,
+        "latitude": 44.089061,
+        "longitude": -73.816439,
+        "name": "Nippletop",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New York"
         ],
         "continent": "North America",
         "marker-size": "medium",

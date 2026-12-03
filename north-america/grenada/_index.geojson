@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.675139,
+          12.162361
+        ]
+      },
+      "properties": {
+        "feet": 2756,
+        "meters": 840,
+        "latitude": 12.162361,
+        "longitude": -61.675139,
+        "name": "Mount Saint Catherine",
+        "countries": [
+          "Grenada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

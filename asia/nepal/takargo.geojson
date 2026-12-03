@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      86.508752,
+      27.875161
+    ]
+  },
+  "properties": {
+    "feet": 22215,
+    "meters": 6771,
+    "latitude": 27.875161,
+    "longitude": 86.508752,
+    "name": "Takargo",
+    "countries": [
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

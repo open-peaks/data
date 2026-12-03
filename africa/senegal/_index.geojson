@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.751806,
+          12.883194
+        ]
+      },
+      "properties": {
+        "feet": 1073,
+        "meters": 327,
+        "latitude": 12.883194,
+        "longitude": -12.751806,
+        "name": "Assirik",
+        "countries": [
+          "Senegal"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.502,
+          14.723833
+        ]
+      },
+      "properties": {
+        "feet": 344,
+        "meters": 105,
+        "latitude": 14.723833,
+        "longitude": -17.502,
+        "name": "Deux Mamelles",
+        "countries": [
+          "Senegal"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.161806,
+          13.220972
+        ]
+      },
+      "properties": {
+        "feet": 167,
+        "meters": 51,
+        "latitude": 13.220972,
+        "longitude": -14.161806,
+        "name": "Sare Firasu Hill",
+        "countries": [
+          "Senegal",
+          "Gambia"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.4623,
+          37.839669
+        ]
+      },
+      "properties": {
+        "feet": 11368,
+        "meters": 3465,
+        "latitude": 37.839669,
+        "longitude": -109.4623,
+        "name": "Abajo Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -111.656528,
           40.552083
         ]
@@ -623,6 +649,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.813583,
+          38.108939
+        ]
+      },
+      "properties": {
+        "feet": 11506,
+        "meters": 3507,
+        "latitude": 38.108939,
+        "longitude": -110.813583,
+        "name": "Mount Ellen",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.594861,
           40.757639
         ]
@@ -863,6 +915,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.869583,
+          37.034031
+        ]
+      },
+      "properties": {
+        "feet": 10387,
+        "meters": 3166,
+        "latitude": 37.034031,
+        "longitude": -110.869583,
+        "name": "Navajo Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.187639,
+          40.614028
+        ]
+      },
+      "properties": {
+        "feet": 9360,
+        "meters": 2853,
+        "latitude": 40.614028,
+        "longitude": -112.187639,
+        "name": "Nelson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -113.409,
           39.1433
         ]
@@ -938,6 +1042,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.261528,
+          38.40125
+        ]
+      },
+      "properties": {
+        "feet": 11818,
+        "meters": 3602,
+        "latitude": 38.40125,
+        "longitude": -109.261528,
+        "name": "South Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
         ],
         "continent": "North America",
         "marker-size": "medium",

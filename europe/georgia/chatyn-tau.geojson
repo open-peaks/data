@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.680275,
+      43.138911
+    ]
+  },
+  "properties": {
+    "feet": 14472,
+    "meters": 4411,
+    "latitude": 43.138911,
+    "longitude": 42.680275,
+    "name": "Chatyn-Tau",
+    "countries": [
+      "Georgia",
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.284922,
+      46.416944
+    ]
+  },
+  "properties": {
+    "feet": 11283,
+    "meters": 3439,
+    "latitude": 46.416944,
+    "longitude": 10.284922,
+    "name": "Cima Piazzi",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

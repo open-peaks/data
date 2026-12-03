@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          41.90625,
+          42.874861
+        ]
+      },
+      "properties": {
+        "feet": 9170,
+        "meters": 2795,
+        "latitude": 42.874861,
+        "longitude": 41.90625,
+        "name": "Akiba",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           42.514722,
           43.194722
         ]
@@ -107,6 +130,53 @@
         ],
         "continent": "Europe",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.680275,
+          43.138911
+        ]
+      },
+      "properties": {
+        "feet": 14472,
+        "meters": 4411,
+        "latitude": 43.138911,
+        "longitude": 42.680275,
+        "name": "Chatyn-Tau",
+        "countries": [
+          "Georgia",
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.23029,
+          42.794999
+        ]
+      },
+      "properties": {
+        "feet": 10584,
+        "meters": 3226,
+        "latitude": 42.794999,
+        "longitude": 42.23029,
+        "name": "Chitagvalashi",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -196,6 +266,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          41.868278,
+          42.988425
+        ]
+      },
+      "properties": {
+        "feet": 10869,
+        "meters": 3313,
+        "latitude": 42.988425,
+        "longitude": 41.868278,
+        "name": "Khojali",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           43.2167,
           43.05
         ]
@@ -216,6 +309,99 @@
         ],
         "continent": "Europe",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.310372,
+          42.560261
+        ]
+      },
+      "properties": {
+        "feet": 12720,
+        "meters": 3877,
+        "latitude": 42.560261,
+        "longitude": 44.310372,
+        "name": "Laghztsiti",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.55625,
+          42.920417
+        ]
+      },
+      "properties": {
+        "feet": 13150,
+        "meters": 4008,
+        "latitude": 42.920417,
+        "longitude": 42.55625,
+        "name": "Laila Peak",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.087639,
+          43.111528
+        ]
+      },
+      "properties": {
+        "feet": 12638,
+        "meters": 3852,
+        "latitude": 43.111528,
+        "longitude": 42.087639,
+        "name": "Moguashirkha",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.332206,
+          42.893898
+        ]
+      },
+      "properties": {
+        "feet": 12421,
+        "meters": 3786,
+        "latitude": 42.893898,
+        "longitude": 43.332206,
+        "name": "Pasis-Mta",
+        "countries": [
+          "Georgia",
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

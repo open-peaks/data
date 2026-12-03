@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.404028,
+      12.469028
+    ]
+  },
+  "properties": {
+    "feet": 6654,
+    "meters": 2028,
+    "latitude": 12.469028,
+    "longitude": 42.404028,
+    "name": "Mousa Ali",
+    "countries": [
+      "Djibouti",
+      "Eritrea",
+      "Ethiopia"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

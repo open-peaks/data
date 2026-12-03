@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.169861,
+      -45.105139
+    ]
+  },
+  "properties": {
+    "feet": 7546,
+    "meters": 2300,
+    "latitude": -45.105139,
+    "longitude": -73.169861,
+    "name": "Cerro Macá",
+    "countries": [
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

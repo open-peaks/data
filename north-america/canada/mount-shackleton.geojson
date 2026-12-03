@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.906528,
+      52.184861
+    ]
+  },
+  "properties": {
+    "feet": 10915,
+    "meters": 3327,
+    "latitude": 52.184861,
+    "longitude": -117.906528,
+    "name": "Mount Shackleton",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

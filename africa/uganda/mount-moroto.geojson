@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      34.772083,
+      2.525417
+    ]
+  },
+  "properties": {
+    "feet": 10115,
+    "meters": 3083,
+    "latitude": 2.525417,
+    "longitude": 34.772083,
+    "name": "Mount Moroto",
+    "countries": [
+      "Uganda"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

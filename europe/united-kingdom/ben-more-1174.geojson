@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -4.539948,
+      56.386369
+    ]
+  },
+  "properties": {
+    "feet": 3852,
+    "meters": 1174,
+    "latitude": 56.386369,
+    "longitude": -4.539948,
+    "name": "Ben More",
+    "countries": [
+      "United Kingdom"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

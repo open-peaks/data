@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      35.40125,
+      -4.43375
+    ]
+  },
+  "properties": {
+    "feet": 11220,
+    "meters": 3420,
+    "latitude": -4.43375,
+    "longitude": 35.40125,
+    "name": "Mount Hanang",
+    "countries": [
+      "Tanzania"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

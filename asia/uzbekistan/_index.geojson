@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          70.058472,
+          41.495417
+        ]
+      },
+      "properties": {
+        "feet": 10856,
+        "meters": 3309,
+        "latitude": 41.495417,
+        "longitude": 70.058472,
+        "name": "Greater Chimgan",
+        "countries": [
+          "Uzbekistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           68.171683,
           38.956977
         ]

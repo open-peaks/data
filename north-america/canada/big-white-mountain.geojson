@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.935139,
+      49.744539
+    ]
+  },
+  "properties": {
+    "feet": 7595,
+    "meters": 2315,
+    "latitude": 49.744539,
+    "longitude": -118.935139,
+    "name": "Big White Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

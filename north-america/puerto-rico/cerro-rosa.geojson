@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -66.532361,
+      18.177917
+    ]
+  },
+  "properties": {
+    "feet": 4157,
+    "meters": 1267,
+    "latitude": 18.177917,
+    "longitude": -66.532361,
+    "name": "Cerro Rosa",
+    "countries": [
+      "Puerto Rico",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

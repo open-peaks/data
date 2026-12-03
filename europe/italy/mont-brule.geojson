@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.538222,
+      45.953694
+    ]
+  },
+  "properties": {
+    "feet": 11716,
+    "meters": 3571,
+    "latitude": 45.953694,
+    "longitude": 7.538222,
+    "name": "Mont Brûlé",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

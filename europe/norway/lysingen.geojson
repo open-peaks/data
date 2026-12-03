@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.323194,
+      65.342361
+    ]
+  },
+  "properties": {
+    "feet": 2126,
+    "meters": 648,
+    "latitude": 65.342361,
+    "longitude": 12.323194,
+    "name": "Lysingen",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

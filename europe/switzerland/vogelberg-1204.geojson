@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.682637,
+      47.368439
+    ]
+  },
+  "properties": {
+    "feet": 3950,
+    "meters": 1204,
+    "latitude": 47.368439,
+    "longitude": 7.682637,
+    "name": "Vogelberg",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

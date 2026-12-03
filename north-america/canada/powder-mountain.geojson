@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.277139,
+      50.146228
+    ]
+  },
+  "properties": {
+    "feet": 7700,
+    "meters": 2347,
+    "latitude": 50.146228,
+    "longitude": -123.277139,
+    "name": "Powder Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -85.724583,
+      -78.463472
+    ]
+  },
+  "properties": {
+    "feet": 15292,
+    "meters": 4661,
+    "latitude": -78.463472,
+    "longitude": -85.724583,
+    "name": "Mount Shinn",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

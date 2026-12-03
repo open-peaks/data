@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      162.688194,
+      -78.060417
+    ]
+  },
+  "properties": {
+    "feet": 13205,
+    "meters": 4025,
+    "latitude": -78.060417,
+    "longitude": 162.688194,
+    "name": "Mount Lister",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

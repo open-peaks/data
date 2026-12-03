@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.120264,
+          43.08615
+        ]
+      },
+      "properties": {
+        "feet": 14209,
+        "meters": 4331,
+        "latitude": 43.08615,
+        "longitude": 77.120264,
+        "name": "Almaty peak",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           86.5908,
           49.8067
         ]
@@ -77,6 +100,77 @@
         "countries": [
           "Kazakhstan",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.25625,
+          45.042361
+        ]
+      },
+      "properties": {
+        "feet": 15164,
+        "meters": 4622,
+        "latitude": 45.042361,
+        "longitude": 80.25625,
+        "name": "Semenov-Tyan-Shanskiy peak",
+        "countries": [
+          "Kazakhstan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.116675,
+          42.274858
+        ]
+      },
+      "properties": {
+        "feet": 19081,
+        "meters": 5816,
+        "latitude": 42.274858,
+        "longitude": 80.116675,
+        "name": "Semyonov peak",
+        "countries": [
+          "Kazakhstan",
+          "Kyrgyzstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.340139,
+          43.11875
+        ]
+      },
+      "properties": {
+        "feet": 16335,
+        "meters": 4979,
+        "latitude": 43.11875,
+        "longitude": 77.340139,
+        "name": "Talgar peak",
+        "countries": [
+          "Kazakhstan"
         ],
         "continent": "Asia",
         "marker-size": "large",

@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.64208,
+          35.451526
+        ]
+      },
+      "properties": {
+        "feet": 4656,
+        "meters": 1419,
+        "latitude": 35.451526,
+        "longitude": 8.64208,
+        "name": "Jebel Bireno",
+        "countries": [
+          "Tunisia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.63333,
           35.2167
         ]
@@ -19,6 +42,29 @@
         "regions": [
           "Atlas Mountains"
         ],
+        "countries": [
+          "Tunisia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.682083,
+          35.206806
+        ]
+      },
+      "properties": {
+        "feet": 5066,
+        "meters": 1544,
+        "latitude": 35.206806,
+        "longitude": 8.682083,
+        "name": "Jebel ech Chambi",
         "countries": [
           "Tunisia"
         ],

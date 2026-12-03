@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.789786,
+      44.772933
+    ]
+  },
+  "properties": {
+    "feet": 1345,
+    "meters": 410,
+    "latitude": 44.772933,
+    "longitude": 14.789786,
+    "name": "Kamenjak",
+    "countries": [
+      "Croatia"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.460535,
+      42.504943
+    ]
+  },
+  "properties": {
+    "feet": 7890,
+    "meters": 2405,
+    "latitude": 42.504943,
+    "longitude": 1.460535,
+    "name": "Bony de la Pica",
+    "countries": [
+      "Spain",
+      "Andorra"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

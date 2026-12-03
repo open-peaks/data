@@ -53,6 +53,52 @@
         "latitude": 11.937394,
         "longitude": 18.20125
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.474306,
+          21.04125
+        ]
+      },
+      "properties": {
+        "feet": 10876,
+        "meters": 3315,
+        "latitude": 21.04125,
+        "longitude": 16.474306,
+        "name": "Pic Toussidé",
+        "countries": [
+          "Chad"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.579994,
+          21.154139
+        ]
+      },
+      "properties": {
+        "feet": 9882,
+        "meters": 3012,
+        "latitude": 21.154139,
+        "longitude": 16.579994,
+        "name": "Timi",
+        "countries": [
+          "Chad"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

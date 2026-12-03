@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.525417,
+      46.786806
+    ]
+  },
+  "properties": {
+    "feet": 10492,
+    "meters": 3198,
+    "latitude": 46.786806,
+    "longitude": 8.525417,
+    "name": "Gross Spannort",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

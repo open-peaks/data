@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      123.890972,
+      24.359306
+    ]
+  },
+  "properties": {
+    "feet": 1542,
+    "meters": 470,
+    "latitude": 24.359306,
+    "longitude": 123.890972,
+    "name": "Mount Komi",
+    "countries": [
+      "Japan"
+    ],
+    "continent": "Asia",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

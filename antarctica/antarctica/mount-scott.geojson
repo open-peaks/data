@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.060341,
+      -65.15783
+    ]
+  },
+  "properties": {
+    "feet": 2887,
+    "meters": 880,
+    "latitude": -65.15783,
+    "longitude": -64.060341,
+    "name": "Mount Scott",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

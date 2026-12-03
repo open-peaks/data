@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.879306,
+          61.54375
+        ]
+      },
+      "properties": {
+        "feet": 2001,
+        "meters": 610,
+        "latitude": 61.54375,
+        "longitude": -6.879306,
+        "name": "Gluggarnir",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.012361,
           62.296806
         ]
@@ -32,6 +55,144 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.40085,
+          62.273794
+        ]
+      },
+      "properties": {
+        "feet": 1923,
+        "meters": 586,
+        "latitude": 62.273794,
+        "longitude": -6.40085,
+        "name": "Havnartindur",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.583006,
+          62.102717
+        ]
+      },
+      "properties": {
+        "feet": 1837,
+        "meters": 560,
+        "latitude": 62.102717,
+        "longitude": -7.583006,
+        "name": "Knúkur",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.998361,
+          61.993706
+        ]
+      },
+      "properties": {
+        "feet": 1565,
+        "meters": 477,
+        "latitude": 61.993706,
+        "longitude": -6.998361,
+        "name": "Kolturshamar",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.206528,
+          62.22875
+        ]
+      },
+      "properties": {
+        "feet": 2589,
+        "meters": 789,
+        "latitude": 62.22875,
+        "longitude": -7.206528,
+        "name": "Kopsenni",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.670976,
+          62.312672
+        ]
+      },
+      "properties": {
+        "feet": 2723,
+        "meters": 830,
+        "latitude": 62.312672,
+        "longitude": -6.670976,
+        "name": "Kúvingafjall",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.709465,
+          61.633637
+        ]
+      },
+      "properties": {
+        "feet": 1358,
+        "meters": 414,
+        "latitude": 61.633637,
+        "longitude": -6.709465,
+        "name": "Rávan",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.0132,
           62.296717
         ]
@@ -50,6 +211,29 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.744439,
+          61.846261
+        ]
+      },
+      "properties": {
+        "feet": 1572,
+        "meters": 479,
+        "latitude": 61.846261,
+        "longitude": -6.744439,
+        "name": "Tindur",
+        "countries": [
+          "Faroe Islands"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     }

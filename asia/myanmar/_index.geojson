@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          97.238472,
+          26.67875
+        ]
+      },
+      "properties": {
+        "feet": 11191,
+        "meters": 3411,
+        "latitude": 26.67875,
+        "longitude": 97.238472,
+        "name": "Bumhpa Bum",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           97.4667,
           28.3167
         ]
@@ -25,6 +48,285 @@
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.76125,
+          23.317639
+        ]
+      },
+      "properties": {
+        "feet": 8868,
+        "meters": 2703,
+        "latitude": 23.317639,
+        "longitude": 93.76125,
+        "name": "Kennedy Peak",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.07375,
+          22.642639
+        ]
+      },
+      "properties": {
+        "feet": 8698,
+        "meters": 2651,
+        "latitude": 22.642639,
+        "longitude": 98.07375,
+        "name": "Loi Leng",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.312968,
+          21.303669
+        ]
+      },
+      "properties": {
+        "feet": 8409,
+        "meters": 2563,
+        "latitude": 21.303669,
+        "longitude": 100.312968,
+        "name": "Loi Pangnao",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.079583,
+          17.202083
+        ]
+      },
+      "properties": {
+        "feet": 6824,
+        "meters": 2080,
+        "latitude": 17.202083,
+        "longitude": 98.079583,
+        "name": "Mela Taung",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.037361,
+          25.739861
+        ]
+      },
+      "properties": {
+        "feet": 12552,
+        "meters": 3826,
+        "latitude": 25.739861,
+        "longitude": 95.037361,
+        "name": "Mount Saramati",
+        "countries": [
+          "India",
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.609819,
+          21.786431
+        ]
+      },
+      "properties": {
+        "feet": 3458,
+        "meters": 1054,
+        "latitude": 21.786431,
+        "longitude": 92.609819,
+        "name": "Mowdok tiang",
+        "countries": [
+          "Myanmar",
+          "Bangladesh"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.804861,
+          13.466528
+        ]
+      },
+      "properties": {
+        "feet": 6798,
+        "meters": 2072,
+        "latitude": 13.466528,
+        "longitude": 98.804861,
+        "name": "Myinmoletkat Taung",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.902922,
+          21.233733
+        ]
+      },
+      "properties": {
+        "feet": 10072,
+        "meters": 3070,
+        "latitude": 21.233733,
+        "longitude": 93.902922,
+        "name": "Nat Ma Taung",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.037639,
+          18.809583
+        ]
+      },
+      "properties": {
+        "feet": 8606,
+        "meters": 2623,
+        "latitude": 18.809583,
+        "longitude": 97.037639,
+        "name": "Nattaung",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.252917,
+          20.919306
+        ]
+      },
+      "properties": {
+        "feet": 4980,
+        "meters": 1518,
+        "latitude": 20.919306,
+        "longitude": 95.252917,
+        "name": "Popa Hill",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.845417,
+          26.490417
+        ]
+      },
+      "properties": {
+        "feet": 8832,
+        "meters": 2692,
+        "latitude": 26.490417,
+        "longitude": 95.845417,
+        "name": "Sangpang Bum",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.604839,
+          21.673171
+        ]
+      },
+      "properties": {
+        "feet": 3278,
+        "meters": 999,
+        "latitude": 21.673171,
+        "longitude": 92.604839,
+        "name": "Zow Tlang",
+        "countries": [
+          "Myanmar",
+          "Bangladesh"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.101056,
+      45.859111
+    ]
+  },
+  "properties": {
+    "feet": 10623,
+    "meters": 3238,
+    "latitude": 45.859111,
+    "longitude": 7.101056,
+    "name": "Grand Golliat",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

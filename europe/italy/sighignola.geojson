@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.993472,
+      45.968472
+    ]
+  },
+  "properties": {
+    "feet": 4311,
+    "meters": 1314,
+    "latitude": 45.968472,
+    "longitude": 8.993472,
+    "name": "Sighignola",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

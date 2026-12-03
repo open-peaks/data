@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.990694,
+          1.844028
+        ]
+      },
+      "properties": {
+        "feet": 3346,
+        "meters": 1020,
+        "latitude": 1.844028,
+        "longitude": 13.990694,
+        "name": "Mont Nabemba",
+        "countries": [
+          "Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.235417,
+          1.544861
+        ]
+      },
+      "properties": {
+        "feet": 3064,
+        "meters": 934,
+        "latitude": 1.544861,
+        "longitude": 13.235417,
+        "name": "Mounts Badondo",
+        "countries": [
+          "Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

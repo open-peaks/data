@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -67.618194,
+          -23.292917
+        ]
+      },
+      "properties": {
+        "feet": 19836,
+        "meters": 6046,
+        "latitude": -23.292917,
+        "longitude": -67.618194,
+        "name": "Acamarachi",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.351111,
           -37.41
         ]
@@ -87,6 +110,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.469861,
+          -47.195694
+        ]
+      },
+      "properties": {
+        "feet": 11276,
+        "meters": 3437,
+        "latitude": -47.195694,
+        "longitude": -73.469861,
+        "name": "Cerro Arenales",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.910126,
           -29.928755
         ]
@@ -134,6 +180,75 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.169861,
+          -45.105139
+        ]
+      },
+      "properties": {
+        "feet": 7546,
+        "meters": 2300,
+        "latitude": -45.105139,
+        "longitude": -73.169861,
+        "name": "Cerro Macá",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.215972,
+          -39.832361
+        ]
+      },
+      "properties": {
+        "feet": 5043,
+        "meters": 1537,
+        "latitude": -39.832361,
+        "longitude": -72.215972,
+        "name": "Cerro Maltusado",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.228194,
+          -22.059861
+        ]
+      },
+      "properties": {
+        "feet": 19508,
+        "meters": 5946,
+        "latitude": -22.059861,
+        "longitude": -68.228194,
+        "name": "Cerro Paniri",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -305,6 +420,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.131283,
+          -27.306017
+        ]
+      },
+      "properties": {
+        "feet": 19856,
+        "meters": 6052,
+        "latitude": -27.306017,
+        "longitude": -69.131283,
+        "name": "Copiapó volcano",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.483889,
           -27.0575
         ]
@@ -352,6 +490,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.849583,
+          -33.654861
+        ]
+      },
+      "properties": {
+        "feet": 3002,
+        "meters": 915,
+        "latitude": -33.654861,
+        "longitude": -78.849583,
+        "name": "El Yunque Hill",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -522,6 +683,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.11875,
+          -45.59125
+        ]
+      },
+      "properties": {
+        "feet": 4199,
+        "meters": 1280,
+        "latitude": -45.59125,
+        "longitude": -73.11875,
+        "name": "Mate Grande",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.860694,
+          -44.075972
+        ]
+      },
+      "properties": {
+        "feet": 8005,
+        "meters": 2440,
+        "latitude": -44.075972,
+        "longitude": -72.860694,
+        "name": "Melimoyu",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.075694,
+          -44.696528
+        ]
+      },
+      "properties": {
+        "feet": 5315,
+        "meters": 1620,
+        "latitude": -44.696528,
+        "longitude": -73.075694,
+        "name": "Mentolat",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.445972,
+          -42.799306
+        ]
+      },
+      "properties": {
+        "feet": 7887,
+        "meters": 2404,
+        "latitude": -42.799306,
+        "longitude": -72.445972,
+        "name": "Michinmahuida",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.029206,
           -39.928695
         ]
@@ -631,6 +884,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.786611,
+          -27.068778
+        ]
+      },
+      "properties": {
+        "feet": 21749,
+        "meters": 6629,
+        "latitude": -27.068778,
+        "longitude": -68.786611,
+        "name": "Nevado Tres Cruces Central",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.778194,
+          -27.09875
+        ]
+      },
+      "properties": {
+        "feet": 22142,
+        "meters": 6749,
+        "latitude": -27.09875,
+        "longitude": -68.778194,
+        "name": "Nevado Tres Cruces",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.540869,
           -27.109524
         ]
@@ -713,6 +1013,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.522917,
+          -21.546806
+        ]
+      },
+      "properties": {
+        "feet": 19760,
+        "meters": 6023,
+        "latitude": -21.546806,
+        "longitude": -68.522917,
+        "name": "Palpana",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.126719,
           -18.126275
         ]
@@ -727,6 +1050,29 @@
           "Andes",
           "Central Argentina-Chile"
         ],
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.066639,
+          -24.200917
+        ]
+      },
+      "properties": {
+        "feet": 20449,
+        "meters": 6233,
+        "latitude": -24.200917,
+        "longitude": -68.066639,
+        "name": "Pular",
         "countries": [
           "Chile"
         ],
@@ -795,6 +1141,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.343472,
+          -21.882917
+        ]
+      },
+      "properties": {
+        "feet": 19987,
+        "meters": 6092,
+        "latitude": -21.882917,
+        "longitude": -68.343472,
+        "name": "San Pablo",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.391094,
           -21.887784
         ]
@@ -836,6 +1205,29 @@
           "Andes",
           "Bolivian Andes"
         ],
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.772639,
+          -17.720694
+        ]
+      },
+      "properties": {
+        "feet": 19619,
+        "meters": 5980,
+        "latitude": -17.720694,
+        "longitude": -69.772639,
+        "name": "Tacora",
         "countries": [
           "Chile"
         ],
@@ -917,6 +1309,29 @@
           "Andes",
           "Patagonia"
         ],
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.939306,
+          -39.420694
+        ]
+      },
+      "properties": {
+        "feet": 9350,
+        "meters": 2850,
+        "latitude": -39.420694,
+        "longitude": -71.939306,
+        "name": "Villarrica Volcano",
         "countries": [
           "Chile"
         ],

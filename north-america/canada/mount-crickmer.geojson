@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.377361,
+      49.320694
+    ]
+  },
+  "properties": {
+    "feet": 4459,
+    "meters": 1359,
+    "latitude": 49.320694,
+    "longitude": -122.377361,
+    "name": "Mount Crickmer",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

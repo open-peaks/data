@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.541806,
+          0.269306
+        ]
+      },
+      "properties": {
+        "feet": 6640,
+        "meters": 2024,
+        "latitude": 0.269306,
+        "longitude": 6.541806,
+        "name": "Pico de São Tomé",
+        "countries": [
+          "São Tomé and Príncipe"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

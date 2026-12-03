@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.338517,
+      48.339839
+    ]
+  },
+  "properties": {
+    "feet": 3150,
+    "meters": 960,
+    "latitude": 48.339839,
+    "longitude": 15.338517,
+    "name": "Jauerling",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

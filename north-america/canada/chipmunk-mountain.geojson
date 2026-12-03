@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.932417,
+      50.580461
+    ]
+  },
+  "properties": {
+    "feet": 7841,
+    "meters": 2390,
+    "latitude": 50.580461,
+    "longitude": -122.932417,
+    "name": "Chipmunk Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

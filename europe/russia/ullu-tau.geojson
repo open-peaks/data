@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.824583,
+      43.173472
+    ]
+  },
+  "properties": {
+    "feet": 14032,
+    "meters": 4277,
+    "latitude": 43.173472,
+    "longitude": 42.824583,
+    "name": "Ullu-Tau",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

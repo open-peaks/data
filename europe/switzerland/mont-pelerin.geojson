@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.819942,
+      46.496461
+    ]
+  },
+  "properties": {
+    "feet": 3543,
+    "meters": 1080,
+    "latitude": 46.496461,
+    "longitude": 6.819942,
+    "name": "Mont Pèlerin",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

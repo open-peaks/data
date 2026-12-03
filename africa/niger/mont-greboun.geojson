@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.589596,
+      19.991089
+    ]
+  },
+  "properties": {
+    "feet": 6378,
+    "meters": 1944,
+    "latitude": 19.991089,
+    "longitude": 8.589596,
+    "name": "Mont Gréboun",
+    "countries": [
+      "Niger"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

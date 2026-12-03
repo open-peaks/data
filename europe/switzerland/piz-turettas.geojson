@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.334601,
+      46.587059
+    ]
+  },
+  "properties": {
+    "feet": 9721,
+    "meters": 2963,
+    "latitude": 46.587059,
+    "longitude": 10.334601,
+    "name": "Piz Turettas",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -45.478439,
+      -60.581217
+    ]
+  },
+  "properties": {
+    "feet": 4150,
+    "meters": 1265,
+    "latitude": -60.581217,
+    "longitude": -45.478439,
+    "name": "Mount Nivea",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

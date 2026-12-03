@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.57625,
+      44.132083
+    ]
+  },
+  "properties": {
+    "feet": 6532,
+    "meters": 1991,
+    "latitude": 44.132083,
+    "longitude": 10.57625,
+    "name": "Monte Giovo",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

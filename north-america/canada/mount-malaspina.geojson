@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -140.572373,
+      60.318032
+    ]
+  },
+  "properties": {
+    "feet": 12388,
+    "meters": 3776,
+    "latitude": 60.318032,
+    "longitude": -140.572373,
+    "name": "Mount Malaspina",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

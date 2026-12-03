@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.724086,
+      47.426646
+    ]
+  },
+  "properties": {
+    "feet": 7680,
+    "meters": 2341,
+    "latitude": 47.426646,
+    "longitude": 10.724086,
+    "name": "Thaneller",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

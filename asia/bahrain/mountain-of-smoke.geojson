@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      50.542361,
+      26.038194
+    ]
+  },
+  "properties": {
+    "feet": 440,
+    "meters": 134,
+    "latitude": 26.038194,
+    "longitude": 50.542361,
+    "name": "Mountain of Smoke",
+    "countries": [
+      "Bahrain"
+    ],
+    "continent": "Asia",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

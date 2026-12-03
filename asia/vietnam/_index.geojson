@@ -26,6 +26,76 @@
         "marker-size": "medium",
         "marker-symbol": "triangle"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.978472,
+          15.068472
+        ]
+      },
+      "properties": {
+        "feet": 8524,
+        "meters": 2598,
+        "latitude": 15.068472,
+        "longitude": 107.978472,
+        "name": "Ngoc Linh",
+        "countries": [
+          "Vietnam"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.306528,
+          21.570694
+        ]
+      },
+      "properties": {
+        "feet": 9793,
+        "meters": 2985,
+        "latitude": 21.570694,
+        "longitude": 104.306528,
+        "name": "Phu Luong",
+        "countries": [
+          "Vietnam"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.18125,
+          19.198472
+        ]
+      },
+      "properties": {
+        "feet": 8894,
+        "meters": 2711,
+        "latitude": 19.198472,
+        "longitude": 104.18125,
+        "name": "Phu Xai Lai Leng",
+        "countries": [
+          "Vietnam",
+          "Laos"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

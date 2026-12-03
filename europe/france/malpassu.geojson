@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.100972,
+      41.588472
+    ]
+  },
+  "properties": {
+    "feet": 4482,
+    "meters": 1366,
+    "latitude": 41.588472,
+    "longitude": 9.100972,
+    "name": "Malpassu",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

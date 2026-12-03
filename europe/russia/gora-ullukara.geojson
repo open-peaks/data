@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.709877,
+      43.178082
+    ]
+  },
+  "properties": {
+    "feet": 14114,
+    "meters": 4302,
+    "latitude": 43.178082,
+    "longitude": 42.709877,
+    "name": "Gora Ullukara",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

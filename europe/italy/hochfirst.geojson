@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.080417,
+      46.826592
+    ]
+  },
+  "properties": {
+    "feet": 11165,
+    "meters": 3403,
+    "latitude": 46.826592,
+    "longitude": 11.080417,
+    "name": "Hochfirst",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

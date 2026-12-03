@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.587639,
+          13.269028
+        ]
+      },
+      "properties": {
+        "feet": 761,
+        "meters": 232,
+        "latitude": 13.269028,
+        "longitude": -59.587639,
+        "name": "Farley Hill",
+        "countries": [
+          "Barbados"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.582639,
+          13.21125
+        ]
+      },
+      "properties": {
+        "feet": 1115,
+        "meters": 340,
+        "latitude": 13.21125,
+        "longitude": -59.582639,
+        "name": "Mount Hillaby",
+        "countries": [
+          "Barbados"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

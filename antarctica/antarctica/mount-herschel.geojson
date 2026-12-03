@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      169.529028,
+      -72.198194
+    ]
+  },
+  "properties": {
+    "feet": 10942,
+    "meters": 3335,
+    "latitude": -72.198194,
+    "longitude": 169.529028,
+    "name": "Mount Herschel",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.083472,
+      51.015694
+    ]
+  },
+  "properties": {
+    "feet": 2215,
+    "meters": 675,
+    "latitude": 51.015694,
+    "longitude": 9.083472,
+    "name": "Wüstegarten",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.699583,
+      45.842083
+    ]
+  },
+  "properties": {
+    "feet": 6480,
+    "meters": 1975,
+    "latitude": 45.842083,
+    "longitude": 10.699583,
+    "name": "Monte Tremalzo",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

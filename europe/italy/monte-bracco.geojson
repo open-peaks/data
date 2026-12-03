@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.337917,
+      44.68125
+    ]
+  },
+  "properties": {
+    "feet": 4288,
+    "meters": 1307,
+    "latitude": 44.68125,
+    "longitude": 7.337917,
+    "name": "Monte Bracco",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

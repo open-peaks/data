@@ -36,6 +36,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.432361,
+          42.102039
+        ]
+      },
+      "properties": {
+        "feet": 2602,
+        "meters": 793,
+        "latitude": 42.102039,
+        "longitude": -73.432361,
+        "name": "Mount Everett",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.1662,
           42.6376
         ]

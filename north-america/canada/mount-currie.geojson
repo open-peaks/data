@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.492083,
+      50.803194
+    ]
+  },
+  "properties": {
+    "feet": 9088,
+    "meters": 2770,
+    "latitude": 50.803194,
+    "longitude": -115.492083,
+    "name": "Mount Currie",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.168228,
+      44.327306
+    ]
+  },
+  "properties": {
+    "feet": 2001,
+    "meters": 610,
+    "latitude": 44.327306,
+    "longitude": 9.168228,
+    "name": "Monte di Portofino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

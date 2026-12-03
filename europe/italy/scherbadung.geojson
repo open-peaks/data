@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.223472,
+      46.324583
+    ]
+  },
+  "properties": {
+    "feet": 10535,
+    "meters": 3211,
+    "latitude": 46.324583,
+    "longitude": 8.223472,
+    "name": "Scherbadung",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

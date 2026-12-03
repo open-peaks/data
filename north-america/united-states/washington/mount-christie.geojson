@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.545139,
+      47.697861
+    ]
+  },
+  "properties": {
+    "feet": 6181,
+    "meters": 1884,
+    "latitude": 47.697861,
+    "longitude": -123.545139,
+    "name": "Mount Christie",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

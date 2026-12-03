@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2645,
+      46.2865
+    ]
+  },
+  "properties": {
+    "feet": 8891,
+    "meters": 2710,
+    "latitude": 46.2865,
+    "longitude": 7.2645,
+    "name": "Mont Gond",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

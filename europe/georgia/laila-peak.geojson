@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.55625,
+      42.920417
+    ]
+  },
+  "properties": {
+    "feet": 13150,
+    "meters": 4008,
+    "latitude": 42.920417,
+    "longitude": 42.55625,
+    "name": "Laila Peak",
+    "countries": [
+      "Georgia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

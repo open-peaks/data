@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.233194,
+      51.109861
+    ]
+  },
+  "properties": {
+    "feet": 10318,
+    "meters": 3145,
+    "latitude": 51.109861,
+    "longitude": -116.233194,
+    "name": "Tumbling Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

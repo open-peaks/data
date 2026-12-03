@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.173631,
+      45.914514
+    ]
+  },
+  "properties": {
+    "feet": 5587,
+    "meters": 1703,
+    "latitude": 45.914514,
+    "longitude": 10.173631,
+    "name": "Monte Altissimo",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

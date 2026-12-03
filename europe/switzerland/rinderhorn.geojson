@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.654161,
+      46.413689
+    ]
+  },
+  "properties": {
+    "feet": 11316,
+    "meters": 3449,
+    "latitude": 46.413689,
+    "longitude": 7.654161,
+    "name": "Rinderhorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

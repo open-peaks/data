@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      68.195139,
+      39.198194
+    ]
+  },
   "properties": {
     "feet": 18002,
     "meters": 5487,
+    "latitude": 39.198194,
+    "longitude": 68.195139,
     "name": "Chim Targa",
     "regions": [
       "Central Asia Ranges",

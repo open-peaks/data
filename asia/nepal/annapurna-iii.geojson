@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      83.989306,
+      28.584583
+    ]
+  },
+  "properties": {
+    "feet": 24787,
+    "meters": 7555,
+    "latitude": 28.584583,
+    "longitude": 83.989306,
+    "name": "Annapurna III",
+    "countries": [
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.804306,
+      47.003472
+    ]
+  },
+  "properties": {
+    "feet": 11237,
+    "meters": 3425,
+    "latitude": 47.003472,
+    "longitude": 10.804306,
+    "name": "Verpeilspitze",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.9401,
+          -29.011369
+        ]
+      },
+      "properties": {
+        "feet": 1047,
+        "meters": 319,
+        "latitude": -29.011369,
+        "longitude": 167.9401,
+        "name": "Mount Bates",
+        "countries": [
+          "Norfolk Island",
+          "Australia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.170444,
+      46.17175
+    ]
+  },
+  "properties": {
+    "feet": 7598,
+    "meters": 2316,
+    "latitude": 46.17175,
+    "longitude": 9.170444,
+    "name": "Marmontana",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

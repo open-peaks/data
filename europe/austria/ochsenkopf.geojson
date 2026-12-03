@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.624861,
+      47.114583
+    ]
+  },
+  "properties": {
+    "feet": 7500,
+    "meters": 2286,
+    "latitude": 47.114583,
+    "longitude": 9.624861,
+    "name": "Ochsenkopf",
+    "countries": [
+      "Austria",
+      "Liechtenstein"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.81,
+      46.543472
+    ]
+  },
+  "properties": {
+    "feet": 10650,
+    "meters": 3246,
+    "latitude": 46.543472,
+    "longitude": 9.81,
+    "name": "Piz Ot",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

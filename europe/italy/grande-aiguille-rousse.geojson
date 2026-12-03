@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.109516,
+      45.432773
+    ]
+  },
+  "properties": {
+    "feet": 11424,
+    "meters": 3482,
+    "latitude": 45.432773,
+    "longitude": 7.109516,
+    "name": "Grande Aiguille Rousse",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

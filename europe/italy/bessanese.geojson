@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.119186,
+      45.301631
+    ]
+  },
+  "properties": {
+    "feet": 11785,
+    "meters": 3592,
+    "latitude": 45.301631,
+    "longitude": 7.119186,
+    "name": "Bessanèse",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

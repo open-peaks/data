@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.922083,
+      52.119583
+    ]
+  },
+  "properties": {
+    "feet": 10285,
+    "meters": 3135,
+    "latitude": 52.119583,
+    "longitude": -116.922083,
+    "name": "Mount Coleman",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

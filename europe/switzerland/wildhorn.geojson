@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.360722,
+      46.354722
+    ]
+  },
+  "properties": {
+    "feet": 10663,
+    "meters": 3250,
+    "latitude": 46.354722,
+    "longitude": 7.360722,
+    "name": "Wildhorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

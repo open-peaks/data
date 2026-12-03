@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -139.075694,
+      60.353472
+    ]
+  },
+  "properties": {
+    "feet": 14501,
+    "meters": 4420,
+    "latitude": 60.353472,
+    "longitude": -139.075694,
+    "name": "Mount Alverstone",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

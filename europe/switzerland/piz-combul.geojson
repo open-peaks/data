@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.044028,
+      46.229861
+    ]
+  },
+  "properties": {
+    "feet": 9518,
+    "meters": 2901,
+    "latitude": 46.229861,
+    "longitude": 10.044028,
+    "name": "Piz Combul",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      85.122361,
+      28.335694
+    ]
+  },
+  "properties": {
+    "feet": 23107,
+    "meters": 7043,
+    "latitude": 28.335694,
+    "longitude": 85.122361,
+    "name": "Salasungo",
+    "countries": [
+      "China",
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

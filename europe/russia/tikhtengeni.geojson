@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.989934,
+      43.118984
+    ]
+  },
+  "properties": {
+    "feet": 15148,
+    "meters": 4617,
+    "latitude": 43.118984,
+    "longitude": 42.989934,
+    "name": "Tikhtengeni",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.378703,
+      46.900422
+    ]
+  },
+  "properties": {
+    "feet": 10807,
+    "meters": 3294,
+    "latitude": 46.900422,
+    "longitude": 10.378703,
+    "name": "Muttler",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

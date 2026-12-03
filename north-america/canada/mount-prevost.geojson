@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.767583,
+      48.831539
+    ]
+  },
+  "properties": {
+    "feet": 2585,
+    "meters": 788,
+    "latitude": 48.831539,
+    "longitude": -123.767583,
+    "name": "Mount Prevost",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

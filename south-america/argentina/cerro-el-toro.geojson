@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -69.786806,
+      -29.129861
+    ]
+  },
+  "properties": {
+    "feet": 20236,
+    "meters": 6168,
+    "latitude": -29.129861,
+    "longitude": -69.786806,
+    "name": "Cerro El Toro",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

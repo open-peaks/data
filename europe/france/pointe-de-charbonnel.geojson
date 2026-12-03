@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.055417,
+      45.280417
+    ]
+  },
+  "properties": {
+    "feet": 12336,
+    "meters": 3760,
+    "latitude": 45.280417,
+    "longitude": 7.055417,
+    "name": "Pointe de Charbonnel",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

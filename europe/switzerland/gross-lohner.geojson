@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.600417,
+      46.462361
+    ]
+  },
+  "properties": {
+    "feet": 10003,
+    "meters": 3049,
+    "latitude": 46.462361,
+    "longitude": 7.600417,
+    "name": "Gross Lohner",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

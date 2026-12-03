@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.308194,
+      46.549583
+    ]
+  },
+  "properties": {
+    "feet": 10315,
+    "meters": 3144,
+    "latitude": 46.549583,
+    "longitude": 10.308194,
+    "name": "Piz Tea Fondada",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

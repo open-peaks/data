@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.774061,
+          53.606839
+        ]
+      },
+      "properties": {
+        "feet": 1060,
+        "meters": 323,
+        "latitude": 53.606839,
+        "longitude": 25.774061,
+        "name": "Hara Zamkavaya",
+        "countries": [
+          "Belarus"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.532083,
+          54.166528
+        ]
+      },
+      "properties": {
+        "feet": 1122,
+        "meters": 342,
+        "latitude": 54.166528,
+        "longitude": 27.532083,
+        "name": "Lysaja",
+        "countries": [
+          "Belarus"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

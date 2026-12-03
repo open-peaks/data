@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.562917,
+      51.500139
+    ]
+  },
+  "properties": {
+    "feet": 10246,
+    "meters": 3123,
+    "latitude": 51.500139,
+    "longitude": -116.562917,
+    "name": "The President",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

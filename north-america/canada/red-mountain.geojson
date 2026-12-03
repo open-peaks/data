@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.548472,
+      51.204028
+    ]
+  },
+  "properties": {
+    "feet": 8022,
+    "meters": 2445,
+    "latitude": 51.204028,
+    "longitude": -122.548472,
+    "name": "Red Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

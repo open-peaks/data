@@ -1,4 +1,28 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.974583,
+          15.279583
+        ]
+      },
+      "properties": {
+        "feet": 12028,
+        "meters": 3666,
+        "latitude": 15.279583,
+        "longitude": 43.974583,
+        "name": "Jabal an Nabi Shu'ayb",
+        "countries": [
+          "Yemen"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
 }

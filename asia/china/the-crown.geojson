@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      76.205972,
+      36.106772
+    ]
+  },
+  "properties": {
+    "feet": 23934,
+    "meters": 7295,
+    "latitude": 36.106772,
+    "longitude": 76.205972,
+    "name": "The Crown",
+    "countries": [
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

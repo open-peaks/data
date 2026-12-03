@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.34875,
+      46.053472
+    ]
+  },
+  "properties": {
+    "feet": 5187,
+    "meters": 1581,
+    "latitude": 46.053472,
+    "longitude": 12.34875,
+    "name": "Monte Millifret",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.916507,
+          -0.531524
+        ]
+      },
+      "properties": {
+        "feet": 233,
+        "meters": 71,
+        "latitude": -0.531524,
+        "longitude": 166.916507,
+        "name": "Command Ridge",
+        "countries": [
+          "Nauru"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}
