@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.215677,
+      63.407459
+    ]
+  },
+  "properties": {
+    "feet": 5151,
+    "meters": 1570,
+    "latitude": 63.407459,
+    "longitude": -123.215677,
+    "name": "Cap Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

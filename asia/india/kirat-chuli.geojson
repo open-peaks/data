@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      88.194583,
+      27.788472
+    ]
+  },
+  "properties": {
+    "feet": 24163,
+    "meters": 7365,
+    "latitude": 27.788472,
+    "longitude": 88.194583,
+    "name": "Kirat Chuli",
+    "countries": [
+      "India",
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

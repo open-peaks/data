@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.864306,
+          34.936528
+        ]
+      },
+      "properties": {
+        "feet": 6404,
+        "meters": 1952,
+        "latitude": 34.936528,
+        "longitude": 32.864306,
+        "name": "Mount Olympus",
+        "countries": [
+          "Cyprus"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.32385,
+          35.063863
+        ]
+      },
+      "properties": {
+        "feet": 1214,
+        "meters": 370,
+        "latitude": 35.063863,
+        "longitude": 32.32385,
+        "name": "Moutti Tis Sotiras",
+        "countries": [
+          "Cyprus"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.472634,
+          35.288397
+        ]
+      },
+      "properties": {
+        "feet": 2241,
+        "meters": 683,
+        "latitude": 35.288397,
+        "longitude": 33.472634,
+        "name": "Pentadaktylos",
+        "countries": [
+          "Cyprus"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

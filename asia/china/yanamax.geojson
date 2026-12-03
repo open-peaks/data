@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      81.043611,
+      42.284861
+    ]
+  },
+  "properties": {
+    "feet": 20856,
+    "meters": 6357,
+    "latitude": 42.284861,
+    "longitude": 81.043611,
+    "name": "Yanamax",
+    "countries": [
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

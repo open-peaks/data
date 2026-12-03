@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.127917,
+      50.551528
+    ]
+  },
+  "properties": {
+    "feet": 9747,
+    "meters": 2971,
+    "latitude": 50.551528,
+    "longitude": -118.127917,
+    "name": "Mount Odin",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

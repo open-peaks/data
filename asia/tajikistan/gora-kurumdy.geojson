@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      73.565762,
+      39.456072
+    ]
+  },
+  "properties": {
+    "feet": 21699,
+    "meters": 6614,
+    "latitude": 39.456072,
+    "longitude": 73.565762,
+    "name": "Gora Kurumdy",
+    "countries": [
+      "Tajikistan",
+      "Kyrgyzstan"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

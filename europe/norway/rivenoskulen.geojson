@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.572019,
+      61.735251
+    ]
+  },
+  "properties": {
+    "feet": 6371,
+    "meters": 1942,
+    "latitude": 61.735251,
+    "longitude": 7.572019,
+    "name": "Rivenoskulen",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -141,16 +141,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.078505,
-          -32.095997
+          -69.977074,
+          -32.628099
         ]
       },
       "properties": {
-        "feet": 20046,
-        "meters": 6110,
-        "latitude": -32.095997,
-        "longitude": -70.078505,
-        "name": "Alma Negra",
+        "feet": 19587,
+        "meters": 5970,
+        "latitude": -32.628099,
+        "longitude": -69.977074,
+        "name": "Ameghino",
         "regions": [
           "Andes",
           "Central Argentina-Chile"
@@ -168,20 +168,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -69.977074,
-          -32.628099
+          -67.88125,
+          -25.562639
         ]
       },
       "properties": {
-        "feet": 19587,
-        "meters": 5970,
-        "latitude": -32.628099,
-        "longitude": -69.977074,
-        "name": "Ameghino",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
+        "feet": 21027,
+        "meters": 6409,
+        "latitude": -25.562639,
+        "longitude": -67.88125,
+        "name": "Antofalla",
+        "countries": [
+          "Argentina"
         ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.783439,
+          -24.289861
+        ]
+      },
+      "properties": {
+        "feet": 19954,
+        "meters": 6082,
+        "latitude": -24.289861,
+        "longitude": -67.783439,
+        "name": "Aracar",
         "countries": [
           "Argentina"
         ],
@@ -353,21 +372,133 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.090302,
-          -32.621751
+          -69.780972,
+          -30.419861
         ]
       },
       "properties": {
-        "feet": 17700,
-        "meters": 5395,
-        "latitude": -32.621751,
-        "longitude": -70.090302,
-        "name": "Cerro De Los Horcones",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
+        "feet": 20604,
+        "meters": 6280,
+        "latitude": -30.419861,
+        "longitude": -69.780972,
+        "name": "Cerro de la Majadita",
         "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.094028,
+          -27.213472
+        ]
+      },
+      "properties": {
+        "feet": 18215,
+        "meters": 5552,
+        "latitude": -27.213472,
+        "longitude": -66.094028,
+        "name": "Cerro del Bolsón",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.524839,
+          -27.281217
+        ]
+      },
+      "properties": {
+        "feet": 21115,
+        "meters": 6436,
+        "latitude": -27.281217,
+        "longitude": -68.524839,
+        "name": "Cerro del Nacimiento",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.037906,
+          -28.257372
+        ]
+      },
+      "properties": {
+        "feet": 15010,
+        "meters": 4575,
+        "latitude": -28.257372,
+        "longitude": -66.037906,
+        "name": "Cerro El Manchao",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.454889,
+          -33.015944
+        ]
+      },
+      "properties": {
+        "feet": 19580,
+        "meters": 5968,
+        "latitude": -33.015944,
+        "longitude": -69.454889,
+        "name": "Cerro El Plata",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.786806,
+          -29.129861
+        ]
+      },
+      "properties": {
+        "feet": 20236,
+        "meters": 6168,
+        "latitude": -29.129861,
+        "longitude": -69.786806,
+        "name": "Cerro El Toro",
+        "countries": [
+          "Chile",
           "Argentina"
         ],
         "continent": "South America",
@@ -526,33 +657,6 @@
         "latitude": -32.968581,
         "longitude": -69.430106,
         "name": "Cerro Rincón",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -68.548294,
-          -54.63982
-        ]
-      },
-      "properties": {
-        "feet": 19393,
-        "meters": 5911,
-        "latitude": -54.63982,
-        "longitude": -68.548294,
-        "name": "Cerro Rojo",
         "regions": [
           "Andes",
           "Central Argentina-Chile"
@@ -841,6 +945,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.379739,
+          -27.048761
+        ]
+      },
+      "properties": {
+        "feet": 19908,
+        "meters": 6068,
+        "latitude": -27.048761,
+        "longitude": -68.379739,
+        "name": "El Fraile",
+        "countries": [
+          "Argentina",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.127083,
+          -28.867083
+        ]
+      },
+      "properties": {
+        "feet": 13615,
+        "meters": 4150,
+        "latitude": -28.867083,
+        "longitude": -67.127083,
+        "name": "El Mela",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.405006,
           -32.913619
         ]
@@ -868,25 +1019,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.644453,
-          -43.078393
+          -68.296806,
+          -27.03375
         ]
       },
       "properties": {
-        "feet": 6627,
-        "meters": 2020,
-        "latitude": -43.078393,
-        "longitude": -71.644453,
-        "name": "Gorsedd Y Cwmwl",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
+        "feet": 21722,
+        "meters": 6621,
+        "latitude": -27.03375,
+        "longitude": -68.296806,
+        "name": "Incahuasi",
         "countries": [
+          "Chile",
           "Argentina"
         ],
         "continent": "South America",
-        "marker-size": "medium",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -910,6 +1058,30 @@
           "Central Argentina-Chile"
         ],
         "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.80875,
+          -27.301528
+        ]
+      },
+      "properties": {
+        "feet": 20469,
+        "meters": 6239,
+        "latitude": -27.301528,
+        "longitude": -68.80875,
+        "name": "Los Patos",
+        "countries": [
+          "Chile",
           "Argentina"
         ],
         "continent": "South America",
@@ -1055,6 +1227,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -65.745972,
+          -24.063194
+        ]
+      },
+      "properties": {
+        "feet": 19518,
+        "meters": 5949,
+        "latitude": -24.063194,
+        "longitude": -65.745972,
+        "name": "Nevado de Chañi",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.06614,
+          -33.10374
+        ]
+      },
+      "properties": {
+        "feet": 19915,
+        "meters": 6070,
+        "latitude": -33.10374,
+        "longitude": -70.06614,
+        "name": "Nevado del Plomo",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.732639,
+          -24.308194
+        ]
+      },
+      "properties": {
+        "feet": 20144,
+        "meters": 6140,
+        "latitude": -24.308194,
+        "longitude": -66.732639,
+        "name": "Nevado Queva",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.8167,
           -29.0333
         ]
@@ -1187,6 +1429,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.994306,
+          -34.91875
+        ]
+      },
+      "properties": {
+        "feet": 16401,
+        "meters": 4999,
+        "latitude": -34.91875,
+        "longitude": -69.994306,
+        "name": "Risco Plateado",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.245694,
+          -24.39625
+        ]
+      },
+      "properties": {
+        "feet": 19852,
+        "meters": 6051,
+        "latitude": -24.39625,
+        "longitude": -68.245694,
+        "name": "Socompa",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -70.0333,
           -32.8
         ]
@@ -1297,33 +1586,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.02352,
-          -31.974179
-        ]
-      },
-      "properties": {
-        "feet": 17716,
-        "meters": 5400,
-        "latitude": -31.974179,
-        "longitude": -70.02352,
-        "name": "Wanda Peak",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
-        "countries": [
-          "Argentina"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -69.05,
           -18.383
         ]
@@ -1366,6 +1628,52 @@
           "Andes",
           "Bolivian Andes"
         ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.698472,
+          -19.145972
+        ]
+      },
+      "properties": {
+        "feet": 19255,
+        "meters": 5869,
+        "latitude": -19.145972,
+        "longitude": -68.698472,
+        "name": "Cabaray",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.070972,
+          -21.448194
+        ]
+      },
+      "properties": {
+        "feet": 19298,
+        "meters": 5882,
+        "latitude": -21.448194,
+        "longitude": -68.070972,
+        "name": "Cerro Cañapa",
         "countries": [
           "Bolivia"
         ],
@@ -1433,6 +1741,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -60.645139,
+          -19.302106
+        ]
+      },
+      "properties": {
+        "feet": 2753,
+        "meters": 839,
+        "latitude": -19.302106,
+        "longitude": -60.645139,
+        "name": "Cerro San Miguel",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -66.272665,
           -17.239812
         ]
@@ -1487,6 +1818,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.233472,
+          -20.097361
+        ]
+      },
+      "properties": {
+        "feet": 12851,
+        "meters": 3917,
+        "latitude": -20.097361,
+        "longitude": -68.233472,
+        "name": "Ch'aphi Qullu",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.413722,
+          -15.95125
+        ]
+      },
+      "properties": {
+        "feet": 20026,
+        "meters": 6104,
+        "latitude": -15.95125,
+        "longitude": -68.413722,
+        "name": "Ch'iyar Juqhu",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.127083,
           -16.349583
         ]
@@ -1514,22 +1891,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.3784,
-          -15.985339
+          -69.229861,
+          -14.656528
         ]
       },
       "properties": {
-        "feet": 19928,
-        "meters": 6074,
-        "latitude": -15.985339,
-        "longitude": -68.3784,
-        "name": "Chachacomani",
-        "regions": [
-          "Andes",
-          "Bolivian Andes"
-        ],
+        "feet": 19829,
+        "meters": 6044,
+        "latitude": -14.656528,
+        "longitude": -69.229861,
+        "name": "Chaupi Orco",
         "countries": [
-          "Bolivia"
+          "Bolivia",
+          "Peru"
         ],
         "continent": "South America",
         "marker-size": "large",
@@ -1837,16 +2211,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.178766,
-          -16.266198
+          -67.8275,
+          -16.530556
         ]
       },
       "properties": {
-        "feet": 18117,
-        "meters": 5522,
-        "latitude": -16.266198,
-        "longitude": -68.178766,
-        "name": "Maria Lloco",
+        "feet": 19242,
+        "meters": 5865,
+        "latitude": -16.530556,
+        "longitude": -67.8275,
+        "name": "Mururata",
         "regions": [
           "Andes",
           "Bolivian Andes"
@@ -1864,20 +2238,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.8275,
-          -16.530556
+          -66.47875,
+          -19.774583
         ]
       },
       "properties": {
-        "feet": 19242,
-        "meters": 5865,
-        "latitude": -16.530556,
-        "longitude": -67.8275,
-        "name": "Mururata",
-        "regions": [
-          "Andes",
-          "Bolivian Andes"
-        ],
+        "feet": 17920,
+        "meters": 5462,
+        "latitude": -19.774583,
+        "longitude": -66.47875,
+        "name": "Nuevo Mundo volcano",
         "countries": [
           "Bolivia"
         ],
@@ -2016,6 +2386,52 @@
         ],
         "countries": [
           "Bolivia",
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.968506,
+          -21.292361
+        ]
+      },
+      "properties": {
+        "feet": 19324,
+        "meters": 5890,
+        "latitude": -21.292361,
+        "longitude": -67.968506,
+        "name": "Tomasamil",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.645972,
+          -19.832361
+        ]
+      },
+      "properties": {
+        "feet": 17822,
+        "meters": 5432,
+        "latitude": -19.832361,
+        "longitude": -67.645972,
+        "name": "Tunupa volcano",
+        "countries": [
           "Bolivia"
         ],
         "continent": "South America",
@@ -2182,6 +2598,29 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.549861,
+          -27.719694
+        ]
+      },
+      "properties": {
+        "feet": 1716,
+        "meters": 523,
+        "latitude": -27.719694,
+        "longitude": -48.549861,
+        "name": "Morro do Ribeirão",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -2430,6 +2869,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -67.618194,
+          -23.292917
+        ]
+      },
+      "properties": {
+        "feet": 19836,
+        "meters": 6046,
+        "latitude": -23.292917,
+        "longitude": -67.618194,
+        "name": "Acamarachi",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.351111,
           -37.41
         ]
@@ -2511,6 +2973,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.469861,
+          -47.195694
+        ]
+      },
+      "properties": {
+        "feet": 11276,
+        "meters": 3437,
+        "latitude": -47.195694,
+        "longitude": -73.469861,
+        "name": "Cerro Arenales",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.910126,
           -29.928755
         ]
@@ -2566,20 +3051,62 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.481405,
-          -22.968073
+          -73.169861,
+          -45.105139
         ]
       },
       "properties": {
-        "feet": 15256,
-        "meters": 4650,
-        "latitude": -22.968073,
-        "longitude": -67.481405,
-        "name": "Cerro Morado",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
+        "feet": 7546,
+        "meters": 2300,
+        "latitude": -45.105139,
+        "longitude": -73.169861,
+        "name": "Cerro Macá",
+        "countries": [
+          "Chile"
         ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.215972,
+          -39.832361
+        ]
+      },
+      "properties": {
+        "feet": 5043,
+        "meters": 1537,
+        "latitude": -39.832361,
+        "longitude": -72.215972,
+        "name": "Cerro Maltusado",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.228194,
+          -22.059861
+        ]
+      },
+      "properties": {
+        "feet": 19508,
+        "meters": 5946,
+        "latitude": -22.059861,
+        "longitude": -68.228194,
+        "name": "Cerro Paniri",
         "countries": [
           "Chile"
         ],
@@ -2756,6 +3283,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.131283,
+          -27.306017
+        ]
+      },
+      "properties": {
+        "feet": 19856,
+        "meters": 6052,
+        "latitude": -27.306017,
+        "longitude": -69.131283,
+        "name": "Copiapó volcano",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.483889,
           -27.0575
         ]
@@ -2803,6 +3353,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.849583,
+          -33.654861
+        ]
+      },
+      "properties": {
+        "feet": 3002,
+        "meters": 915,
+        "latitude": -33.654861,
+        "longitude": -78.849583,
+        "name": "El Yunque Hill",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2973,6 +3546,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.11875,
+          -45.59125
+        ]
+      },
+      "properties": {
+        "feet": 4199,
+        "meters": 1280,
+        "latitude": -45.59125,
+        "longitude": -73.11875,
+        "name": "Mate Grande",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.860694,
+          -44.075972
+        ]
+      },
+      "properties": {
+        "feet": 8005,
+        "meters": 2440,
+        "latitude": -44.075972,
+        "longitude": -72.860694,
+        "name": "Melimoyu",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.075694,
+          -44.696528
+        ]
+      },
+      "properties": {
+        "feet": 5315,
+        "meters": 1620,
+        "latitude": -44.696528,
+        "longitude": -73.075694,
+        "name": "Mentolat",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.445972,
+          -42.799306
+        ]
+      },
+      "properties": {
+        "feet": 7887,
+        "meters": 2404,
+        "latitude": -42.799306,
+        "longitude": -72.445972,
+        "name": "Michinmahuida",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.029206,
           -39.928695
         ]
@@ -3082,6 +3747,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.786611,
+          -27.068778
+        ]
+      },
+      "properties": {
+        "feet": 21749,
+        "meters": 6629,
+        "latitude": -27.068778,
+        "longitude": -68.786611,
+        "name": "Nevado Tres Cruces Central",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.778194,
+          -27.09875
+        ]
+      },
+      "properties": {
+        "feet": 22142,
+        "meters": 6749,
+        "latitude": -27.09875,
+        "longitude": -68.778194,
+        "name": "Nevado Tres Cruces",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.540869,
           -27.109524
         ]
@@ -3164,6 +3876,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.522917,
+          -21.546806
+        ]
+      },
+      "properties": {
+        "feet": 19760,
+        "meters": 6023,
+        "latitude": -21.546806,
+        "longitude": -68.522917,
+        "name": "Palpana",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.126719,
           -18.126275
         ]
@@ -3191,25 +3926,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.266216,
-          -40.974044
+          -68.066639,
+          -24.200917
         ]
       },
       "properties": {
-        "feet": 7841,
-        "meters": 2390,
-        "latitude": -40.974044,
-        "longitude": -72.266216,
-        "name": "Puntiagudo",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
+        "feet": 20449,
+        "meters": 6233,
+        "latitude": -24.200917,
+        "longitude": -68.066639,
+        "name": "Pular",
         "countries": [
           "Chile"
         ],
         "continent": "South America",
-        "marker-size": "medium",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -3273,6 +4004,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.343472,
+          -21.882917
+        ]
+      },
+      "properties": {
+        "feet": 19987,
+        "meters": 6092,
+        "latitude": -21.882917,
+        "longitude": -68.343472,
+        "name": "San Pablo",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.391094,
           -21.887784
         ]
@@ -3314,6 +4068,29 @@
           "Andes",
           "Bolivian Andes"
         ],
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.772639,
+          -17.720694
+        ]
+      },
+      "properties": {
+        "feet": 19619,
+        "meters": 5980,
+        "latitude": -17.720694,
+        "longitude": -69.772639,
+        "name": "Tacora",
         "countries": [
           "Chile"
         ],
@@ -3395,6 +4172,29 @@
           "Andes",
           "Patagonia"
         ],
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.939306,
+          -39.420694
+        ]
+      },
+      "properties": {
+        "feet": 9350,
+        "meters": 2850,
+        "latitude": -39.420694,
+        "longitude": -71.939306,
+        "name": "Villarrica Volcano",
         "countries": [
           "Chile"
         ],
@@ -3491,22 +4291,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.939563,
-          -39.421025
+          -77.727361,
+          7.701806
         ]
       },
       "properties": {
-        "feet": 9317,
-        "meters": 2840,
-        "latitude": -39.421025,
-        "longitude": -71.939563,
-        "name": "Volcan Villarrica",
-        "regions": [
-          "Andes",
-          "Central Argentina-Chile"
-        ],
+        "feet": 5676,
+        "meters": 1730,
+        "latitude": 7.701806,
+        "longitude": -77.727361,
+        "name": "Alturas de Nique",
         "countries": [
-          "Chile"
+          "Panama",
+          "Colombia"
         ],
         "continent": "South America",
         "marker-size": "medium",
@@ -3518,20 +4315,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.281484,
-          6.409708
+          -77.886806,
+          0.955694
         ]
       },
       "properties": {
-        "feet": 17060,
-        "meters": 5200,
-        "latitude": 6.409708,
-        "longitude": -72.281484,
-        "name": "Concavo",
-        "regions": [
-          "Andes",
-          "Colombian Andes"
-        ],
+        "feet": 15630,
+        "meters": 4764,
+        "latitude": 0.955694,
+        "longitude": -77.886806,
+        "name": "Cumbal",
         "countries": [
           "Colombia"
         ],
@@ -3586,6 +4379,29 @@
           "Andes",
           "Colombian Andes"
         ],
+        "countries": [
+          "Colombia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.026806,
+          2.932361
+        ]
+      },
+      "properties": {
+        "feet": 17598,
+        "meters": 5364,
+        "latitude": 2.932361,
+        "longitude": -76.026806,
+        "name": "Nevado del Huila",
         "countries": [
           "Colombia"
         ],
@@ -3788,6 +4604,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -78.142361,
+          -0.484861
+        ]
+      },
+      "properties": {
+        "feet": 18891,
+        "meters": 5758,
+        "latitude": -0.484861,
+        "longitude": -78.142361,
+        "name": "Antisana volcano",
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.141,
           -0.481
         ]
@@ -3869,34 +4708,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.204088,
-          -0.187
-        ]
-      },
-      "properties": {
-        "feet": 14606,
-        "meters": 4452,
-        "latitude": -0.187,
-        "longitude": -78.204088,
-        "name": "Cerro Puntas",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador",
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.817034,
           -1.469175
         ]
@@ -3938,6 +4749,29 @@
           "Andes",
           "Ecuador Andes"
         ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.349583,
+          0.360417
+        ]
+      },
+      "properties": {
+        "feet": 16191,
+        "meters": 4935,
+        "latitude": 0.360417,
+        "longitude": -78.349583,
+        "name": "Cotacachi",
         "countries": [
           "Ecuador"
         ],
@@ -4167,33 +5001,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.506555,
-          -0.581521
-        ]
-      },
-      "properties": {
-        "feet": 15492,
-        "meters": 4722,
-        "latitude": -0.581521,
-        "longitude": -78.506555,
-        "name": "Ruminahui Norte",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.508889,
           -0.589722
         ]
@@ -4358,6 +5165,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.327083,
+          0.034861
+        ]
+      },
+      "properties": {
+        "feet": 5600,
+        "meters": 1707,
+        "latitude": 0.034861,
+        "longitude": -91.327083,
+        "name": "Volcán Wolf",
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.329817,
           0.482866
         ]
@@ -4385,6 +5215,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -58.827916,
+          -51.69875
+        ]
+      },
+      "properties": {
+        "feet": 2313,
+        "meters": 705,
+        "latitude": -51.69875,
+        "longitude": -58.827916,
+        "name": "Mount Usborne",
+        "countries": [
+          "Falkland Islands",
+          "United Kingdom"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.952639,
+          -51.923194
+        ]
+      },
+      "properties": {
+        "feet": 1257,
+        "meters": 383,
+        "latitude": -51.923194,
+        "longitude": -60.952639,
+        "name": "Mount Weddell",
+        "countries": [
+          "Falkland Islands",
+          "United Kingdom"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -60.63,
           6.083
         ]
@@ -4404,6 +5282,29 @@
         ],
         "continent": "South America",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.584861,
+          5.216528
+        ]
+      },
+      "properties": {
+        "feet": 7044,
+        "meters": 2147,
+        "latitude": 5.216528,
+        "longitude": -60.584861,
+        "name": "Maringma-tepui",
+        "countries": [
+          "Guyana"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -4440,6 +5341,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -57.128325,
+          -25.609855
+        ]
+      },
+      "properties": {
+        "feet": 1230,
+        "meters": 375,
+        "latitude": -25.609855,
+        "longitude": -57.128325,
+        "name": "Cerro Hú",
+        "countries": [
+          "Paraguay"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.159583,
+          -25.902639
+        ]
+      },
+      "properties": {
+        "feet": 2762,
+        "meters": 842,
+        "latitude": -25.902639,
+        "longitude": -56.159583,
+        "name": "Cerro Tres Kandú",
+        "countries": [
+          "Paraguay"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.665621,
           -8.894731
         ]
@@ -4454,6 +5401,29 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.880139,
+          -15.82125
+        ]
+      },
+      "properties": {
+        "feet": 20630,
+        "meters": 6288,
+        "latitude": -15.82125,
+        "longitude": -71.880139,
+        "name": "Ampato",
         "countries": [
           "Peru"
         ],
@@ -5088,33 +6058,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.63252,
-          -9.009614
-        ]
-      },
-      "properties": {
-        "feet": 18871,
-        "meters": 5752,
-        "latitude": -9.009614,
-        "longitude": -77.63252,
-        "name": "Pisco",
-        "regions": [
-          "Andes",
-          "Peruvian Andes"
-        ],
-        "countries": [
-          "Peru"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -72.819167,
           -13.249167
         ]
@@ -5169,6 +6112,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -76.24635,
+          -11.541892
+        ]
+      },
+      "properties": {
+        "feet": 18143,
+        "meters": 5530,
+        "latitude": -11.541892,
+        "longitude": -76.24635,
+        "name": "Rajuntay",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.4175,
           -9.4097
         ]
@@ -5196,6 +6162,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.988472,
+          -13.21375
+        ]
+      },
+      "properties": {
+        "feet": 19088,
+        "meters": 5818,
+        "latitude": -13.21375,
+        "longitude": -71.988472,
+        "name": "Sahuasiray",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.545214,
           -13.333085
         ]
@@ -5210,6 +6199,29 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.447278,
+          -15.323944
+        ]
+      },
+      "properties": {
+        "feet": 18061,
+        "meters": 5505,
+        "latitude": -15.323944,
+        "longitude": -73.447278,
+        "name": "Sara Sara",
         "countries": [
           "Peru"
         ],
@@ -5463,6 +6475,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -56.196806,
+          4.194306
+        ]
+      },
+      "properties": {
+        "feet": 3140,
+        "meters": 957,
+        "latitude": 4.194306,
+        "longitude": -56.196806,
+        "name": "Hendrik Top",
+        "countries": [
+          "Suriname"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.535694,
+          3.682639
+        ]
+      },
+      "properties": {
+        "feet": 4199,
+        "meters": 1280,
+        "latitude": 3.682639,
+        "longitude": -56.535694,
+        "name": "Julianatop",
+        "countries": [
+          "Suriname"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -61.245417,
           10.724028
         ]
@@ -5531,6 +6589,75 @@
         ],
         "countries": [
           "Trinidad and Tobago"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.247606,
+          -33.916772
+        ]
+      },
+      "properties": {
+        "feet": 814,
+        "meters": 248,
+        "latitude": -33.916772,
+        "longitude": -55.247606,
+        "name": "Asperezas de Polanco",
+        "countries": [
+          "Uruguay"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.706283,
+          -31.774617
+        ]
+      },
+      "properties": {
+        "feet": 886,
+        "meters": 270,
+        "latitude": -31.774617,
+        "longitude": -54.706283,
+        "name": "Cerro Vichadero",
+        "countries": [
+          "Uruguay"
+        ],
+        "continent": "South America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.362917,
+          -34.265417
+        ]
+      },
+      "properties": {
+        "feet": 820,
+        "meters": 250,
+        "latitude": -34.265417,
+        "longitude": -54.362917,
+        "name": "Siete Cerros",
+        "countries": [
+          "Uruguay"
         ],
         "continent": "South America",
         "marker-size": "small",
@@ -5745,6 +6872,29 @@
           "Coastal South America",
           "Coastal Venezuela"
         ],
+        "countries": [
+          "Venezuela"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.406528,
+          3.660139
+        ]
+      },
+      "properties": {
+        "feet": 9291,
+        "meters": 2832,
+        "latitude": 3.660139,
+        "longitude": -65.406528,
+        "name": "Cerro Marahuaca",
         "countries": [
           "Venezuela"
         ],
@@ -6479,29 +7629,6 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.046763,
-          8.540804
-        ]
-      },
-      "properties": {
-        "feet": 15748,
-        "meters": 4800,
-        "latitude": 8.540804,
-        "longitude": -71.046763,
-        "name": "Pico Jahn",
-        "countries": [
-          "Venezuela"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },

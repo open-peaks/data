@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.24025,
+          7.01545
+        ]
+      },
+      "properties": {
+        "feet": 197,
+        "meters": 60,
+        "latitude": 7.01545,
+        "longitude": 134.24025,
+        "name": "Five Brothers",
+        "countries": [
+          "Palau"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.254694,
+          7.033872
+        ]
+      },
+      "properties": {
+        "feet": 79,
+        "meters": 24,
+        "latitude": 7.033872,
+        "longitude": 134.254694,
+        "name": "Hill 80",
+        "countries": [
+          "Palau"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.571528,
+          7.562639
+        ]
+      },
+      "properties": {
+        "feet": 794,
+        "meters": 242,
+        "latitude": 7.562639,
+        "longitude": 134.571528,
+        "name": "Mount Ngerchelchuus",
+        "countries": [
+          "Palau"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.129277,
+          6.913186
+        ]
+      },
+      "properties": {
+        "feet": 148,
+        "meters": 45,
+        "latitude": 6.913186,
+        "longitude": 134.129277,
+        "name": "Romualdo Hill",
+        "countries": [
+          "Palau"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

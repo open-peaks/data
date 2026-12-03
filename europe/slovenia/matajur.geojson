@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.529583,
+      46.212361
+    ]
+  },
+  "properties": {
+    "feet": 5387,
+    "meters": 1642,
+    "latitude": 46.212361,
+    "longitude": 13.529583,
+    "name": "Matajur",
+    "countries": [
+      "Slovenia",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

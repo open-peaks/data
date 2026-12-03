@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -10.004861,
+      53.584028
+    ]
+  },
+  "properties": {
+    "feet": 1168,
+    "meters": 356,
+    "latitude": 53.584028,
+    "longitude": -10.004861,
+    "name": "Tully Mountain",
+    "countries": [
+      "Ireland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -17.837361,
+      28.569306
+    ]
+  },
+  "properties": {
+    "feet": 6378,
+    "meters": 1944,
+    "latitude": 28.569306,
+    "longitude": -17.837361,
+    "name": "Cumbre Vieja",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

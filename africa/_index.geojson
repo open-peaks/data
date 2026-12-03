@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.448422,
+          36.601557
+        ]
+      },
+      "properties": {
+        "feet": 3389,
+        "meters": 1033,
+        "latitude": 36.601557,
+        "longitude": 3.448422,
+        "name": "Bouzegza",
+        "countries": [
+          "Algeria"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.636806,
+          35.318472
+        ]
+      },
+      "properties": {
+        "feet": 7638,
+        "meters": 2328,
+        "latitude": 35.318472,
+        "longitude": 6.636806,
+        "name": "Djebel Chélia",
+        "countries": [
+          "Algeria"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.228194,
+          36.447917
+        ]
+      },
+      "properties": {
+        "feet": 7572,
+        "meters": 2308,
+        "latitude": 36.447917,
+        "longitude": 4.228194,
+        "name": "Lalla-Khedidja",
+        "countries": [
+          "Algeria"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.534024,
           23.28875
         ]
@@ -25,6 +94,168 @@
         ],
         "continent": "Africa",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.896781,
+          -12.214182
+        ]
+      },
+      "properties": {
+        "feet": 8379,
+        "meters": 2554,
+        "latitude": -12.214182,
+        "longitude": 14.896781,
+        "name": "Lupangue",
+        "countries": [
+          "Angola"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.17375,
+          -12.462917
+        ]
+      },
+      "properties": {
+        "feet": 8593,
+        "meters": 2619,
+        "latitude": -12.462917,
+        "longitude": 15.17375,
+        "name": "Mount Moco",
+        "countries": [
+          "Angola"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.431617,
+          10.257961
+        ]
+      },
+      "properties": {
+        "feet": 1975,
+        "meters": 602,
+        "latitude": 10.257961,
+        "longitude": 1.431617,
+        "name": "Dimansenntari",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.984294,
+          9.423006
+        ]
+      },
+      "properties": {
+        "feet": 2024,
+        "meters": 617,
+        "latitude": 9.423006,
+        "longitude": 1.984294,
+        "name": "Mont Adiangdia",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.732439,
+          9.069706
+        ]
+      },
+      "properties": {
+        "feet": 2011,
+        "meters": 613,
+        "latitude": 9.069706,
+        "longitude": 1.732439,
+        "name": "Mont Goubono",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.415417,
+          9.328194
+        ]
+      },
+      "properties": {
+        "feet": 2159,
+        "meters": 658,
+        "latitude": 9.328194,
+        "longitude": 1.415417,
+        "name": "Mont Sokbaro",
+        "countries": [
+          "Benin",
+          "Togo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.45589,
+          10.22204
+        ]
+      },
+      "properties": {
+        "feet": 1873,
+        "meters": 571,
+        "latitude": 10.22204,
+        "longitude": 1.45589,
+        "name": "Tanatouta",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -60,6 +291,282 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.239851,
+          -25.01528
+        ]
+      },
+      "properties": {
+        "feet": 4718,
+        "meters": 1438,
+        "latitude": -25.01528,
+        "longitude": 25.239851,
+        "name": "Ditshilo Hills",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.692217,
+          -24.867194
+        ]
+      },
+      "properties": {
+        "feet": 4606,
+        "meters": 1404,
+        "latitude": -24.867194,
+        "longitude": 25.692217,
+        "name": "Mmamotshwane Hill",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.664306,
+          -24.84125
+        ]
+      },
+      "properties": {
+        "feet": 4902,
+        "meters": 1494,
+        "latitude": -24.84125,
+        "longitude": 25.664306,
+        "name": "Monalanong Hill",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.725694,
+          -25.01875
+        ]
+      },
+      "properties": {
+        "feet": 4892,
+        "meters": 1491,
+        "latitude": -25.01875,
+        "longitude": 25.725694,
+        "name": "Otse Hill",
+        "countries": [
+          "Botswana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.500139,
+          10.929858
+        ]
+      },
+      "properties": {
+        "feet": 1699,
+        "meters": 518,
+        "latitude": 10.929858,
+        "longitude": -4.500139,
+        "name": "Falaise de Banfora",
+        "countries": [
+          "Burkina Faso"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.056006,
+          10.236806
+        ]
+      },
+      "properties": {
+        "feet": 1886,
+        "meters": 575,
+        "latitude": 10.236806,
+        "longitude": -3.056006,
+        "name": "Mont Koya",
+        "countries": [
+          "Burkina Faso"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.41625,
+          10.750139
+        ]
+      },
+      "properties": {
+        "feet": 2457,
+        "meters": 749,
+        "latitude": 10.750139,
+        "longitude": -5.41625,
+        "name": "Mount Tenakourou",
+        "countries": [
+          "Burkina Faso"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.447083,
+          -2.83125
+        ]
+      },
+      "properties": {
+        "feet": 8458,
+        "meters": 2578,
+        "latitude": -2.83125,
+        "longitude": 29.447083,
+        "name": "Camabari",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.465697,
+          -2.822919
+        ]
+      },
+      "properties": {
+        "feet": 8304,
+        "meters": 2531,
+        "latitude": -2.822919,
+        "longitude": 29.465697,
+        "name": "Karavyi",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.499306,
+          -3.60375
+        ]
+      },
+      "properties": {
+        "feet": 8806,
+        "meters": 2684,
+        "latitude": -3.60375,
+        "longitude": 29.499306,
+        "name": "Mount Heha",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.48125,
+          -3.647361
+        ]
+      },
+      "properties": {
+        "feet": 8202,
+        "meters": 2500,
+        "latitude": -3.647361,
+        "longitude": 29.48125,
+        "name": "Musinzira",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.172083,
+          4.215972
+        ]
+      },
+      "properties": {
+        "feet": 12933,
+        "meters": 3942,
+        "latitude": 4.215972,
+        "longitude": 9.172083,
+        "name": "Bottle Peak",
+        "countries": [
+          "Cameroon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.17208,
           4.215972
         ]
@@ -76,6 +583,214 @@
         ],
         "countries": [
           "Cameroon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.958194,
+          6.746806
+        ]
+      },
+      "properties": {
+        "feet": 4626,
+        "meters": 1410,
+        "latitude": 6.746806,
+        "longitude": 14.958194,
+        "name": "Mont Ngaoui",
+        "countries": [
+          "Cameroon",
+          "Central African Republic"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.51875,
+          6.200139
+        ]
+      },
+      "properties": {
+        "feet": 9879,
+        "meters": 3011,
+        "latitude": 6.200139,
+        "longitude": 10.51875,
+        "name": "Mount Oku",
+        "countries": [
+          "Cameroon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.391861,
+          14.961417
+        ]
+      },
+      "properties": {
+        "feet": 8832,
+        "meters": 2692,
+        "latitude": 14.961417,
+        "longitude": -24.391861,
+        "name": "Bordeira (Fogo)",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.754861,
+          16.046806
+        ]
+      },
+      "properties": {
+        "feet": 1270,
+        "meters": 387,
+        "latitude": 16.046806,
+        "longitude": -22.754861,
+        "name": "Monte Estância",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.704583,
+          14.851528
+        ]
+      },
+      "properties": {
+        "feet": 3202,
+        "meters": 976,
+        "latitude": 14.851528,
+        "longitude": -24.704583,
+        "name": "Monte Fontainhas",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.354861,
+          16.62125
+        ]
+      },
+      "properties": {
+        "feet": 4304,
+        "meters": 1312,
+        "latitude": 16.62125,
+        "longitude": -24.354861,
+        "name": "Monte Gordo",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.909967,
+          16.820817
+        ]
+      },
+      "properties": {
+        "feet": 1329,
+        "meters": 405,
+        "latitude": 16.820817,
+        "longitude": -22.909967,
+        "name": "Monte Grande (Sal), Cape Verde",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.342453,
+          14.949964
+        ]
+      },
+      "properties": {
+        "feet": 9281,
+        "meters": 2829,
+        "latitude": 14.949964,
+        "longitude": -24.342453,
+        "name": "Pico do Fogo",
+        "countries": [
+          "Cape Verde"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.295139,
+          17.033472
+        ]
+      },
+      "properties": {
+        "feet": 6493,
+        "meters": 1979,
+        "latitude": 17.033472,
+        "longitude": -25.295139,
+        "name": "Topo da Coroa",
+        "countries": [
+          "Cape Verde"
         ],
         "continent": "Africa",
         "marker-size": "medium",
@@ -133,6 +848,75 @@
         "meters": 1448,
         "latitude": 11.937394,
         "longitude": 18.20125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.474306,
+          21.04125
+        ]
+      },
+      "properties": {
+        "feet": 10876,
+        "meters": 3315,
+        "latitude": 21.04125,
+        "longitude": 16.474306,
+        "name": "Pic Toussidé",
+        "countries": [
+          "Chad"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.579994,
+          21.154139
+        ]
+      },
+      "properties": {
+        "feet": 9882,
+        "meters": 3012,
+        "latitude": 21.154139,
+        "longitude": 16.579994,
+        "name": "Timi",
+        "countries": [
+          "Chad"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.424539,
+          -12.215094
+        ]
+      },
+      "properties": {
+        "feet": 5233,
+        "meters": 1595,
+        "latitude": -12.215094,
+        "longitude": 44.424539,
+        "name": "Mont Ntringui",
+        "countries": [
+          "Comoros"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
       }
     },
     {
@@ -248,6 +1032,147 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.407361,
+          -4.877914
+        ]
+      },
+      "properties": {
+        "feet": 2657,
+        "meters": 810,
+        "latitude": -4.877914,
+        "longitude": 13.407361,
+        "name": "Bouloukombo",
+        "countries": [
+          "Democratic Republic of the Congo",
+          "Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.420012,
+          -1.463463
+        ]
+      },
+      "properties": {
+        "feet": 14557,
+        "meters": 4437,
+        "latitude": -1.463463,
+        "longitude": 29.420012,
+        "name": "Mount Mikeno",
+        "countries": [
+          "Democratic Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.062359,
+          11.755139
+        ]
+      },
+      "properties": {
+        "feet": 4341,
+        "meters": 1323,
+        "latitude": 11.755139,
+        "longitude": 42.062359,
+        "name": "Data San",
+        "countries": [
+          "Djibouti"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.248472,
+          11.837361
+        ]
+      },
+      "properties": {
+        "feet": 5512,
+        "meters": 1680,
+        "latitude": 11.837361,
+        "longitude": 42.248472,
+        "name": "Garbi",
+        "countries": [
+          "Djibouti"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.404028,
+          12.469028
+        ]
+      },
+      "properties": {
+        "feet": 6654,
+        "meters": 2028,
+        "latitude": 12.469028,
+        "longitude": 42.404028,
+        "name": "Mousa Ali",
+        "countries": [
+          "Djibouti",
+          "Eritrea",
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.975061,
+          28.538539
+        ]
+      },
+      "properties": {
+        "feet": 7503,
+        "meters": 2287,
+        "latitude": 28.538539,
+        "longitude": 33.975061,
+        "name": "Mount Sinai",
+        "countries": [
+          "Egypt"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           33.95,
           28.5167
         ]
@@ -260,6 +1185,351 @@
         "name": "Mount Sinai",
         "countries": [
           "Egypt"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.762361,
+          3.587917
+        ]
+      },
+      "properties": {
+        "feet": 9879,
+        "meters": 3011,
+        "latitude": 3.587917,
+        "longitude": 8.762361,
+        "name": "Pico Basilé",
+        "countries": [
+          "Equatorial Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.632917,
+          -1.440417
+        ]
+      },
+      "properties": {
+        "feet": 1962,
+        "meters": 598,
+        "latitude": -1.440417,
+        "longitude": 5.632917,
+        "name": "Quioveo",
+        "countries": [
+          "Equatorial Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.411806,
+          14.900972
+        ]
+      },
+      "properties": {
+        "feet": 8704,
+        "meters": 2653,
+        "latitude": 14.900972,
+        "longitude": 39.411806,
+        "name": "Alil'",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.530417,
+          14.76125
+        ]
+      },
+      "properties": {
+        "feet": 9997,
+        "meters": 3047,
+        "latitude": 14.76125,
+        "longitude": 39.530417,
+        "name": "Dega",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.533472,
+          14.758472
+        ]
+      },
+      "properties": {
+        "feet": 9902,
+        "meters": 3018,
+        "latitude": 14.758472,
+        "longitude": 39.533472,
+        "name": "Emba Soira",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.414028,
+          14.847361
+        ]
+      },
+      "properties": {
+        "feet": 8642,
+        "meters": 2634,
+        "latitude": 14.847361,
+        "longitude": 39.414028,
+        "name": "Li-Aleo",
+        "countries": [
+          "Eritrea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.126806,
+          -25.921528
+        ]
+      },
+      "properties": {
+        "feet": 6109,
+        "meters": 1862,
+        "latitude": -25.921528,
+        "longitude": 31.126806,
+        "name": "Emlembe",
+        "countries": [
+          "Eswatini"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.261283,
+          -25.882672
+        ]
+      },
+      "properties": {
+        "feet": 3901,
+        "meters": 1189,
+        "latitude": -25.882672,
+        "longitude": 31.261283,
+        "name": "Kobolondo Peak",
+        "countries": [
+          "Eswatini"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.264617,
+          -25.974061
+        ]
+      },
+      "properties": {
+        "feet": 3599,
+        "meters": 1097,
+        "latitude": -25.974061,
+        "longitude": 31.264617,
+        "name": "Piggs Peak",
+        "countries": [
+          "Eswatini"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.183472,
+          12.141806
+        ]
+      },
+      "properties": {
+        "feet": 13976,
+        "meters": 4260,
+        "latitude": 12.141806,
+        "longitude": 39.183472,
+        "name": "Mount Abuna Yosef",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.217383,
+          13.243483
+        ]
+      },
+      "properties": {
+        "feet": 14557,
+        "meters": 4437,
+        "latitude": 13.243483,
+        "longitude": 38.217383,
+        "name": "Mount Bwahit",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.849583,
+          10.714306
+        ]
+      },
+      "properties": {
+        "feet": 13451,
+        "meters": 4100,
+        "latitude": 10.714306,
+        "longitude": 37.849583,
+        "name": "Mount Choqa",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.238228,
+          11.711772
+        ]
+      },
+      "properties": {
+        "feet": 13881,
+        "meters": 4231,
+        "latitude": 11.711772,
+        "longitude": 38.238228,
+        "name": "Mount Guna",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.818983,
+          6.826639
+        ]
+      },
+      "properties": {
+        "feet": 14400,
+        "meters": 4389,
+        "latitude": 6.826639,
+        "longitude": 39.818983,
+        "name": "Mount Tullu Demtu",
+        "countries": [
+          "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.812917,
+          8.877917
+        ]
+      },
+      "properties": {
+        "feet": 10830,
+        "meters": 3301,
+        "latitude": 8.877917,
+        "longitude": 34.812917,
+        "name": "Mount Welel",
+        "countries": [
+          "Ethiopia"
         ],
         "continent": "Africa",
         "marker-size": "medium",
@@ -286,6 +1556,260 @@
         ],
         "countries": [
           "Ethiopia"
+        ],
+        "continent": "Africa",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.685767,
+          0.955573
+        ]
+      },
+      "properties": {
+        "feet": 3510,
+        "meters": 1070,
+        "latitude": 0.955573,
+        "longitude": 13.685767,
+        "name": "Mont Bengoué",
+        "countries": [
+          "Gabon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.019306,
+          -1.685417
+        ]
+      },
+      "properties": {
+        "feet": 3215,
+        "meters": 980,
+        "latitude": -1.685417,
+        "longitude": 12.019306,
+        "name": "Mont Iboundji",
+        "countries": [
+          "Gabon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.543472,
+          12.37375
+        ]
+      },
+      "properties": {
+        "feet": 2093,
+        "meters": 638,
+        "latitude": 12.37375,
+        "longitude": -12.543472,
+        "name": "Felo Barkere",
+        "countries": [
+          "Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.447561,
+          9.770839
+        ]
+      },
+      "properties": {
+        "feet": 3317,
+        "meters": 1011,
+        "latitude": 9.770839,
+        "longitude": -13.447561,
+        "name": "Kakoulima",
+        "countries": [
+          "Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.263679,
+          12.111822
+        ]
+      },
+      "properties": {
+        "feet": 5161,
+        "meters": 1573,
+        "latitude": 12.111822,
+        "longitude": -12.263679,
+        "name": "Mount Loura",
+        "countries": [
+          "Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.408198,
+          7.621894
+        ]
+      },
+      "properties": {
+        "feet": 5748,
+        "meters": 1752,
+        "latitude": 7.621894,
+        "longitude": -8.408198,
+        "name": "Mount Richard-Molard",
+        "countries": [
+          "Guinea",
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.127361,
+          8.332917
+        ]
+      },
+      "properties": {
+        "feet": 2726,
+        "meters": 831,
+        "latitude": 8.332917,
+        "longitude": -8.127361,
+        "name": "Blaton",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.534306,
+          7.459861
+        ]
+      },
+      "properties": {
+        "feet": 2890,
+        "meters": 881,
+        "latitude": 7.459861,
+        "longitude": -7.534306,
+        "name": "La Dent de Man",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.637139,
+          7.454417
+        ]
+      },
+      "properties": {
+        "feet": 3901,
+        "meters": 1189,
+        "latitude": 7.454417,
+        "longitude": -7.637139,
+        "name": "mont Tonkoui",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.470783,
+          7.557406
+        ]
+      },
+      "properties": {
+        "feet": 4216,
+        "meters": 1285,
+        "latitude": 7.557406,
+        "longitude": -8.470783,
+        "name": "Mount Nuon-Fa",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.30875,
+          -0.152361
+        ]
+      },
+      "properties": {
+        "feet": 17057,
+        "meters": 5199,
+        "latitude": -0.152361,
+        "longitude": 37.30875,
+        "name": "Batian",
+        "countries": [
+          "Kenya"
         ],
         "continent": "Africa",
         "marker-size": "large",
@@ -347,6 +1871,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          36.814861,
+          2.190972
+        ]
+      },
+      "properties": {
+        "feet": 9344,
+        "meters": 2848,
+        "latitude": 2.190972,
+        "longitude": 36.814861,
+        "name": "Ng'iro",
+        "countries": [
+          "Kenya"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.186831,
+          -0.649005
+        ]
+      },
+      "properties": {
+        "feet": 9370,
+        "meters": 2856,
+        "latitude": -0.649005,
+        "longitude": 36.186831,
+        "name": "Ol Doinyo Eburru",
+        "countries": [
+          "Kenya"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.289028,
+          -29.232361
+        ]
+      },
+      "properties": {
+        "feet": 11362,
+        "meters": 3463,
+        "latitude": -29.232361,
+        "longitude": 29.289028,
+        "name": "Makheka",
+        "countries": [
+          "Lesotho"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.266667,
           -29.466667
         ]
@@ -359,6 +1952,145 @@
         "name": "Thabana Ntlenyana",
         "countries": [
           "Lesotho"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.926528,
+          8.145694
+        ]
+      },
+      "properties": {
+        "feet": 4724,
+        "meters": 1440,
+        "latitude": 8.145694,
+        "longitude": -9.926528,
+        "name": "Mount Wuteve",
+        "countries": [
+          "Liberia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.206453,
+          22.003535
+        ]
+      },
+      "properties": {
+        "feet": 7438,
+        "meters": 2267,
+        "latitude": 22.003535,
+        "longitude": 19.206453,
+        "name": "Bikku Bitti",
+        "countries": [
+          "Libya"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.967083,
+          -14.022361
+        ]
+      },
+      "properties": {
+        "feet": 9436,
+        "meters": 2876,
+        "latitude": -14.022361,
+        "longitude": 48.967083,
+        "name": "Maromokotro",
+        "countries": [
+          "Madagascar"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.885407,
+          -22.194821
+        ]
+      },
+      "properties": {
+        "feet": 8720,
+        "meters": 2658,
+        "latitude": -22.194821,
+        "longitude": 46.885407,
+        "name": "pic Boby",
+        "countries": [
+          "Madagascar"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.243472,
+          -19.349306
+        ]
+      },
+      "properties": {
+        "feet": 8668,
+        "meters": 2642,
+        "latitude": -19.349306,
+        "longitude": 47.243472,
+        "name": "Tsiafajavona",
+        "countries": [
+          "Madagascar"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.352261,
+          -9.952829
+        ]
+      },
+      "properties": {
+        "feet": 7674,
+        "meters": 2339,
+        "latitude": -9.952829,
+        "longitude": 33.352261,
+        "name": "Mafinga Central",
+        "countries": [
+          "Malawi",
+          "Zambia"
         ],
         "continent": "Africa",
         "marker-size": "medium",
@@ -386,6 +2118,144 @@
         ],
         "countries": [
           "Malawi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.219583,
+          19.524583
+        ]
+      },
+      "properties": {
+        "feet": 2592,
+        "meters": 790,
+        "latitude": 19.524583,
+        "longitude": 1.219583,
+        "name": "Adrar Tigharghar",
+        "countries": [
+          "Mali"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.832083,
+          19.832917
+        ]
+      },
+      "properties": {
+        "feet": 2297,
+        "meters": 700,
+        "latitude": 19.832917,
+        "longitude": 2.832083,
+        "name": "Tin Zaouatene volcanic field",
+        "countries": [
+          "Mali"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.773139,
+          20.539861
+        ]
+      },
+      "properties": {
+        "feet": 2264,
+        "meters": 690,
+        "latitude": 20.539861,
+        "longitude": -12.773139,
+        "name": "Goûr Amogjâr",
+        "countries": [
+          "Mauritania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.575694,
+          22.654861
+        ]
+      },
+      "properties": {
+        "feet": 3002,
+        "meters": 915,
+        "latitude": 22.654861,
+        "longitude": -12.575694,
+        "name": "Kediet ej Jill",
+        "countries": [
+          "Mauritania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.739583,
+          16.342083
+        ]
+      },
+      "properties": {
+        "feet": 1378,
+        "meters": 420,
+        "latitude": 16.342083,
+        "longitude": -11.739583,
+        "name": "Tarf Boû Hofra",
+        "countries": [
+          "Mauritania"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.731167,
+          20.349583
+        ]
+      },
+      "properties": {
+        "feet": 2526,
+        "meters": 770,
+        "latitude": 20.349583,
+        "longitude": -12.731167,
+        "name": "Zarga mountains",
+        "countries": [
+          "Mauritania"
         ],
         "continent": "Africa",
         "marker-size": "medium",
@@ -505,6 +2375,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.509583,
+          34.843306
+        ]
+      },
+      "properties": {
+        "feet": 8058,
+        "meters": 2456,
+        "latitude": 34.843306,
+        "longitude": -4.509583,
+        "name": "Tidighin",
+        "countries": [
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.947361,
           31.036528
         ]
@@ -586,6 +2479,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.712361,
+          -16.479028
+        ]
+      },
+      "properties": {
+        "feet": 6739,
+        "meters": 2054,
+        "latitude": -16.479028,
+        "longitude": 35.712361,
+        "name": "Mount Chiperone",
+        "countries": [
+          "Mozambique"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.02875,
+          -15.375417
+        ]
+      },
+      "properties": {
+        "feet": 7936,
+        "meters": 2419,
+        "latitude": -15.375417,
+        "longitude": 37.02875,
+        "name": "Mount Namuli",
+        "countries": [
+          "Mozambique"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.577361,
+          -21.149639
+        ]
+      },
+      "properties": {
+        "feet": 8442,
+        "meters": 2573,
+        "latitude": -21.149639,
+        "longitude": 14.577361,
+        "name": "Brandberg",
+        "countries": [
+          "Namibia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.0,
           -22.0
         ]
@@ -621,6 +2583,190 @@
         "name": "Spitzkoppe",
         "countries": [
           "Namibia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.932361,
+          18.969583
+        ]
+      },
+      "properties": {
+        "feet": 6109,
+        "meters": 1862,
+        "latitude": 18.969583,
+        "longitude": 8.932361,
+        "name": "Imaghlane",
+        "countries": [
+          "Niger"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.589596,
+          19.991089
+        ]
+      },
+      "properties": {
+        "feet": 6378,
+        "meters": 1944,
+        "latitude": 19.991089,
+        "longitude": 8.589596,
+        "name": "Mont Gréboun",
+        "countries": [
+          "Niger"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.720694,
+          17.839306
+        ]
+      },
+      "properties": {
+        "feet": 6634,
+        "meters": 2022,
+        "latitude": 17.839306,
+        "longitude": 8.720694,
+        "name": "Mont Idoukal-n-Taghès",
+        "countries": [
+          "Niger"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.536528,
+          9.082639
+        ]
+      },
+      "properties": {
+        "feet": 3071,
+        "meters": 936,
+        "latitude": 9.082639,
+        "longitude": 7.536528,
+        "name": "Aso Rock",
+        "countries": [
+          "Nigeria"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.715972,
+          7.036806
+        ]
+      },
+      "properties": {
+        "feet": 7936,
+        "meters": 2419,
+        "latitude": 7.036806,
+        "longitude": 11.715972,
+        "name": "Chappal Waddi",
+        "countries": [
+          "Nigeria"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.234085,
+          9.129722
+        ]
+      },
+      "properties": {
+        "feet": 2297,
+        "meters": 700,
+        "latitude": 9.129722,
+        "longitude": 7.234085,
+        "name": "Zuma Rock",
+        "countries": [
+          "Nigeria"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.990694,
+          1.844028
+        ]
+      },
+      "properties": {
+        "feet": 3346,
+        "meters": 1020,
+        "latitude": 1.844028,
+        "longitude": 13.990694,
+        "name": "Mont Nabemba",
+        "countries": [
+          "Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.235417,
+          1.544861
+        ]
+      },
+      "properties": {
+        "feet": 3064,
+        "meters": 934,
+        "latitude": 1.544861,
+        "longitude": 13.235417,
+        "name": "Mounts Badondo",
+        "countries": [
+          "Republic of the Congo"
         ],
         "continent": "Africa",
         "marker-size": "medium",
@@ -769,6 +2915,168 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.541806,
+          0.269306
+        ]
+      },
+      "properties": {
+        "feet": 6640,
+        "meters": 2024,
+        "latitude": 0.269306,
+        "longitude": 6.541806,
+        "name": "Pico de São Tomé",
+        "countries": [
+          "São Tomé and Príncipe"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.751806,
+          12.883194
+        ]
+      },
+      "properties": {
+        "feet": 1073,
+        "meters": 327,
+        "latitude": 12.883194,
+        "longitude": -12.751806,
+        "name": "Assirik",
+        "countries": [
+          "Senegal"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.502,
+          14.723833
+        ]
+      },
+      "properties": {
+        "feet": 344,
+        "meters": 105,
+        "latitude": 14.723833,
+        "longitude": -17.502,
+        "name": "Deux Mamelles",
+        "countries": [
+          "Senegal"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.161806,
+          13.220972
+        ]
+      },
+      "properties": {
+        "feet": 167,
+        "meters": 51,
+        "latitude": 13.220972,
+        "longitude": -14.161806,
+        "name": "Sare Firasu Hill",
+        "countries": [
+          "Senegal",
+          "Gambia"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.14625,
+          9.12125
+        ]
+      },
+      "properties": {
+        "feet": 3648,
+        "meters": 1112,
+        "latitude": 9.12125,
+        "longitude": -11.14625,
+        "name": "Fakonko",
+        "countries": [
+          "Sierra Leone"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.115139,
+          9.227639
+        ]
+      },
+      "properties": {
+        "feet": 6381,
+        "meters": 1945,
+        "latitude": 9.227639,
+        "longitude": -11.115139,
+        "name": "Mount Bintumani",
+        "countries": [
+          "Sierra Leone"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.764583,
+          11.290694
+        ]
+      },
+      "properties": {
+        "feet": 6837,
+        "meters": 2084,
+        "latitude": 11.290694,
+        "longitude": 49.764583,
+        "name": "Bahaya",
+        "countries": [
+          "Somalia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.201389,
           -28.950278
         ]
@@ -782,33 +3090,6 @@
         "regions": [
           "Southern Africa",
           "Drakensberg"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.0392,
-          -30.4058
-        ]
-      },
-      "properties": {
-        "feet": 6647,
-        "meters": 2026,
-        "latitude": -30.4058,
-        "longitude": 29.0392,
-        "name": "Cedarberg",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
         ],
         "countries": [
           "South Africa"
@@ -877,6 +3158,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.18875,
+          -33.75375
+        ]
+      },
+      "properties": {
+        "feet": 6545,
+        "meters": 1995,
+        "latitude": -33.75375,
+        "longitude": 19.18875,
+        "name": "Du Toits Peak",
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.48364,
           -29.34608
         ]
@@ -887,60 +3191,6 @@
         "latitude": -29.34608,
         "longitude": 29.48364,
         "name": "Giant's Castle",
-        "regions": [
-          "Southern Africa",
-          "Drakensberg"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.147524,
-          -33.655984
-        ]
-      },
-      "properties": {
-        "feet": 5587,
-        "meters": 1703,
-        "latitude": -33.655984,
-        "longitude": 19.147524,
-        "name": "Groot Wellington Sneeukop",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.934598,
-          -28.647231
-        ]
-      },
-      "properties": {
-        "feet": 7218,
-        "meters": 2200,
-        "latitude": -28.647231,
-        "longitude": 28.934598,
-        "name": "Hlolela",
         "regions": [
           "Southern Africa",
           "Drakensberg"
@@ -1044,33 +3294,6 @@
         "regions": [
           "Southern Africa",
           "Drakensberg"
-        ],
-        "countries": [
-          "South Africa"
-        ],
-        "continent": "Africa",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.668677,
-          -33.381847
-        ]
-      },
-      "properties": {
-        "feet": 7382,
-        "meters": 2250,
-        "latitude": -33.381847,
-        "longitude": 19.668677,
-        "name": "Matroosberg",
-        "regions": [
-          "Southern Africa",
-          "Cape Ranges"
         ],
         "countries": [
           "South Africa"
@@ -1193,6 +3416,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.206528,
+          -33.418194
+        ]
+      },
+      "properties": {
+        "feet": 7182,
+        "meters": 2189,
+        "latitude": -33.418194,
+        "longitude": 21.206528,
+        "name": "Towerkop",
+        "countries": [
+          "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.256439,
           -32.449539
         ]
@@ -1209,6 +3455,29 @@
         ],
         "countries": [
           "South Africa"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.660094,
+          21.818267
+        ]
+      },
+      "properties": {
+        "feet": 6076,
+        "meters": 1852,
+        "latitude": 21.818267,
+        "longitude": 35.660094,
+        "name": "Jebel Is",
+        "countries": [
+          "Sudan"
         ],
         "continent": "Africa",
         "marker-size": "medium",
@@ -1324,6 +3593,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.40125,
+          -4.43375
+        ]
+      },
+      "properties": {
+        "feet": 11220,
+        "meters": 3420,
+        "latitude": -4.43375,
+        "longitude": 35.40125,
+        "name": "Mount Hanang",
+        "countries": [
+          "Tanzania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.362083,
           -3.064028
         ]
@@ -1401,6 +3693,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.60334,
+          7.026564
+        ]
+      },
+      "properties": {
+        "feet": 2976,
+        "meters": 907,
+        "latitude": 7.026564,
+        "longitude": 0.60334,
+        "name": "Leklata",
+        "countries": [
+          "Togo",
+          "Ghana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.754601,
           6.870536
         ]
@@ -1427,6 +3743,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.016561,
+          10.670417
+        ]
+      },
+      "properties": {
+        "feet": 1598,
+        "meters": 487,
+        "latitude": 10.670417,
+        "longitude": 0.016561,
+        "name": "Mont Bikoro",
+        "countries": [
+          "Togo"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.802917,
+          7.330939
+        ]
+      },
+      "properties": {
+        "feet": 2799,
+        "meters": 853,
+        "latitude": 7.330939,
+        "longitude": 0.802917,
+        "name": "Mont Essi",
+        "countries": [
+          "Togo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.64208,
+          35.451526
+        ]
+      },
+      "properties": {
+        "feet": 4656,
+        "meters": 1419,
+        "latitude": 35.451526,
+        "longitude": 8.64208,
+        "name": "Jebel Bireno",
+        "countries": [
+          "Tunisia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.63333,
           35.2167
         ]
@@ -1440,6 +3825,29 @@
         "regions": [
           "Atlas Mountains"
         ],
+        "countries": [
+          "Tunisia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.682083,
+          35.206806
+        ]
+      },
+      "properties": {
+        "feet": 5066,
+        "meters": 1544,
+        "latitude": 35.206806,
+        "longitude": 8.682083,
+        "name": "Jebel ech Chambi",
         "countries": [
           "Tunisia"
         ],
@@ -1536,6 +3944,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          34.707917,
+          1.760972
+        ]
+      },
+      "properties": {
+        "feet": 10049,
+        "meters": 3063,
+        "latitude": 1.760972,
+        "longitude": 34.707917,
+        "name": "Mount Kadam",
+        "countries": [
+          "Uganda"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.8833,
           0.333333
         ]
@@ -1563,6 +3994,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          34.772083,
+          2.525417
+        ]
+      },
+      "properties": {
+        "feet": 10115,
+        "meters": 3083,
+        "latitude": 2.525417,
+        "longitude": 34.772083,
+        "name": "Mount Moroto",
+        "countries": [
+          "Uganda"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.610362,
+          -13.343868
+        ]
+      },
+      "properties": {
+        "feet": 6211,
+        "meters": 1893,
+        "latitude": -13.343868,
+        "longitude": 29.610362,
+        "name": "Mount Mumpu",
+        "countries": [
+          "Zambia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.36,
           -13.2
         ]
@@ -1579,6 +4056,52 @@
         ],
         "countries": [
           "Zambia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.850139,
+          -18.312917
+        ]
+      },
+      "properties": {
+        "feet": 8504,
+        "meters": 2592,
+        "latitude": -18.312917,
+        "longitude": 32.850139,
+        "name": "Mount Nyangani",
+        "countries": [
+          "Zimbabwe"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.77428,
+          -18.16916
+        ]
+      },
+      "properties": {
+        "feet": 7375,
+        "meters": 2248,
+        "latitude": -18.16916,
+        "longitude": 32.77428,
+        "name": "World's View",
+        "countries": [
+          "Zimbabwe"
         ],
         "continent": "Africa",
         "marker-size": "medium",

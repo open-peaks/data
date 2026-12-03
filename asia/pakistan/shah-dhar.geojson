@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      72.230417,
+      36.671806
+    ]
+  },
+  "properties": {
+    "feet": 23091,
+    "meters": 7038,
+    "latitude": 36.671806,
+    "longitude": 72.230417,
+    "name": "Shah Dhar",
+    "countries": [
+      "Pakistan",
+      "Afghanistan"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

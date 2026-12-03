@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      175.338472,
+      -84.55375
+    ]
+  },
+  "properties": {
+    "feet": 13878,
+    "meters": 4230,
+    "latitude": -84.55375,
+    "longitude": 175.338472,
+    "name": "Mount Kaplan",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

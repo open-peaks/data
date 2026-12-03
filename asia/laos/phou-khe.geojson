@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      101.242083,
+      19.324306
+    ]
+  },
+  "properties": {
+    "feet": 6821,
+    "meters": 2079,
+    "latitude": 19.324306,
+    "longitude": 101.242083,
+    "name": "Phou Khe",
+    "countries": [
+      "Thailand",
+      "Laos"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

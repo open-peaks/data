@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.633411,
+      38.669194
+    ]
+  },
+  "properties": {
+    "feet": 4327,
+    "meters": 1319,
+    "latitude": 38.669194,
+    "longitude": -122.633411,
+    "name": "Mount Saint Helena",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

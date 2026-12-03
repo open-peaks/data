@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.043439,
+      61.846509
+    ]
+  },
+  "properties": {
+    "feet": 5184,
+    "meters": 1580,
+    "latitude": 61.846509,
+    "longitude": 10.043439,
+    "name": "Blåkollen",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

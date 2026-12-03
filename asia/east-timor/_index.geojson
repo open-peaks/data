@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.485972,
+          -8.91875
+        ]
+      },
+      "properties": {
+        "feet": 9373,
+        "meters": 2857,
+        "latitude": -8.91875,
+        "longitude": 125.485972,
+        "name": "Foho Doramelau",
+        "countries": [
+          "East Timor"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.537917,
+          -8.87375
+        ]
+      },
+      "properties": {
+        "feet": 8186,
+        "meters": 2495,
+        "latitude": -8.87375,
+        "longitude": 125.537917,
+        "name": "Saboria (Berg)",
+        "countries": [
+          "East Timor"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.493472,
+          -8.906528
+        ]
+      },
+      "properties": {
+        "feet": 9721,
+        "meters": 2963,
+        "latitude": -8.906528,
+        "longitude": 125.493472,
+        "name": "Tatamailau",
+        "countries": [
+          "East Timor"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

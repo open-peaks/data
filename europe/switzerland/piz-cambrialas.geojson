@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.848472,
+      46.793428
+    ]
+  },
+  "properties": {
+    "feet": 10525,
+    "meters": 3208,
+    "latitude": 46.793428,
+    "longitude": 8.848472,
+    "name": "Piz Cambrialas",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

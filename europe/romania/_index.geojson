@@ -6,33 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.677456,
-          45.597595
-        ]
-      },
-      "properties": {
-        "feet": 8097,
-        "meters": 2468,
-        "latitude": 45.597595,
-        "longitude": 24.677456,
-        "name": "Arpasul Mare",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Transylvanian Alps"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.62454,
           45.38118
         ]
@@ -196,6 +169,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.589417,
+          45.462139
+        ]
+      },
+      "properties": {
+        "feet": 4987,
+        "meters": 1520,
+        "latitude": 45.462139,
+        "longitude": 25.589417,
+        "name": "Clăbucetul Taurului",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.4854,
           45.427
         ]
@@ -327,22 +323,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.56998,
-          45.577942
+          25.211564,
+          45.527047
         ]
       },
       "properties": {
-        "feet": 8274,
-        "meters": 2522,
-        "latitude": 45.577942,
-        "longitude": 24.56998,
-        "name": "Lespezi",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
+        "feet": 7343,
+        "meters": 2238,
+        "latitude": 45.527047,
+        "longitude": 25.211564,
+        "name": "La Om",
         "countries": [
-          "Romania",
           "Romania"
         ],
         "continent": "Europe",
@@ -463,47 +454,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.456327,
-          45.445606
-        ]
-      },
-      "properties": {
-        "feet": 8225,
-        "meters": 2507,
-        "latitude": 45.445606,
-        "longitude": 25.456327,
-        "name": "Omu",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.539309,
-          45.340164
+          23.539306,
+          45.340417
         ]
       },
       "properties": {
         "feet": 8264,
         "meters": 2519,
-        "latitude": 45.340164,
-        "longitude": 23.539309,
-        "name": "Parangul Mare",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Carpathian Mountains"
-        ],
+        "latitude": 45.340417,
+        "longitude": 23.539306,
+        "name": "Parângu Mare",
         "countries": [
           "Romania"
         ],
@@ -540,33 +500,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.910932,
-          45.302256
-        ]
-      },
-      "properties": {
-        "feet": 6827,
-        "meters": 2081,
-        "latitude": 45.302256,
-        "longitude": 22.910932,
-        "name": "Piule",
-        "regions": [
-          "Eastern Europe Ranges",
-          "Transylvanian Alps"
-        ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.684896,
           45.604247
         ]
@@ -581,29 +514,6 @@
           "Eastern Europe Ranges",
           "Transylvanian Alps"
         ],
-        "countries": [
-          "Romania"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.535832,
-          45.280022
-        ]
-      },
-      "properties": {
-        "feet": 7185,
-        "meters": 2190,
-        "latitude": 45.280022,
-        "longitude": 22.535832,
-        "name": "Tarcu",
         "countries": [
           "Romania"
         ],

@@ -6,6 +6,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.650995,
+          42.525342
+        ]
+      },
+      "properties": {
+        "feet": 9429,
+        "meters": 2874,
+        "latitude": 42.525342,
+        "longitude": 1.650995,
+        "name": "Alt del Griu",
+        "countries": [
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.460535,
+          42.504943
+        ]
+      },
+      "properties": {
+        "feet": 7890,
+        "meters": 2405,
+        "latitude": 42.504943,
+        "longitude": 1.460535,
+        "name": "Bony de la Pica",
+        "countries": [
+          "Spain",
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.564522,
           42.584939
         ]
@@ -47,6 +94,29 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.592445,
+          42.608559
+        ]
+      },
+      "properties": {
+        "feet": 9564,
+        "meters": 2915,
+        "latitude": 42.608559,
+        "longitude": 1.592445,
+        "name": "Pic de l'Estanyó",
         "countries": [
           "Andorra"
         ],

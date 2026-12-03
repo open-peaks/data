@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.743472,
+          15.18625
+        ]
+      },
+      "properties": {
+        "feet": 1555,
+        "meters": 474,
+        "latitude": 15.18625,
+        "longitude": 145.743472,
+        "name": "Mount Tapochau",
+        "countries": [
+          "Northern Mariana Islands",
+          "United States"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

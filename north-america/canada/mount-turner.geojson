@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.477083,
+      50.854583
+    ]
+  },
+  "properties": {
+    "feet": 9206,
+    "meters": 2806,
+    "latitude": 50.854583,
+    "longitude": -115.477083,
+    "name": "Mount Turner",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

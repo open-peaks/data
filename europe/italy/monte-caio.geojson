@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.149194,
+      44.468672
+    ]
+  },
+  "properties": {
+    "feet": 5197,
+    "meters": 1584,
+    "latitude": 44.468672,
+    "longitude": 10.149194,
+    "name": "Monte Caio",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

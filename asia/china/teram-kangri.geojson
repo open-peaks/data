@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      77.079028,
+      35.579861
+    ]
+  },
+  "properties": {
+    "feet": 24482,
+    "meters": 7462,
+    "latitude": 35.579861,
+    "longitude": 77.079028,
+    "name": "Teram Kangri",
+    "countries": [
+      "India",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

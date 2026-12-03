@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -124.092917,
+      57.346528
+    ]
+  },
+  "properties": {
+    "feet": 9921,
+    "meters": 3024,
+    "latitude": 57.346528,
+    "longitude": -124.092917,
+    "name": "Mount Ulysses",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

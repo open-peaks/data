@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -125.215972,
+      51.329028
+    ]
+  },
+  "properties": {
+    "feet": 11010,
+    "meters": 3356,
+    "latitude": 51.329028,
+    "longitude": -125.215972,
+    "name": "Mount Munday",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

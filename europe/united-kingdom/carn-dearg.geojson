@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -4.253385,
+      57.092122
+    ]
+  },
   "properties": {
     "feet": 3087,
     "meters": 941,
+    "latitude": 57.092122,
+    "longitude": -4.253385,
     "name": "Carn Dearg",
     "regions": [
       "United Kingdom, Ireland, & Iceland",

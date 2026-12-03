@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.0605,
+      62.5385
+    ]
+  },
+  "properties": {
+    "feet": 5121,
+    "meters": 1561,
+    "latitude": 62.5385,
+    "longitude": 12.0605,
+    "name": "Viglen",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.752672,
+      46.354261
+    ]
+  },
+  "properties": {
+    "feet": 9006,
+    "meters": 2745,
+    "latitude": 46.354261,
+    "longitude": 11.752672,
+    "name": "Cima Bocche",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

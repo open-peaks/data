@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.500139,
+          10.929858
+        ]
+      },
+      "properties": {
+        "feet": 1699,
+        "meters": 518,
+        "latitude": 10.929858,
+        "longitude": -4.500139,
+        "name": "Falaise de Banfora",
+        "countries": [
+          "Burkina Faso"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.056006,
+          10.236806
+        ]
+      },
+      "properties": {
+        "feet": 1886,
+        "meters": 575,
+        "latitude": 10.236806,
+        "longitude": -3.056006,
+        "name": "Mont Koya",
+        "countries": [
+          "Burkina Faso"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.41625,
+          10.750139
+        ]
+      },
+      "properties": {
+        "feet": 2457,
+        "meters": 749,
+        "latitude": 10.750139,
+        "longitude": -5.41625,
+        "name": "Mount Tenakourou",
+        "countries": [
+          "Burkina Faso"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.857139,
+      50.713217
+    ]
+  },
+  "properties": {
+    "feet": 8337,
+    "meters": 2541,
+    "latitude": 50.713217,
+    "longitude": -122.857139,
+    "name": "Mount Noel",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

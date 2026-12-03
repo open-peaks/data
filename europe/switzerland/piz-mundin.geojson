@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.433667,
+      46.926611
+    ]
+  },
+  "properties": {
+    "feet": 10322,
+    "meters": 3146,
+    "latitude": 46.926611,
+    "longitude": 10.433667,
+    "name": "Piz Mundin",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

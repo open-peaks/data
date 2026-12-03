@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      17.675139,
+      48.857639
+    ]
+  },
+  "properties": {
+    "feet": 3182,
+    "meters": 970,
+    "latitude": 48.857639,
+    "longitude": 17.675139,
+    "name": "Velká Javořina",
+    "countries": [
+      "Czech Republic",
+      "Slovakia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

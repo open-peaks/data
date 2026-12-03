@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.420694,
+          31.877639
+        ]
+      },
+      "properties": {
+        "feet": 453,
+        "meters": 138,
+        "latitude": 31.877639,
+        "longitude": 35.420694,
+        "name": "Mount of Temptation",
+        "countries": [
+          "Palestine"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

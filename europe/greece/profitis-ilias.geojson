@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.350186,
+      36.953173
+    ]
+  },
+  "properties": {
+    "feet": 7890,
+    "meters": 2405,
+    "latitude": 36.953173,
+    "longitude": 22.350186,
+    "name": "Profitis Ilias",
+    "countries": [
+      "Greece"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

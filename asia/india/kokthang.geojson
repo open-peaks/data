@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      88.079841,
+      27.563275
+    ]
+  },
+  "properties": {
+    "feet": 20171,
+    "meters": 6148,
+    "latitude": 27.563275,
+    "longitude": 88.079841,
+    "name": "Kokthang",
+    "countries": [
+      "India",
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

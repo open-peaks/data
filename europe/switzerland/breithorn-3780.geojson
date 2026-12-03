@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.876167,
+      46.478278
+    ]
+  },
+  "properties": {
+    "feet": 12402,
+    "meters": 3780,
+    "latitude": 46.478278,
+    "longitude": 7.876167,
+    "name": "Breithorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

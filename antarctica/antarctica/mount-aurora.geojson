@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      166.36625,
+      -78.232639
+    ]
+  },
+  "properties": {
+    "feet": 3412,
+    "meters": 1040,
+    "latitude": -78.232639,
+    "longitude": 166.36625,
+    "name": "Mount Aurora",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

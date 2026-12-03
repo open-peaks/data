@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.790417,
+      50.992361
+    ]
+  },
+  "properties": {
+    "feet": 10436,
+    "meters": 3181,
+    "latitude": 50.992361,
+    "longitude": -123.790417,
+    "name": "Monmouth Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

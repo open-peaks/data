@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.496528,
+      46.133472
+    ]
+  },
+  "properties": {
+    "feet": 7385,
+    "meters": 2251,
+    "latitude": 46.133472,
+    "longitude": 12.496528,
+    "name": "Monte Cavallo",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

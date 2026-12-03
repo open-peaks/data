@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -66.47875,
+      -19.774583
+    ]
+  },
+  "properties": {
+    "feet": 17920,
+    "meters": 5462,
+    "latitude": -19.774583,
+    "longitude": -66.47875,
+    "name": "Nuevo Mundo volcano",
+    "countries": [
+      "Bolivia"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

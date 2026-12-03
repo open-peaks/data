@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.367538,
+      47.18476
+    ]
+  },
+  "properties": {
+    "feet": 9478,
+    "meters": 2889,
+    "latitude": 47.18476,
+    "longitude": 10.367538,
+    "name": "Vorderseespitze",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

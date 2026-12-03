@@ -6,6 +6,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          112.590139,
+          -7.765139
+        ]
+      },
+      "properties": {
+        "feet": 10955,
+        "meters": 3339,
+        "latitude": -7.765139,
+        "longitude": 112.590139,
+        "name": "Arjuno-Welirang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.024306,
+          -3.384861
+        ]
+      },
+      "properties": {
+        "feet": 11411,
+        "meters": 3478,
+        "latitude": -3.384861,
+        "longitude": 120.024306,
+        "name": "Buntu Rantemario",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.541972,
+          -2.407583
+        ]
+      },
+      "properties": {
+        "feet": 9895,
+        "meters": 3016,
+        "latitude": -2.407583,
+        "longitude": 120.541972,
+        "name": "Buyu Balease",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.655639,
+          5.447306
+        ]
+      },
+      "properties": {
+        "feet": 5938,
+        "meters": 1810,
+        "latitude": 5.447306,
+        "longitude": 95.655639,
+        "name": "Cot Seulawah Agam",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           115.5,
           -8.35
         ]
@@ -20,6 +112,29 @@
           "Malay Archipelago",
           "Nusa Tengarra"
         ],
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.455417,
+          -3.173472
+        ]
+      },
+      "properties": {
+        "feet": 9931,
+        "meters": 3027,
+        "latitude": -3.173472,
+        "longitude": 129.455417,
+        "name": "Gunung Binaiya",
         "countries": [
           "Indonesia"
         ],
@@ -87,20 +202,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.439688,
-          -7.454244
+          114.045139,
+          -8.122083
         ]
       },
       "properties": {
-        "feet": 10315,
-        "meters": 3144,
-        "latitude": -7.454244,
-        "longitude": 110.439688,
-        "name": "Gunung Merbabu",
-        "regions": [
-          "Malay Archipelago",
-          "Java"
-        ],
+        "feet": 10696,
+        "meters": 3260,
+        "latitude": -8.122083,
+        "longitude": 114.045139,
+        "name": "Gunung Raung",
         "countries": [
           "Indonesia"
         ],
@@ -160,6 +271,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          100.473472,
+          -0.380417
+        ]
+      },
+      "properties": {
+        "feet": 9485,
+        "meters": 2891,
+        "latitude": -0.380417,
+        "longitude": 100.473472,
+        "name": "Marapi",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.932361,
+          -5.347651
+        ]
+      },
+      "properties": {
+        "feet": 9429,
+        "meters": 2874,
+        "latitude": -5.347651,
+        "longitude": 119.932361,
+        "name": "Moncong Lompobatang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.44762,
+          3.68253
+        ]
+      },
+      "properties": {
+        "feet": 4331,
+        "meters": 1320,
+        "latitude": 3.68253,
+        "longitude": 125.44762,
+        "name": "Mount Awu",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           106.98375,
           -6.789861
         ]
@@ -198,29 +378,6 @@
           "Malay Archipelago",
           "Sumatra"
         ],
-        "countries": [
-          "Indonesia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          114.046665,
-          -8.125567
-        ]
-      },
-      "properties": {
-        "feet": 10932,
-        "meters": 3332,
-        "latitude": -8.125567,
-        "longitude": 114.046665,
-        "name": "Mount Raung",
         "countries": [
           "Indonesia"
         ],
@@ -290,6 +447,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          109.99625,
+          -7.301528
+        ]
+      },
+      "properties": {
+        "feet": 10289,
+        "meters": 3136,
+        "latitude": -7.301528,
+        "longitude": 109.99625,
+        "name": "Mount Sindoro",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           109.214444,
           -7.241389
         ]
@@ -304,6 +484,121 @@
           "Malay Archipelago",
           "Java"
         ],
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.566361,
+          -7.964083
+        ]
+      },
+      "properties": {
+        "feet": 10131,
+        "meters": 3088,
+        "latitude": -7.964083,
+        "longitude": 113.566361,
+        "name": "Mountain Argopuro",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.049306,
+          -6.26875
+        ]
+      },
+      "properties": {
+        "feet": 5833,
+        "meters": 1778,
+        "latitude": -6.26875,
+        "longitude": 106.049306,
+        "name": "Mountain Karang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.439583,
+          -7.454028
+        ]
+      },
+      "properties": {
+        "feet": 10308,
+        "meters": 3142,
+        "latitude": -7.454028,
+        "longitude": 110.439583,
+        "name": "Mountain Merbabu",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.070972,
+          -7.383472
+        ]
+      },
+      "properties": {
+        "feet": 11060,
+        "meters": 3371,
+        "latitude": -7.383472,
+        "longitude": 110.070972,
+        "name": "Mountain Sumbing",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.448194,
+          -8.651528
+        ]
+      },
+      "properties": {
+        "feet": 7776,
+        "meters": 2370,
+        "latitude": -8.651528,
+        "longitude": 120.448194,
+        "name": "Poco Likang",
         "countries": [
           "Indonesia"
         ],
@@ -353,6 +648,29 @@
         "latitude": -8.107618,
         "longitude": 112.922536,
         "name": "Semeru",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.150694,
+          -6.973194
+        ]
+      },
+      "properties": {
+        "feet": 2149,
+        "meters": 655,
+        "latitude": -6.973194,
+        "longitude": 129.150694,
+        "name": "Serawerna",
         "countries": [
           "Indonesia"
         ],

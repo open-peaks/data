@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.334583,
+      46.34625
+    ]
+  },
+  "properties": {
+    "feet": 10056,
+    "meters": 3065,
+    "latitude": 46.34625,
+    "longitude": 7.334583,
+    "name": "Geltenhorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.844139,
+      37.111139
+    ]
+  },
+  "properties": {
+    "feet": 3789,
+    "meters": 1155,
+    "latitude": 37.111139,
+    "longitude": -121.844139,
+    "name": "Loma Prieta",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

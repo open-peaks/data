@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.109583,
+      46.353194
+    ]
+  },
+  "properties": {
+    "feet": 10089,
+    "meters": 3075,
+    "latitude": 46.353194,
+    "longitude": 10.109583,
+    "name": "Piz Sena",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

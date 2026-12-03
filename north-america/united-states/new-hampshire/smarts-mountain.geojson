@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.037972,
+      43.825528
+    ]
+  },
+  "properties": {
+    "feet": 3238,
+    "meters": 987,
+    "latitude": 43.825528,
+    "longitude": -72.037972,
+    "name": "Smarts Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

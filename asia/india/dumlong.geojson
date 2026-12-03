@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      92.593294,
+      22.041789
+    ]
+  },
+  "properties": {
+    "feet": 3314,
+    "meters": 1010,
+    "latitude": 22.041789,
+    "longitude": 92.593294,
+    "name": "Dumlong",
+    "countries": [
+      "India",
+      "Bangladesh"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

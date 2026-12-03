@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -139.053928,
+      59.994439
+    ]
+  },
+  "properties": {
+    "feet": 8422,
+    "meters": 2567,
+    "latitude": 59.994439,
+    "longitude": -139.053928,
+    "name": "Mount Jetté",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

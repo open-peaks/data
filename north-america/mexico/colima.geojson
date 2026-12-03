@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -103.617639,
+      19.512639
+    ]
+  },
+  "properties": {
+    "feet": 12631,
+    "meters": 3850,
+    "latitude": 19.512639,
+    "longitude": -103.617639,
+    "name": "Colima",
+    "countries": [
+      "Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

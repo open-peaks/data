@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      23.415417,
+      49.070139
+    ]
+  },
+  "properties": {
+    "feet": 4160,
+    "meters": 1268,
+    "latitude": 49.070139,
+    "longitude": 23.415417,
+    "name": "Mount Parashka",
+    "countries": [
+      "Ukraine"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.140592,
+      44.067156
+    ]
+  },
+  "properties": {
+    "feet": 3150,
+    "meters": 960,
+    "latitude": 44.067156,
+    "longitude": 10.140592,
+    "name": "Monte Brugiana",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

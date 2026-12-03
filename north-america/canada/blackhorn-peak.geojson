@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.152083,
+      52.65125
+    ]
+  },
+  "properties": {
+    "feet": 9843,
+    "meters": 3000,
+    "latitude": 52.65125,
+    "longitude": -118.152083,
+    "name": "Blackhorn Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

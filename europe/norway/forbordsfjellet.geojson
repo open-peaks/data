@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.889861,
+      63.525972
+    ]
+  },
+  "properties": {
+    "feet": 1936,
+    "meters": 590,
+    "latitude": 63.525972,
+    "longitude": 10.889861,
+    "name": "Forbordsfjellet",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -61.842639,
+          17.058472
+        ]
+      },
+      "properties": {
+        "feet": 1050,
+        "meters": 320,
+        "latitude": 17.058472,
+        "longitude": -61.842639,
+        "name": "McNish Mountain",
+        "countries": [
+          "Antigua and Barbuda"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.850417,
+          17.041528
+        ]
+      },
+      "properties": {
+        "feet": 1319,
+        "meters": 402,
+        "latitude": 17.041528,
+        "longitude": -61.850417,
+        "name": "Mount Obama",
+        "countries": [
+          "Antigua and Barbuda"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.853291,
+          17.061331
+        ]
+      },
+      "properties": {
+        "feet": 928,
+        "meters": 283,
+        "latitude": 17.061331,
+        "longitude": -61.853291,
+        "name": "Rock Peak",
+        "countries": [
+          "Antigua and Barbuda"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.743056,
           14.465
         ]

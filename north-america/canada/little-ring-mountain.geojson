@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.31625,
+      50.280694
+    ]
+  },
+  "properties": {
+    "feet": 7103,
+    "meters": 2165,
+    "latitude": 50.280694,
+    "longitude": -123.31625,
+    "name": "Little Ring Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      103.846528,
+      32.675972
+    ]
+  },
+  "properties": {
+    "feet": 18333,
+    "meters": 5588,
+    "latitude": 32.675972,
+    "longitude": 103.846528,
+    "name": "Mount Xuebaoding",
+    "countries": [
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

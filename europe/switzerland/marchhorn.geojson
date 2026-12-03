@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.461778,
+      46.446472
+    ]
+  },
+  "properties": {
+    "feet": 9718,
+    "meters": 2962,
+    "latitude": 46.446472,
+    "longitude": 8.461778,
+    "name": "Marchhorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

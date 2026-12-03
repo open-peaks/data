@@ -35,6 +35,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -158.142639,
+          21.507917
+        ]
+      },
+      "properties": {
+        "feet": 4026,
+        "meters": 1227,
+        "latitude": 21.507917,
+        "longitude": -158.142639,
+        "name": "Kaʻala",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.496306,
+          22.056561
+        ]
+      },
+      "properties": {
+        "feet": 5243,
+        "meters": 1598,
+        "latitude": 22.056561,
+        "longitude": -159.496306,
+        "name": "Kawaikini",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -155.283333,
           19.416667
         ]
@@ -53,6 +105,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.867083,
+          20.80875
+        ]
+      },
+      "properties": {
+        "feet": 3379,
+        "meters": 1030,
+        "latitude": 20.80875,
+        "longitude": -156.867083,
+        "name": "Lānaihale",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
         ],
         "continent": "Australia/Oceania",
         "marker-size": "medium",
@@ -111,6 +189,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.498194,
+          22.070972
+        ]
+      },
+      "properties": {
+        "feet": 5148,
+        "meters": 1569,
+        "latitude": 22.070972,
+        "longitude": -159.498194,
+        "name": "Mount Waialeale",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
         ],
         "continent": "Australia/Oceania",
         "marker-size": "medium",

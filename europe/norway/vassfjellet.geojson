@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.355972,
+      63.262361
+    ]
+  },
+  "properties": {
+    "feet": 2329,
+    "meters": 710,
+    "latitude": 63.262361,
+    "longitude": 10.355972,
+    "name": "Vassfjellet",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

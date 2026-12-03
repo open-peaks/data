@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.778194,
+      -27.09875
+    ]
+  },
+  "properties": {
+    "feet": 22142,
+    "meters": 6749,
+    "latitude": -27.09875,
+    "longitude": -68.778194,
+    "name": "Nevado Tres Cruces",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

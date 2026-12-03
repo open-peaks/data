@@ -87,6 +87,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.34125,
+          30.767917
+        ]
+      },
+      "properties": {
+        "feet": 21230,
+        "meters": 6471,
+        "latitude": 30.767917,
+        "longitude": 79.34125,
+        "name": "Balakun",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.434306,
+          31.022083
+        ]
+      },
+      "properties": {
+        "feet": 21050,
+        "meters": 6416,
+        "latitude": 31.022083,
+        "longitude": 79.434306,
+        "name": "Balbala",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           78.55,
           31.0
         ]
@@ -195,6 +241,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.097912,
+          30.226798
+        ]
+      },
+      "properties": {
+        "feet": 19849,
+        "meters": 6050,
+        "latitude": 30.226798,
+        "longitude": 80.097912,
+        "name": "Dangthal",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.019583,
+          30.460694
+        ]
+      },
+      "properties": {
+        "feet": 21719,
+        "meters": 6620,
+        "latitude": 30.460694,
+        "longitude": 80.019583,
+        "name": "Deo Damla",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.382524,
           32.194958
         ]
@@ -248,6 +340,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          76.737417,
+          11.402556
+        ]
+      },
+      "properties": {
+        "feet": 8652,
+        "meters": 2637,
+        "latitude": 11.402556,
+        "longitude": 76.737417,
+        "name": "Doddabetta",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.593294,
+          22.041789
+        ]
+      },
+      "properties": {
+        "feet": 3314,
+        "meters": 1010,
+        "latitude": 22.041789,
+        "longitude": 92.593294,
+        "name": "Dumlong",
+        "countries": [
+          "India",
+          "Bangladesh"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           79.833889,
           30.5325
         ]
@@ -275,24 +414,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.090266,
-          33.46583
+          79.735694,
+          30.718472
         ]
       },
       "properties": {
-        "feet": 20013,
-        "meters": 6100,
-        "latitude": 33.46583,
-        "longitude": 76.090266,
-        "name": "Flat Top",
-        "regions": [
-          "Himalaya"
-        ],
+        "feet": 21220,
+        "meters": 6468,
+        "latitude": 30.718472,
+        "longitude": 79.735694,
+        "name": "Durpata",
         "countries": [
           "India"
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.632361,
+          10.940139
+        ]
+      },
+      "properties": {
+        "feet": 6880,
+        "meters": 2097,
+        "latitude": 10.940139,
+        "longitude": 76.632361,
+        "name": "Elivai Malai",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -328,6 +487,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.798194,
+          30.899861
+        ]
+      },
+      "properties": {
+        "feet": 20220,
+        "meters": 6163,
+        "latitude": 30.899861,
+        "longitude": 79.798194,
+        "name": "Geldhung",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.157639,
+          27.74125
+        ]
+      },
+      "properties": {
+        "feet": 24114,
+        "meters": 7350,
+        "latitude": 27.74125,
+        "longitude": 88.157639,
+        "name": "Gimmigela Chuli",
+        "countries": [
+          "India",
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.965694,
+          30.605694
+        ]
+      },
+      "properties": {
+        "feet": 21339,
+        "meters": 6504,
+        "latitude": 30.605694,
+        "longitude": 79.965694,
+        "name": "Gorur Parbat",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.257097,
           32.961686
         ]
@@ -342,6 +571,52 @@
           "Himalaya",
           "Punjab Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.70625,
+          30.683472
+        ]
+      },
+      "properties": {
+        "feet": 22070,
+        "meters": 6727,
+        "latitude": 30.683472,
+        "longitude": 79.70625,
+        "name": "Haathi Parvat",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.010694,
+          30.561528
+        ]
+      },
+      "properties": {
+        "feet": 23461,
+        "meters": 7151,
+        "latitude": 30.561528,
+        "longitude": 80.010694,
+        "name": "Hardeol",
         "countries": [
           "India"
         ],
@@ -405,6 +680,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          88.135139,
+          27.881806
+        ]
+      },
+      "properties": {
+        "feet": 24482,
+        "meters": 7462,
+        "latitude": 27.881806,
+        "longitude": 88.135139,
+        "name": "Jongsong Peak",
+        "countries": [
+          "India",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           78.572639,
           31.02625
         ]
@@ -419,6 +718,29 @@
           "Himalaya",
           "Garhwal Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.02375,
+          31.044861
+        ]
+      },
+      "properties": {
+        "feet": 20909,
+        "meters": 6373,
+        "latitude": 31.044861,
+        "longitude": 79.02375,
+        "name": "Kalidhang",
         "countries": [
           "India"
         ],
@@ -535,6 +857,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          78.528161,
+          33.725939
+        ]
+      },
+      "properties": {
+        "feet": 22064,
+        "meters": 6725,
+        "latitude": 33.725939,
+        "longitude": 78.528161,
+        "name": "Kangju Kangri",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           79.0667,
           30.7833
         ]
@@ -589,6 +934,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          88.194583,
+          27.788472
+        ]
+      },
+      "properties": {
+        "feet": 24163,
+        "meters": 7365,
+        "latitude": 27.788472,
+        "longitude": 88.194583,
+        "name": "Kirat Chuli",
+        "countries": [
+          "India",
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.079841,
+          27.563275
+        ]
+      },
+      "properties": {
+        "feet": 20171,
+        "meters": 6148,
+        "latitude": 27.563275,
+        "longitude": 88.079841,
+        "name": "Kokthang",
+        "countries": [
+          "India",
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           76.056842,
           34.013
         ]
@@ -599,6 +992,29 @@
         "latitude": 34.013,
         "longitude": 76.056842,
         "name": "Kun",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.122083,
+          31.023194
+        ]
+      },
+      "properties": {
+        "feet": 22031,
+        "meters": 6715,
+        "latitude": 31.023194,
+        "longitude": 79.122083,
+        "name": "Lambigad Parvat",
         "countries": [
           "India"
         ],
@@ -746,6 +1162,122 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.613194,
+          30.880972
+        ]
+      },
+      "properties": {
+        "feet": 23858,
+        "meters": 7272,
+        "latitude": 30.880972,
+        "longitude": 79.613194,
+        "name": "Mana",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.01125,
+          30.475417
+        ]
+      },
+      "properties": {
+        "feet": 21549,
+        "meters": 6568,
+        "latitude": 30.475417,
+        "longitude": 80.01125,
+        "name": "Mangraon",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.364583,
+          31.954306
+        ]
+      },
+      "properties": {
+        "feet": 21631,
+        "meters": 6593,
+        "latitude": 31.954306,
+        "longitude": 78.364583,
+        "name": "Manirang",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.033472,
+          30.867361
+        ]
+      },
+      "properties": {
+        "feet": 21850,
+        "meters": 6660,
+        "latitude": 30.867361,
+        "longitude": 79.033472,
+        "name": "Meru Peak",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.75125,
+          25.494028
+        ]
+      },
+      "properties": {
+        "feet": 10131,
+        "meters": 3088,
+        "latitude": 25.494028,
+        "longitude": 94.75125,
+        "name": "Mol Len",
+        "countries": [
+          "India",
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.553862,
           32.212528
         ]
@@ -812,6 +1344,29 @@
         "regions": [
           "Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.216528,
+          27.578194
+        ]
+      },
+      "properties": {
+        "feet": 21952,
+        "meters": 6691,
+        "latitude": 27.578194,
+        "longitude": 88.216528,
+        "name": "Mount Pandim",
         "countries": [
           "India"
         ],
@@ -920,6 +1475,29 @@
           "Himalaya",
           "Garhwal Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.142361,
+          30.523472
+        ]
+      },
+      "properties": {
+        "feet": 20689,
+        "meters": 6306,
+        "latitude": 30.523472,
+        "longitude": 80.142361,
+        "name": "Nanda Pal",
         "countries": [
           "India"
         ],
@@ -1122,6 +1700,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.734412,
+          32.090482
+        ]
+      },
+      "properties": {
+        "feet": 21762,
+        "meters": 6633,
+        "latitude": 32.090482,
+        "longitude": 77.734412,
+        "name": "Parbati Parbat",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.565833,
           10.300278
         ]
@@ -1132,6 +1733,29 @@
         "latitude": 10.300278,
         "longitude": 77.565833,
         "name": "Perumal Peak",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.245556,
+          8.615997
+        ]
+      },
+      "properties": {
+        "feet": 6122,
+        "meters": 1866,
+        "latitude": 8.615997,
+        "longitude": 77.245556,
+        "name": "Pothigai Hill",
         "countries": [
           "India"
         ],
@@ -1221,6 +1845,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.36875,
+          35.355139
+        ]
+      },
+      "properties": {
+        "feet": 24229,
+        "meters": 7385,
+        "latitude": 35.355139,
+        "longitude": 77.36875,
+        "name": "Rimo I",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.891806,
+          30.455972
+        ]
+      },
+      "properties": {
+        "feet": 20459,
+        "meters": 6236,
+        "latitude": 30.455972,
+        "longitude": 79.891806,
+        "name": "Rishi Kot",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.992083,
+          30.535139
+        ]
+      },
+      "properties": {
+        "feet": 22940,
+        "meters": 6992,
+        "latitude": 30.535139,
+        "longitude": 79.992083,
+        "name": "Rishi Pahar",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.718983,
+          30.369201
+        ]
+      },
+      "properties": {
+        "feet": 19892,
+        "meters": 6063,
+        "latitude": 30.369201,
+        "longitude": 79.718983,
+        "name": "Ronti",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           78.898831,
           30.81038
         ]
@@ -1234,6 +1950,29 @@
         "regions": [
           "Indian Subcontinent"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.804594,
+          34.80438
+        ]
+      },
+      "properties": {
+        "feet": 24665,
+        "meters": 7518,
+        "latitude": 34.80438,
+        "longitude": 77.804594,
+        "name": "Saser Kangri II",
         "countries": [
           "India"
         ],
@@ -1324,6 +2063,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          76.130972,
+          33.606806
+        ]
+      },
+      "properties": {
+        "feet": 21568,
+        "meters": 6574,
+        "latitude": 33.606806,
+        "longitude": 76.130972,
+        "name": "Sickle Moon Peak",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.804861,
+          30.957083
+        ]
+      },
+      "properties": {
+        "feet": 20121,
+        "meters": 6133,
+        "latitude": 30.957083,
+        "longitude": 78.804861,
+        "name": "Srikanta",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.4425,
           33.986111
         ]
@@ -1363,6 +2148,29 @@
         "regions": [
           "Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.540106,
+          33.680417
+        ]
+      },
+      "properties": {
+        "feet": 15568,
+        "meters": 4745,
+        "latitude": 33.680417,
+        "longitude": 74.540106,
+        "name": "Sunset Peak",
         "countries": [
           "India"
         ],
@@ -1456,6 +2264,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.820972,
+          30.224861
+        ]
+      },
+      "properties": {
+        "feet": 20010,
+        "meters": 6099,
+        "latitude": 30.224861,
+        "longitude": 79.820972,
+        "name": "Tharkot",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.019861,
+          30.582639
+        ]
+      },
+      "properties": {
+        "feet": 23209,
+        "meters": 7074,
+        "latitude": 30.582639,
+        "longitude": 80.019861,
+        "name": "Tirsuli",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           79.777606,
           30.313228
         ]
@@ -1475,6 +2329,53 @@
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.663496,
+          28.061926
+        ]
+      },
+      "properties": {
+        "feet": 22582,
+        "meters": 6883,
+        "latitude": 28.061926,
+        "longitude": 92.663496,
+        "name": "Tui Kangri",
+        "countries": [
+          "India",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.130939,
+          11.427639
+        ]
+      },
+      "properties": {
+        "feet": 7674,
+        "meters": 2339,
+        "latitude": 11.427639,
+        "longitude": 76.130939,
+        "name": "Vavul Mala",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

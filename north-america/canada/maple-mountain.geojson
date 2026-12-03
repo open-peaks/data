@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.605583,
+      48.832339
+    ]
+  },
+  "properties": {
+    "feet": 1660,
+    "meters": 506,
+    "latitude": 48.832339,
+    "longitude": -123.605583,
+    "name": "Maple Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

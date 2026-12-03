@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.288439,
+      44.376439
+    ]
+  },
+  "properties": {
+    "feet": 5666,
+    "meters": 1727,
+    "latitude": 44.376439,
+    "longitude": 10.288439,
+    "name": "Monte Ventasso",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.115639,
+      46.18225
+    ]
+  },
+  "properties": {
+    "feet": 8002,
+    "meters": 2439,
+    "latitude": 46.18225,
+    "longitude": 8.115639,
+    "name": "Seehorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

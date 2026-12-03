@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.196806,
+      46.384306
+    ]
+  },
+  "properties": {
+    "feet": 11070,
+    "meters": 3374,
+    "latitude": 46.384306,
+    "longitude": 10.196806,
+    "name": "Cima Viola",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

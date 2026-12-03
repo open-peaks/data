@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.737861,
+      50.120728
+    ]
+  },
+  "properties": {
+    "feet": 9400,
+    "meters": 2865,
+    "latitude": 50.120728,
+    "longitude": -114.737861,
+    "name": "Mount Gass",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.01125,
+      49.61375
+    ]
+  },
+  "properties": {
+    "feet": 8202,
+    "meters": 2500,
+    "latitude": 49.61375,
+    "longitude": -115.01125,
+    "name": "Mount Hosmer",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

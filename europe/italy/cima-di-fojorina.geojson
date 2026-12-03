@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.072361,
+      46.0625
+    ]
+  },
+  "properties": {
+    "feet": 5938,
+    "meters": 1810,
+    "latitude": 46.0625,
+    "longitude": 9.072361,
+    "name": "Cima di Fojorina",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      71.02735,
+      42.308789
+    ]
+  },
+  "properties": {
+    "feet": 14705,
+    "meters": 4482,
+    "latitude": 42.308789,
+    "longitude": 71.02735,
+    "name": "Talas Alatau",
+    "countries": [
+      "Kyrgyzstan",
+      "Uzbekistan"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

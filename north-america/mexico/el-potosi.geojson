@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -100.232917,
+      24.871528
+    ]
+  },
   "properties": {
     "feet": 11975,
     "meters": 3650,
+    "latitude": 24.871528,
+    "longitude": -100.232917,
     "name": "El Potosi",
     "regions": [
       "Mexican Ranges",

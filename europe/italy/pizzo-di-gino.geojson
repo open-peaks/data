@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.144583,
+      46.12375
+    ]
+  },
+  "properties": {
+    "feet": 7365,
+    "meters": 2245,
+    "latitude": 46.12375,
+    "longitude": 9.144583,
+    "name": "Pizzo di Gino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

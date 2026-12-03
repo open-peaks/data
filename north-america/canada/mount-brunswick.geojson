@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.197528,
+      49.487106
+    ]
+  },
+  "properties": {
+    "feet": 5866,
+    "meters": 1788,
+    "latitude": 49.487106,
+    "longitude": -123.197528,
+    "name": "Mount Brunswick",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

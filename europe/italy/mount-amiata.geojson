@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.623953,
+      42.887611
+    ]
+  },
+  "properties": {
+    "feet": 5702,
+    "meters": 1738,
+    "latitude": 42.887611,
+    "longitude": 11.623953,
+    "name": "Mount Amiata",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

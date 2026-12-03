@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.023722,
+      46.431389
+    ]
+  },
+  "properties": {
+    "feet": 9708,
+    "meters": 2959,
+    "latitude": 46.431389,
+    "longitude": 10.023722,
+    "name": "Piz Lagalb",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

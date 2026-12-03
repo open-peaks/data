@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.508472,
+      43.841528
+    ]
+  },
+  "properties": {
+    "feet": 4521,
+    "meters": 1378,
+    "latitude": 43.841528,
+    "longitude": 7.508472,
+    "name": "Monte Grammondo",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

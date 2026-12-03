@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.414561,
+      44.506122
+    ]
+  },
+  "properties": {
+    "feet": 4167,
+    "meters": 1270,
+    "latitude": 44.506122,
+    "longitude": -71.414561,
+    "name": "Mount Cabot",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

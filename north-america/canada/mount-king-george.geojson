@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -139.784028,
+      60.531528
+    ]
+  },
+  "properties": {
+    "feet": 12274,
+    "meters": 3741,
+    "latitude": 60.531528,
+    "longitude": -139.784028,
+    "name": "Mount King George",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

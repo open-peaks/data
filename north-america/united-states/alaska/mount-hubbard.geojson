@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -139.071233,
+      60.319744
+    ]
+  },
+  "properties": {
+    "feet": 14951,
+    "meters": 4557,
+    "latitude": 60.319744,
+    "longitude": -139.071233,
+    "name": "Mount Hubbard",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

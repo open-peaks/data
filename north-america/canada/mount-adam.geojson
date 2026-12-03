@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -126.222861,
+      50.120183
+    ]
+  },
+  "properties": {
+    "feet": 5673,
+    "meters": 1729,
+    "latitude": 50.120183,
+    "longitude": -126.222861,
+    "name": "Mount Adam",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

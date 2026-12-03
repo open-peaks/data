@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.379739,
+      -27.048761
+    ]
+  },
+  "properties": {
+    "feet": 19908,
+    "meters": 6068,
+    "latitude": -27.048761,
+    "longitude": -68.379739,
+    "name": "El Fraile",
+    "countries": [
+      "Argentina",
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

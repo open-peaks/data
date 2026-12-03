@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.017361,
+      34.333472
+    ]
+  },
+  "properties": {
+    "feet": 2365,
+    "meters": 721,
+    "latitude": 34.333472,
+    "longitude": -119.017361,
+    "name": "South Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

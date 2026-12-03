@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      165.016528,
+      -78.372361
+    ]
+  },
+  "properties": {
+    "feet": 8796,
+    "meters": 2681,
+    "latitude": -78.372361,
+    "longitude": 165.016528,
+    "name": "Mount Discovery",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.960861,
+      54.907961
+    ]
+  },
+  "properties": {
+    "feet": 8245,
+    "meters": 2513,
+    "latitude": 54.907961,
+    "longitude": -121.960861,
+    "name": "Sentinel Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

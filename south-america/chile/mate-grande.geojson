@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.11875,
+      -45.59125
+    ]
+  },
+  "properties": {
+    "feet": 4199,
+    "meters": 1280,
+    "latitude": -45.59125,
+    "longitude": -73.11875,
+    "name": "Mate Grande",
+    "countries": [
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

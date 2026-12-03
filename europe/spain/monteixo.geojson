@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.361561,
+      42.601561
+    ]
+  },
+  "properties": {
+    "feet": 9531,
+    "meters": 2905,
+    "latitude": 42.601561,
+    "longitude": 1.361561,
+    "name": "Monteixo",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

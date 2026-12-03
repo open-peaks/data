@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.183889,
+      46.676111
+    ]
+  },
+  "properties": {
+    "feet": 5640,
+    "meters": 1719,
+    "latitude": 46.676111,
+    "longitude": 7.183889,
+    "name": "La Berra",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

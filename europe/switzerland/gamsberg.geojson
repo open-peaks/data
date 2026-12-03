@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.372139,
+      47.134667
+    ]
+  },
+  "properties": {
+    "feet": 7825,
+    "meters": 2385,
+    "latitude": 47.134667,
+    "longitude": 9.372139,
+    "name": "Gamsberg",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

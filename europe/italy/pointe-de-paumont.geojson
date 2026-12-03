@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.728472,
+      45.139028
+    ]
+  },
+  "properties": {
+    "feet": 10404,
+    "meters": 3171,
+    "latitude": 45.139028,
+    "longitude": 6.728472,
+    "name": "Pointe de Paumont",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

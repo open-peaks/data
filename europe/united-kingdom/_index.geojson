@@ -6,6 +6,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.154976,
+          57.184325
+        ]
+      },
+      "properties": {
+        "feet": 3675,
+        "meters": 1120,
+        "latitude": 57.184325,
+        "longitude": -5.154976,
+        "name": "A' Chràlaig",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.303825,
+          57.254942
+        ]
+      },
+      "properties": {
+        "feet": 3012,
+        "meters": 918,
+        "latitude": 57.254942,
+        "longitude": -5.303825,
+        "name": "A' Ghlas-bheinn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.3463,
           57.7196
         ]
@@ -60,6 +106,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.854038,
+          57.77194
+        ]
+      },
+      "properties": {
+        "feet": 3127,
+        "meters": 953,
+        "latitude": 57.77194,
+        "longitude": -4.854038,
+        "name": "Am Faochagach",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.624507,
+          56.338739
+        ]
+      },
+      "properties": {
+        "feet": 3268,
+        "meters": 996,
+        "latitude": 56.338739,
+        "longitude": -4.624507,
+        "name": "An Caisteal",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.104867,
+          57.362577
+        ]
+      },
+      "properties": {
+        "feet": 3704,
+        "meters": 1129,
+        "latitude": 57.362577,
+        "longitude": -5.104867,
+        "name": "An Riabhachan",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.468217,
+          57.475106
+        ]
+      },
+      "properties": {
+        "feet": 2927,
+        "meters": 892,
+        "latitude": 57.475106,
+        "longitude": -5.468217,
+        "name": "An Ruadh-stac",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.754155,
+          56.932248
+        ]
+      },
+      "properties": {
+        "feet": 3301,
+        "meters": 1006,
+        "latitude": 56.932248,
+        "longitude": -3.754155,
+        "name": "An Sgarsoch",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.25172,
           57.807
         ]
@@ -74,6 +235,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.22143,
+          57.124501
+        ]
+      },
+      "properties": {
+        "feet": 3346,
+        "meters": 1020,
+        "latitude": 57.124501,
+        "longitude": -5.22143,
+        "name": "Aonach air Chrith",
         "countries": [
           "United Kingdom"
         ],
@@ -169,6 +353,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.903878,
+          58.370994
+        ]
+      },
+      "properties": {
+        "feet": 2582,
+        "meters": 787,
+        "latitude": 58.370994,
+        "longitude": -4.903878,
+        "name": "Arkle",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.161944,
           55.944167
         ]
@@ -188,6 +395,29 @@
         ],
         "continent": "Europe",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.291643,
+          56.974294
+        ]
+      },
+      "properties": {
+        "feet": 2664,
+        "meters": 812,
+        "latitude": 56.974294,
+        "longitude": -6.291643,
+        "name": "Askival",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -223,6 +453,512 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.568306,
+          57.628217
+        ]
+      },
+      "properties": {
+        "feet": 2871,
+        "meters": 875,
+        "latitude": 57.628217,
+        "longitude": -5.568306,
+        "name": "Baosbheinn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.171806,
+          56.654028
+        ]
+      },
+      "properties": {
+        "feet": 3360,
+        "meters": 1024,
+        "latitude": 56.654028,
+        "longitude": -5.171806,
+        "name": "Beinn a' Bheithir",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.499227,
+          57.08772
+        ]
+      },
+      "properties": {
+        "feet": 3927,
+        "meters": 1197,
+        "latitude": 57.08772,
+        "longitude": -3.499227,
+        "name": "Beinn a' Bhùird",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.685772,
+          56.490583
+        ]
+      },
+      "properties": {
+        "feet": 2907,
+        "meters": 886,
+        "latitude": 56.490583,
+        "longitude": -4.685772,
+        "name": "Beinn a' Chaisteil",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.017817,
+          55.888158
+        ]
+      },
+      "properties": {
+        "feet": 2405,
+        "meters": 733,
+        "latitude": 55.888158,
+        "longitude": -6.017817,
+        "name": "Beinn a' Chaolais",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.509545,
+          56.869664
+        ]
+      },
+      "properties": {
+        "feet": 3566,
+        "meters": 1087,
+        "latitude": 56.869664,
+        "longitude": -4.509545,
+        "name": "Beinn a' Chlachair",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.647483,
+          56.560247
+        ]
+      },
+      "properties": {
+        "feet": 3547,
+        "meters": 1081,
+        "latitude": 56.560247,
+        "longitude": -4.647483,
+        "name": "Beinn a' Chreachain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.151717,
+          56.729161
+        ]
+      },
+      "properties": {
+        "feet": 2927,
+        "meters": 892,
+        "latitude": 56.729161,
+        "longitude": -4.151717,
+        "name": "Beinn a' Chuallaich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.688081,
+          56.840089
+        ]
+      },
+      "properties": {
+        "feet": 3704,
+        "meters": 1129,
+        "latitude": 56.840089,
+        "longitude": -3.688081,
+        "name": "Beinn a' Ghlò",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.875549,
+          56.230779
+        ]
+      },
+      "properties": {
+        "feet": 2959,
+        "meters": 902,
+        "latitude": 56.230779,
+        "longitude": -4.875549,
+        "name": "Beinn an Lochain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.004092,
+          55.902397
+        ]
+      },
+      "properties": {
+        "feet": 2575,
+        "meters": 785,
+        "latitude": 55.902397,
+        "longitude": -6.004092,
+        "name": "Beinn an Òir",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.057097,
+          56.925262
+        ]
+      },
+      "properties": {
+        "feet": 2612,
+        "meters": 796,
+        "latitude": 56.925262,
+        "longitude": -5.057097,
+        "name": "Beinn Bhàn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661714,
+          57.442139
+        ]
+      },
+      "properties": {
+        "feet": 2940,
+        "meters": 896,
+        "latitude": 57.442139,
+        "longitude": -5.661714,
+        "name": "Beinn Bhàn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.971758,
+          56.141442
+        ]
+      },
+      "properties": {
+        "feet": 2556,
+        "meters": 779,
+        "latitude": 56.141442,
+        "longitude": -4.971758,
+        "name": "Beinn Bheula",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.906862,
+          56.326798
+        ]
+      },
+      "properties": {
+        "feet": 3110,
+        "meters": 948,
+        "latitude": 56.326798,
+        "longitude": -4.906862,
+        "name": "Beinn Bhuidhe",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.641354,
+          56.326196
+        ]
+      },
+      "properties": {
+        "feet": 3058,
+        "meters": 932,
+        "latitude": 56.326196,
+        "longitude": -4.641354,
+        "name": "Beinn Chabhair",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.619601,
+          56.454434
+        ]
+      },
+      "properties": {
+        "feet": 3363,
+        "meters": 1025,
+        "latitude": 56.454434,
+        "longitude": -4.619601,
+        "name": "Beinn Challuim",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.78955,
+          56.424017
+        ]
+      },
+      "properties": {
+        "feet": 2887,
+        "meters": 880,
+        "latitude": 56.424017,
+        "longitude": -4.78955,
+        "name": "Beinn Chuirn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.518813,
+          57.492656
+        ]
+      },
+      "properties": {
+        "feet": 2963,
+        "meters": 903,
+        "latitude": 57.492656,
+        "longitude": -5.518813,
+        "name": "Beinn Damh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.883858,
+          56.877485
+        ]
+      },
+      "properties": {
+        "feet": 3310,
+        "meters": 1009,
+        "latitude": 56.877485,
+        "longitude": -3.883858,
+        "name": "Beinn Dearg",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.310039,
+          57.765639
+        ]
+      },
+      "properties": {
+        "feet": 2972,
+        "meters": 906,
+        "latitude": 57.765639,
+        "longitude": -5.310039,
+        "name": "Beinn Dearg Mòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.929696,
+          57.786489
+        ]
+      },
+      "properties": {
+        "feet": 3556,
+        "meters": 1084,
+        "latitude": 57.786489,
+        "longitude": -4.929696,
+        "name": "Beinn Dearg",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.72301,
           56.5043
         ]
@@ -237,6 +973,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.40375,
+          57.582361
+        ]
+      },
+      "properties": {
+        "feet": 3314,
+        "meters": 1010,
+        "latitude": 57.582361,
+        "longitude": -5.40375,
+        "name": "Beinn Eighe",
         "countries": [
           "United Kingdom"
         ],
@@ -277,6 +1036,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.0265,
+          56.450491
+        ]
+      },
+      "properties": {
+        "feet": 3245,
+        "meters": 989,
+        "latitude": 56.450491,
+        "longitude": -5.0265,
+        "name": "Beinn Eunaich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.283657,
+          57.221132
+        ]
+      },
+      "properties": {
+        "feet": 3386,
+        "meters": 1032,
+        "latitude": 57.221132,
+        "longitude": -5.283657,
+        "name": "Beinn Fhada",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.104888,
+          56.601117
+        ]
+      },
+      "properties": {
+        "feet": 3146,
+        "meters": 959,
+        "latitude": 56.601117,
+        "longitude": -5.104888,
+        "name": "Beinn Fhionnlaidh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.282049,
+          57.896107
+        ]
+      },
+      "properties": {
+        "feet": 2083,
+        "meters": 635,
+        "latitude": 57.896107,
+        "longitude": -5.282049,
+        "name": "Beinn Ghobhlach",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.579357,
+          56.510689
+        ]
+      },
+      "properties": {
+        "feet": 3537,
+        "meters": 1078,
+        "latitude": 56.510689,
+        "longitude": -4.579357,
+        "name": "Beinn Heasgarnich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.81763,
           56.2376
         ]
@@ -304,6 +1178,167 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.964287,
+          56.162826
+        ]
+      },
+      "properties": {
+        "feet": 2306,
+        "meters": 703,
+        "latitude": 56.162826,
+        "longitude": -4.964287,
+        "name": "Beinn Lochain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.646181,
+          56.53418
+        ]
+      },
+      "properties": {
+        "feet": 3127,
+        "meters": 953,
+        "latitude": 56.53418,
+        "longitude": -4.646181,
+        "name": "Beinn Mhanach",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.647948,
+          57.990414
+        ]
+      },
+      "properties": {
+        "feet": 1877,
+        "meters": 572,
+        "latitude": 57.990414,
+        "longitude": -6.647948,
+        "name": "Beinn Mhor",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.293441,
+          57.258005
+        ]
+      },
+      "properties": {
+        "feet": 2034,
+        "meters": 620,
+        "latitude": 57.258005,
+        "longitude": -7.293441,
+        "name": "Beinn Mhòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.041798,
+          56.072711
+        ]
+      },
+      "properties": {
+        "feet": 2431,
+        "meters": 741,
+        "latitude": 56.072711,
+        "longitude": -5.041798,
+        "name": "Beinn Mhòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.976527,
+          57.237106
+        ]
+      },
+      "properties": {
+        "feet": 2402,
+        "meters": 732,
+        "latitude": 57.237106,
+        "longitude": -5.976527,
+        "name": "Beinn na Caillich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.640472,
+          57.098383
+        ]
+      },
+      "properties": {
+        "feet": 2575,
+        "meters": 785,
+        "latitude": 57.098383,
+        "longitude": -5.640472,
+        "name": "Beinn na Caillich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.7,
           57.25
         ]
@@ -314,6 +1349,75 @@
         "latitude": 57.25,
         "longitude": -5.7,
         "name": "Beinn na Caillich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.660133,
+          56.789529
+        ]
+      },
+      "properties": {
+        "feet": 3068,
+        "meters": 935,
+        "latitude": 56.789529,
+        "longitude": -4.660133,
+        "name": "Beinn na Lap",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.011388,
+          56.52036
+        ]
+      },
+      "properties": {
+        "feet": 3150,
+        "meters": 960,
+        "latitude": 56.52036,
+        "longitude": -5.011388,
+        "name": "Beinn nan Aighenan",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.119103,
+          57.646902
+        ]
+      },
+      "properties": {
+        "feet": 2333,
+        "meters": 711,
+        "latitude": 57.646902,
+        "longitude": -5.119103,
+        "name": "Beinn nan Ramh",
         "countries": [
           "United Kingdom"
         ],
@@ -354,6 +1458,167 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.700483,
+          56.467861
+        ]
+      },
+      "properties": {
+        "feet": 2956,
+        "meters": 901,
+        "latitude": 56.467861,
+        "longitude": -4.700483,
+        "name": "Beinn Odhar",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.579572,
+          57.153955
+        ]
+      },
+      "properties": {
+        "feet": 3196,
+        "meters": 974,
+        "latitude": 57.153955,
+        "longitude": -5.579572,
+        "name": "Beinn Sgritheall",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.170504,
+          56.566093
+        ]
+      },
+      "properties": {
+        "feet": 3074,
+        "meters": 937,
+        "latitude": 56.566093,
+        "longitude": -5.170504,
+        "name": "Beinn Sgulaird",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.979417,
+          55.901664
+        ]
+      },
+      "properties": {
+        "feet": 2484,
+        "meters": 757,
+        "latitude": 55.901664,
+        "longitude": -5.979417,
+        "name": "Beinn Shiantaidh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.694893,
+          56.935793
+        ]
+      },
+      "properties": {
+        "feet": 3002,
+        "meters": 915,
+        "latitude": 56.935793,
+        "longitude": -4.694893,
+        "name": "Beinn Teallach",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.330115,
+          56.835583
+        ]
+      },
+      "properties": {
+        "feet": 3317,
+        "meters": 1011,
+        "latitude": 56.835583,
+        "longitude": -4.330115,
+        "name": "Beinn Udlamain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.787906,
+          54.324494
+        ]
+      },
+      "properties": {
+        "feet": 1306,
+        "meters": 398,
+        "latitude": 54.324494,
+        "longitude": -7.787906,
+        "name": "Belmore Mountain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.465513,
           56.813189
         ]
@@ -368,6 +1633,52 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.992196,
+          56.45399
+        ]
+      },
+      "properties": {
+        "feet": 3054,
+        "meters": 931,
+        "latitude": 56.45399,
+        "longitude": -3.992196,
+        "name": "Ben Chonzie",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.131695,
+          56.426701
+        ]
+      },
+      "properties": {
+        "feet": 3698,
+        "meters": 1127,
+        "latitude": 56.426701,
+        "longitude": -5.131695,
+        "name": "Ben Cruachan",
         "countries": [
           "United Kingdom"
         ],
@@ -422,6 +1733,52 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.020189,
+          58.030034
+        ]
+      },
+      "properties": {
+        "feet": 1706,
+        "meters": 520,
+        "latitude": 58.030034,
+        "longitude": -4.020189,
+        "name": "Ben Horn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.411269,
+          58.235063
+        ]
+      },
+      "properties": {
+        "feet": 3156,
+        "meters": 962,
+        "latitude": 58.235063,
+        "longitude": -4.411269,
+        "name": "Ben Klibreck",
         "countries": [
           "United Kingdom"
         ],
@@ -516,6 +1873,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.435444,
+          58.405065
+        ]
+      },
+      "properties": {
+        "feet": 2507,
+        "meters": 764,
+        "latitude": 58.405065,
+        "longitude": -4.435444,
+        "name": "Ben Loyal",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.8111,
           56.397
         ]
@@ -570,6 +1950,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.539948,
+          56.386369
+        ]
+      },
+      "properties": {
+        "feet": 3852,
+        "meters": 1174,
+        "latitude": 56.386369,
+        "longitude": -4.539948,
+        "name": "Ben More",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.858347,
+          58.138025
+        ]
+      },
+      "properties": {
+        "feet": 3274,
+        "meters": 998,
+        "latitude": 58.138025,
+        "longitude": -4.858347,
+        "name": "Ben More Assynt",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.225481,
+          57.986478
+        ]
+      },
+      "properties": {
+        "feet": 2438,
+        "meters": 743,
+        "latitude": 57.986478,
+        "longitude": -5.225481,
+        "name": "Ben More Coigach",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -6.014015,
           56.424829
         ]
@@ -611,6 +2060,98 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.775349,
+          56.389411
+        ]
+      },
+      "properties": {
+        "feet": 3376,
+        "meters": 1029,
+        "latitude": 56.389411,
+        "longitude": -4.775349,
+        "name": "Ben Oss",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.241639,
+          57.403419
+        ]
+      },
+      "properties": {
+        "feet": 2759,
+        "meters": 841,
+        "latitude": 57.403419,
+        "longitude": -3.241639,
+        "name": "Ben Rinnes",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.957021,
+          58.33478
+        ]
+      },
+      "properties": {
+        "feet": 2365,
+        "meters": 721,
+        "latitude": 58.33478,
+        "longitude": -4.957021,
+        "name": "Ben Stack",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.049937,
+          56.538791
+        ]
+      },
+      "properties": {
+        "feet": 3537,
+        "meters": 1078,
+        "latitude": 56.538791,
+        "longitude": -5.049937,
+        "name": "Ben Starav",
         "countries": [
           "United Kingdom"
         ],
@@ -705,6 +2246,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.753796,
+          56.272493
+        ]
+      },
+      "properties": {
+        "feet": 3094,
+        "meters": 943,
+        "latitude": 56.272493,
+        "longitude": -4.753796,
+        "name": "Ben Vorlich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.219603,
+          56.342819
+        ]
+      },
+      "properties": {
+        "feet": 3232,
+        "meters": 985,
+        "latitude": 56.342819,
+        "longitude": -4.219603,
+        "name": "Ben Vorlich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.579219,
           57.679119
         ]
@@ -723,6 +2310,29 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.72826,
+          54.231583
+        ]
+      },
+      "properties": {
+        "feet": 1224,
+        "meters": 373,
+        "latitude": 54.231583,
+        "longitude": -7.72826,
+        "name": "Benaughlin Mountain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -757,6 +2367,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.560912,
+          57.293167
+        ]
+      },
+      "properties": {
+        "feet": 1732,
+        "meters": 528,
+        "latitude": 57.293167,
+        "longitude": -2.560912,
+        "name": "Bennachie",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.02976,
           56.6422
         ]
@@ -771,6 +2404,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.858294,
+          56.257658
+        ]
+      },
+      "properties": {
+        "feet": 2680,
+        "meters": 817,
+        "latitude": 56.257658,
+        "longitude": -4.858294,
+        "name": "Binnein an Fhidhleir",
         "countries": [
           "United Kingdom"
         ],
@@ -825,6 +2481,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.328883,
+          54.257625
+        ]
+      },
+      "properties": {
+        "feet": 1969,
+        "meters": 600,
+        "latitude": 54.257625,
+        "longitude": -3.328883,
+        "name": "Black Combe",
         "countries": [
           "United Kingdom"
         ],
@@ -1108,6 +2787,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.381129,
+          52.880461
+        ]
+      },
+      "properties": {
+        "feet": 2730,
+        "meters": 832,
+        "latitude": 52.880461,
+        "longitude": -3.381129,
+        "name": "Cadair Berwyn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.908694,
           52.699828
         ]
@@ -1161,6 +2863,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.212861,
+          55.256183
+        ]
+      },
+      "properties": {
+        "feet": 2615,
+        "meters": 797,
+        "latitude": 55.256183,
+        "longitude": -4.212861,
+        "name": "Cairnsmore of Carsphairn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.341709,
+          54.975539
+        ]
+      },
+      "properties": {
+        "feet": 2333,
+        "meters": 711,
+        "latitude": 54.975539,
+        "longitude": -4.341709,
+        "name": "Cairnsmore of Fleet",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.230483,
+          55.649311
+        ]
+      },
+      "properties": {
+        "feet": 2818,
+        "meters": 859,
+        "latitude": 55.649311,
+        "longitude": -5.230483,
+        "name": "Caisteal Abhail",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.182222,
           55.955278
         ]
@@ -1188,6 +2959,194 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.052794,
+          58.120833
+        ]
+      },
+      "properties": {
+        "feet": 2779,
+        "meters": 847,
+        "latitude": 58.120833,
+        "longitude": -5.052794,
+        "name": "Canisp",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.780051,
+          56.861104
+        ]
+      },
+      "properties": {
+        "feet": 3163,
+        "meters": 964,
+        "latitude": 56.861104,
+        "longitude": -3.780051,
+        "name": "Carn a' Chlamain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.357264,
+          56.908413
+        ]
+      },
+      "properties": {
+        "feet": 3343,
+        "meters": 1019,
+        "latitude": 56.908413,
+        "longitude": -3.357264,
+        "name": "Càrn an Tuirc",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.554281,
+          57.813942
+        ]
+      },
+      "properties": {
+        "feet": 2753,
+        "meters": 839,
+        "latitude": 57.813942,
+        "longitude": -4.554281,
+        "name": "Càrn Chuinneag",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.253385,
+          57.092122
+        ]
+      },
+      "properties": {
+        "feet": 3087,
+        "meters": 941,
+        "latitude": 57.092122,
+        "longitude": -4.253385,
+        "name": "Carn Dearg",
+        "regions": [
+          "United Kingdom, Ireland, & Iceland",
+          "Scottish Highlands"
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.115298,
+          57.287562
+        ]
+      },
+      "properties": {
+        "feet": 3881,
+        "meters": 1183,
+        "latitude": 57.287562,
+        "longitude": -5.115298,
+        "name": "Càrn Eige",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.55952,
+          52.886394
+        ]
+      },
+      "properties": {
+        "feet": 1217,
+        "meters": 371,
+        "latitude": 52.886394,
+        "longitude": -4.55952,
+        "name": "Carn Fadryn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.145747,
+          56.634496
+        ]
+      },
+      "properties": {
+        "feet": 3419,
+        "meters": 1042,
+        "latitude": 56.634496,
+        "longitude": -4.145747,
+        "name": "Càrn Mairg",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.986763,
           56.805272
         ]
@@ -1202,6 +3161,75 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.450933,
+          56.962055
+        ]
+      },
+      "properties": {
+        "feet": 2720,
+        "meters": 829,
+        "latitude": 56.962055,
+        "longitude": -5.450933,
+        "name": "Càrn Mòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.174617,
+          56.911878
+        ]
+      },
+      "properties": {
+        "feet": 3087,
+        "meters": 941,
+        "latitude": 56.911878,
+        "longitude": -4.174617,
+        "name": "Carn na Caim",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.687867,
+          56.839976
+        ]
+      },
+      "properties": {
+        "feet": 3681,
+        "meters": 1122,
+        "latitude": 56.839976,
+        "longitude": -3.687867,
+        "name": "Càrn nan Gabhar",
         "countries": [
           "United Kingdom"
         ],
@@ -1256,6 +3284,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Snowdonia"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.682881,
+          52.986919
+        ]
+      },
+      "properties": {
+        "feet": 2195,
+        "meters": 669,
+        "latitude": 52.986919,
+        "longitude": -3.682881,
+        "name": "Carnedd y Filiast",
         "countries": [
           "United Kingdom"
         ],
@@ -1378,6 +3429,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.66097,
+          56.829947
+        ]
+      },
+      "properties": {
+        "feet": 3432,
+        "meters": 1046,
+        "latitude": 56.829947,
+        "longitude": -4.66097,
+        "name": "Chno Dearg",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.221878,
           55.639539
         ]
@@ -1392,6 +3466,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.209433,
+          57.199382
+        ]
+      },
+      "properties": {
+        "feet": 3212,
+        "meters": 979,
+        "latitude": 57.199382,
+        "longitude": -5.209433,
+        "name": "Ciste Dhubh",
         "countries": [
           "United Kingdom"
         ],
@@ -1514,6 +3611,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.771283,
+          55.372883
+        ]
+      },
+      "properties": {
+        "feet": 1463,
+        "meters": 446,
+        "latitude": 55.372883,
+        "longitude": -5.771283,
+        "name": "Cnoc Moy",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.437133,
           51.884333
         ]
@@ -1527,6 +3647,29 @@
         "regions": [
           "United Kingdom, Ireland, & Iceland"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.359265,
+          55.155221
+        ]
+      },
+      "properties": {
+        "feet": 2671,
+        "meters": 814,
+        "latitude": 55.155221,
+        "longitude": -4.359265,
+        "name": "Corserine",
         "countries": [
           "United Kingdom"
         ],
@@ -1559,6 +3702,190 @@
         ],
         "continent": "Europe",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.200209,
+          53.029161
+        ]
+      },
+      "properties": {
+        "feet": 2408,
+        "meters": 734,
+        "latitude": 53.029161,
+        "longitude": -4.200209,
+        "name": "Craig Cwm Silyn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.582608,
+          51.716336
+        ]
+      },
+      "properties": {
+        "feet": 1969,
+        "meters": 600,
+        "latitude": 51.716336,
+        "longitude": -3.582608,
+        "name": "Craig y Llyn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.82884,
+          58.457289
+        ]
+      },
+      "properties": {
+        "feet": 2628,
+        "meters": 801,
+        "latitude": 58.457289,
+        "longitude": -4.82884,
+        "name": "Cranstackie",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.476192,
+          56.661953
+        ]
+      },
+      "properties": {
+        "feet": 2799,
+        "meters": 853,
+        "latitude": 56.661953,
+        "longitude": -5.476192,
+        "name": "Creach Bheinn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.60224,
+          56.951894
+        ]
+      },
+      "properties": {
+        "feet": 3707,
+        "meters": 1130,
+        "latitude": 56.951894,
+        "longitude": -4.60224,
+        "name": "Creag Mèagaidh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.614161,
+          56.48938
+        ]
+      },
+      "properties": {
+        "feet": 3435,
+        "meters": 1047,
+        "latitude": 56.48938,
+        "longitude": -4.614161,
+        "name": "Creag Mhòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.128822,
+          56.345171
+        ]
+      },
+      "properties": {
+        "feet": 2323,
+        "meters": 708,
+        "latitude": 56.345171,
+        "longitude": -4.128822,
+        "name": "Creag na h-Eararuidh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.04183,
+          56.507057
+        ]
+      },
+      "properties": {
+        "feet": 2913,
+        "meters": 888,
+        "latitude": 56.507057,
+        "longitude": -4.04183,
+        "name": "Creagan na Beinne",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1647,19 +3974,88 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.486707,
-          54.702937
+          -2.486806,
+          54.703194
         ]
       },
       "properties": {
         "feet": 2902,
         "meters": 885,
-        "latitude": 54.702937,
-        "longitude": -2.486707,
+        "latitude": 54.703194,
+        "longitude": -2.486806,
         "name": "Cross Fell",
         "regions": [
           "United Kingdom, Ireland, & Iceland"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.577967,
+          56.355458
+        ]
+      },
+      "properties": {
+        "feet": 3432,
+        "meters": 1046,
+        "latitude": 56.355458,
+        "longitude": -4.577967,
+        "name": "Cruach Ardrain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.151049,
+          58.029261
+        ]
+      },
+      "properties": {
+        "feet": 2523,
+        "meters": 769,
+        "latitude": 58.029261,
+        "longitude": -5.151049,
+        "name": "Cùl Beag",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.116661,
+          58.058119
+        ]
+      },
+      "properties": {
+        "feet": 2785,
+        "meters": 849,
+        "latitude": 58.058119,
+        "longitude": -5.116661,
+        "name": "Cùl Mòr",
         "countries": [
           "United Kingdom"
         ],
@@ -1754,6 +4150,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.808741,
+          56.336623
+        ]
+      },
+      "properties": {
+        "feet": 1329,
+        "meters": 405,
+        "latitude": 56.336623,
+        "longitude": -5.808741,
+        "name": "Druim Fada",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.779647,
+          56.460577
+        ]
+      },
+      "properties": {
+        "feet": 2513,
+        "meters": 766,
+        "latitude": 56.460577,
+        "longitude": -5.779647,
+        "name": "Dùn da Ghaoithe",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.075306,
           53.131199
         ]
@@ -1808,6 +4250,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.263667,
+          55.356349
+        ]
+      },
+      "properties": {
+        "feet": 2270,
+        "meters": 692,
+        "latitude": 55.356349,
+        "longitude": -3.263667,
+        "name": "Ettrick Pen",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.99165,
           54.4971
         ]
@@ -1822,6 +4287,52 @@
           "United Kingdom, Ireland, & Iceland",
           "Lake District"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.903679,
+          58.484524
+        ]
+      },
+      "properties": {
+        "feet": 1709,
+        "meters": 521,
+        "latitude": 58.484524,
+        "longitude": -4.903679,
+        "name": "Farrmheall",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.102852,
+          57.611009
+        ]
+      },
+      "properties": {
+        "feet": 3061,
+        "meters": 933,
+        "latitude": 57.611009,
+        "longitude": -5.102852,
+        "name": "Fionn Bheinn",
         "countries": [
           "United Kingdom"
         ],
@@ -1853,6 +4364,29 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.77475,
+          51.946078
+        ]
+      },
+      "properties": {
+        "feet": 1759,
+        "meters": 536,
+        "latitude": 51.946078,
+        "longitude": -4.77475,
+        "name": "Foel Cwmcerwyn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -1942,6 +4476,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.885614,
+          58.411961
+        ]
+      },
+      "properties": {
+        "feet": 2989,
+        "meters": 911,
+        "latitude": 58.411961,
+        "longitude": -4.885614,
+        "name": "Foinaven",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.255966,
+          57.045018
+        ]
+      },
+      "properties": {
+        "feet": 3015,
+        "meters": 919,
+        "latitude": 57.045018,
+        "longitude": -5.255966,
+        "name": "Gairich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.28411,
+          56.93635
+        ]
+      },
+      "properties": {
+        "feet": 3238,
+        "meters": 987,
+        "latitude": 56.93635,
+        "longitude": -5.28411,
+        "name": "Gaor Bheinn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.425277,
+          56.704644
+        ]
+      },
+      "properties": {
+        "feet": 2904,
+        "meters": 885,
+        "latitude": 56.704644,
+        "longitude": -5.425277,
+        "name": "Garbh Bheinn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.965578,
           53.183408
         ]
@@ -1956,6 +4582,52 @@
           "United Kingdom, Ireland, & Iceland",
           "Snowdonia"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.457097,
+          56.897902
+        ]
+      },
+      "properties": {
+        "feet": 3442,
+        "meters": 1049,
+        "latitude": 56.897902,
+        "longitude": -4.457097,
+        "name": "Geal Charn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.509571,
+          56.837697
+        ]
+      },
+      "properties": {
+        "feet": 3714,
+        "meters": 1132,
+        "latitude": 56.837697,
+        "longitude": -4.509571,
+        "name": "Geal-Chàrn",
         "countries": [
           "United Kingdom"
         ],
@@ -2023,6 +4695,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.558319,
+          56.865896
+        ]
+      },
+      "properties": {
+        "feet": 3448,
+        "meters": 1051,
+        "latitude": 56.865896,
+        "longitude": -3.558319,
+        "name": "Glas Tulaichean",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.237896,
+          57.097024
+        ]
+      },
+      "properties": {
+        "feet": 3396,
+        "meters": 1035,
+        "latitude": 57.097024,
+        "longitude": -5.237896,
+        "name": "Gleouraich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.003315,
           53.105877
         ]
@@ -2064,6 +4782,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Snowdonia"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.191528,
+          55.625972
+        ]
+      },
+      "properties": {
+        "feet": 2867,
+        "meters": 874,
+        "latitude": 55.625972,
+        "longitude": -5.191528,
+        "name": "Goat Fell",
         "countries": [
           "United Kingdom"
         ],
@@ -2212,25 +4953,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.270525,
-          49.960146
+          -5.18937,
+          57.687682
         ]
       },
       "properties": {
-        "feet": 1224,
-        "meters": 373,
-        "latitude": 49.960146,
-        "longitude": -6.270525,
-        "name": "Gun Hill",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Pennine Chain"
-        ],
+        "feet": 2457,
+        "meters": 749,
+        "latitude": 57.687682,
+        "longitude": -5.18937,
+        "name": "Groban",
         "countries": [
           "United Kingdom"
         ],
         "continent": "Europe",
-        "marker-size": "small",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2239,19 +4976,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.046279,
-          53.150768
+          -4.383839,
+          52.994361
         ]
       },
       "properties": {
-        "feet": 1257,
-        "meters": 383,
-        "latitude": 53.150768,
-        "longitude": -2.046279,
-        "name": "Gun",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
+        "feet": 1713,
+        "meters": 522,
+        "latitude": 52.994361,
+        "longitude": -4.383839,
+        "name": "Gyrn Ddu",
         "countries": [
           "United Kingdom"
         ],
@@ -2505,6 +5239,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.282708,
+          54.432839
+        ]
+      },
+      "properties": {
+        "feet": 1998,
+        "meters": 609,
+        "latitude": 54.432839,
+        "longitude": -3.282708,
+        "name": "Illgill Head",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.3975,
           54.165833
         ]
@@ -2584,6 +5341,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.451683,
+          55.062886
+        ]
+      },
+      "properties": {
+        "feet": 2352,
+        "meters": 717,
+        "latitude": 55.062886,
+        "longitude": -4.451683,
+        "name": "Lamachan Hill",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.46365,
+          57.564189
+        ]
+      },
+      "properties": {
+        "feet": 3461,
+        "meters": 1055,
+        "latitude": 57.564189,
+        "longitude": -5.46365,
+        "name": "Liathach",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.0557,
           53.0593
         ]
@@ -2638,25 +5441,113 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.809642,
-          53.349258
+          -3.087158,
+          52.6464
         ]
       },
       "properties": {
-        "feet": 1696,
-        "meters": 517,
-        "latitude": 53.349258,
-        "longitude": -1.809642,
-        "name": "Mam Tor",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Pennine Chain"
-        ],
+        "feet": 1339,
+        "meters": 408,
+        "latitude": 52.6464,
+        "longitude": -3.087158,
+        "name": "Long Mountain",
         "countries": [
           "United Kingdom"
         ],
         "continent": "Europe",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.223805,
+          57.412952
+        ]
+      },
+      "properties": {
+        "feet": 3238,
+        "meters": 987,
+        "latitude": 57.412952,
+        "longitude": -5.223805,
+        "name": "Lurg Mhòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.752643,
+          52.720135
+        ]
+      },
+      "properties": {
+        "feet": 2224,
+        "meters": 678,
+        "latitude": 52.720135,
+        "longitude": -3.752643,
+        "name": "Maesglase",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.111141,
+          57.464616
+        ]
+      },
+      "properties": {
+        "feet": 3304,
+        "meters": 1007,
+        "latitude": 57.464616,
+        "longitude": -5.111141,
+        "name": "Maoile Lunndaidh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.465426,
+          57.491557
+        ]
+      },
+      "properties": {
+        "feet": 3061,
+        "meters": 933,
+        "latitude": 57.491557,
+        "longitude": -5.465426,
+        "name": "Maol Chean-dearg",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2679,6 +5570,213 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.852266,
+          56.612356
+        ]
+      },
+      "properties": {
+        "feet": 3635,
+        "meters": 1108,
+        "latitude": 56.612356,
+        "longitude": -4.852266,
+        "name": "Meall a' Bhùiridh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.448779,
+          56.617361
+        ]
+      },
+      "properties": {
+        "feet": 3058,
+        "meters": 932,
+        "latitude": 56.617361,
+        "longitude": -4.448779,
+        "name": "Meall Buidhe",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.546195,
+          57.031135
+        ]
+      },
+      "properties": {
+        "feet": 3104,
+        "meters": 946,
+        "latitude": 57.031135,
+        "longitude": -5.546195,
+        "name": "Meall Buidhe",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.112708,
+          56.963998
+        ]
+      },
+      "properties": {
+        "feet": 3120,
+        "meters": 951,
+        "latitude": 56.963998,
+        "longitude": -4.112708,
+        "name": "Meall Chuaich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.416793,
+          56.525948
+        ]
+      },
+      "properties": {
+        "feet": 3412,
+        "meters": 1040,
+        "latitude": 56.525948,
+        "longitude": -4.416793,
+        "name": "Meall Ghaordaidh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.546682,
+          56.455851
+        ]
+      },
+      "properties": {
+        "feet": 3146,
+        "meters": 959,
+        "latitude": 56.455851,
+        "longitude": -4.546682,
+        "name": "Meall Glas",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.989483,
+          57.007194
+        ]
+      },
+      "properties": {
+        "feet": 2749,
+        "meters": 838,
+        "latitude": 57.007194,
+        "longitude": -4.989483,
+        "name": "Meall na h-Eilde",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.930816,
+          56.988873
+        ]
+      },
+      "properties": {
+        "feet": 3012,
+        "meters": 918,
+        "latitude": 56.988873,
+        "longitude": -4.930816,
+        "name": "Meall na Teanga",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.301482,
+          56.521794
+        ]
+      },
+      "properties": {
+        "feet": 3425,
+        "meters": 1044,
+        "latitude": 56.521794,
+        "longitude": -4.301482,
+        "name": "Meall nan Tarmachan",
         "countries": [
           "United Kingdom"
         ],
@@ -2802,6 +5900,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.228861,
+          53.009461
+        ]
+      },
+      "properties": {
+        "feet": 1893,
+        "meters": 577,
+        "latitude": 53.009461,
+        "longitude": -3.228861,
+        "name": "Moel y Gamelin",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.573531,
           53.246319
         ]
@@ -2830,6 +5951,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.999744,
+          52.984106
+        ]
+      },
+      "properties": {
+        "feet": 2526,
+        "meters": 770,
+        "latitude": 52.984106,
+        "longitude": -3.999744,
+        "name": "Moelwyn Mawr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.429966,
           56.980724
         ]
@@ -2844,6 +5988,75 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.169658,
+          57.500684
+        ]
+      },
+      "properties": {
+        "feet": 3045,
+        "meters": 928,
+        "latitude": 57.500684,
+        "longitude": -5.169658,
+        "name": "Mòruisg",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.973761,
+          56.969612
+        ]
+      },
+      "properties": {
+        "feet": 3081,
+        "meters": 939,
+        "latitude": 56.969612,
+        "longitude": -2.973761,
+        "name": "Mount Keen",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.271203,
+          57.708883
+        ]
+      },
+      "properties": {
+        "feet": 3330,
+        "meters": 1015,
+        "latitude": 57.708883,
+        "longitude": -5.271203,
+        "name": "Mullach Coire Mhic Fhearchair",
         "countries": [
           "United Kingdom"
         ],
@@ -2883,32 +6096,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.186023,
-          53.03975
-        ]
-      },
-      "properties": {
-        "feet": 2142,
-        "meters": 653,
-        "latitude": 53.03975,
-        "longitude": -4.186023,
-        "name": "Mynydd Tal-y- Mignedd",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.207969,
           54.502506
         ]
@@ -2928,6 +6115,52 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.393279,
+          57.005738
+        ]
+      },
+      "properties": {
+        "feet": 1873,
+        "meters": 571,
+        "latitude": 57.005738,
+        "longitude": -6.393279,
+        "name": "Orval",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.437089,
+          52.420169
+        ]
+      },
+      "properties": {
+        "feet": 1923,
+        "meters": 586,
+        "latitude": 52.420169,
+        "longitude": -3.437089,
+        "name": "Pegwn Mawr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -3175,24 +6408,90 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.235136,
-          54.540801
+          -3.995342,
+          52.841828
         ]
       },
       "properties": {
-        "feet": 2417,
-        "meters": 737,
-        "latitude": 54.540801,
-        "longitude": -3.235136,
-        "name": "Robinson",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland"
-        ],
+        "feet": 2362,
+        "meters": 720,
+        "latitude": 52.841828,
+        "longitude": -3.995342,
+        "name": "Rhinog Fawr",
         "countries": [
           "United Kingdom"
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.801861,
+          52.814694
+        ]
+      },
+      "properties": {
+        "feet": 2408,
+        "meters": 734,
+        "latitude": 52.814694,
+        "longitude": -3.801861,
+        "name": "Rhobell Fawr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680421,
+          56.837617
+        ]
+      },
+      "properties": {
+        "feet": 2894,
+        "meters": 882,
+        "latitude": 56.837617,
+        "longitude": -5.680421,
+        "name": "Rois-bheinn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.445796,
+          60.533995
+        ]
+      },
+      "properties": {
+        "feet": 1476,
+        "meters": 450,
+        "latitude": 60.533995,
+        "longitude": -1.445796,
+        "name": "Ronas Hill",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -3219,6 +6518,52 @@
         ],
         "continent": "Europe",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.429593,
+          57.593874
+        ]
+      },
+      "properties": {
+        "feet": 3314,
+        "meters": 1010,
+        "latitude": 57.593874,
+        "longitude": -5.429593,
+        "name": "Ruadh-stac Mòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.039583,
+          54.819861
+        ]
+      },
+      "properties": {
+        "feet": 2224,
+        "meters": 678,
+        "latitude": 54.819861,
+        "longitude": -7.039583,
+        "name": "Sawel Mountain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -3281,33 +6626,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.292167,
-          55.836177
-        ]
-      },
-      "properties": {
-        "feet": 1899,
-        "meters": 579,
-        "latitude": 55.836177,
-        "longitude": -3.292167,
-        "name": "Scald Law",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Scottish Highlands"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "small",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -4.10339,
           56.6681
         ]
@@ -3322,6 +6640,167 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.495872,
+          56.453456
+        ]
+      },
+      "properties": {
+        "feet": 3022,
+        "meters": 921,
+        "latitude": 56.453456,
+        "longitude": -4.495872,
+        "name": "Sgiath Chùil",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.546637,
+          56.772414
+        ]
+      },
+      "properties": {
+        "feet": 3133,
+        "meters": 955,
+        "latitude": 56.772414,
+        "longitude": -4.546637,
+        "name": "Sgòr Gaibhre",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.860027,
+          57.384079
+        ]
+      },
+      "properties": {
+        "feet": 2684,
+        "meters": 818,
+        "latitude": 57.384079,
+        "longitude": -4.860027,
+        "name": "Sgorr na Dìollaid",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.407608,
+          57.498483
+        ]
+      },
+      "properties": {
+        "feet": 3153,
+        "meters": 961,
+        "latitude": 57.498483,
+        "longitude": -5.407608,
+        "name": "Sgòrr Ruadh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.252506,
+          57.17755
+        ]
+      },
+      "properties": {
+        "feet": 3399,
+        "meters": 1036,
+        "latitude": 57.17755,
+        "longitude": -5.252506,
+        "name": "Sgùrr a' Bhealaich Dheirg",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.189162,
+          57.452362
+        ]
+      },
+      "properties": {
+        "feet": 3455,
+        "meters": 1053,
+        "latitude": 57.452362,
+        "longitude": -5.189162,
+        "name": "Sgùrr a' Chaorachain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.903063,
+          57.443871
+        ]
+      },
+      "properties": {
+        "feet": 3553,
+        "meters": 1083,
+        "latitude": 57.443871,
+        "longitude": -4.903063,
+        "name": "Sgùrr a' Choire Ghlais",
         "countries": [
           "United Kingdom"
         ],
@@ -3389,6 +6868,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.330417,
+          57.105694
+        ]
+      },
+      "properties": {
+        "feet": 3369,
+        "meters": 1027,
+        "latitude": 57.105694,
+        "longitude": -5.330417,
+        "name": "Sgùrr a' Mhaoraich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -6.22393,
           57.2068
         ]
@@ -3403,6 +6905,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.091863,
+          57.691928
+        ]
+      },
+      "properties": {
+        "feet": 3278,
+        "meters": 999,
+        "latitude": 57.691928,
+        "longitude": -5.091863,
+        "name": "Sgùrr Breac",
         "countries": [
           "United Kingdom"
         ],
@@ -3470,6 +6995,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.347789,
+          57.196289
+        ]
+      },
+      "properties": {
+        "feet": 3507,
+        "meters": 1069,
+        "latitude": 57.196289,
+        "longitude": -5.347789,
+        "name": "Sgùrr Fhuaran",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.482639,
+          56.819164
+        ]
+      },
+      "properties": {
+        "feet": 2785,
+        "meters": 849,
+        "latitude": 56.819164,
+        "longitude": -5.482639,
+        "name": "Sgùrr Ghiubhsachain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -6.2241,
           57.2091
         ]
@@ -3484,6 +7055,75 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.572903,
+          57.590959
+        ]
+      },
+      "properties": {
+        "feet": 3235,
+        "meters": 986,
+        "latitude": 57.590959,
+        "longitude": -5.572903,
+        "name": "Sgurr Mhor",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.354328,
+          57.028307
+        ]
+      },
+      "properties": {
+        "feet": 3291,
+        "meters": 1003,
+        "latitude": 57.028307,
+        "longitude": -5.354328,
+        "name": "Sgùrr Mòr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.016904,
+          57.700272
+        ]
+      },
+      "properties": {
+        "feet": 3642,
+        "meters": 1110,
+        "latitude": 57.700272,
+        "longitude": -5.016904,
+        "name": "Sgùrr Mòr",
         "countries": [
           "United Kingdom"
         ],
@@ -3551,6 +7191,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.080199,
+          56.619657
+        ]
+      },
+      "properties": {
+        "feet": 3261,
+        "meters": 994,
+        "latitude": 56.619657,
+        "longitude": -5.080199,
+        "name": "Sgurr na h-Ulaidh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.059865,
+          57.36945
+        ]
+      },
+      "properties": {
+        "feet": 3776,
+        "meters": 1151,
+        "latitude": 57.36945,
+        "longitude": -5.059865,
+        "name": "Sgùrr na Lapaich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.2231,
           57.2559
         ]
@@ -3565,6 +7251,52 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.095824,
+          57.177483
+        ]
+      },
+      "properties": {
+        "feet": 3638,
+        "meters": 1109,
+        "latitude": 57.177483,
+        "longitude": -5.095824,
+        "name": "Sgùrr nan Conbhairean",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.422497,
+          57.088081
+        ]
+      },
+      "properties": {
+        "feet": 2946,
+        "meters": 898,
+        "latitude": 57.088081,
+        "longitude": -5.422497,
+        "name": "Sgùrr nan Eugallt",
         "countries": [
           "United Kingdom"
         ],
@@ -3619,6 +7351,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.389346,
+          56.936917
+        ]
+      },
+      "properties": {
+        "feet": 3159,
+        "meters": 963,
+        "latitude": 56.936917,
+        "longitude": -5.389346,
+        "name": "Sgùrr Thuilm",
         "countries": [
           "United Kingdom"
         ],
@@ -3713,33 +7468,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.980061,
-          54.141981
-        ]
-      },
-      "properties": {
-        "feet": 2451,
-        "meters": 747,
-        "latitude": 54.141981,
-        "longitude": -5.980061,
-        "name": "Slieve Binnian",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Mourne Mountains"
-        ],
-        "countries": [
-          "United Kingdom"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -5.93867,
           54.1889
         ]
@@ -3759,6 +7487,29 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.973533,
+          54.33995
+        ]
+      },
+      "properties": {
+        "feet": 1752,
+        "meters": 534,
+        "latitude": 54.33995,
+        "longitude": -5.973533,
+        "name": "Slieve Croob",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -3848,6 +7599,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.346433,
+          57.665661
+        ]
+      },
+      "properties": {
+        "feet": 3219,
+        "meters": 981,
+        "latitude": 57.665661,
+        "longitude": -5.346433,
+        "name": "Slioch",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.0746,
           53.0689
         ]
@@ -3875,6 +7649,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.928886,
+          57.007701
+        ]
+      },
+      "properties": {
+        "feet": 3074,
+        "meters": 937,
+        "latitude": 57.007701,
+        "longitude": -4.928886,
+        "name": "Sròn a' Choire Ghairbh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.207283,
           58.044139
         ]
@@ -3889,6 +7686,190 @@
           "United Kingdom, Ireland, & Iceland",
           "Scottish Highlands"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.935139,
+          52.582083
+        ]
+      },
+      "properties": {
+        "feet": 1759,
+        "meters": 536,
+        "latitude": 52.582083,
+        "longitude": -2.935139,
+        "name": "Stiperstones",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.535892,
+          56.370856
+        ]
+      },
+      "properties": {
+        "feet": 3822,
+        "meters": 1165,
+        "latitude": 56.370856,
+        "longitude": -4.535892,
+        "name": "Stob Binnein",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.849763,
+          56.823925
+        ]
+      },
+      "properties": {
+        "feet": 3862,
+        "meters": 1177,
+        "latitude": 56.823925,
+        "longitude": -4.849763,
+        "name": "Stob Choire Claurigh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.979948,
+          56.554764
+        ]
+      },
+      "properties": {
+        "feet": 3425,
+        "meters": 1044,
+        "latitude": 56.554764,
+        "longitude": -4.979948,
+        "name": "Stob Coir' an Albannaich",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.773849,
+          56.81806
+        ]
+      },
+      "properties": {
+        "feet": 3658,
+        "meters": 1115,
+        "latitude": 56.81806,
+        "longitude": -4.773849,
+        "name": "Stob Coire Easain",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.97118,
+          56.637741
+        ]
+      },
+      "properties": {
+        "feet": 3143,
+        "meters": 958,
+        "latitude": 56.637741,
+        "longitude": -4.97118,
+        "name": "Stob Dubh",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.882086,
+          56.568161
+        ]
+      },
+      "properties": {
+        "feet": 3576,
+        "meters": 1090,
+        "latitude": 56.568161,
+        "longitude": -4.882086,
+        "name": "Stob Ghabhar",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.470741,
+          56.570768
+        ]
+      },
+      "properties": {
+        "feet": 3150,
+        "meters": 960,
+        "latitude": 56.570768,
+        "longitude": -4.470741,
+        "name": "Stuchd an Lochain",
         "countries": [
           "United Kingdom"
         ],
@@ -3982,6 +7963,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.907065,
+          52.635536
+        ]
+      },
+      "properties": {
+        "feet": 2188,
+        "meters": 667,
+        "latitude": 52.635536,
+        "longitude": -3.907065,
+        "name": "Tarren y Gesail",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.829581,
           56.187189
         ]
@@ -4026,6 +8030,29 @@
         ],
         "countries": [
           "United Kingdom",
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.513336,
+          54.367836
+        ]
+      },
+      "properties": {
+        "feet": 2218,
+        "meters": 676,
+        "latitude": 54.367836,
+        "longitude": -2.513336,
+        "name": "The Calf",
+        "countries": [
           "United Kingdom"
         ],
         "continent": "Europe",
@@ -4172,6 +8199,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.417082,
+          57.161978
+        ]
+      },
+      "properties": {
+        "feet": 3317,
+        "meters": 1011,
+        "latitude": 57.161978,
+        "longitude": -5.417082,
+        "name": "The Saddle",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.183218,
+          57.507245
+        ]
+      },
+      "properties": {
+        "feet": 2359,
+        "meters": 719,
+        "latitude": 57.507245,
+        "longitude": -6.183218,
+        "name": "The Storr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.662881,
           55.591939
         ]
@@ -4226,6 +8299,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.15542,
+          55.045972
+        ]
+      },
+      "properties": {
+        "feet": 1808,
+        "meters": 551,
+        "latitude": 55.045972,
+        "longitude": -6.15542,
+        "name": "Trostan",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.99693,
           53.1158
         ]
@@ -4240,6 +8336,75 @@
           "United Kingdom, Ireland, & Iceland",
           "Snowdonia"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.709709,
+          51.884531
+        ]
+      },
+      "properties": {
+        "feet": 2631,
+        "meters": 802,
+        "latitude": 51.884531,
+        "longitude": -3.709709,
+        "name": "Twr y Fan Foel",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6241,
+          54.022819
+        ]
+      },
+      "properties": {
+        "feet": 1841,
+        "meters": 561,
+        "latitude": 54.022819,
+        "longitude": -2.6241,
+        "name": "Ward's Stone",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.143051,
+          51.962929
+        ]
+      },
+      "properties": {
+        "feet": 2661,
+        "meters": 811,
+        "latitude": 51.962929,
+        "longitude": -3.143051,
+        "name": "Waun Fach",
         "countries": [
           "United Kingdom"
         ],
@@ -4305,20 +8470,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.000942,
-          55.677515
+          -3.323773,
+          55.422717
         ]
       },
       "properties": {
-        "feet": 2162,
-        "meters": 659,
-        "latitude": 55.677515,
-        "longitude": -3.000942,
-        "name": "Windlestraw Law",
-        "regions": [
-          "United Kingdom, Ireland, & Iceland",
-          "Scottish Highlands"
+        "feet": 2694,
+        "meters": 821,
+        "latitude": 55.422717,
+        "longitude": -3.323773,
+        "name": "White Coomb",
+        "countries": [
+          "United Kingdom"
         ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.374258,
+          54.38425
+        ]
+      },
+      "properties": {
+        "feet": 2323,
+        "meters": 708,
+        "latitude": 54.38425,
+        "longitude": -2.374258,
+        "name": "Wild Boar Fell",
         "countries": [
           "United Kingdom"
         ],
@@ -4358,6 +8542,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.92498,
+          52.789039
+        ]
+      },
+      "properties": {
+        "feet": 2064,
+        "meters": 629,
+        "latitude": 52.789039,
+        "longitude": -3.92498,
+        "name": "Y Garn",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.0464,
           53.1152
         ]
@@ -4372,6 +8579,29 @@
           "United Kingdom, Ireland, & Iceland",
           "Snowdonia"
         ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.987769,
+          52.812989
+        ]
+      },
+      "properties": {
+        "feet": 2480,
+        "meters": 756,
+        "latitude": 52.812989,
+        "longitude": -3.987769,
+        "name": "Y Llethr",
         "countries": [
           "United Kingdom"
         ],
@@ -4465,6 +8695,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.436669,
+          52.975036
+        ]
+      },
+      "properties": {
+        "feet": 1841,
+        "meters": 561,
+        "latitude": 52.975036,
+        "longitude": -4.436669,
+        "name": "Yr Eifl",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.985767,
           53.16689
         ]
@@ -4484,6 +8737,29 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.972344,
+          51.85908
+        ]
+      },
+      "properties": {
+        "feet": 1594,
+        "meters": 486,
+        "latitude": 51.85908,
+        "longitude": -2.972344,
+        "name": "Ysgyryd Fawr",
+        "countries": [
+          "United Kingdom"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     }

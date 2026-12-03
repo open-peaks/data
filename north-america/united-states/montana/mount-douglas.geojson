@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -110.139861,
+      45.306839
+    ]
+  },
+  "properties": {
+    "feet": 11286,
+    "meters": 3440,
+    "latitude": 45.306839,
+    "longitude": -110.139861,
+    "name": "Mount Douglas",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

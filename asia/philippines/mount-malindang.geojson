@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      123.63625,
+      8.217083
+    ]
+  },
+  "properties": {
+    "feet": 7881,
+    "meters": 2402,
+    "latitude": 8.217083,
+    "longitude": 123.63625,
+    "name": "Mount Malindang",
+    "countries": [
+      "Philippines"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

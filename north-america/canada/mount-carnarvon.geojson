@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.589028,
+      51.470417
+    ]
+  },
+  "properties": {
+    "feet": 9993,
+    "meters": 3046,
+    "latitude": 51.470417,
+    "longitude": -116.589028,
+    "name": "Mount Carnarvon",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

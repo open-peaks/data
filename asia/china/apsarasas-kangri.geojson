@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      77.149306,
+      35.539306
+    ]
+  },
+  "properties": {
+    "feet": 23770,
+    "meters": 7245,
+    "latitude": 35.539306,
+    "longitude": 77.149306,
+    "name": "Apsarasas Kangri",
+    "countries": [
+      "India",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

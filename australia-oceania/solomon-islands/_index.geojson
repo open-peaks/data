@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          157.076528,
+          -7.951528
+        ]
+      },
+      "properties": {
+        "feet": 5801,
+        "meters": 1768,
+        "latitude": -7.951528,
+        "longitude": 157.076528,
+        "name": "Mount Veve",
+        "countries": [
+          "Solomon Islands"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           160.06219,
           -9.70359
         ]

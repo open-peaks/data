@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.35985,
+      47.404539
+    ]
+  },
+  "properties": {
+    "feet": 5344,
+    "meters": 1629,
+    "latitude": 47.404539,
+    "longitude": 15.35985,
+    "name": "Rennfeld",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

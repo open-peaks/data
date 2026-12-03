@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      117.102917,
+      36.257083
+    ]
+  },
+  "properties": {
+    "feet": 5069,
+    "meters": 1545,
+    "latitude": 36.257083,
+    "longitude": 117.102917,
+    "name": "Mount Tai",
+    "countries": [
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

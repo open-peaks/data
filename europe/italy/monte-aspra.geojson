@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.894428,
+      42.634239
+    ]
+  },
+  "properties": {
+    "feet": 5486,
+    "meters": 1672,
+    "latitude": 42.634239,
+    "longitude": 12.894428,
+    "name": "Monte Aspra",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

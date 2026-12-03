@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.22125,
+      50.114583
+    ]
+  },
+  "properties": {
+    "feet": 7260,
+    "meters": 2213,
+    "latitude": 50.114583,
+    "longitude": -123.22125,
+    "name": "Brandywine Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.13808,
+      61.723982
+    ]
+  },
+  "properties": {
+    "feet": 3888,
+    "meters": 1185,
+    "latitude": 61.723982,
+    "longitude": 12.13808,
+    "name": "Østrehogna",
+    "countries": [
+      "Sweden",
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

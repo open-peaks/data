@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.51403,
+      47.566085
+    ]
+  },
+  "properties": {
+    "feet": 5039,
+    "meters": 1536,
+    "latitude": 47.566085,
+    "longitude": 10.51403,
+    "name": "Kienberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

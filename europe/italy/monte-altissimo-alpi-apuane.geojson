@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.234705,
+      44.052635
+    ]
+  },
+  "properties": {
+    "feet": 5213,
+    "meters": 1589,
+    "latitude": 44.052635,
+    "longitude": 10.234705,
+    "name": "Monte Altissimo (Alpi Apuane)",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

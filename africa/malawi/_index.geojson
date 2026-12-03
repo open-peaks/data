@@ -6,6 +6,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          33.352261,
+          -9.952829
+        ]
+      },
+      "properties": {
+        "feet": 7674,
+        "meters": 2339,
+        "latitude": -9.952829,
+        "longitude": 33.352261,
+        "name": "Mafinga Central",
+        "countries": [
+          "Malawi",
+          "Zambia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.605106,
           -15.946283
         ]

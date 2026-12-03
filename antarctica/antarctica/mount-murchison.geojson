@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      166.301483,
+      -73.421131
+    ]
+  },
+  "properties": {
+    "feet": 11483,
+    "meters": 3500,
+    "latitude": -73.421131,
+    "longitude": 166.301483,
+    "name": "Mount Murchison",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

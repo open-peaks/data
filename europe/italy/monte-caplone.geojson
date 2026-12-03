@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.641528,
+      45.802361
+    ]
+  },
+  "properties": {
+    "feet": 6483,
+    "meters": 1976,
+    "latitude": 45.802361,
+    "longitude": 10.641528,
+    "name": "Monte Caplone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

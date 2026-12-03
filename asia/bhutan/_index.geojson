@@ -90,6 +90,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          90.074583,
+          28.156528
+        ]
+      },
+      "properties": {
+        "feet": 23688,
+        "meters": 7220,
+        "latitude": 28.156528,
+        "longitude": 90.074583,
+        "name": "Kangphu Kang",
+        "countries": [
+          "Bhutan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           90.615139,
           28.227083
         ]
@@ -106,6 +130,76 @@
         ],
         "countries": [
           "Bhutan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.942639,
+          28.172023
+        ]
+      },
+      "properties": {
+        "feet": 23373,
+        "meters": 7124,
+        "latitude": 28.172023,
+        "longitude": 89.942639,
+        "name": "Teri Kang",
+        "countries": [
+          "Bhutan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.858736,
+          28.108306
+        ]
+      },
+      "properties": {
+        "feet": 21263,
+        "meters": 6481,
+        "latitude": 28.108306,
+        "longitude": 89.858736,
+        "name": "Tsenda Kang",
+        "countries": [
+          "Bhutan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.182714,
+          28.164455
+        ]
+      },
+      "properties": {
+        "feet": 23120,
+        "meters": 7047,
+        "latitude": 28.164455,
+        "longitude": 90.182714,
+        "name": "Zongophu Kang",
+        "countries": [
+          "Bhutan",
+          "China"
         ],
         "continent": "Asia",
         "marker-size": "large",

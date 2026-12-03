@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.947249,
+      42.48224
+    ]
+  },
+  "properties": {
+    "feet": 4124,
+    "meters": 1257,
+    "latitude": 42.48224,
+    "longitude": 2.947249,
+    "name": "Puig Neulós",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.799306,
+      45.873472
+    ]
+  },
+  "properties": {
+    "feet": 5827,
+    "meters": 1776,
+    "latitude": 45.873472,
+    "longitude": 11.799306,
+    "name": "Mount Grappa",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

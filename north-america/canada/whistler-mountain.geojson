@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.957083,
+      50.059306
+    ]
+  },
+  "properties": {
+    "feet": 7156,
+    "meters": 2181,
+    "latitude": 50.059306,
+    "longitude": -122.957083,
+    "name": "Whistler Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.082189,
+      42.427897
+    ]
+  },
+  "properties": {
+    "feet": 2474,
+    "meters": 754,
+    "latitude": 42.427897,
+    "longitude": 3.082189,
+    "name": "Puig d'en Jordà",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

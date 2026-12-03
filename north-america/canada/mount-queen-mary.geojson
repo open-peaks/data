@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -139.725417,
+      60.632639
+    ]
+  },
+  "properties": {
+    "feet": 12887,
+    "meters": 3928,
+    "latitude": 60.632639,
+    "longitude": -139.725417,
+    "name": "Mount Queen Mary",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

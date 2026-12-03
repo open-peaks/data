@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.862594,
+      44.499772
+    ]
+  },
+  "properties": {
+    "feet": 10476,
+    "meters": 3193,
+    "latitude": 44.499772,
+    "longitude": 6.862594,
+    "name": "Rocca Blancia",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

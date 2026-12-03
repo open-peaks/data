@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.529828,
+      82.011006
+    ]
+  },
+  "properties": {
+    "feet": 8202,
+    "meters": 2500,
+    "latitude": 82.011006,
+    "longitude": -74.529828,
+    "name": "Mount Whisler",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

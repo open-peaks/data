@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.485139,
+          18.592083
+        ]
+      },
+      "properties": {
+        "feet": 8415,
+        "meters": 2565,
+        "latitude": 18.592083,
+        "longitude": 98.485139,
+        "name": "Doi Inthanon",
+        "countries": [
+          "Thailand"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.729306,
+          8.494306
+        ]
+      },
+      "properties": {
+        "feet": 5840,
+        "meters": 1780,
+        "latitude": 8.494306,
+        "longitude": 99.729306,
+        "name": "Khao Luang",
+        "countries": [
+          "Thailand"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.251334,
+      45.891906
+    ]
+  },
+  "properties": {
+    "feet": 12205,
+    "meters": 3720,
+    "latitude": 45.891906,
+    "longitude": 7.251334,
+    "name": "Mont Vélan",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

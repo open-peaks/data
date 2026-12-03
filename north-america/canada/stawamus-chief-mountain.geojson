@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.135139,
+      49.685728
+    ]
+  },
+  "properties": {
+    "feet": 2303,
+    "meters": 702,
+    "latitude": 49.685728,
+    "longitude": -123.135139,
+    "name": "Stawamus Chief Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

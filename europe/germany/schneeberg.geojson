@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.853557,
+      50.052326
+    ]
+  },
+  "properties": {
+    "feet": 3448,
+    "meters": 1051,
+    "latitude": 50.052326,
+    "longitude": 11.853557,
+    "name": "Schneeberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

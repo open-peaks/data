@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.567639,
+      50.777083
+    ]
+  },
+  "properties": {
+    "feet": 4954,
+    "meters": 1510,
+    "latitude": 50.777083,
+    "longitude": 15.567639,
+    "name": "Wielki Szyszak",
+    "countries": [
+      "Czech Republic",
+      "Poland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      79.567917,
+      30.950972
+    ]
+  },
+  "properties": {
+    "feet": 23760,
+    "meters": 7242,
+    "latitude": 30.950972,
+    "longitude": 79.567917,
+    "name": "Mukut Parbat",
+    "countries": [
+      "China",
+      "India"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

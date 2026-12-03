@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.455417,
+          43.915972
+        ]
+      },
+      "properties": {
+        "feet": 1834,
+        "meters": 559,
+        "latitude": 43.915972,
+        "longitude": 12.455417,
+        "name": "Monte Carlo",
+        "countries": [
+          "San Marino"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

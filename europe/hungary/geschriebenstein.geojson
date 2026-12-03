@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      16.432723,
+      47.352669
+    ]
+  },
+  "properties": {
+    "feet": 2900,
+    "meters": 884,
+    "latitude": 47.352669,
+    "longitude": 16.432723,
+    "name": "Geschriebenstein",
+    "countries": [
+      "Austria",
+      "Hungary"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

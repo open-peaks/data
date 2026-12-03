@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.926528,
+          8.145694
+        ]
+      },
+      "properties": {
+        "feet": 4724,
+        "meters": 1440,
+        "latitude": 8.145694,
+        "longitude": -9.926528,
+        "name": "Mount Wuteve",
+        "countries": [
+          "Liberia"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

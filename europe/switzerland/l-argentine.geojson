@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.132923,
+      46.273654
+    ]
+  },
+  "properties": {
+    "feet": 7946,
+    "meters": 2422,
+    "latitude": 46.273654,
+    "longitude": 7.132923,
+    "name": "L'Argentine",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

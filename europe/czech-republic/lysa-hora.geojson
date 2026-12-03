@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      18.447361,
+      49.54625
+    ]
+  },
   "properties": {
     "feet": 4344,
     "meters": 1324,
+    "latitude": 49.54625,
+    "longitude": 18.447361,
     "name": "Lysa Hora",
     "countries": [
       "Czech Republic"

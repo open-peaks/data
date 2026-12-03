@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      90.907639,
+      45.202361
+    ]
+  },
+  "properties": {
+    "feet": 10876,
+    "meters": 3315,
+    "latitude": 45.202361,
+    "longitude": 90.907639,
+    "name": "Dunheger",
+    "countries": [
+      "Mongolia",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

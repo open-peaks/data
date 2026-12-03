@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -66.591806,
+      18.172361
+    ]
+  },
+  "properties": {
+    "feet": 4390,
+    "meters": 1338,
+    "latitude": 18.172361,
+    "longitude": -66.591806,
+    "name": "Cerro de Punta",
+    "countries": [
+      "Puerto Rico",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

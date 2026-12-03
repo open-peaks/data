@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          164.774306,
+          -67.434861
+        ]
+      },
+      "properties": {
+        "feet": 5594,
+        "meters": 1705,
+        "latitude": -67.434861,
+        "longitude": 164.774306,
+        "name": "Brown Peak",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.559617,
+          -64.85125
+        ]
+      },
+      "properties": {
+        "feet": 1690,
+        "meters": 515,
+        "latitude": -64.85125,
+        "longitude": -63.559617,
+        "name": "Doumer Hill",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -128.55458,
+          -85.704583
+        ]
+      },
+      "properties": {
+        "feet": 12927,
+        "meters": 3940,
+        "latitude": -85.704583,
+        "longitude": -128.55458,
+        "name": "Faure Peak",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.2608,
           -72.11234
         ]
@@ -87,6 +156,144 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -59.682917,
+          -62.534861
+        ]
+      },
+      "properties": {
+        "feet": 2034,
+        "meters": 620,
+        "latitude": -62.534861,
+        "longitude": -59.682917,
+        "name": "Momchil Peak",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.36625,
+          -78.232639
+        ]
+      },
+      "properties": {
+        "feet": 3412,
+        "meters": 1040,
+        "latitude": -78.232639,
+        "longitude": 166.36625,
+        "name": "Mount Aurora",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.380413,
+          -72.944583
+        ]
+      },
+      "properties": {
+        "feet": 6644,
+        "meters": 2025,
+        "latitude": -72.944583,
+        "longitude": 169.380413,
+        "name": "Mount Brewster",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.550139,
+          -74.422117
+        ]
+      },
+      "properties": {
+        "feet": 1713,
+        "meters": 522,
+        "latitude": -74.422117,
+        "longitude": -132.550139,
+        "name": "Mount Colburn",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.016528,
+          -78.372361
+        ]
+      },
+      "properties": {
+        "feet": 8796,
+        "meters": 2681,
+        "latitude": -78.372361,
+        "longitude": 165.016528,
+        "name": "Mount Discovery",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.377583,
+          -83.895417
+        ]
+      },
+      "properties": {
+        "feet": 14698,
+        "meters": 4480,
+        "latitude": -83.895417,
+        "longitude": 168.377583,
+        "name": "Mount Elizabeth",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           54.15,
           -66.667
         ]
@@ -141,6 +348,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.699583,
+          -76.800139
+        ]
+      },
+      "properties": {
+        "feet": 11988,
+        "meters": 3654,
+        "latitude": -76.800139,
+        "longitude": -117.699583,
+        "name": "Mount Frakes",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -63.438472,
           -64.624305
         ]
@@ -160,6 +390,98 @@
         ],
         "continent": "Antarctica",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.62125,
+          -64.215139
+        ]
+      },
+      "properties": {
+        "feet": 5348,
+        "meters": 1630,
+        "latitude": -64.215139,
+        "longitude": -57.62125,
+        "name": "Mount Haddington",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.529028,
+          -72.198194
+        ]
+      },
+      "properties": {
+        "feet": 10942,
+        "meters": 3335,
+        "latitude": -72.198194,
+        "longitude": 169.529028,
+        "name": "Mount Herschel",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          162.71875,
+          -78.092639
+        ]
+      },
+      "properties": {
+        "feet": 12582,
+        "meters": 3835,
+        "latitude": -78.092639,
+        "longitude": 162.71875,
+        "name": "Mount Hooker",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.338472,
+          -84.55375
+        ]
+      },
+      "properties": {
+        "feet": 13878,
+        "meters": 4230,
+        "latitude": -84.55375,
+        "longitude": 175.338472,
+        "name": "Mount Kaplan",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -194,6 +516,374 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          162.688194,
+          -78.060417
+        ]
+      },
+      "properties": {
+        "feet": 13205,
+        "meters": 4025,
+        "latitude": -78.060417,
+        "longitude": 162.688194,
+        "name": "Mount Lister",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.177087,
+          -84.519031
+        ]
+      },
+      "properties": {
+        "feet": 11909,
+        "meters": 3630,
+        "latitude": -84.519031,
+        "longitude": 173.177087,
+        "name": "Mount Macdonald",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          157.438472,
+          -80.21625
+        ]
+      },
+      "properties": {
+        "feet": 11450,
+        "meters": 3490,
+        "latitude": -80.21625,
+        "longitude": 157.438472,
+        "name": "Mount McClintock",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.750417,
+          -71.786802
+        ]
+      },
+      "properties": {
+        "feet": 13665,
+        "meters": 4165,
+        "latitude": -71.786802,
+        "longitude": 168.750417,
+        "name": "Mount Minto",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163.530413,
+          -78.500698
+        ]
+      },
+      "properties": {
+        "feet": 8940,
+        "meters": 2725,
+        "latitude": -78.500698,
+        "longitude": 163.530413,
+        "name": "Mount Morning",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.301483,
+          -73.421131
+        ]
+      },
+      "properties": {
+        "feet": 11483,
+        "meters": 3500,
+        "latitude": -73.421131,
+        "longitude": 166.301483,
+        "name": "Mount Murchison",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.478439,
+          -60.581217
+        ]
+      },
+      "properties": {
+        "feet": 4150,
+        "meters": 1265,
+        "latitude": -60.581217,
+        "longitude": -45.478439,
+        "name": "Mount Nivea",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.838139,
+          -74.455972
+        ]
+      },
+      "properties": {
+        "feet": 1673,
+        "meters": 510,
+        "latitude": -74.455972,
+        "longitude": -131.838139,
+        "name": "Mount Obiglio",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.860626,
+          -68.966037
+        ]
+      },
+      "properties": {
+        "feet": 9186,
+        "meters": 2800,
+        "latitude": -68.966037,
+        "longitude": -70.860626,
+        "name": "Mount Paris",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.406286,
+          -64.259521
+        ]
+      },
+      "properties": {
+        "feet": 8268,
+        "meters": 2520,
+        "latitude": -64.259521,
+        "longitude": -62.406286,
+        "name": "Mount Parry",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.552917,
+          -71.917917
+        ]
+      },
+      "properties": {
+        "feet": 12201,
+        "meters": 3719,
+        "latitude": -71.917917,
+        "longitude": 169.552917,
+        "name": "Mount Sabine",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.060341,
+          -65.15783
+        ]
+      },
+      "properties": {
+        "feet": 2887,
+        "meters": 880,
+        "latitude": -65.15783,
+        "longitude": -64.060341,
+        "name": "Mount Scott",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.724583,
+          -78.463472
+        ]
+      },
+      "properties": {
+        "feet": 15292,
+        "meters": 4661,
+        "latitude": -78.463472,
+        "longitude": -85.724583,
+        "name": "Mount Shinn",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.100694,
+          -77.039583
+        ]
+      },
+      "properties": {
+        "feet": 13717,
+        "meters": 4181,
+        "latitude": -77.039583,
+        "longitude": -126.100694,
+        "name": "Mount Sidley",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.712917,
+          -69.822639
+        ]
+      },
+      "properties": {
+        "feet": 9800,
+        "meters": 2987,
+        "latitude": -69.822639,
+        "longitude": -69.712917,
+        "name": "Mount Stephenson",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.692639,
+          -73.060972
+        ]
+      },
+      "properties": {
+        "feet": 11991,
+        "meters": 3655,
+        "latitude": -73.060972,
+        "longitude": 165.692639,
+        "name": "Mount Supernal",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -57.122678,
           -63.429507
         ]
@@ -213,6 +903,75 @@
         ],
         "continent": "Antarctica",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.534861,
+          -77.51625
+        ]
+      },
+      "properties": {
+        "feet": 10597,
+        "meters": 3230,
+        "latitude": -77.51625,
+        "longitude": 168.534861,
+        "name": "Mount Terror",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.059061,
+          -63.261839
+        ]
+      },
+      "properties": {
+        "feet": 2795,
+        "meters": 852,
+        "latitude": -63.261839,
+        "longitude": -56.059061,
+        "name": "Mount Tholus",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.865694,
+          -78.409306
+        ]
+      },
+      "properties": {
+        "feet": 15919,
+        "meters": 4852,
+        "latitude": -78.409306,
+        "longitude": -85.865694,
+        "name": "Mount Tyree",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -275,6 +1034,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -55.792639,
+          -63.581806
+        ]
+      },
+      "properties": {
+        "feet": 1158,
+        "meters": 353,
+        "latitude": -63.581806,
+        "longitude": -55.792639,
+        "name": "Paulet Island",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.67864,
           -71.87955
         ]
@@ -290,6 +1072,52 @@
         ],
         "countries": [
           "Antarctica",
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.814583,
+          -75.797361
+        ]
+      },
+      "properties": {
+        "feet": 11795,
+        "meters": 3595,
+        "latitude": -75.797361,
+        "longitude": -115.814583,
+        "name": "Toney Mountain",
+        "countries": [
+          "Antarctica"
+        ],
+        "continent": "Antarctica",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.847361,
+          -72.625417
+        ]
+      },
+      "properties": {
+        "feet": 6965,
+        "meters": 2123,
+        "latitude": -72.625417,
+        "longitude": -3.847361,
+        "name": "Veten Mountain",
+        "countries": [
           "Antarctica"
         ],
         "continent": "Antarctica",

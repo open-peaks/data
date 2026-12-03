@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.380417,
+      45.830972
+    ]
+  },
+  "properties": {
+    "feet": 3025,
+    "meters": 922,
+    "latitude": 45.830972,
+    "longitude": 9.380417,
+    "name": "Monte Barro",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

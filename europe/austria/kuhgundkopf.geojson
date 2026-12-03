@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.431361,
+      47.503639
+    ]
+  },
+  "properties": {
+    "feet": 6260,
+    "meters": 1908,
+    "latitude": 47.503639,
+    "longitude": 10.431361,
+    "name": "Kühgundkopf",
+    "countries": [
+      "Austria",
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

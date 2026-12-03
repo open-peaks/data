@@ -27,6 +27,52 @@
         "marker-size": "medium",
         "marker-symbol": "triangle"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.712361,
+          -16.479028
+        ]
+      },
+      "properties": {
+        "feet": 6739,
+        "meters": 2054,
+        "latitude": -16.479028,
+        "longitude": 35.712361,
+        "name": "Mount Chiperone",
+        "countries": [
+          "Mozambique"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.02875,
+          -15.375417
+        ]
+      },
+      "properties": {
+        "feet": 7936,
+        "meters": 2419,
+        "latitude": -15.375417,
+        "longitude": 37.02875,
+        "name": "Mount Namuli",
+        "countries": [
+          "Mozambique"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

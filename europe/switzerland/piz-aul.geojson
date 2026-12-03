@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.124639,
+      46.622944
+    ]
+  },
+  "properties": {
+    "feet": 10240,
+    "meters": 3121,
+    "latitude": 46.622944,
+    "longitude": 9.124639,
+    "name": "Piz Aul",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

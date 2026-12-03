@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.234433,
+      46.486675
+    ]
+  },
+  "properties": {
+    "feet": 5062,
+    "meters": 1543,
+    "latitude": 46.486675,
+    "longitude": 15.234433,
+    "name": "Black Peak",
+    "countries": [
+      "Slovenia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

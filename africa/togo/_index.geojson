@@ -6,6 +6,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.60334,
+          7.026564
+        ]
+      },
+      "properties": {
+        "feet": 2976,
+        "meters": 907,
+        "latitude": 7.026564,
+        "longitude": 0.60334,
+        "name": "Leklata",
+        "countries": [
+          "Togo",
+          "Ghana"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.754601,
           6.870536
         ]
@@ -19,6 +43,52 @@
         "regions": [
           "West Africa Mountains"
         ],
+        "countries": [
+          "Togo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.016561,
+          10.670417
+        ]
+      },
+      "properties": {
+        "feet": 1598,
+        "meters": 487,
+        "latitude": 10.670417,
+        "longitude": 0.016561,
+        "name": "Mont Bikoro",
+        "countries": [
+          "Togo"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.802917,
+          7.330939
+        ]
+      },
+      "properties": {
+        "feet": 2799,
+        "meters": 853,
+        "latitude": 7.330939,
+        "longitude": 0.802917,
+        "name": "Mont Essi",
         "countries": [
           "Togo"
         ],

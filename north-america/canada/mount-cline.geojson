@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.68375,
+      52.069583
+    ]
+  },
+  "properties": {
+    "feet": 11027,
+    "meters": 3361,
+    "latitude": 52.069583,
+    "longitude": -116.68375,
+    "name": "Mount Cline",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

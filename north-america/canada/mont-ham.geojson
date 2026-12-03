@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.633939,
+      45.791317
+    ]
+  },
+  "properties": {
+    "feet": 2339,
+    "meters": 713,
+    "latitude": 45.791317,
+    "longitude": -71.633939,
+    "name": "Mont Ham",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

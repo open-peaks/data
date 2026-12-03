@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.488194,
+      46.367083
+    ]
+  },
+  "properties": {
+    "feet": 10194,
+    "meters": 3107,
+    "latitude": 46.367083,
+    "longitude": 9.488194,
+    "name": "Pizz Gallagiun",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

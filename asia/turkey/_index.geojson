@@ -62,6 +62,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.180791,
+          36.530181
+        ]
+      },
+      "properties": {
+        "feet": 6460,
+        "meters": 1969,
+        "latitude": 36.530181,
+        "longitude": 29.180791,
+        "name": "Babadağ",
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.15,
           40.5667
         ]
@@ -360,6 +383,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.969372,
+          35.952183
+        ]
+      },
+      "properties": {
+        "feet": 5696,
+        "meters": 1736,
+        "latitude": 35.952183,
+        "longitude": 35.969372,
+        "name": "Hazzi",
+        "countries": [
+          "Turkey",
+          "Syria"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           41.161313,
           40.835539
         ]
@@ -510,6 +557,29 @@
         ],
         "countries": [
           "Turkey",
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.042619,
+          38.642339
+        ]
+      },
+      "properties": {
+        "feet": 6998,
+        "meters": 2133,
+        "latitude": 38.642339,
+        "longitude": 34.042619,
+        "name": "Mount Ekecik",
+        "countries": [
           "Turkey"
         ],
         "continent": "Asia",
@@ -695,6 +765,29 @@
           "Anatolia",
           "Western Anatolia"
         ],
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.004108,
+          37.485801
+        ]
+      },
+      "properties": {
+        "feet": 13566,
+        "meters": 4135,
+        "latitude": 37.485801,
+        "longitude": 44.004108,
+        "name": "Uludoruk",
         "countries": [
           "Turkey"
         ],

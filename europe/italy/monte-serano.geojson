@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.800061,
+      42.866006
+    ]
+  },
+  "properties": {
+    "feet": 4688,
+    "meters": 1429,
+    "latitude": 42.866006,
+    "longitude": 12.800061,
+    "name": "Monte Serano",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

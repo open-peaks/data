@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.542083,
+      51.205139
+    ]
+  },
+  "properties": {
+    "feet": 10171,
+    "meters": 3100,
+    "latitude": 51.205139,
+    "longitude": -117.542083,
+    "name": "Mount Bonney",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

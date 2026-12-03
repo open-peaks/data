@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.260139,
+      46.360694
+    ]
+  },
+  "properties": {
+    "feet": 9642,
+    "meters": 2939,
+    "latitude": 46.360694,
+    "longitude": 8.260139,
+    "name": "Gross Schinhorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

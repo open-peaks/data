@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.788472,
+      50.746806
+    ]
+  },
+  "properties": {
+    "feet": 10512,
+    "meters": 3204,
+    "latitude": 50.746806,
+    "longitude": -116.788472,
+    "name": "Bugaboo Spire",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

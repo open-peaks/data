@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -125.578861,
+      49.620161
+    ]
+  },
+  "properties": {
+    "feet": 5650,
+    "meters": 1722,
+    "latitude": 49.620161,
+    "longitude": -125.578861,
+    "name": "Mount Phillips",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

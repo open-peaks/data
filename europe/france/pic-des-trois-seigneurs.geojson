@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.440141,
+      42.830461
+    ]
+  },
+  "properties": {
+    "feet": 7215,
+    "meters": 2199,
+    "latitude": 42.830461,
+    "longitude": 1.440141,
+    "name": "Pic des Trois Seigneurs",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.177639,
+          16.710139
+        ]
+      },
+      "properties": {
+        "feet": 3445,
+        "meters": 1050,
+        "latitude": 16.710139,
+        "longitude": -62.177639,
+        "name": "Soufrière Hills",
+        "countries": [
+          "Montserrat",
+          "United Kingdom"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

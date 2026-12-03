@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -91.479028,
+      14.711528
+    ]
+  },
   "properties": {
     "feet": 11499,
     "meters": 3505,
+    "latitude": 14.711528,
+    "longitude": -91.479028,
     "name": "Santo Tomas",
     "regions": [
       "Mexican Ranges",

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.039322,
+      46.684261
+    ]
+  },
+  "properties": {
+    "feet": 3953,
+    "meters": 1205,
+    "latitude": 46.684261,
+    "longitude": 7.039322,
+    "name": "Le Gibloux",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

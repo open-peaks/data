@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.045417,
+      51.503194
+    ]
+  },
+  "properties": {
+    "feet": 9665,
+    "meters": 2946,
+    "latitude": 51.503194,
+    "longitude": -116.045417,
+    "name": "Fossil Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

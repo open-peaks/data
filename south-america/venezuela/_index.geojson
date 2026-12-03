@@ -222,6 +222,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -65.406528,
+          3.660139
+        ]
+      },
+      "properties": {
+        "feet": 9291,
+        "meters": 2832,
+        "latitude": 3.660139,
+        "longitude": -65.406528,
+        "name": "Cerro Marahuaca",
+        "countries": [
+          "Venezuela"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.515578,
           9.870691
         ]
@@ -943,29 +966,6 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.046763,
-          8.540804
-        ]
-      },
-      "properties": {
-        "feet": 15748,
-        "meters": 4800,
-        "latitude": 8.540804,
-        "longitude": -71.046763,
-        "name": "Pico Jahn",
-        "countries": [
-          "Venezuela"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },

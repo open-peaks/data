@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      87.964297,
+      27.897044
+    ]
+  },
+  "properties": {
+    "feet": 22438,
+    "meters": 6839,
+    "latitude": 27.897044,
+    "longitude": 87.964297,
+    "name": "Ohmi Kangri",
+    "countries": [
+      "China",
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

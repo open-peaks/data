@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      95.037361,
+      25.739861
+    ]
+  },
+  "properties": {
+    "feet": 12552,
+    "meters": 3826,
+    "latitude": 25.739861,
+    "longitude": 95.037361,
+    "name": "Mount Saramati",
+    "countries": [
+      "India",
+      "Myanmar"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

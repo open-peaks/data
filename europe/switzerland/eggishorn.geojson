@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.093472,
+      46.427361
+    ]
+  },
+  "properties": {
+    "feet": 9600,
+    "meters": 2926,
+    "latitude": 46.427361,
+    "longitude": 8.093472,
+    "name": "Eggishorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

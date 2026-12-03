@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.793694,
+      51.764039
+    ]
+  },
+  "properties": {
+    "feet": 10164,
+    "meters": 3098,
+    "latitude": 51.764039,
+    "longitude": -116.793694,
+    "name": "Mount Conway",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

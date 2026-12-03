@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164.770694,
+          -20.58875
+        ]
+      },
+      "properties": {
+        "feet": 5344,
+        "meters": 1629,
+        "latitude": -20.58875,
+        "longitude": 164.770694,
+        "name": "Mont Panié",
+        "countries": [
+          "New Caledonia",
+          "France"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.420972,
+          -21.884028
+        ]
+      },
+      "properties": {
+        "feet": 5308,
+        "meters": 1618,
+        "latitude": -21.884028,
+        "longitude": 166.420972,
+        "name": "Mount Humboldt",
+        "countries": [
+          "New Caledonia",
+          "France"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

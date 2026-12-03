@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.219583,
+          19.524583
+        ]
+      },
+      "properties": {
+        "feet": 2592,
+        "meters": 790,
+        "latitude": 19.524583,
+        "longitude": 1.219583,
+        "name": "Adrar Tigharghar",
+        "countries": [
+          "Mali"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.832083,
+          19.832917
+        ]
+      },
+      "properties": {
+        "feet": 2297,
+        "meters": 700,
+        "latitude": 19.832917,
+        "longitude": 2.832083,
+        "name": "Tin Zaouatene volcanic field",
+        "countries": [
+          "Mali"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

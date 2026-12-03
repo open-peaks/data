@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.248472,
+      11.837361
+    ]
+  },
+  "properties": {
+    "feet": 5512,
+    "meters": 1680,
+    "latitude": 11.837361,
+    "longitude": 42.248472,
+    "name": "Garbi",
+    "countries": [
+      "Djibouti"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

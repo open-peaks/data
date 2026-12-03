@@ -61,6 +61,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.698472,
+          -19.145972
+        ]
+      },
+      "properties": {
+        "feet": 19255,
+        "meters": 5869,
+        "latitude": -19.145972,
+        "longitude": -68.698472,
+        "name": "Cabaray",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.070972,
+          -21.448194
+        ]
+      },
+      "properties": {
+        "feet": 19298,
+        "meters": 5882,
+        "latitude": -21.448194,
+        "longitude": -68.070972,
+        "name": "Cerro Cañapa",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.938149,
           -16.450572
         ]
@@ -107,6 +153,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.645139,
+          -19.302106
+        ]
+      },
+      "properties": {
+        "feet": 2753,
+        "meters": 839,
+        "latitude": -19.302106,
+        "longitude": -60.645139,
+        "name": "Cerro San Miguel",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -169,6 +238,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.233472,
+          -20.097361
+        ]
+      },
+      "properties": {
+        "feet": 12851,
+        "meters": 3917,
+        "latitude": -20.097361,
+        "longitude": -68.233472,
+        "name": "Ch'aphi Qullu",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.413722,
+          -15.95125
+        ]
+      },
+      "properties": {
+        "feet": 20026,
+        "meters": 6104,
+        "latitude": -15.95125,
+        "longitude": -68.413722,
+        "name": "Ch'iyar Juqhu",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.127083,
           -16.349583
         ]
@@ -196,22 +311,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.3784,
-          -15.985339
+          -69.229861,
+          -14.656528
         ]
       },
       "properties": {
-        "feet": 19928,
-        "meters": 6074,
-        "latitude": -15.985339,
-        "longitude": -68.3784,
-        "name": "Chachacomani",
-        "regions": [
-          "Andes",
-          "Bolivian Andes"
-        ],
+        "feet": 19829,
+        "meters": 6044,
+        "latitude": -14.656528,
+        "longitude": -69.229861,
+        "name": "Chaupi Orco",
         "countries": [
-          "Bolivia"
+          "Bolivia",
+          "Peru"
         ],
         "continent": "South America",
         "marker-size": "large",
@@ -519,16 +631,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.178766,
-          -16.266198
+          -67.8275,
+          -16.530556
         ]
       },
       "properties": {
-        "feet": 18117,
-        "meters": 5522,
-        "latitude": -16.266198,
-        "longitude": -68.178766,
-        "name": "Maria Lloco",
+        "feet": 19242,
+        "meters": 5865,
+        "latitude": -16.530556,
+        "longitude": -67.8275,
+        "name": "Mururata",
         "regions": [
           "Andes",
           "Bolivian Andes"
@@ -546,20 +658,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.8275,
-          -16.530556
+          -66.47875,
+          -19.774583
         ]
       },
       "properties": {
-        "feet": 19242,
-        "meters": 5865,
-        "latitude": -16.530556,
-        "longitude": -67.8275,
-        "name": "Mururata",
-        "regions": [
-          "Andes",
-          "Bolivian Andes"
-        ],
+        "feet": 17920,
+        "meters": 5462,
+        "latitude": -19.774583,
+        "longitude": -66.47875,
+        "name": "Nuevo Mundo volcano",
         "countries": [
           "Bolivia"
         ],
@@ -698,6 +806,52 @@
         ],
         "countries": [
           "Bolivia",
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.968506,
+          -21.292361
+        ]
+      },
+      "properties": {
+        "feet": 19324,
+        "meters": 5890,
+        "latitude": -21.292361,
+        "longitude": -67.968506,
+        "name": "Tomasamil",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.645972,
+          -19.832361
+        ]
+      },
+      "properties": {
+        "feet": 17822,
+        "meters": 5432,
+        "latitude": -19.832361,
+        "longitude": -67.645972,
+        "name": "Tunupa volcano",
+        "countries": [
           "Bolivia"
         ],
         "continent": "South America",

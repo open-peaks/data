@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.344167,
+      63.228694
+    ]
+  },
+  "properties": {
+    "feet": 4800,
+    "meters": 1463,
+    "latitude": 63.228694,
+    "longitude": 12.344167,
+    "name": "Storsnasen",
+    "countries": [
+      "Sweden"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

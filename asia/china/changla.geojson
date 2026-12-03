@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      82.19955,
+      30.136806
+    ]
+  },
+  "properties": {
+    "feet": 21532,
+    "meters": 6563,
+    "latitude": 30.136806,
+    "longitude": 82.19955,
+    "name": "Changla",
+    "countries": [
+      "China",
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

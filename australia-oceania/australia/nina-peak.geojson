@@ -1,12 +1,6 @@
 {
   "type": "Feature",
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      146.279273,
-      -18.330806
-    ]
-  },
+  "geometry": null,
   "properties": {
     "name": "Nina Peak",
     "countries": [
@@ -14,8 +8,6 @@
     ],
     "continent": "Australia/Oceania",
     "marker-size": "small",
-    "marker-symbol": "triangle",
-    "latitude": -18.330806,
-    "longitude": 146.279273
+    "marker-symbol": "triangle"
   }
 }

@@ -23,6 +23,29 @@
         "marker-size": "small",
         "marker-symbol": "triangle"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.805485,
+          56.923257
+        ]
+      },
+      "properties": {
+        "feet": 328,
+        "meters": 100,
+        "latitude": 56.923257,
+        "longitude": 22.805485,
+        "name": "Northern hill",
+        "countries": [
+          "Latvia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

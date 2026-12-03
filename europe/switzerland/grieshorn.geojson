@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.392917,
+      46.451806
+    ]
+  },
+  "properties": {
+    "feet": 9741,
+    "meters": 2969,
+    "latitude": 46.451806,
+    "longitude": 8.392917,
+    "name": "Grieshorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

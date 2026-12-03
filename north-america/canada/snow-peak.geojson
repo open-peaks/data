@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.385972,
+      50.772639
+    ]
+  },
+  "properties": {
+    "feet": 9150,
+    "meters": 2789,
+    "latitude": 50.772639,
+    "longitude": -115.385972,
+    "name": "Snow Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

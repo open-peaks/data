@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.801331,
+      43.337679
+    ]
+  },
+  "properties": {
+    "feet": 3766,
+    "meters": 1148,
+    "latitude": 43.337679,
+    "longitude": 5.801331,
+    "name": "Signal des Béguines",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

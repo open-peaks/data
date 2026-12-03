@@ -49,7 +49,15 @@ ALIAS = {
     "hawaii": "united states of america", "puerto rico": "united states of america",
     "hong kong": "china", "macau": "china", "tibet": "china", "sikkim": "india",
 }
-EXPAND = {"serbia and montenegro": ["republic of serbia", "montenegro"]}
+# Natural Earth draws some disputed or de facto areas as separate polygons. A peak listed under the
+# country the data names for it is inside that country for this check.
+EXPAND = {
+    "serbia and montenegro": ["republic of serbia", "montenegro"],
+    "cyprus": ["cyprus", "northern cyprus"],
+    "georgia": ["georgia", "republic of abkhazia", "south ossetia"],
+    "india": ["india", "siachen glacier"],
+    "pakistan": ["pakistan", "siachen glacier"],
+}
 
 _tiles = {}
 _geo = {}

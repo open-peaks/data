@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.343472,
+      -21.882917
+    ]
+  },
+  "properties": {
+    "feet": 19987,
+    "meters": 6092,
+    "latitude": -21.882917,
+    "longitude": -68.343472,
+    "name": "San Pablo",
+    "countries": [
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

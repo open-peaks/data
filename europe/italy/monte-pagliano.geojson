@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.448661,
+      44.540139
+    ]
+  },
+  "properties": {
+    "feet": 3245,
+    "meters": 989,
+    "latitude": 44.540139,
+    "longitude": 7.448661,
+    "name": "Monte Pagliano",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

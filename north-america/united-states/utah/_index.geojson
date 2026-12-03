@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.4623,
+          37.839669
+        ]
+      },
+      "properties": {
+        "feet": 11368,
+        "meters": 3465,
+        "latitude": 37.839669,
+        "longitude": -109.4623,
+        "name": "Abajo Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -111.656528,
           40.552083
         ]
@@ -597,20 +623,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.671316,
-          40.591329
+          -112.371,
+          38.3692
         ]
       },
       "properties": {
-        "feet": 11132,
-        "meters": 3393,
-        "latitude": 40.591329,
-        "longitude": -111.671316,
-        "name": "Monte Cristo",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
+        "feet": 12173,
+        "meters": 3710,
+        "latitude": 38.3692,
+        "longitude": -112.371,
+        "name": "Mount Delano",
         "states": [
           "Utah"
         ],
@@ -627,21 +649,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.371,
-          38.3692
+          -110.813583,
+          38.108939
         ]
       },
       "properties": {
-        "feet": 12173,
-        "meters": 3710,
-        "latitude": 38.3692,
-        "longitude": -112.371,
-        "name": "Mount Delano",
-        "states": [
-          "Utah"
-        ],
+        "feet": 11506,
+        "meters": 3507,
+        "latitude": 38.108939,
+        "longitude": -110.813583,
+        "name": "Mount Ellen",
         "countries": [
           "United States"
+        ],
+        "states": [
+          "Utah"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -893,6 +915,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.869583,
+          37.034031
+        ]
+      },
+      "properties": {
+        "feet": 10387,
+        "meters": 3166,
+        "latitude": 37.034031,
+        "longitude": -110.869583,
+        "name": "Navajo Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.187639,
+          40.614028
+        ]
+      },
+      "properties": {
+        "feet": 9360,
+        "meters": 2853,
+        "latitude": 40.614028,
+        "longitude": -112.187639,
+        "name": "Nelson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -113.409,
           39.1433
         ]
@@ -949,66 +1023,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.667139,
-          40.540314
-        ]
-      },
-      "properties": {
-        "feet": 11171,
-        "meters": 3405,
-        "latitude": 40.540314,
-        "longitude": -111.667139,
-        "name": "Red Baldy",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.760768,
-          40.538304
-        ]
-      },
-      "properties": {
-        "feet": 10292,
-        "meters": 3137,
-        "latitude": 40.538304,
-        "longitude": -111.760768,
-        "name": "Rocky Mouth Canyon Peak",
-        "regions": [
-          "Rocky Mountains",
-          "Wasatch Range"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -113.625,
           37.256944
         ]
@@ -1028,6 +1042,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.261528,
+          38.40125
+        ]
+      },
+      "properties": {
+        "feet": 11818,
+        "meters": 3602,
+        "latitude": 38.40125,
+        "longitude": -109.261528,
+        "name": "South Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Utah"
         ],
         "continent": "North America",
         "marker-size": "medium",

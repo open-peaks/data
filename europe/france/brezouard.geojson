@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.150139,
+      48.189306
+    ]
+  },
+  "properties": {
+    "feet": 4032,
+    "meters": 1229,
+    "latitude": 48.189306,
+    "longitude": 7.150139,
+    "name": "Brézouard",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

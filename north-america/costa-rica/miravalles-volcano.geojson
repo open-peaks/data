@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -85.150528,
+      10.746861
+    ]
+  },
+  "properties": {
+    "feet": 6654,
+    "meters": 2028,
+    "latitude": 10.746861,
+    "longitude": -85.150528,
+    "name": "Miravalles Volcano",
+    "countries": [
+      "Costa Rica"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

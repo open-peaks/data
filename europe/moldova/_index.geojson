@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.094306,
+          47.220583
+        ]
+      },
+      "properties": {
+        "feet": 1411,
+        "meters": 430,
+        "latitude": 47.220583,
+        "longitude": 28.094306,
+        "name": "Bălănești Hill",
+        "countries": [
+          "Moldova"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

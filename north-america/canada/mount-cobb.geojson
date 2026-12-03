@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -125.828417,
+      49.790394
+    ]
+  },
+  "properties": {
+    "feet": 6660,
+    "meters": 2030,
+    "latitude": 49.790394,
+    "longitude": -125.828417,
+    "name": "Mount Cobb",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

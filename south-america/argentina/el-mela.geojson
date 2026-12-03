@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -67.127083,
+      -28.867083
+    ]
+  },
+  "properties": {
+    "feet": 13615,
+    "meters": 4150,
+    "latitude": -28.867083,
+    "longitude": -67.127083,
+    "name": "El Mela",
+    "countries": [
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

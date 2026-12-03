@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.094028,
+      51.654306
+    ]
+  },
+  "properties": {
+    "feet": 10935,
+    "meters": 3333,
+    "latitude": 51.654306,
+    "longitude": -116.094028,
+    "name": "Cataract Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -846,6 +846,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -120.612861,
+          48.102939
+        ]
+      },
+      "properties": {
+        "feet": 8596,
+        "meters": 2620,
+        "latitude": 48.102939,
+        "longitude": -120.612861,
+        "name": "Cardinal Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Washington"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.803,
           48.0881
         ]
@@ -1806,36 +1832,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.434571,
-          47.664501
-        ]
-      },
-      "properties": {
-        "feet": 5326,
-        "meters": 1623,
-        "latitude": 47.664501,
-        "longitude": -121.434571,
-        "name": "Easter Peak",
-        "regions": [
-          "Pacific Ranges",
-          "Cascade Range"
-        ],
-        "states": [
-          "Washington"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -120.895,
           47.5322
         ]
@@ -1966,36 +1962,6 @@
         "latitude": 48.380654,
         "longitude": -121.745725,
         "name": "Finney Peak",
-        "regions": [
-          "Pacific Ranges",
-          "Cascade Range"
-        ],
-        "states": [
-          "Washington"
-        ],
-        "countries": [
-          "United States"
-        ],
-        "continent": "North America",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.450022,
-          47.547154
-        ]
-      },
-      "properties": {
-        "feet": 5120,
-        "meters": 1561,
-        "latitude": 47.547154,
-        "longitude": -121.450022,
-        "name": "Floating Rock",
         "regions": [
           "Pacific Ranges",
           "Cascade Range"
@@ -4446,6 +4412,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.545139,
+          47.697861
+        ]
+      },
+      "properties": {
+        "feet": 6181,
+        "meters": 1884,
+        "latitude": 47.697861,
+        "longitude": -123.545139,
+        "name": "Mount Christie",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Washington"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.424589,
           47.680963
         ]
@@ -4495,6 +4487,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.831804,
+          48.677143
+        ]
+      },
+      "properties": {
+        "feet": 2408,
+        "meters": 734,
+        "latitude": 48.677143,
+        "longitude": -122.831804,
+        "name": "Mount Constitution",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Washington"
         ],
         "continent": "North America",
         "marker-size": "medium",

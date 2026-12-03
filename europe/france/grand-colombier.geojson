@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.76125,
+      45.900972
+    ]
+  },
+  "properties": {
+    "feet": 5033,
+    "meters": 1534,
+    "latitude": 45.900972,
+    "longitude": 5.76125,
+    "name": "Grand Colombier",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

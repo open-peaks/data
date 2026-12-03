@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.06614,
+      -33.10374
+    ]
+  },
+  "properties": {
+    "feet": 19915,
+    "meters": 6070,
+    "latitude": -33.10374,
+    "longitude": -70.06614,
+    "name": "Nevado del Plomo",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

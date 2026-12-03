@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.622961,
+      45.429839
+    ]
+  },
+  "properties": {
+    "feet": 3642,
+    "meters": 1110,
+    "latitude": 45.429839,
+    "longitude": -70.622961,
+    "name": "Caribou Mountain",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

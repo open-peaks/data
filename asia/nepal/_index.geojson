@@ -59,6 +59,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          83.989306,
+          28.584583
+        ]
+      },
+      "properties": {
+        "feet": 24787,
+        "meters": 7555,
+        "latitude": 28.584583,
+        "longitude": 83.989306,
+        "name": "Annapurna III",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           83.805857,
           28.518629
         ]
@@ -181,6 +204,75 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.397083,
+          28.989306
+        ]
+      },
+      "properties": {
+        "feet": 17799,
+        "meters": 5425,
+        "latitude": 28.989306,
+        "longitude": 82.397083,
+        "name": "Bhalu Lek",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.018941,
+          29.957627
+        ]
+      },
+      "properties": {
+        "feet": 22336,
+        "meters": 6808,
+        "latitude": 29.957627,
+        "longitude": 81.018941,
+        "name": "Bobaye",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.943472,
+          28.555139
+        ]
+      },
+      "properties": {
+        "feet": 23507,
+        "meters": 7165,
+        "latitude": 28.555139,
+        "longitude": 84.943472,
+        "name": "Chamar",
         "countries": [
           "Nepal"
         ],
@@ -329,6 +421,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.449033,
+          27.832572
+        ]
+      },
+      "properties": {
+        "feet": 20535,
+        "meters": 6259,
+        "latitude": 27.832572,
+        "longitude": 86.449033,
+        "name": "Chukyima Go",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.034583,
+          28.736528
+        ]
+      },
+      "properties": {
+        "feet": 21601,
+        "meters": 6584,
+        "latitude": 28.736528,
+        "longitude": 84.034583,
+        "name": "Chulu East",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           84.0851,
           28.7311
         ]
@@ -356,20 +494,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          84.022832,
-          28.745405
+          83.211406,
+          28.73285
         ]
       },
       "properties": {
-        "feet": 21059,
-        "meters": 6419,
-        "latitude": 28.745405,
-        "longitude": 84.022832,
-        "name": "Chulu West",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
+        "feet": 24183,
+        "meters": 7371,
+        "latitude": 28.73285,
+        "longitude": 83.211406,
+        "name": "Churen Himal",
+        "countries": [
+          "Nepal"
         ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.387811,
+          28.763407
+        ]
+      },
+      "properties": {
+        "feet": 25430,
+        "meters": 7751,
+        "latitude": 28.763407,
+        "longitude": 83.387811,
+        "name": "Dhaulagiri II",
         "countries": [
           "Nepal"
         ],
@@ -491,6 +648,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          83.275396,
+          28.674767
+        ]
+      },
+      "properties": {
+        "feet": 23599,
+        "meters": 7193,
+        "latitude": 28.674767,
+        "longitude": 83.275396,
+        "name": "Gurja Himal",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           86.744583,
           28.098194
         ]
@@ -508,6 +688,75 @@
         "countries": [
           "Nepal",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.639306,
+          28.436806
+        ]
+      },
+      "properties": {
+        "feet": 25896,
+        "meters": 7893,
+        "latitude": 28.436806,
+        "longitude": 84.639306,
+        "name": "Himalchuli",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.423096,
+          28.772558
+        ]
+      },
+      "properties": {
+        "feet": 23379,
+        "meters": 7126,
+        "latitude": 28.772558,
+        "longitude": 84.423096,
+        "name": "Himlung Himal",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.849583,
+          28.510417
+        ]
+      },
+      "properties": {
+        "feet": 21132,
+        "meters": 6441,
+        "latitude": 28.510417,
+        "longitude": 83.849583,
+        "name": "Hiunchuli",
+        "countries": [
+          "Nepal"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -611,6 +860,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.441485,
+          27.907008
+        ]
+      },
+      "properties": {
+        "feet": 22096,
+        "meters": 6735,
+        "latitude": 27.907008,
+        "longitude": 86.441485,
+        "name": "Kang Nachugo",
         "countries": [
           "Nepal"
         ],
@@ -841,6 +1113,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.595532,
+          27.757697
+        ]
+      },
+      "properties": {
+        "feet": 22484,
+        "meters": 6853,
+        "latitude": 27.757697,
+        "longitude": 86.595532,
+        "name": "Khatang",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           86.788816,
           27.730793
         ]
@@ -944,6 +1239,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.822394,
+          27.755681
+        ]
+      },
+      "properties": {
+        "feet": 22208,
+        "meters": 6769,
+        "latitude": 27.755681,
+        "longitude": 86.822394,
+        "name": "Kyashar",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.57575,
           28.223695
         ]
@@ -958,6 +1276,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.188817,
+          28.489557
+        ]
+      },
+      "properties": {
+        "feet": 22910,
+        "meters": 6983,
+        "latitude": 28.489557,
+        "longitude": 84.188817,
+        "name": "Lamjung Himal",
         "countries": [
           "Nepal"
         ],
@@ -1081,6 +1422,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.541021,
+          27.809204
+        ]
+      },
+      "properties": {
+        "feet": 22044,
+        "meters": 6719,
+        "latitude": 27.809204,
+        "longitude": 86.541021,
+        "name": "Likhu Chuli",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           86.792737,
           27.957384
         ]
@@ -1122,6 +1486,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.550101,
+          28.051718
+        ]
+      },
+      "properties": {
+        "feet": 22621,
+        "meters": 6895,
+        "latitude": 28.051718,
+        "longitude": 86.550101,
+        "name": "Lunag Ri",
         "countries": [
           "Nepal"
         ],
@@ -1179,6 +1566,29 @@
         "countries": [
           "Nepal",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.866202,
+          27.808189
+        ]
+      },
+      "properties": {
+        "feet": 21565,
+        "meters": 6573,
+        "latitude": 27.808189,
+        "longitude": 86.866202,
+        "name": "Malāṅphulāṅ",
+        "countries": [
+          "Nepal"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -1268,6 +1678,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.994939,
+          30.004579
+        ]
+      },
+      "properties": {
+        "feet": 22162,
+        "meters": 6755,
+        "latitude": 30.004579,
+        "longitude": 80.994939,
+        "name": "Nampa",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -86.8337,
           27.904
         ]
@@ -1282,6 +1715,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.90164,
+          27.687435
+        ]
+      },
+      "properties": {
+        "feet": 20876,
+        "meters": 6363,
+        "latitude": 27.687435,
+        "longitude": 86.90164,
+        "name": "Naulekh",
         "countries": [
           "Nepal"
         ],
@@ -1322,6 +1778,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          84.417639,
+          28.736528
+        ]
+      },
+      "properties": {
+        "feet": 23425,
+        "meters": 7140,
+        "latitude": 28.736528,
+        "longitude": 84.417639,
+        "name": "Nemjung",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           84.5675,
           28.5033
         ]
@@ -1349,20 +1828,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          86.762903,
-          27.977511
+          83.744263,
+          28.689418
+        ]
+      },
+      "properties": {
+        "feet": 23166,
+        "meters": 7061,
+        "latitude": 28.689418,
+        "longitude": 83.744263,
+        "name": "Nilgiri North",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.76312,
+          27.977617
         ]
       },
       "properties": {
         "feet": 20240,
         "meters": 6169,
-        "latitude": 27.977511,
-        "longitude": 86.762903,
+        "latitude": 27.977617,
+        "longitude": 86.76312,
         "name": "Nirekha Peak",
         "regions": [
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.573213,
+          27.754585
+        ]
+      },
+      "properties": {
+        "feet": 22828,
+        "meters": 6958,
+        "latitude": 27.754585,
+        "longitude": 86.573213,
+        "name": "Numbur",
         "countries": [
           "Nepal"
         ],
@@ -1403,20 +1928,62 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          85.187181,
-          28.277378
+          84.482083,
+          28.719028
         ]
       },
       "properties": {
-        "feet": 19449,
-        "meters": 5928,
-        "latitude": 28.277378,
-        "longitude": 85.187181,
-        "name": "Paldor",
-        "regions": [
-          "Himalaya",
-          "Central Nepal Himalaya"
+        "feet": 22595,
+        "meters": 6887,
+        "latitude": 28.719028,
+        "longitude": 84.482083,
+        "name": "Panbari",
+        "countries": [
+          "Nepal"
         ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.519005,
+          28.004364
+        ]
+      },
+      "properties": {
+        "feet": 21736,
+        "meters": 6625,
+        "latitude": 28.004364,
+        "longitude": 86.519005,
+        "name": "Pangbuk Ri",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.908044,
+          27.774395
+        ]
+      },
+      "properties": {
+        "feet": 21831,
+        "meters": 6654,
+        "latitude": 27.774395,
+        "longitude": 86.908044,
+        "name": "Peak 41",
         "countries": [
           "Nepal"
         ],
@@ -1641,6 +2208,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          88.08225,
+          27.765861
+        ]
+      },
+      "properties": {
+        "feet": 22316,
+        "meters": 6802,
+        "latitude": 27.765861,
+        "longitude": 88.08225,
+        "name": "Ramthang Chang",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.494306,
+          29.889306
+        ]
+      },
+      "properties": {
+        "feet": 23068,
+        "meters": 7031,
+        "latitude": 29.889306,
+        "longitude": 81.494306,
+        "name": "Saipal",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           81.0333,
           27.8333
         ]
@@ -1722,6 +2335,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.508752,
+          27.875161
+        ]
+      },
+      "properties": {
+        "feet": 22215,
+        "meters": 6771,
+        "latitude": 27.875161,
+        "longitude": 86.508752,
+        "name": "Takargo",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           86.779583,
           27.897917
         ]
@@ -1736,6 +2372,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.553674,
+          27.858054
+        ]
+      },
+      "properties": {
+        "feet": 22779,
+        "meters": 6943,
+        "latitude": 27.858054,
+        "longitude": 86.553674,
+        "name": "Tengi Ragi Tau",
         "countries": [
           "Nepal"
         ],
@@ -1852,6 +2511,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          84.520227,
+          28.52817
+        ]
+      },
+      "properties": {
+        "feet": 23159,
+        "meters": 7059,
+        "latitude": 28.52817,
+        "longitude": 84.520227,
+        "name": "Thulagi Chuli",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.811528,
+          28.682917
+        ]
+      },
+      "properties": {
+        "feet": 23406,
+        "meters": 7134,
+        "latitude": 28.682917,
+        "longitude": 83.811528,
+        "name": "Tilicho Peak",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.600452,
           28.213241
         ]
@@ -1866,6 +2571,52 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.557859,
+          28.745123
+        ]
+      },
+      "properties": {
+        "feet": 22703,
+        "meters": 6920,
+        "latitude": 28.745123,
+        "longitude": 83.557859,
+        "name": "Tukuche Peak",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.942083,
+          28.80875
+        ]
+      },
+      "properties": {
+        "feet": 21266,
+        "meters": 6482,
+        "latitude": 28.80875,
+        "longitude": 83.942083,
+        "name": "Yakawa Kang",
         "countries": [
           "Nepal"
         ],

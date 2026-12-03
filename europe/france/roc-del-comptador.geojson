@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.72743,
+      42.422652
+    ]
+  },
+  "properties": {
+    "feet": 4760,
+    "meters": 1451,
+    "latitude": 42.422652,
+    "longitude": 2.72743,
+    "name": "Roc del Comptador",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

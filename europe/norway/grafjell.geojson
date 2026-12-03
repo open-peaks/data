@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.395833,
+      60.318222
+    ]
+  },
+  "properties": {
+    "feet": 4810,
+    "meters": 1466,
+    "latitude": 60.318222,
+    "longitude": 9.395833,
+    "name": "Gråfjell",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.187083,
+          24.939028
+        ]
+      },
+      "properties": {
+        "feet": 338,
+        "meters": 103,
+        "latitude": 24.939028,
+        "longitude": 51.187083,
+        "name": "Qurayn Abu al Bawl",
+        "countries": [
+          "Qatar"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

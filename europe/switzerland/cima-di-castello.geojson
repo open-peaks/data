@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.67621,
+      46.302822
+    ]
+  },
+  "properties": {
+    "feet": 11086,
+    "meters": 3379,
+    "latitude": 46.302822,
+    "longitude": 9.67621,
+    "name": "Cima di Castello",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

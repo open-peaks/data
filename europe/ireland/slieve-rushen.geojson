@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.641669,
+      54.152342
+    ]
+  },
+  "properties": {
+    "feet": 1325,
+    "meters": 404,
+    "latitude": 54.152342,
+    "longitude": -7.641669,
+    "name": "Slieve Rushen",
+    "countries": [
+      "United Kingdom",
+      "Ireland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

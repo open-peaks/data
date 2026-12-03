@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.173472,
+      48.775694
+    ]
+  },
+  "properties": {
+    "feet": 1316,
+    "meters": 401,
+    "latitude": 48.775694,
+    "longitude": -123.173472,
+    "name": "Mount Warburton Pike",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

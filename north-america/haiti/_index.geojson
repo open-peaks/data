@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.257472,
+          18.357139
+        ]
+      },
+      "properties": {
+        "feet": 7480,
+        "meters": 2280,
+        "latitude": 18.357139,
+        "longitude": -72.257472,
+        "name": "Morne du Cibao",
+        "countries": [
+          "Haiti"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.976806,
+          18.360417
+        ]
+      },
+      "properties": {
+        "feet": 8773,
+        "meters": 2674,
+        "latitude": 18.360417,
+        "longitude": -71.976806,
+        "name": "Pic la Selle",
+        "countries": [
+          "Haiti"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.024583,
+          18.382361
+        ]
+      },
+      "properties": {
+        "feet": 7700,
+        "meters": 2347,
+        "latitude": 18.382361,
+        "longitude": -74.024583,
+        "name": "Pic Macaya",
+        "countries": [
+          "Haiti"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

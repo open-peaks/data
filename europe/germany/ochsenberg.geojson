@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.249369,
+      47.428137
+    ]
+  },
+  "properties": {
+    "feet": 3868,
+    "meters": 1179,
+    "latitude": 47.428137,
+    "longitude": 10.249369,
+    "name": "Ochsenberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

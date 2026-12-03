@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.278778,
+      46.744083
+    ]
+  },
+  "properties": {
+    "feet": 10410,
+    "meters": 3173,
+    "latitude": 46.744083,
+    "longitude": 10.278778,
+    "name": "Piz Pisoc",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

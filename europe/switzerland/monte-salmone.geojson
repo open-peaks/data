@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.706528,
+      46.209861
+    ]
+  },
+  "properties": {
+    "feet": 5118,
+    "meters": 1560,
+    "latitude": 46.209861,
+    "longitude": 8.706528,
+    "name": "Monte Salmone",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

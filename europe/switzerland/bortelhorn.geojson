@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.126047,
+      46.294699
+    ]
+  },
+  "properties": {
+    "feet": 10479,
+    "meters": 3194,
+    "latitude": 46.294699,
+    "longitude": 8.126047,
+    "name": "Bortelhorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -164,6 +164,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.768899,
+          45.159614
+        ]
+      },
+      "properties": {
+        "feet": 11503,
+        "meters": 3506,
+        "latitude": 45.159614,
+        "longitude": 6.768899,
+        "name": "Aiguille de Scolette",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.8025,
           45.77861
         ]
@@ -177,6 +201,29 @@
         "countries": [
           "France",
           "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.872083,
+          45.988472
+        ]
+      },
+      "properties": {
+        "feet": 9728,
+        "meters": 2965,
+        "latitude": 45.988472,
+        "longitude": 6.872083,
+        "name": "Aiguille du Belvédère",
+        "countries": [
+          "France"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -228,6 +275,29 @@
           "Western Alps",
           "Savoy Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.326013,
+          45.103459
+        ]
+      },
+      "properties": {
+        "feet": 11243,
+        "meters": 3427,
+        "latitude": 45.103459,
+        "longitude": 6.326013,
+        "name": "Aiguille du Goléon",
         "countries": [
           "France"
         ],
@@ -430,6 +500,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.207519,
+          41.849604
+        ]
+      },
+      "properties": {
+        "feet": 7001,
+        "meters": 2134,
+        "latitude": 41.849604,
+        "longitude": 9.207519,
+        "name": "Alcudina",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.234807,
+          43.187256
+        ]
+      },
+      "properties": {
+        "feet": 2165,
+        "meters": 660,
+        "latitude": 43.187256,
+        "longitude": -1.234807,
+        "name": "Arradoi",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.408194,
+          43.282917
+        ]
+      },
+      "properties": {
+        "feet": 3054,
+        "meters": 931,
+        "latitude": 43.282917,
+        "longitude": -1.408194,
+        "name": "Artzamendi",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.845139,
+          47.822361
+        ]
+      },
+      "properties": {
+        "feet": 4091,
+        "meters": 1247,
+        "latitude": 47.822361,
+        "longitude": 6.845139,
+        "name": "Ballon d'Alsace",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.150139,
+          48.189306
+        ]
+      },
+      "properties": {
+        "feet": 4032,
+        "meters": 1229,
+        "latitude": 48.189306,
+        "longitude": 7.150139,
+        "name": "Brézouard",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.7661,
           42.9464
         ]
@@ -484,6 +669,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.116628,
+          42.868506
+        ]
+      },
+      "properties": {
+        "feet": 6145,
+        "meters": 1873,
+        "latitude": 42.868506,
+        "longitude": 1.116628,
+        "name": "Cap de Bouirex",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.93119,
           42.570781
         ]
@@ -511,6 +719,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.176661,
+          42.711772
+        ]
+      },
+      "properties": {
+        "feet": 9396,
+        "meters": 2864,
+        "latitude": 42.711772,
+        "longitude": 1.176661,
+        "name": "Cim del Mont-roig",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.385424,
+          42.827371
+        ]
+      },
+      "properties": {
+        "feet": 4344,
+        "meters": 1324,
+        "latitude": 42.827371,
+        "longitude": 9.385424,
+        "name": "Cima delle Follicce",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.528178,
+          42.333446
+        ]
+      },
+      "properties": {
+        "feet": 5108,
+        "meters": 1557,
+        "latitude": 42.333446,
+        "longitude": 2.528178,
+        "name": "Comanegra",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.944306,
+          46.272917
+        ]
+      },
+      "properties": {
+        "feet": 5636,
+        "meters": 1718,
+        "latitude": 46.272917,
+        "longitude": 5.944306,
+        "name": "Crêt de la Neige",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.73111,
           46.35306
         ]
@@ -521,6 +823,52 @@
         "latitude": 46.35306,
         "longitude": 6.73111,
         "name": "Dent d'Oche",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.350834,
+          45.728924
+        ]
+      },
+      "properties": {
+        "feet": 6768,
+        "meters": 2063,
+        "latitude": 45.728924,
+        "longitude": 6.350834,
+        "name": "Dent de Cons",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.855139,
+          45.309027
+        ]
+      },
+      "properties": {
+        "feet": 6765,
+        "meters": 2062,
+        "latitude": 45.309027,
+        "longitude": 5.855139,
+        "name": "Dent de Crolles",
         "countries": [
           "France"
         ],
@@ -572,6 +920,29 @@
         "latitude": 45.88778,
         "longitude": 6.9175,
         "name": "Dent du Requin",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.755972,
+          45.289306
+        ]
+      },
+      "properties": {
+        "feet": 12129,
+        "meters": 3697,
+        "latitude": 45.289306,
+        "longitude": 6.755972,
+        "name": "Dent Parrachée",
         "countries": [
           "France"
         ],
@@ -664,6 +1035,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.447083,
+          45.849861
+        ]
+      },
+      "properties": {
+        "feet": 8146,
+        "meters": 2483,
+        "latitude": 45.849861,
+        "longitude": 6.447083,
+        "name": "Étale",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.364861,
+          45.56625
+        ]
+      },
+      "properties": {
+        "feet": 8150,
+        "meters": 2484,
+        "latitude": 45.56625,
+        "longitude": 6.364861,
+        "name": "Grand Arc",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.572761,
+          44.979849
+        ]
+      },
+      "properties": {
+        "feet": 9413,
+        "meters": 2869,
+        "latitude": 44.979849,
+        "longitude": 6.572761,
+        "name": "Grand Aréa",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.098056,
           47.900833
         ]
@@ -674,6 +1114,29 @@
         "latitude": 47.900833,
         "longitude": 7.098056,
         "name": "Grand Ballon",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.660139,
+          44.449539
+        ]
+      },
+      "properties": {
+        "feet": 9993,
+        "meters": 3046,
+        "latitude": 44.449539,
+        "longitude": 6.660139,
+        "name": "Grand Bérard",
         "countries": [
           "France"
         ],
@@ -715,6 +1178,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.76125,
+          45.900972
+        ]
+      },
+      "properties": {
+        "feet": 5033,
+        "meters": 1534,
+        "latitude": 45.900972,
+        "longitude": 5.76125,
+        "name": "Grand Colombier",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.816806,
           44.725134
         ]
@@ -728,6 +1214,75 @@
         "regions": [
           "Southern Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.434029,
+          45.063783
+        ]
+      },
+      "properties": {
+        "feet": 10591,
+        "meters": 3228,
+        "latitude": 45.063783,
+        "longitude": 6.434029,
+        "name": "Grand Galibier",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.537083,
+          45.632083
+        ]
+      },
+      "properties": {
+        "feet": 8812,
+        "meters": 2686,
+        "latitude": 45.632083,
+        "longitude": 6.537083,
+        "name": "Grand Mont",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.450309,
+          45.297457
+        ]
+      },
+      "properties": {
+        "feet": 9265,
+        "meters": 2824,
+        "latitude": 45.297457,
+        "longitude": 6.450309,
+        "name": "Grand Perron des Encombres",
         "countries": [
           "France"
         ],
@@ -768,6 +1323,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.366528,
+          45.459306
+        ]
+      },
+      "properties": {
+        "feet": 9281,
+        "meters": 2829,
+        "latitude": 45.459306,
+        "longitude": 6.366528,
+        "name": "Grand Pic de la Lauzière",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.894028,
+          45.330417
+        ]
+      },
+      "properties": {
+        "feet": 11752,
+        "meters": 3582,
+        "latitude": 45.330417,
+        "longitude": 6.894028,
+        "name": "Grand Roc Noir",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.812634,
+          45.371572
+        ]
+      },
+      "properties": {
+        "feet": 6647,
+        "meters": 2026,
+        "latitude": 45.371572,
+        "longitude": 5.812634,
+        "name": "Grand Som",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.52694,
           44.87
         ]
@@ -782,6 +1406,52 @@
           "Western Alps",
           "Dauphine Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.613899,
+          48.978795
+        ]
+      },
+      "properties": {
+        "feet": 1906,
+        "meters": 581,
+        "latitude": 48.978795,
+        "longitude": 7.613899,
+        "name": "Grand Wintersberg",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.49625,
+          45.892917
+        ]
+      },
+      "properties": {
+        "feet": 8583,
+        "meters": 2616,
+        "latitude": 45.892917,
+        "longitude": 6.49625,
+        "name": "Grande Balmaz",
         "countries": [
           "France"
         ],
@@ -876,6 +1546,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.546505,
+          44.337858
+        ]
+      },
+      "properties": {
+        "feet": 9551,
+        "meters": 2911,
+        "latitude": 44.337858,
+        "longitude": 6.546505,
+        "name": "Grande Séolane",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.7035,
           45.3371
         ]
@@ -957,6 +1650,77 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.378503,
+          43.228369
+        ]
+      },
+      "properties": {
+        "feet": 3442,
+        "meters": 1049,
+        "latitude": 43.228369,
+        "longitude": -1.378503,
+        "name": "Iparla",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.890502,
+          42.95128
+        ]
+      },
+      "properties": {
+        "feet": 6493,
+        "meters": 1979,
+        "latitude": 42.95128,
+        "longitude": -0.890502,
+        "name": "Kartxela",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.844179,
+          43.147381
+        ]
+      },
+      "properties": {
+        "feet": 2608,
+        "meters": 795,
+        "latitude": 43.147381,
+        "longitude": -0.844179,
+        "name": "La Madeleine",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.39833,
           44.1222
         ]
@@ -971,6 +1735,352 @@
           "Western Alps",
           "Maritime Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.942507,
+          44.471821
+        ]
+      },
+      "properties": {
+        "feet": 5515,
+        "meters": 1681,
+        "latitude": 44.471821,
+        "longitude": 5.942507,
+        "name": "la Petite Céüse",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.724531,
+          44.991904
+        ]
+      },
+      "properties": {
+        "feet": 5610,
+        "meters": 1710,
+        "latitude": 44.991904,
+        "longitude": 5.724531,
+        "name": "La Peyrouse",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.285972,
+          45.827083
+        ]
+      },
+      "properties": {
+        "feet": 7710,
+        "meters": 2350,
+        "latitude": 45.827083,
+        "longitude": 6.285972,
+        "name": "La Tournette",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.635694,
+          43.309028
+        ]
+      },
+      "properties": {
+        "feet": 2969,
+        "meters": 905,
+        "latitude": 43.309028,
+        "longitude": -1.635694,
+        "name": "Larrun",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.740419,
+          44.902339
+        ]
+      },
+      "properties": {
+        "feet": 8694,
+        "meters": 2650,
+        "latitude": 44.902339,
+        "longitude": 6.740419,
+        "name": "Le Chenaillet",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.934023,
+          44.981794
+        ]
+      },
+      "properties": {
+        "feet": 9160,
+        "meters": 2792,
+        "latitude": 44.981794,
+        "longitude": 5.934023,
+        "name": "Le Grand Armet",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.633698,
+          44.292001
+        ]
+      },
+      "properties": {
+        "feet": 9311,
+        "meters": 2838,
+        "latitude": 44.292001,
+        "longitude": 6.633698,
+        "name": "Le Grand Cheval de Bois",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.651809,
+          44.494039
+        ]
+      },
+      "properties": {
+        "feet": 9810,
+        "meters": 2990,
+        "latitude": 44.494039,
+        "longitude": 6.651809,
+        "name": "Le Grand Parpaillon",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.64725,
+          44.724296
+        ]
+      },
+      "properties": {
+        "feet": 6729,
+        "meters": 2051,
+        "latitude": 44.724296,
+        "longitude": 5.64725,
+        "name": "Le Jocou",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.655007,
+          43.024626
+        ]
+      },
+      "properties": {
+        "feet": 5331,
+        "meters": 1625,
+        "latitude": 43.024626,
+        "longitude": -0.655007,
+        "name": "le Layens",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.454583,
+          46.106528
+        ]
+      },
+      "properties": {
+        "feet": 6112,
+        "meters": 1863,
+        "latitude": 46.106528,
+        "longitude": 6.454583,
+        "name": "Le Môle",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.750421,
+          45.894031
+        ]
+      },
+      "properties": {
+        "feet": 6460,
+        "meters": 1969,
+        "latitude": 45.894031,
+        "longitude": 6.750421,
+        "name": "Le Prarion",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.284333,
+          45.000417
+        ]
+      },
+      "properties": {
+        "feet": 12497,
+        "meters": 3809,
+        "latitude": 45.000417,
+        "longitude": 6.284333,
+        "name": "Le Râteau",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.855322,
+          44.977328
+        ]
+      },
+      "properties": {
+        "feet": 7838,
+        "meters": 2389,
+        "latitude": 44.977328,
+        "longitude": 5.855322,
+        "name": "Le Tabor",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.924078,
+          45.039341
+        ]
+      },
+      "properties": {
+        "feet": 9373,
+        "meters": 2857,
+        "latitude": 45.039341,
+        "longitude": 5.924078,
+        "name": "Le Taillefer",
         "countries": [
           "France"
         ],
@@ -1064,6 +2174,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.100972,
+          41.588472
+        ]
+      },
+      "properties": {
+        "feet": 4482,
+        "meters": 1366,
+        "latitude": 41.588472,
+        "longitude": 9.100972,
+        "name": "Malpassu",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.869937,
           42.817125
         ]
@@ -1119,6 +2252,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.427361,
+          43.774028
+        ]
+      },
+      "properties": {
+        "feet": 3766,
+        "meters": 1148,
+        "latitude": 43.774028,
+        "longitude": 7.427361,
+        "name": "Mont Agel",
+        "countries": [
+          "France",
+          "Monaco"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.589681,
+          44.118319
+        ]
+      },
+      "properties": {
+        "feet": 5141,
+        "meters": 1567,
+        "latitude": 44.118319,
+        "longitude": 3.589681,
+        "name": "Mont Aigoual",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.55,
           44.8333
         ]
@@ -1133,6 +2313,52 @@
           "Western Alps",
           "Dauphine Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.361521,
+          42.807482
+        ]
+      },
+      "properties": {
+        "feet": 6243,
+        "meters": 1903,
+        "latitude": 42.807482,
+        "longitude": 1.361521,
+        "name": "Mont Béas",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.450694,
+          44.072917
+        ]
+      },
+      "properties": {
+        "feet": 9423,
+        "meters": 2872,
+        "latitude": 44.072917,
+        "longitude": 7.450694,
+        "name": "Mont Bégo",
         "countries": [
           "France"
         ],
@@ -1200,6 +2426,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.38189,
+          45.850771
+        ]
+      },
+      "properties": {
+        "feet": 3294,
+        "meters": 1004,
+        "latitude": 45.850771,
+        "longitude": 4.38189,
+        "name": "Mont Boussuivre",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.851349,
           46.024145
         ]
@@ -1227,6 +2476,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.316531,
+          43.867961
+        ]
+      },
+      "properties": {
+        "feet": 6250,
+        "meters": 1905,
+        "latitude": 43.867961,
+        "longitude": 6.316531,
+        "name": "Mont Chiran",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.41975,
           44.114639
         ]
@@ -1237,6 +2509,52 @@
         "latitude": 44.114639,
         "longitude": 7.41975,
         "name": "Mont Clapier",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.356972,
+          46.727417
+        ]
+      },
+      "properties": {
+        "feet": 4800,
+        "meters": 1463,
+        "latitude": 46.727417,
+        "longitude": 6.356972,
+        "name": "Mont d'Or",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.780139,
+          46.262083
+        ]
+      },
+      "properties": {
+        "feet": 7979,
+        "meters": 2432,
+        "latitude": 46.262083,
+        "longitude": 6.780139,
+        "name": "Mont de Grange",
         "countries": [
           "France"
         ],
@@ -1327,6 +2645,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.272639,
+          43.868739
+        ]
+      },
+      "properties": {
+        "feet": 4633,
+        "meters": 1412,
+        "latitude": 43.868739,
+        "longitude": 7.272639,
+        "name": "Mont Férion",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.2226,
           44.8415
         ]
@@ -1341,6 +2682,29 @@
           "Central Europe Ranges",
           "Massif Central"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.926219,
+          45.183414
+        ]
+      },
+      "properties": {
+        "feet": 10869,
+        "meters": 3313,
+        "latitude": 45.183414,
+        "longitude": 6.926219,
+        "name": "Mont Giusalet",
         "countries": [
           "France"
         ],
@@ -1390,6 +2754,29 @@
         "latitude": 45.82583,
         "longitude": 6.69278,
         "name": "Mont Joly",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.351529,
+          45.927917
+        ]
+      },
+      "properties": {
+        "feet": 6624,
+        "meters": 2019,
+        "latitude": 45.927917,
+        "longitude": 6.351529,
+        "name": "Mont Lachat",
         "countries": [
           "France"
         ],
@@ -1457,6 +2844,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.971806,
+          44.154306
+        ]
+      },
+      "properties": {
+        "feet": 9242,
+        "meters": 2817,
+        "latitude": 44.154306,
+        "longitude": 6.971806,
+        "name": "Mont Mounier",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.550972,
+          46.099861
+        ]
+      },
+      "properties": {
+        "feet": 4419,
+        "meters": 1347,
+        "latitude": 46.099861,
+        "longitude": 6.550972,
+        "name": "Mont Orchez",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.644861,
+          46.300139
+        ]
+      },
+      "properties": {
+        "feet": 6168,
+        "meters": 1880,
+        "latitude": 46.300139,
+        "longitude": 6.644861,
+        "name": "Mont Ouzon",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.70583,
           44.26472
         ]
@@ -1471,6 +2927,29 @@
           "Western Alps",
           "Maritime Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.202084,
+          44.11065
+        ]
+      },
+      "properties": {
+        "feet": 8773,
+        "meters": 2674,
+        "latitude": 44.11065,
+        "longitude": 7.202084,
+        "name": "Mont Pépoiri",
         "countries": [
           "France"
         ],
@@ -1534,29 +3013,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.134958,
-          44.164302
-        ]
-      },
-      "properties": {
-        "feet": 8894,
-        "meters": 2711,
-        "latitude": 44.164302,
-        "longitude": 7.134958,
-        "name": "Mont Saint Sauveur",
-        "countries": [
-          "France"
-        ],
-        "continent": "Europe",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.64556,
           43.53917
         ]
@@ -1603,6 +3059,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.755417,
+          45.76375
+        ]
+      },
+      "properties": {
+        "feet": 10486,
+        "meters": 3196,
+        "latitude": 45.76375,
+        "longitude": 6.755417,
+        "name": "Mont Tondu",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.085417,
+          42.797639
+        ]
+      },
+      "properties": {
+        "feet": 9314,
+        "meters": 2839,
+        "latitude": 42.797639,
+        "longitude": 1.085417,
+        "name": "Mont Valier",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.28875,
           44.171806
         ]
@@ -1613,6 +3115,29 @@
         "latitude": 44.171806,
         "longitude": 5.28875,
         "name": "Mont Ventoux",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.972994,
+          44.198927
+        ]
+      },
+      "properties": {
+        "feet": 3763,
+        "meters": 1147,
+        "latitude": 44.198927,
+        "longitude": 5.972994,
+        "name": "Montagne de la Baume",
         "countries": [
           "France"
         ],
@@ -1640,6 +3165,52 @@
           "Western Alps",
           "Dauphine Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.147678,
+          44.479363
+        ]
+      },
+      "properties": {
+        "feet": 4626,
+        "meters": 1410,
+        "latitude": 44.479363,
+        "longitude": 6.147678,
+        "name": "Montagne Saint-Maurice",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.210028,
+          42.581083
+        ]
+      },
+      "properties": {
+        "feet": 5036,
+        "meters": 1535,
+        "latitude": 42.581083,
+        "longitude": 9.210028,
+        "name": "Monte Asto",
         "countries": [
           "France"
         ],
@@ -1707,6 +3278,122 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.989039,
+          42.466539
+        ]
+      },
+      "properties": {
+        "feet": 7841,
+        "meters": 2390,
+        "latitude": 42.466539,
+        "longitude": 8.989039,
+        "name": "Monte Padro",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.999969,
+          44.790039
+        ]
+      },
+      "properties": {
+        "feet": 9610,
+        "meters": 2929,
+        "latitude": 44.790039,
+        "longitude": 6.999969,
+        "name": "Monte Palavas",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.327413,
+          42.395709
+        ]
+      },
+      "properties": {
+        "feet": 5794,
+        "meters": 1766,
+        "latitude": 42.395709,
+        "longitude": 9.327413,
+        "name": "Monte San Petrone",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.41839,
+          42.788692
+        ]
+      },
+      "properties": {
+        "feet": 4285,
+        "meters": 1306,
+        "latitude": 42.788692,
+        "longitude": 9.41839,
+        "name": "Monte Stello",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.292917,
+          43.290694
+        ]
+      },
+      "properties": {
+        "feet": 2943,
+        "meters": 897,
+        "latitude": 43.290694,
+        "longitude": -1.292917,
+        "name": "Mount Baigura",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.119127,
           45.644408
         ]
@@ -1721,6 +3408,75 @@
           "Central Europe Ranges",
           "North France-West Rhine Area"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.058472,
+          42.21625
+        ]
+      },
+      "properties": {
+        "feet": 8612,
+        "meters": 2625,
+        "latitude": 42.21625,
+        "longitude": 9.058472,
+        "name": "Mount Rotondo",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.351524,
+          43.841561
+        ]
+      },
+      "properties": {
+        "feet": 6332,
+        "meters": 1930,
+        "latitude": 43.841561,
+        "longitude": 6.351524,
+        "name": "Mourre de Chanier",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.467089,
+          43.815554
+        ]
+      },
+      "properties": {
+        "feet": 3691,
+        "meters": 1125,
+        "latitude": 43.815554,
+        "longitude": 5.467089,
+        "name": "Mourre Nègre",
         "countries": [
           "France"
         ],
@@ -1796,6 +3552,52 @@
         "regions": [
           "Southern Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.961294,
+          44.508693
+        ]
+      },
+      "properties": {
+        "feet": 6614,
+        "meters": 2016,
+        "latitude": 44.508693,
+        "longitude": 5.961294,
+        "name": "Peak of Céüse",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.229861,
+          45.631806
+        ]
+      },
+      "properties": {
+        "feet": 7208,
+        "meters": 2197,
+        "latitude": 45.631806,
+        "longitude": 6.229861,
+        "name": "Pécloz",
         "countries": [
           "France"
         ],
@@ -2069,6 +3871,99 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.067164,
+          42.834149
+        ]
+      },
+      "properties": {
+        "feet": 9803,
+        "meters": 2988,
+        "latitude": 42.834149,
+        "longitude": -0.067164,
+        "name": "pic d'Ardiden",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.331804,
+          42.833983
+        ]
+      },
+      "properties": {
+        "feet": 9265,
+        "meters": 2824,
+        "latitude": 42.833983,
+        "longitude": -0.331804,
+        "name": "pic d'Arriel",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.850167,
+          42.612649
+        ]
+      },
+      "properties": {
+        "feet": 8842,
+        "meters": 2695,
+        "latitude": 42.612649,
+        "longitude": 1.850167,
+        "name": "Pic d'Auriol",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.005647,
+          42.987544
+        ]
+      },
+      "properties": {
+        "feet": 6617,
+        "meters": 2017,
+        "latitude": 42.987544,
+        "longitude": -1.005647,
+        "name": "Pic d'Orhy",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.689719,
           43.312108
         ]
@@ -2083,6 +3978,29 @@
           "Western Alps",
           "Maritime Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.335258,
+          44.827883
+        ]
+      },
+      "properties": {
+        "feet": 11417,
+        "meters": 3480,
+        "latitude": 44.827883,
+        "longitude": 6.335258,
+        "name": "Pic de Bonvoisin",
         "countries": [
           "France"
         ],
@@ -2119,6 +4037,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.534262,
+          42.649858
+        ]
+      },
+      "properties": {
+        "feet": 9524,
+        "meters": 2903,
+        "latitude": 42.649858,
+        "longitude": 1.534262,
+        "name": "Pic de Font Blanca",
+        "countries": [
+          "France",
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.698504,
+          42.948962
+        ]
+      },
+      "properties": {
+        "feet": 3317,
+        "meters": 1011,
+        "latitude": 42.948962,
+        "longitude": 1.698504,
+        "name": "Pic de l'Aspre",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.14389,
           45.1544
         ]
@@ -2131,6 +4096,30 @@
         "name": "Pic de l'Etendard",
         "countries": [
           "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.733556,
+          42.5887
+        ]
+      },
+      "properties": {
+        "feet": 9341,
+        "meters": 2847,
+        "latitude": 42.5887,
+        "longitude": 1.733556,
+        "name": "pic de la Cabanetta",
+        "countries": [
+          "France",
+          "Andorra"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -2156,6 +4145,29 @@
           "Western Alps",
           "Savoy Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.192549,
+          42.651956
+        ]
+      },
+      "properties": {
+        "feet": 8100,
+        "meters": 2469,
+        "latitude": 42.651956,
+        "longitude": 2.192549,
+        "name": "Pic de Madrès",
         "countries": [
           "France"
         ],
@@ -2247,6 +4259,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.843556,
+          42.96115
+        ]
+      },
+      "properties": {
+        "feet": 5276,
+        "meters": 1608,
+        "latitude": 42.96115,
+        "longitude": 0.843556,
+        "name": "pic de Paloumère",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.517302,
           42.693224
         ]
@@ -2275,6 +4310,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.787639,
+          44.822361
+        ]
+      },
+      "properties": {
+        "feet": 10906,
+        "meters": 3324,
+        "latitude": 44.822361,
+        "longitude": 6.787639,
+        "name": "Pic de Rochebrune",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.78152,
+          42.817831
+        ]
+      },
+      "properties": {
+        "feet": 7769,
+        "meters": 2368,
+        "latitude": 42.817831,
+        "longitude": 1.78152,
+        "name": "pic de Soularac",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.493583,
+          42.653281
+        ]
+      },
+      "properties": {
+        "feet": 9442,
+        "meters": 2878,
+        "latitude": 42.653281,
+        "longitude": 1.493583,
+        "name": "Pic de Tristagne",
+        "countries": [
+          "France",
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.11293,
           42.831159
         ]
@@ -2285,6 +4390,121 @@
         "latitude": 42.831159,
         "longitude": 0.11293,
         "name": "Pic Des Trois Conseillers",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.440141,
+          42.830461
+        ]
+      },
+      "properties": {
+        "feet": 7215,
+        "meters": 2199,
+        "latitude": 42.830461,
+        "longitude": 1.440141,
+        "name": "Pic des Trois Seigneurs",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.689861,
+          44.756806
+        ]
+      },
+      "properties": {
+        "feet": 9547,
+        "meters": 2910,
+        "latitude": 44.756806,
+        "longitude": 6.689861,
+        "name": "Pic du Béal Traversier",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.195694,
+          45.352361
+        ]
+      },
+      "properties": {
+        "feet": 9209,
+        "meters": 2807,
+        "latitude": 45.352361,
+        "longitude": 6.195694,
+        "name": "Pic du Frêne",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.698472,
+          42.950417
+        ]
+      },
+      "properties": {
+        "feet": 5856,
+        "meters": 1785,
+        "latitude": 42.950417,
+        "longitude": 0.698472,
+        "name": "Pic du Gar",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.245989,
+          45.120483
+        ]
+      },
+      "properties": {
+        "feet": 9908,
+        "meters": 3020,
+        "latitude": 45.120483,
+        "longitude": 6.245989,
+        "name": "Pic du Mas de la Grave",
         "countries": [
           "France"
         ],
@@ -2325,6 +4545,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.14125,
+          42.937361
+        ]
+      },
+      "properties": {
+        "feet": 9439,
+        "meters": 2877,
+        "latitude": 42.937361,
+        "longitude": 0.14125,
+        "name": "Pic du Midi de Bigorre",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.068729,
+          42.983298
+        ]
+      },
+      "properties": {
+        "feet": 7674,
+        "meters": 2339,
+        "latitude": 42.983298,
+        "longitude": 0.068729,
+        "name": "Pic du Montaigu",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.119806,
           42.791946
         ]
@@ -2339,6 +4605,100 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.411242,
+          45.012705
+        ]
+      },
+      "properties": {
+        "feet": 10351,
+        "meters": 3155,
+        "latitude": 45.012705,
+        "longitude": 6.411242,
+        "name": "Pic Ouest de Combeynot",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.392117,
+          42.698936
+        ]
+      },
+      "properties": {
+        "feet": 10423,
+        "meters": 3177,
+        "latitude": 42.698936,
+        "longitude": 0.392117,
+        "name": "Pic Schrader",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.420553,
+          42.625136
+        ]
+      },
+      "properties": {
+        "feet": 9524,
+        "meters": 2903,
+        "latitude": 42.625136,
+        "longitude": 1.420553,
+        "name": "Pica Roja",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.799259,
+          44.604662
+        ]
+      },
+      "properties": {
+        "feet": 11112,
+        "meters": 3387,
+        "latitude": 44.604662,
+        "longitude": 6.799259,
+        "name": "Pics de la Font Sancte",
         "countries": [
           "France"
         ],
@@ -2406,6 +4766,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.055417,
+          45.280417
+        ]
+      },
+      "properties": {
+        "feet": 12336,
+        "meters": 3760,
+        "latitude": 45.280417,
+        "longitude": 7.055417,
+        "name": "Pointe de Charbonnel",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.414852,
+          44.81042
+        ]
+      },
+      "properties": {
+        "feet": 10850,
+        "meters": 3307,
+        "latitude": 44.81042,
+        "longitude": 6.414852,
+        "name": "Pointe de l'Aiglière",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.917917,
+          45.385139
+        ]
+      },
+      "properties": {
+        "feet": 11273,
+        "meters": 3436,
+        "latitude": 45.385139,
+        "longitude": 6.917917,
+        "name": "Pointe de la Sana",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.978333,
           45.264722
         ]
@@ -2429,22 +4858,112 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.883219,
-          45.823434
+          6.488245,
+          45.065432
         ]
       },
       "properties": {
-        "feet": 13113,
-        "meters": 3997,
-        "latitude": 45.823434,
-        "longitude": 6.883219,
-        "name": "Pointe Durier",
-        "regions": [
-          "Western Alps",
-          "Savoy Alps"
-        ],
+        "feet": 10161,
+        "meters": 3097,
+        "latitude": 45.065432,
+        "longitude": 6.488245,
+        "name": "Pointe des Cerces",
         "countries": [
           "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.909209,
+          45.201198
+        ]
+      },
+      "properties": {
+        "feet": 9570,
+        "meters": 2917,
+        "latitude": 45.201198,
+        "longitude": 6.909209,
+        "name": "Pointe Droset",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.947249,
+          42.48224
+        ]
+      },
+      "properties": {
+        "feet": 4124,
+        "meters": 1257,
+        "latitude": 42.48224,
+        "longitude": 2.947249,
+        "name": "Puig Neulós",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.873229,
+          42.589473
+        ]
+      },
+      "properties": {
+        "feet": 9324,
+        "meters": 2842,
+        "latitude": 42.589473,
+        "longitude": 1.873229,
+        "name": "Puig Pedrós Sud",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.762072,
+          42.487436
+        ]
+      },
+      "properties": {
+        "feet": 9564,
+        "meters": 2915,
+        "latitude": 42.487436,
+        "longitude": 1.762072,
+        "name": "Puigpedrós",
+        "countries": [
+          "France",
+          "Spain"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -2536,6 +5055,122 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.881401,
+          44.849469
+        ]
+      },
+      "properties": {
+        "feet": 10804,
+        "meters": 3293,
+        "latitude": 44.849469,
+        "longitude": 6.881401,
+        "name": "Punta Merciantaira",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.964483,
+          45.772417
+        ]
+      },
+      "properties": {
+        "feet": 4806,
+        "meters": 1465,
+        "latitude": 45.772417,
+        "longitude": 2.964483,
+        "name": "Puy de Dôme",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.590141,
+          44.020961
+        ]
+      },
+      "properties": {
+        "feet": 6549,
+        "meters": 1996,
+        "latitude": 44.020961,
+        "longitude": 6.590141,
+        "name": "Puy de Rent",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.814028,
+          45.528472
+        ]
+      },
+      "properties": {
+        "feet": 6184,
+        "meters": 1885,
+        "latitude": 45.528472,
+        "longitude": 2.814028,
+        "name": "Puy de Sancy",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.134461,
+          44.521808
+        ]
+      },
+      "properties": {
+        "feet": 4272,
+        "meters": 1302,
+        "latitude": 44.521808,
+        "longitude": 6.134461,
+        "name": "Puy Maurel",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.709722,
           46.235556
         ]
@@ -2550,6 +5185,53 @@
           "Western Alps",
           "Savoy Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.72743,
+          42.422652
+        ]
+      },
+      "properties": {
+        "feet": 4760,
+        "meters": 1451,
+        "latitude": 42.422652,
+        "longitude": 2.72743,
+        "name": "Roc del Comptador",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.107639,
+          44.931806
+        ]
+      },
+      "properties": {
+        "feet": 11368,
+        "meters": 3465,
+        "latitude": 44.931806,
+        "longitude": 6.107639,
+        "name": "Roche de la Muzelle",
         "countries": [
           "France"
         ],
@@ -2604,6 +5286,352 @@
           "Western Alps",
           "Graian Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.107639,
+          45.241528
+        ]
+      },
+      "properties": {
+        "feet": 9606,
+        "meters": 2928,
+        "latitude": 45.241528,
+        "longitude": 6.107639,
+        "name": "Rocher Blanc",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.706667,
+          44.453426
+        ]
+      },
+      "properties": {
+        "feet": 3839,
+        "meters": 1170,
+        "latitude": 44.453426,
+        "longitude": 5.706667,
+        "name": "Rocher d'Agnielle",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.986528,
+          44.278474
+        ]
+      },
+      "properties": {
+        "feet": 3924,
+        "meters": 1196,
+        "latitude": 44.278474,
+        "longitude": 5.986528,
+        "name": "Rochers de Hongrie",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.835357,
+          45.135149
+        ]
+      },
+      "properties": {
+        "feet": 11096,
+        "meters": 3382,
+        "latitude": 45.135149,
+        "longitude": 6.835357,
+        "name": "Rognosa d'Etiache",
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.689028,
+          45.642639
+        ]
+      },
+      "properties": {
+        "feet": 9826,
+        "meters": 2995,
+        "latitude": 45.642639,
+        "longitude": 6.689028,
+        "name": "Roignais",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.485196,
+          43.979673
+        ]
+      },
+      "properties": {
+        "feet": 4121,
+        "meters": 1256,
+        "latitude": 43.979673,
+        "longitude": 5.485196,
+        "name": "Saint-Pierre",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.140697,
+          46.094031
+        ]
+      },
+      "properties": {
+        "feet": 4524,
+        "meters": 1379,
+        "latitude": 46.094031,
+        "longitude": 6.140697,
+        "name": "Salève",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.72125,
+          44.908194
+        ]
+      },
+      "properties": {
+        "feet": 5804,
+        "meters": 1769,
+        "latitude": 44.908194,
+        "longitude": 5.72125,
+        "name": "Sénépy",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.801331,
+          43.337679
+        ]
+      },
+      "properties": {
+        "feet": 3766,
+        "meters": 1148,
+        "latitude": 43.337679,
+        "longitude": 5.801331,
+        "name": "Signal des Béguines",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.873185,
+          45.243862
+        ]
+      },
+      "properties": {
+        "feet": 10374,
+        "meters": 3162,
+        "latitude": 45.243862,
+        "longitude": 6.873185,
+        "name": "Signal du Petit Mont-Cenis",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.311253,
+          44.789594
+        ]
+      },
+      "properties": {
+        "feet": 11289,
+        "meters": 3441,
+        "latitude": 44.789594,
+        "longitude": 6.311253,
+        "name": "Sirac",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.781805,
+          45.492639
+        ]
+      },
+      "properties": {
+        "feet": 11211,
+        "meters": 3417,
+        "latitude": 45.492639,
+        "longitude": 6.781805,
+        "name": "Sommet de Bellecôte",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.23986,
+          44.053964
+        ]
+      },
+      "properties": {
+        "feet": 4974,
+        "meters": 1516,
+        "latitude": 44.053964,
+        "longitude": 6.23986,
+        "name": "Sommet de Cousson",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.176451,
+          44.219913
+        ]
+      },
+      "properties": {
+        "feet": 6184,
+        "meters": 1885,
+        "latitude": 44.219913,
+        "longitude": 6.176451,
+        "name": "Sommet de Géruen",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.637428,
+          43.895361
+        ]
+      },
+      "properties": {
+        "feet": 6368,
+        "meters": 1941,
+        "latitude": 43.895361,
+        "longitude": 6.637428,
+        "name": "Sommet de la Bernarde",
         "countries": [
           "France"
         ],
@@ -2672,20 +5700,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.503266,
-          43.353461
+          6.504991,
+          44.286613
         ]
       },
       "properties": {
-        "feet": 11250,
-        "meters": 3429,
-        "latitude": 43.353461,
-        "longitude": 5.503266,
-        "name": "Tete Blanche",
-        "regions": [
-          "Western Alps",
-          "Savoy Alps"
-        ],
+        "feet": 9715,
+        "meters": 2961,
+        "latitude": 44.286613,
+        "longitude": 6.504991,
+        "name": "Tête de l'Estrop",
         "countries": [
           "France"
         ],
@@ -2727,6 +5751,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.788199,
+          44.441261
+        ]
+      },
+      "properties": {
+        "feet": 9948,
+        "meters": 3032,
+        "latitude": 44.441261,
+        "longitude": 6.788199,
+        "name": "Tête de Siguret",
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.724877,
           45.734903
         ]
@@ -2741,6 +5788,29 @@
           "Western Alps",
           "Graian Alps"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.070629,
+          44.253066
+        ]
+      },
+      "properties": {
+        "feet": 5427,
+        "meters": 1654,
+        "latitude": 44.253066,
+        "longitude": 6.070629,
+        "name": "Trainon",
         "countries": [
           "France"
         ],
@@ -2781,6 +5851,78 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.010538,
+          42.788153
+        ]
+      },
+      "properties": {
+        "feet": 9193,
+        "meters": 2802,
+        "latitude": 42.788153,
+        "longitude": 1.010538,
+        "name": "Tuc de Barlonguèra",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.917281,
+          42.794163
+        ]
+      },
+      "properties": {
+        "feet": 9455,
+        "meters": 2882,
+        "latitude": 42.794163,
+        "longitude": 0.917281,
+        "name": "Tuc de Maubèrme",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.675263,
+          42.845993
+        ]
+      },
+      "properties": {
+        "feet": 7198,
+        "meters": 2194,
+        "latitude": 42.845993,
+        "longitude": 0.675263,
+        "name": "Tuc deth Plan deth Òme",
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.110139,
           42.829906
         ]
@@ -2795,6 +5937,29 @@
           "Iberian Peninsula",
           "Pyrenees"
         ],
+        "countries": [
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.189581,
+          44.735461
+        ]
+      },
+      "properties": {
+        "feet": 10377,
+        "meters": 3163,
+        "latitude": 44.735461,
+        "longitude": 6.189581,
+        "name": "Vieux Chaillol",
         "countries": [
           "France"
         ],

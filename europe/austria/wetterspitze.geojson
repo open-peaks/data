@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.368753,
+      47.199706
+    ]
+  },
+  "properties": {
+    "feet": 9498,
+    "meters": 2895,
+    "latitude": 47.199706,
+    "longitude": 10.368753,
+    "name": "Wetterspitze",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

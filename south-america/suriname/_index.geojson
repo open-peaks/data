@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.196806,
+          4.194306
+        ]
+      },
+      "properties": {
+        "feet": 3140,
+        "meters": 957,
+        "latitude": 4.194306,
+        "longitude": -56.196806,
+        "name": "Hendrik Top",
+        "countries": [
+          "Suriname"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.535694,
+          3.682639
+        ]
+      },
+      "properties": {
+        "feet": 4199,
+        "meters": 1280,
+        "latitude": 3.682639,
+        "longitude": -56.535694,
+        "name": "Julianatop",
+        "countries": [
+          "Suriname"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

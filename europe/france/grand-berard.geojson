@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.660139,
+      44.449539
+    ]
+  },
+  "properties": {
+    "feet": 9993,
+    "meters": 3046,
+    "latitude": 44.449539,
+    "longitude": 6.660139,
+    "name": "Grand Bérard",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

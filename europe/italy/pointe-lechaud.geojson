@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.814429,
+      45.733488
+    ]
+  },
+  "properties": {
+    "feet": 10262,
+    "meters": 3128,
+    "latitude": 45.733488,
+    "longitude": 6.814429,
+    "name": "Pointe Léchaud",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

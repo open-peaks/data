@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -125.296417,
+      49.752961
+    ]
+  },
+  "properties": {
+    "feet": 5200,
+    "meters": 1585,
+    "latitude": 49.752961,
+    "longitude": -125.296417,
+    "name": "Mount Washington",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

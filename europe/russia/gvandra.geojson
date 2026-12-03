@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.079784,
+      43.204874
+    ]
+  },
+  "properties": {
+    "feet": 13074,
+    "meters": 3985,
+    "latitude": 43.204874,
+    "longitude": 42.079784,
+    "name": "Gvandra",
+    "countries": [
+      "Georgia",
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

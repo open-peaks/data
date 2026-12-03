@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.877639,
+      49.70375
+    ]
+  },
   "properties": {
     "feet": 2838,
     "meters": 865,
+    "latitude": 49.70375,
+    "longitude": 13.877639,
     "name": "Tok",
     "countries": [
       "Czech Republic"

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.958194,
+      6.746806
+    ]
+  },
+  "properties": {
+    "feet": 4626,
+    "meters": 1410,
+    "latitude": 6.746806,
+    "longitude": 14.958194,
+    "name": "Mont Ngaoui",
+    "countries": [
+      "Cameroon",
+      "Central African Republic"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

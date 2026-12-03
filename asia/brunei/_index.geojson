@@ -26,6 +26,29 @@
         "marker-size": "small",
         "marker-symbol": "triangle"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.183506,
+          4.481806
+        ]
+      },
+      "properties": {
+        "feet": 2867,
+        "meters": 874,
+        "latitude": 4.481806,
+        "longitude": 115.183506,
+        "name": "Bukit Belalong",
+        "countries": [
+          "Brunei"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
     }
   ]
 }

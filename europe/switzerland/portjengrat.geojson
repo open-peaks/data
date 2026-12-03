@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.035139,
+      46.100528
+    ]
+  },
+  "properties": {
+    "feet": 11988,
+    "meters": 3654,
+    "latitude": 46.100528,
+    "longitude": 8.035139,
+    "name": "Portjengrat",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

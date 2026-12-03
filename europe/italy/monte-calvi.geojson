@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.071561,
+      44.101839
+    ]
+  },
+  "properties": {
+    "feet": 4209,
+    "meters": 1283,
+    "latitude": 44.101839,
+    "longitude": 11.071561,
+    "name": "Monte Calvi",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.375431,
+      47.441411
+    ]
+  },
+  "properties": {
+    "feet": 7480,
+    "meters": 2280,
+    "latitude": 47.441411,
+    "longitude": 10.375431,
+    "name": "Großer Daumen",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      88.842361,
+      27.953194
+    ]
+  },
+  "properties": {
+    "feet": 23386,
+    "meters": 7128,
+    "latitude": 27.953194,
+    "longitude": 88.842361,
+    "name": "Pauhunri",
+    "countries": [
+      "India",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.417239,
+      51.337306
+    ]
+  },
+  "properties": {
+    "feet": 8143,
+    "meters": 2482,
+    "latitude": 51.337306,
+    "longitude": -123.417239,
+    "name": "Anvil Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

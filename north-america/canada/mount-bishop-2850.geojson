@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.876972,
+      50.439861
+    ]
+  },
+  "properties": {
+    "feet": 9350,
+    "meters": 2850,
+    "latitude": 50.439861,
+    "longitude": -114.876972,
+    "name": "Mount Bishop",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

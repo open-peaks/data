@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -140.213583,
+      60.605983
+    ]
+  },
+  "properties": {
+    "feet": 14252,
+    "meters": 4344,
+    "latitude": 60.605983,
+    "longitude": -140.213583,
+    "name": "McArthur Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -131.900694,
+      56.753472
+    ]
+  },
+  "properties": {
+    "feet": 5007,
+    "meters": 1526,
+    "latitude": 56.753472,
+    "longitude": -131.900694,
+    "name": "Mount Gallatin",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

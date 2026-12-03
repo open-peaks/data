@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.744306,
+      50.657639
+    ]
+  },
+  "properties": {
+    "feet": 3225,
+    "meters": 983,
+    "latitude": 50.657639,
+    "longitude": 10.744306,
+    "name": "Großer Beerberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

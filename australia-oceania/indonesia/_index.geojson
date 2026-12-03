@@ -29,6 +29,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          133.979583,
+          -1.155972
+        ]
+      },
+      "properties": {
+        "feet": 9695,
+        "meters": 2955,
+        "latitude": -1.155972,
+        "longitude": 133.979583,
+        "name": "Mount Arfak",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.060972,
+          -4.039028
+        ]
+      },
+      "properties": {
+        "feet": 15476,
+        "meters": 4717,
+        "latitude": -4.039028,
+        "longitude": 137.060972,
+        "name": "Ngga Pilimsit",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.080693,
+          -4.683199
+        ]
+      },
+      "properties": {
+        "feet": 14879,
+        "meters": 4535,
+        "latitude": -4.683199,
+        "longitude": 140.080693,
+        "name": "Osua Annin",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           137.183,
           -4.08333
         ]
@@ -42,6 +111,29 @@
         "regions": [
           "Maoke Range"
         ],
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.289861,
+          -4.708472
+        ]
+      },
+      "properties": {
+        "feet": 15617,
+        "meters": 4760,
+        "latitude": -4.708472,
+        "longitude": 140.289861,
+        "name": "Puncak Mandala",
         "countries": [
           "Indonesia"
         ],

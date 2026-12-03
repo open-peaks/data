@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.532083,
+      54.166528
+    ]
+  },
+  "properties": {
+    "feet": 1122,
+    "meters": 342,
+    "latitude": 54.166528,
+    "longitude": 27.532083,
+    "name": "Lysaja",
+    "countries": [
+      "Belarus"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

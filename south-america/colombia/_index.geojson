@@ -6,20 +6,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.281484,
-          6.409708
+          -77.727361,
+          7.701806
         ]
       },
       "properties": {
-        "feet": 17060,
-        "meters": 5200,
-        "latitude": 6.409708,
-        "longitude": -72.281484,
-        "name": "Concavo",
-        "regions": [
-          "Andes",
-          "Colombian Andes"
+        "feet": 5676,
+        "meters": 1730,
+        "latitude": 7.701806,
+        "longitude": -77.727361,
+        "name": "Alturas de Nique",
+        "countries": [
+          "Panama",
+          "Colombia"
         ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.886806,
+          0.955694
+        ]
+      },
+      "properties": {
+        "feet": 15630,
+        "meters": 4764,
+        "latitude": 0.955694,
+        "longitude": -77.886806,
+        "name": "Cumbal",
         "countries": [
           "Colombia"
         ],
@@ -74,6 +94,29 @@
           "Andes",
           "Colombian Andes"
         ],
+        "countries": [
+          "Colombia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.026806,
+          2.932361
+        ]
+      },
+      "properties": {
+        "feet": 17598,
+        "meters": 5364,
+        "latitude": 2.932361,
+        "longitude": -76.026806,
+        "name": "Nevado del Huila",
         "countries": [
           "Colombia"
         ],

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.462333,
+      46.375333
+    ]
+  },
+  "properties": {
+    "feet": 10115,
+    "meters": 3083,
+    "latitude": 46.375333,
+    "longitude": 9.462333,
+    "name": "Cima da Lägh",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

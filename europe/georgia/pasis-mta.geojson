@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      43.332206,
+      42.893898
+    ]
+  },
+  "properties": {
+    "feet": 12421,
+    "meters": 3786,
+    "latitude": 42.893898,
+    "longitude": 43.332206,
+    "name": "Pasis-Mta",
+    "countries": [
+      "Georgia",
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

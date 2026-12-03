@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.127361,
+          8.332917
+        ]
+      },
+      "properties": {
+        "feet": 2726,
+        "meters": 831,
+        "latitude": 8.332917,
+        "longitude": -8.127361,
+        "name": "Blaton",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.534306,
+          7.459861
+        ]
+      },
+      "properties": {
+        "feet": 2890,
+        "meters": 881,
+        "latitude": 7.459861,
+        "longitude": -7.534306,
+        "name": "La Dent de Man",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.637139,
+          7.454417
+        ]
+      },
+      "properties": {
+        "feet": 3901,
+        "meters": 1189,
+        "latitude": 7.454417,
+        "longitude": -7.637139,
+        "name": "mont Tonkoui",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.470783,
+          7.557406
+        ]
+      },
+      "properties": {
+        "feet": 4216,
+        "meters": 1285,
+        "latitude": 7.557406,
+        "longitude": -8.470783,
+        "name": "Mount Nuon-Fa",
+        "countries": [
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

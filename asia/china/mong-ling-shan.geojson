@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      98.876961,
+      23.329447
+    ]
+  },
+  "properties": {
+    "feet": 8665,
+    "meters": 2641,
+    "latitude": 23.329447,
+    "longitude": 98.876961,
+    "name": "Möng Ling Shan",
+    "countries": [
+      "Myanmar",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

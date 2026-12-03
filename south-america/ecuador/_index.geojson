@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -78.142361,
+          -0.484861
+        ]
+      },
+      "properties": {
+        "feet": 18891,
+        "meters": 5758,
+        "latitude": -0.484861,
+        "longitude": -78.142361,
+        "name": "Antisana volcano",
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.141,
           -0.481
         ]
@@ -87,34 +110,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.204088,
-          -0.187
-        ]
-      },
-      "properties": {
-        "feet": 14606,
-        "meters": 4452,
-        "latitude": -0.187,
-        "longitude": -78.204088,
-        "name": "Cerro Puntas",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador",
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.817034,
           -1.469175
         ]
@@ -156,6 +151,29 @@
           "Andes",
           "Ecuador Andes"
         ],
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.349583,
+          0.360417
+        ]
+      },
+      "properties": {
+        "feet": 16191,
+        "meters": 4935,
+        "latitude": 0.360417,
+        "longitude": -78.349583,
+        "name": "Cotacachi",
         "countries": [
           "Ecuador"
         ],
@@ -385,33 +403,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.506555,
-          -0.581521
-        ]
-      },
-      "properties": {
-        "feet": 15492,
-        "meters": 4722,
-        "latitude": -0.581521,
-        "longitude": -78.506555,
-        "name": "Ruminahui Norte",
-        "regions": [
-          "Andes",
-          "Ecuador Andes"
-        ],
-        "countries": [
-          "Ecuador"
-        ],
-        "continent": "South America",
-        "marker-size": "large",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.508889,
           -0.589722
         ]
@@ -568,6 +559,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.327083,
+          0.034861
+        ]
+      },
+      "properties": {
+        "feet": 5600,
+        "meters": 1707,
+        "latitude": 0.034861,
+        "longitude": -91.327083,
+        "name": "Volcán Wolf",
+        "countries": [
+          "Ecuador"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

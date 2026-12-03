@@ -29,6 +29,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -24.952083,
+          72.126528
+        ]
+      },
+      "properties": {
+        "feet": 9324,
+        "meters": 2842,
+        "latitude": 72.126528,
+        "longitude": -24.952083,
+        "name": "Dansketinden",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.495417,
+          73.371528
+        ]
+      },
+      "properties": {
+        "feet": 4275,
+        "meters": 1303,
+        "latitude": 73.371528,
+        "longitude": -25.495417,
+        "name": "Devil's Castle",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -29.925385,
           68.839983
         ]
@@ -131,6 +177,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -36.785417,
+          66.935694
+        ]
+      },
+      "properties": {
+        "feet": 11099,
+        "meters": 3383,
+        "latitude": 66.935694,
+        "longitude": -36.785417,
+        "name": "Mont Forel",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -37.342529,
           65.992329
         ]
@@ -158,6 +227,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -53.563772,
+          66.927094
+        ]
+      },
+      "properties": {
+        "feet": 2572,
+        "meters": 784,
+        "latitude": 66.927094,
+        "longitude": -53.563772,
+        "name": "Nasaasaaq",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.176247,
+          71.596806
+        ]
+      },
+      "properties": {
+        "feet": 5791,
+        "meters": 1765,
+        "latitude": 71.596806,
+        "longitude": -53.176247,
+        "name": "Nuugaatsiap Qaqqaa",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.082361,
+          72.704306
+        ]
+      },
+      "properties": {
+        "feet": 3419,
+        "meters": 1042,
+        "latitude": 72.704306,
+        "longitude": -56.082361,
+        "name": "Sandersons Hope",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -51.492361,
           64.294306
         ]
@@ -172,6 +310,29 @@
           "North American Arctic Islands",
           "Greenland"
         ],
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.932106,
+          72.76455
+        ]
+      },
+      "properties": {
+        "feet": 2034,
+        "meters": 620,
+        "latitude": 72.76455,
+        "longitude": -55.932106,
+        "name": "Umiasussuk",
         "countries": [
           "Greenland"
         ],

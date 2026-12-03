@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.724531,
+      44.991904
+    ]
+  },
+  "properties": {
+    "feet": 5610,
+    "meters": 1710,
+    "latitude": 44.991904,
+    "longitude": 5.724531,
+    "name": "La Peyrouse",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

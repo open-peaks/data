@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.201085,
+      42.407383
+    ]
+  },
+  "properties": {
+    "feet": 3455,
+    "meters": 1053,
+    "latitude": 42.407383,
+    "longitude": 12.201085,
+    "name": "Monte Cimino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

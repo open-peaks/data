@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.785972,
+      62.033472
+    ]
+  },
+  "properties": {
+    "feet": 3750,
+    "meters": 1143,
+    "latitude": 62.033472,
+    "longitude": 5.785972,
+    "name": "Blæja",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

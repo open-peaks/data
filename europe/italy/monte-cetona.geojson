@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.875945,
+      42.930098
+    ]
+  },
+  "properties": {
+    "feet": 3766,
+    "meters": 1148,
+    "latitude": 42.930098,
+    "longitude": 11.875945,
+    "name": "Monte Cetona",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

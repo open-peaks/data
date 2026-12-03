@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.427917,
+      53.002083
+    ]
+  },
+  "properties": {
+    "feet": 9111,
+    "meters": 2777,
+    "latitude": 53.002083,
+    "longitude": -118.427917,
+    "name": "Monarch Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

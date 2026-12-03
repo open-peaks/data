@@ -1,4 +1,28 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.579028,
+          18.047083
+        ]
+      },
+      "properties": {
+        "feet": 7402,
+        "meters": 2256,
+        "latitude": 18.047083,
+        "longitude": -76.579028,
+        "name": "Blue Mountain Peak",
+        "countries": [
+          "Jamaica"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
 }

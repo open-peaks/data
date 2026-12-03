@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -97.907083,
+      19.14125
+    ]
+  },
+  "properties": {
+    "feet": 10761,
+    "meters": 3280,
+    "latitude": 19.14125,
+    "longitude": -97.907083,
+    "name": "El Pinal",
+    "countries": [
+      "Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

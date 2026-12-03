@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.242083,
+          19.324306
+        ]
+      },
+      "properties": {
+        "feet": 6821,
+        "meters": 2079,
+        "latitude": 19.324306,
+        "longitude": 101.242083,
+        "name": "Phou Khe",
+        "countries": [
+          "Thailand",
+          "Laos"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.007083,
+          17.730972
+        ]
+      },
+      "properties": {
+        "feet": 6955,
+        "meters": 2120,
+        "latitude": 17.730972,
+        "longitude": 101.007083,
+        "name": "Phu Soi Dao",
+        "countries": [
+          "Thailand",
+          "Laos"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

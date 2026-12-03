@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          167.833472,
+          -15.404861
+        ]
+      },
+      "properties": {
+        "feet": 4908,
+        "meters": 1496,
+        "latitude": -15.404861,
+        "longitude": 167.833472,
+        "name": "Aoba Island",
+        "countries": [
+          "Vanuatu"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.84625,
+          -15.405417
+        ]
+      },
+      "properties": {
+        "feet": 4908,
+        "meters": 1496,
+        "latitude": -15.405417,
+        "longitude": 167.84625,
+        "name": "Lombenben",
+        "countries": [
+          "Vanuatu"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.388194,
+          -19.576806
+        ]
+      },
+      "properties": {
+        "feet": 3556,
+        "meters": 1084,
+        "latitude": -19.576806,
+        "longitude": 169.388194,
+        "name": "Mount Tukosmera",
+        "countries": [
+          "Vanuatu"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           169.2323,
           -19.3434
         ]

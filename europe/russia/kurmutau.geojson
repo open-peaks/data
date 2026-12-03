@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.727814,
+      43.241613
+    ]
+  },
+  "properties": {
+    "feet": 13271,
+    "meters": 4045,
+    "latitude": 43.241613,
+    "longitude": 42.727814,
+    "name": "Kurmutau",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

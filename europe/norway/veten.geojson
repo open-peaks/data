@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.320967,
+      60.501616
+    ]
+  },
+  "properties": {
+    "feet": 1594,
+    "meters": 486,
+    "latitude": 60.501616,
+    "longitude": 5.320967,
+    "name": "Veten",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

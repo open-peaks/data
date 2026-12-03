@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.750244,
+      48.150365
+    ]
+  },
+  "properties": {
+    "feet": 3333,
+    "meters": 1016,
+    "latitude": 48.150365,
+    "longitude": 8.750244,
+    "name": "Lemberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

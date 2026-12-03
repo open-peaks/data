@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -125.410417,
+      49.580417
+    ]
+  },
+  "properties": {
+    "feet": 6709,
+    "meters": 2045,
+    "latitude": 49.580417,
+    "longitude": -125.410417,
+    "name": "Mount Celeste",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

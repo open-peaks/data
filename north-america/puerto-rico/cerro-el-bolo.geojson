@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -66.480972,
+      18.171764
+    ]
+  },
+  "properties": {
+    "feet": 3527,
+    "meters": 1075,
+    "latitude": 18.171764,
+    "longitude": -66.480972,
+    "name": "Cerro El Bolo",
+    "countries": [
+      "Puerto Rico",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

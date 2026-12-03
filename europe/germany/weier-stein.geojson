@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.369191,
+      50.40891
+    ]
+  },
+  "properties": {
+    "feet": 2274,
+    "meters": 693,
+    "latitude": 50.40891,
+    "longitude": 6.369191,
+    "name": "Weißer Stein",
+    "countries": [
+      "Germany",
+      "Belgium"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

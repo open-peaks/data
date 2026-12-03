@@ -1,0 +1,98 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.182142,
+          26.019134
+        ]
+      },
+      "properties": {
+        "feet": 5617,
+        "meters": 1712,
+        "latitude": 26.019134,
+        "longitude": 56.182142,
+        "name": "Jabal Hadaba",
+        "countries": [
+          "United Arab Emirates"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.081527,
+          24.743391
+        ]
+      },
+      "properties": {
+        "feet": 4199,
+        "meters": 1280,
+        "latitude": 24.743391,
+        "longitude": 56.081527,
+        "name": "Jabal Ḩattá",
+        "countries": [
+          "United Arab Emirates",
+          "Oman"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.142094,
+          25.777906
+        ]
+      },
+      "properties": {
+        "feet": 4511,
+        "meters": 1375,
+        "latitude": 25.777906,
+        "longitude": 56.142094,
+        "name": "Jabal Qada'ah",
+        "countries": [
+          "United Arab Emirates"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.117083,
+          25.926528
+        ]
+      },
+      "properties": {
+        "feet": 5167,
+        "meters": 1575,
+        "latitude": 25.926528,
+        "longitude": 56.117083,
+        "name": "Jabal Raḩabah",
+        "countries": [
+          "United Arab Emirates"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

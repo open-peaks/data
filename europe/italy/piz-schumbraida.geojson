@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.338472,
+      46.542917
+    ]
+  },
+  "properties": {
+    "feet": 10253,
+    "meters": 3125,
+    "latitude": 46.542917,
+    "longitude": 10.338472,
+    "name": "Piz Schumbraida",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -91.327083,
+      0.034861
+    ]
+  },
+  "properties": {
+    "feet": 5600,
+    "meters": 1707,
+    "latitude": 0.034861,
+    "longitude": -91.327083,
+    "name": "Volcán Wolf",
+    "countries": [
+      "Ecuador"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

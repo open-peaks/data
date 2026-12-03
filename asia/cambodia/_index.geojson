@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.17125,
+          12.032639
+        ]
+      },
+      "properties": {
+        "feet": 5948,
+        "meters": 1813,
+        "latitude": 12.032639,
+        "longitude": 104.17125,
+        "name": "Phnom Aural",
+        "countries": [
+          "Cambodia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.043972,
+          12.156217
+        ]
+      },
+      "properties": {
+        "feet": 5633,
+        "meters": 1717,
+        "latitude": 12.156217,
+        "longitude": 103.043972,
+        "name": "Phnom Samkos",
+        "countries": [
+          "Cambodia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.325861,
+      34.137139
+    ]
+  },
+  "properties": {
+    "feet": 1821,
+    "meters": 555,
+    "latitude": 34.137139,
+    "longitude": -118.325861,
+    "name": "Cahuenga Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

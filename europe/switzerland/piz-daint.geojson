@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.290806,
+      46.618611
+    ]
+  },
+  "properties": {
+    "feet": 9738,
+    "meters": 2968,
+    "latitude": 46.618611,
+    "longitude": 10.290806,
+    "name": "Piz Daint",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

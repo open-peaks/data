@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.886135,
+      42.717175
+    ]
+  },
+  "properties": {
+    "feet": 5525,
+    "meters": 1684,
+    "latitude": 42.717175,
+    "longitude": 12.886135,
+    "name": "Mount Coscerno",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

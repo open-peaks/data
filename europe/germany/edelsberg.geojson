@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.496193,
+      47.592019
+    ]
+  },
+  "properties": {
+    "feet": 5348,
+    "meters": 1630,
+    "latitude": 47.592019,
+    "longitude": 10.496193,
+    "name": "Edelsberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

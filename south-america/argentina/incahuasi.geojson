@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.296806,
+      -27.03375
+    ]
+  },
+  "properties": {
+    "feet": 21722,
+    "meters": 6621,
+    "latitude": -27.03375,
+    "longitude": -68.296806,
+    "name": "Incahuasi",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

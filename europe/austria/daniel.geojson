@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.879328,
+      47.432894
+    ]
+  },
+  "properties": {
+    "feet": 7684,
+    "meters": 2342,
+    "latitude": 47.432894,
+    "longitude": 10.879328,
+    "name": "Daniel",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

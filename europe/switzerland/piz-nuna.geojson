@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.154583,
+      46.723194
+    ]
+  },
+  "properties": {
+    "feet": 10249,
+    "meters": 3124,
+    "latitude": 46.723194,
+    "longitude": 10.154583,
+    "name": "Piz Nuna",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

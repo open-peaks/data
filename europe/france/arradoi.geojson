@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -1.234807,
+      43.187256
+    ]
+  },
+  "properties": {
+    "feet": 2165,
+    "meters": 660,
+    "latitude": 43.187256,
+    "longitude": -1.234807,
+    "name": "Arradoi",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

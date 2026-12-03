@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.390417,
+      52.206806
+    ]
+  },
+  "properties": {
+    "feet": 8350,
+    "meters": 2545,
+    "latitude": 52.206806,
+    "longitude": -116.390417,
+    "name": "Mount Michener",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

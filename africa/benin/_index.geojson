@@ -1,0 +1,121 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.431617,
+          10.257961
+        ]
+      },
+      "properties": {
+        "feet": 1975,
+        "meters": 602,
+        "latitude": 10.257961,
+        "longitude": 1.431617,
+        "name": "Dimansenntari",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.984294,
+          9.423006
+        ]
+      },
+      "properties": {
+        "feet": 2024,
+        "meters": 617,
+        "latitude": 9.423006,
+        "longitude": 1.984294,
+        "name": "Mont Adiangdia",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.732439,
+          9.069706
+        ]
+      },
+      "properties": {
+        "feet": 2011,
+        "meters": 613,
+        "latitude": 9.069706,
+        "longitude": 1.732439,
+        "name": "Mont Goubono",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.415417,
+          9.328194
+        ]
+      },
+      "properties": {
+        "feet": 2159,
+        "meters": 658,
+        "latitude": 9.328194,
+        "longitude": 1.415417,
+        "name": "Mont Sokbaro",
+        "countries": [
+          "Benin",
+          "Togo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.45589,
+          10.22204
+        ]
+      },
+      "properties": {
+        "feet": 1873,
+        "meters": 571,
+        "latitude": 10.22204,
+        "longitude": 1.45589,
+        "name": "Tanatouta",
+        "countries": [
+          "Benin"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

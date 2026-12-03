@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.531861,
+      50.624539
+    ]
+  },
+  "properties": {
+    "feet": 8369,
+    "meters": 2551,
+    "latitude": 50.624539,
+    "longitude": -123.531861,
+    "name": "Capricorn Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

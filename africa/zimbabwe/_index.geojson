@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.850139,
+          -18.312917
+        ]
+      },
+      "properties": {
+        "feet": 8504,
+        "meters": 2592,
+        "latitude": -18.312917,
+        "longitude": 32.850139,
+        "name": "Mount Nyangani",
+        "countries": [
+          "Zimbabwe"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.77428,
+          -18.16916
+        ]
+      },
+      "properties": {
+        "feet": 7375,
+        "meters": 2248,
+        "latitude": -18.16916,
+        "longitude": 32.77428,
+        "name": "World's View",
+        "countries": [
+          "Zimbabwe"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

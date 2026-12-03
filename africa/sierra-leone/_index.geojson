@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.14625,
+          9.12125
+        ]
+      },
+      "properties": {
+        "feet": 3648,
+        "meters": 1112,
+        "latitude": 9.12125,
+        "longitude": -11.14625,
+        "name": "Fakonko",
+        "countries": [
+          "Sierra Leone"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.115139,
+          9.227639
+        ]
+      },
+      "properties": {
+        "feet": 6381,
+        "meters": 1945,
+        "latitude": 9.227639,
+        "longitude": -11.115139,
+        "name": "Mount Bintumani",
+        "countries": [
+          "Sierra Leone"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

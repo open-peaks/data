@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.598194,
+      51.665417
+    ]
+  },
+  "properties": {
+    "feet": 10433,
+    "meters": 3180,
+    "latitude": 51.665417,
+    "longitude": -116.598194,
+    "name": "Mount Baker",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

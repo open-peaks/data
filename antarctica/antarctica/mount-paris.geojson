@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.860626,
+      -68.966037
+    ]
+  },
+  "properties": {
+    "feet": 9186,
+    "meters": 2800,
+    "latitude": -68.966037,
+    "longitude": -70.860626,
+    "name": "Mount Paris",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

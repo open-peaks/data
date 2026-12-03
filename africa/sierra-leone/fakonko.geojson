@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -11.14625,
+      9.12125
+    ]
+  },
+  "properties": {
+    "feet": 3648,
+    "meters": 1112,
+    "latitude": 9.12125,
+    "longitude": -11.14625,
+    "name": "Fakonko",
+    "countries": [
+      "Sierra Leone"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

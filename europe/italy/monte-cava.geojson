@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.287917,
+      42.234617
+    ]
+  },
+  "properties": {
+    "feet": 6562,
+    "meters": 2000,
+    "latitude": 42.234617,
+    "longitude": 13.287917,
+    "name": "Monte Cava",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

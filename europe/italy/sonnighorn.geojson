@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.022857,
+      46.074607
+    ]
+  },
+  "properties": {
+    "feet": 11440,
+    "meters": 3487,
+    "latitude": 46.074607,
+    "longitude": 8.022857,
+    "name": "Sonnighorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

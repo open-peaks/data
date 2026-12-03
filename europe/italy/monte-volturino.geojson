@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.809861,
+      40.412361
+    ]
+  },
+  "properties": {
+    "feet": 6020,
+    "meters": 1835,
+    "latitude": 40.412361,
+    "longitude": 15.809861,
+    "name": "Monte Volturino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.725417,
+      46.338194
+    ]
+  },
+  "properties": {
+    "feet": 10545,
+    "meters": 3214,
+    "latitude": 46.338194,
+    "longitude": 9.725417,
+    "name": "Monte del Forno",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.227279,
+      46.892208
+    ]
+  },
+  "properties": {
+    "feet": 11145,
+    "meters": 3397,
+    "latitude": 46.892208,
+    "longitude": 10.227279,
+    "name": "Mittleres Fluchthorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

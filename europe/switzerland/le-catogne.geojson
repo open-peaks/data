@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.111077,
+      46.054617
+    ]
+  },
+  "properties": {
+    "feet": 8524,
+    "meters": 2598,
+    "latitude": 46.054617,
+    "longitude": 7.111077,
+    "name": "Le Catogne",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

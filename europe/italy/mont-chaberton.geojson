@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.751171,
+      44.96471
+    ]
+  },
+  "properties": {
+    "feet": 10276,
+    "meters": 3132,
+    "latitude": 44.96471,
+    "longitude": 6.751171,
+    "name": "Mont Chaberton",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

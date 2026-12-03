@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.728389,
+      46.577
+    ]
+  },
+  "properties": {
+    "feet": 9905,
+    "meters": 3019,
+    "latitude": 46.577,
+    "longitude": 8.728389,
+    "name": "Piz Blas",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

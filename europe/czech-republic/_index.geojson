@@ -6,6 +6,168 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.816528,
+          48.991806
+        ]
+      },
+      "properties": {
+        "feet": 4469,
+        "meters": 1362,
+        "latitude": 48.991806,
+        "longitude": 13.816528,
+        "name": "Boubín",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.783879,
+          49.383331
+        ]
+      },
+      "properties": {
+        "feet": 3419,
+        "meters": 1042,
+        "latitude": 49.383331,
+        "longitude": 12.783879,
+        "name": "Čerchov",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.032639,
+          49.670972
+        ]
+      },
+      "properties": {
+        "feet": 2743,
+        "meters": 836,
+        "latitude": 49.670972,
+        "longitude": 16.032639,
+        "name": "Devět skal",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.650394,
+          48.869539
+        ]
+      },
+      "properties": {
+        "feet": 1804,
+        "meters": 550,
+        "latitude": 48.869539,
+        "longitude": 16.650394,
+        "name": "Děvín",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.505139,
+          49.968472
+        ]
+      },
+      "properties": {
+        "feet": 3084,
+        "meters": 940,
+        "latitude": 49.968472,
+        "longitude": 12.505139,
+        "name": "Dyleň",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.92125,
+          48.736528
+        ]
+      },
+      "properties": {
+        "feet": 4390,
+        "meters": 1338,
+        "latitude": 48.736528,
+        "longitude": 13.92125,
+        "name": "Hochficht",
+        "countries": [
+          "Austria",
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.813194,
+          50.056806
+        ]
+      },
+      "properties": {
+        "feet": 3291,
+        "meters": 1003,
+        "latitude": 50.056806,
+        "longitude": 16.813194,
+        "name": "Jeřáb",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.985278,
           50.732222
         ]
@@ -16,6 +178,29 @@
         "latitude": 50.732222,
         "longitude": 14.985278,
         "name": "Jested",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.185183,
+          49.168994
+        ]
+      },
+      "properties": {
+        "feet": 4409,
+        "meters": 1344,
+        "latitude": 49.168994,
+        "longitude": 13.185183,
+        "name": "Jezerní hora",
         "countries": [
           "Czech Republic"
         ],
@@ -48,6 +233,75 @@
         ],
         "continent": "Europe",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.766028,
+          49.400572
+        ]
+      },
+      "properties": {
+        "feet": 2835,
+        "meters": 864,
+        "latitude": 49.400572,
+        "longitude": 17.766028,
+        "name": "Kelčský Javorník",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.116306,
+          50.171
+        ]
+      },
+      "properties": {
+        "feet": 4669,
+        "meters": 1423,
+        "latitude": 50.171,
+        "longitude": 17.116306,
+        "name": "Keprník",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.282639,
+          48.865972
+        ]
+      },
+      "properties": {
+        "feet": 3566,
+        "meters": 1087,
+        "latitude": 48.865972,
+        "longitude": 14.282639,
+        "name": "Kleť",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -109,6 +363,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.312939,
+          49.496572
+        ]
+      },
+      "properties": {
+        "feet": 4127,
+        "meters": 1258,
+        "latitude": 49.496572,
+        "longitude": 18.312939,
+        "name": "Kněhyně",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.020406,
+          48.847039
+        ]
+      },
+      "properties": {
+        "feet": 4055,
+        "meters": 1236,
+        "latitude": 48.847039,
+        "longitude": 14.020406,
+        "name": "Knížecí stolec",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.615383,
+          50.035439
+        ]
+      },
+      "properties": {
+        "feet": 3225,
+        "meters": 983,
+        "latitude": 50.035439,
+        "longitude": 12.615383,
+        "name": "Lesný",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.913369,
           50.513754
         ]
@@ -122,6 +445,52 @@
         "regions": [
           "Central Europe Ranges"
         ],
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.682639,
+          50.727661
+        ]
+      },
+      "properties": {
+        "feet": 5105,
+        "meters": 1556,
+        "latitude": 50.727661,
+        "longitude": 15.682639,
+        "name": "Luční hora",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.447361,
+          49.54625
+        ]
+      },
+      "properties": {
+        "feet": 4344,
+        "meters": 1324,
+        "latitude": 49.54625,
+        "longitude": 18.447361,
+        "name": "Lysa Hora",
         "countries": [
           "Czech Republic"
         ],
@@ -161,6 +530,213 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.231278,
+          50.083056
+        ]
+      },
+      "properties": {
+        "feet": 4892,
+        "meters": 1491,
+        "latitude": 50.083056,
+        "longitude": 17.231278,
+        "name": "Praděd",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.765972,
+          50.674028
+        ]
+      },
+      "properties": {
+        "feet": 2290,
+        "meters": 698,
+        "latitude": 50.674028,
+        "longitude": 14.765972,
+        "name": "Ralsko",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.587039,
+          49.596283
+        ]
+      },
+      "properties": {
+        "feet": 3550,
+        "meters": 1082,
+        "latitude": 49.596283,
+        "longitude": 18.587039,
+        "name": "Ropice",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.330417,
+          50.832917
+        ]
+      },
+      "properties": {
+        "feet": 2034,
+        "meters": 620,
+        "latitude": 50.832917,
+        "longitude": 14.330417,
+        "name": "Růžovský vrch",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.264058,
+          50.593567
+        ]
+      },
+      "properties": {
+        "feet": 2385,
+        "meters": 727,
+        "latitude": 50.593567,
+        "longitude": 14.264058,
+        "name": "Sedlo",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.300741,
+          49.553301
+        ]
+      },
+      "properties": {
+        "feet": 3163,
+        "meters": 964,
+        "latitude": 49.553301,
+        "longitude": 18.300741,
+        "name": "Skalka",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.789583,
+          49.501528
+        ]
+      },
+      "properties": {
+        "feet": 2411,
+        "meters": 735,
+        "latitude": 49.501528,
+        "longitude": 16.789583,
+        "name": "Skalky",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.034028,
+          50.228472
+        ]
+      },
+      "properties": {
+        "feet": 3698,
+        "meters": 1127,
+        "latitude": 50.228472,
+        "longitude": 17.034028,
+        "name": "Smrk",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.370694,
+          49.508194
+        ]
+      },
+      "properties": {
+        "feet": 4190,
+        "meters": 1277,
+        "latitude": 49.508194,
+        "longitude": 18.370694,
+        "name": "Smrk",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.740061,
           50.736292
         ]
@@ -173,6 +749,192 @@
         "name": "Snezka",
         "countries": [
           "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.166667,
+          50.258398
+        ]
+      },
+      "properties": {
+        "feet": 3255,
+        "meters": 992,
+        "latitude": 50.258398,
+        "longitude": 17.166667,
+        "name": "Studniční vrch",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.693383,
+          50.050561
+        ]
+      },
+      "properties": {
+        "feet": 3264,
+        "meters": 995,
+        "latitude": 50.050561,
+        "longitude": 16.693383,
+        "name": "Suchý vrch",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.877639,
+          49.70375
+        ]
+      },
+      "properties": {
+        "feet": 2838,
+        "meters": 865,
+        "latitude": 49.70375,
+        "longitude": 13.877639,
+        "name": "Tok",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.507917,
+          49.561528
+        ]
+      },
+      "properties": {
+        "feet": 3950,
+        "meters": 1204,
+        "latitude": 49.561528,
+        "longitude": 18.507917,
+        "name": "Travný",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.397639,
+          50.301806
+        ]
+      },
+      "properties": {
+        "feet": 3661,
+        "meters": 1116,
+        "latitude": 50.301806,
+        "longitude": 16.397639,
+        "name": "Velká Deštná",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.675139,
+          48.857639
+        ]
+      },
+      "properties": {
+        "feet": 3182,
+        "meters": 970,
+        "latitude": 48.857639,
+        "longitude": 17.675139,
+        "name": "Velká Javořina",
+        "countries": [
+          "Czech Republic",
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.160561,
+          49.527061
+        ]
+      },
+      "properties": {
+        "feet": 3012,
+        "meters": 918,
+        "latitude": 49.527061,
+        "longitude": 18.160561,
+        "name": "Velký Javorník",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.781806,
+          48.916806
+        ]
+      },
+      "properties": {
+        "feet": 2989,
+        "meters": 911,
+        "latitude": 48.916806,
+        "longitude": 17.781806,
+        "name": "Velký Lopeník",
+        "countries": [
+          "Czech Republic",
+          "Slovakia"
         ],
         "continent": "Europe",
         "marker-size": "medium",

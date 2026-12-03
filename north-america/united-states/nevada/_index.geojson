@@ -36,6 +36,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -115.394863,
+          36.102331
+        ]
+      },
+      "properties": {
+        "feet": 4954,
+        "meters": 1510,
+        "latitude": 36.102331,
+        "longitude": -115.394863,
+        "name": "Blue Diamond Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.351139,
           37.846239
         ]
@@ -81,6 +107,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.150139,
+          36.965161
+        ]
+      },
+      "properties": {
+        "feet": 8737,
+        "meters": 2663,
+        "latitude": 36.965161,
+        "longitude": -117.150139,
+        "name": "Grapevine Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -171,6 +223,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.475472,
+          40.621733
+        ]
+      },
+      "properties": {
+        "feet": 11388,
+        "meters": 3471,
+        "latitude": 40.621733,
+        "longitude": -115.475472,
+        "name": "Ruby Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
         ],
         "continent": "North America",
         "marker-size": "medium",

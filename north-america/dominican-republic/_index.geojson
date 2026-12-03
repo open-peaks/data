@@ -6,6 +6,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.009861,
+          19.04875
+        ]
+      },
+      "properties": {
+        "feet": 8248,
+        "meters": 2514,
+        "latitude": 19.04875,
+        "longitude": -71.009861,
+        "name": "Loma del Pico",
+        "countries": [
+          "Dominican Republic"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.93835,
+          19.036172
+        ]
+      },
+      "properties": {
+        "feet": 8737,
+        "meters": 2663,
+        "latitude": 19.036172,
+        "longitude": -70.93835,
+        "name": "Pico del Yaque",
+        "countries": [
+          "Dominican Republic"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.005139,
           19.031806
         ]

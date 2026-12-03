@@ -151,6 +151,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -114.023861,
+          48.962683
+        ]
+      },
+      "properties": {
+        "feet": 9380,
+        "meters": 2859,
+        "latitude": 48.962683,
+        "longitude": -114.023861,
+        "name": "Chapman Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.61213,
+          48.93425
+        ]
+      },
+      "properties": {
+        "feet": 9081,
+        "meters": 2768,
+        "latitude": 48.93425,
+        "longitude": -113.61213,
+        "name": "Chief Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -113.741026,
           48.692462
         ]
@@ -749,6 +801,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -113.817861,
+          48.638161
+        ]
+      },
+      "properties": {
+        "feet": 8533,
+        "meters": 2601,
+        "latitude": 48.638161,
+        "longitude": -113.817861,
+        "name": "Mount Brown",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -113.7748,
           48.692405
         ]
@@ -798,6 +876,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.139861,
+          45.306839
+        ]
+      },
+      "properties": {
+        "feet": 11286,
+        "meters": 3440,
+        "latitude": 45.306839,
+        "longitude": -110.139861,
+        "name": "Mount Douglas",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -989,6 +1093,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -113.595417,
+          48.495183
+        ]
+      },
+      "properties": {
+        "feet": 9311,
+        "meters": 2838,
+        "latitude": 48.495183,
+        "longitude": -113.595417,
+        "name": "Mount Pinchot",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.525452,
           45.051453
         ]
@@ -1068,6 +1198,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.610417,
+          48.514261
+        ]
+      },
+      "properties": {
+        "feet": 10141,
+        "meters": 3091,
+        "latitude": 48.514261,
+        "longitude": -113.610417,
+        "name": "Mount Stimson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Montana"
         ],
         "continent": "North America",
         "marker-size": "medium",

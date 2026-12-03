@@ -1,0 +1,98 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.543472,
+          12.37375
+        ]
+      },
+      "properties": {
+        "feet": 2093,
+        "meters": 638,
+        "latitude": 12.37375,
+        "longitude": -12.543472,
+        "name": "Felo Barkere",
+        "countries": [
+          "Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.447561,
+          9.770839
+        ]
+      },
+      "properties": {
+        "feet": 3317,
+        "meters": 1011,
+        "latitude": 9.770839,
+        "longitude": -13.447561,
+        "name": "Kakoulima",
+        "countries": [
+          "Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.263679,
+          12.111822
+        ]
+      },
+      "properties": {
+        "feet": 5161,
+        "meters": 1573,
+        "latitude": 12.111822,
+        "longitude": -12.263679,
+        "name": "Mount Loura",
+        "countries": [
+          "Guinea"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.408198,
+          7.621894
+        ]
+      },
+      "properties": {
+        "feet": 5748,
+        "meters": 1752,
+        "latitude": 7.621894,
+        "longitude": -8.408198,
+        "name": "Mount Richard-Molard",
+        "countries": [
+          "Guinea",
+          "Ivory Coast"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

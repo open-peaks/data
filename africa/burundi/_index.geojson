@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.447083,
+          -2.83125
+        ]
+      },
+      "properties": {
+        "feet": 8458,
+        "meters": 2578,
+        "latitude": -2.83125,
+        "longitude": 29.447083,
+        "name": "Camabari",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.465697,
+          -2.822919
+        ]
+      },
+      "properties": {
+        "feet": 8304,
+        "meters": 2531,
+        "latitude": -2.822919,
+        "longitude": 29.465697,
+        "name": "Karavyi",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.499306,
+          -3.60375
+        ]
+      },
+      "properties": {
+        "feet": 8806,
+        "meters": 2684,
+        "latitude": -3.60375,
+        "longitude": 29.499306,
+        "name": "Mount Heha",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.48125,
+          -3.647361
+        ]
+      },
+      "properties": {
+        "feet": 8202,
+        "meters": 2500,
+        "latitude": -3.647361,
+        "longitude": 29.48125,
+        "name": "Musinzira",
+        "countries": [
+          "Burundi"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

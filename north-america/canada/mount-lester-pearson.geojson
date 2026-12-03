@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.545139,
+      52.780117
+    ]
+  },
+  "properties": {
+    "feet": 10125,
+    "meters": 3086,
+    "latitude": 52.780117,
+    "longitude": -119.545139,
+    "name": "Mount Lester Pearson",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

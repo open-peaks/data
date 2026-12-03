@@ -161,29 +161,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.929953,
-          4.045649
-        ]
-      },
-      "properties": {
-        "feet": 7795,
-        "meters": 2376,
-        "latitude": 4.045649,
-        "longitude": 114.929953,
-        "name": "Gunung Mulu",
-        "countries": [
-          "Malaysia"
-        ],
-        "continent": "Asia",
-        "marker-size": "medium",
-        "marker-symbol": "triangle"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0,
           3.25
         ]
@@ -234,16 +211,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.234994,
-          4.633049
+          110.193683,
+          1.584803
         ]
       },
       "properties": {
-        "feet": 7175,
-        "meters": 2187,
-        "latitude": 4.633049,
-        "longitude": 102.234994,
-        "name": "Gunung Tahan",
+        "feet": 2989,
+        "meters": 911,
+        "latitude": 1.584803,
+        "longitude": 110.193683,
+        "name": "Gunung Serapi",
         "countries": [
           "Malaysia"
         ],
@@ -285,16 +262,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.373682,
-          4.760861
+          101.441402,
+          4.222048
         ]
       },
       "properties": {
-        "feet": 7113,
-        "meters": 2168,
-        "latitude": 4.760861,
-        "longitude": 101.373682,
-        "name": "Gunung Yong Yap",
+        "feet": 6994,
+        "meters": 2132,
+        "latitude": 4.222048,
+        "longitude": 101.441402,
+        "name": "Mount Batu Puteh",
         "regions": [
           "Malay Archipelago"
         ],
@@ -311,19 +288,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.441402,
-          4.222048
+          102.094139,
+          3.823191
         ]
       },
       "properties": {
-        "feet": 6994,
-        "meters": 2132,
-        "latitude": 4.222048,
-        "longitude": 101.441402,
-        "name": "Mount Batu Puteh",
-        "regions": [
-          "Malay Archipelago"
+        "feet": 6913,
+        "meters": 2107,
+        "latitude": 3.823191,
+        "longitude": 102.094139,
+        "name": "Mount Benum",
+        "countries": [
+          "Malaysia"
         ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.865972,
+          5.42875
+        ]
+      },
+      "properties": {
+        "feet": 6109,
+        "meters": 1862,
+        "latitude": 5.42875,
+        "longitude": 100.865972,
+        "name": "Mount Bintang",
         "countries": [
           "Malaysia"
         ],
@@ -351,6 +348,76 @@
           "Malay Archipelago",
           "Borneo"
         ],
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.668194,
+          1.720694
+        ]
+      },
+      "properties": {
+        "feet": 5217,
+        "meters": 1590,
+        "latitude": 1.720694,
+        "longitude": 109.668194,
+        "name": "Mount Rumput",
+        "countries": [
+          "Indonesia",
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.234583,
+          4.632639
+        ]
+      },
+      "properties": {
+        "feet": 7175,
+        "meters": 2187,
+        "latitude": 4.632639,
+        "longitude": 102.234583,
+        "name": "Mount Tahan",
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.362083,
+          4.650417
+        ]
+      },
+      "properties": {
+        "feet": 7152,
+        "meters": 2180,
+        "latitude": 4.650417,
+        "longitude": 101.362083,
+        "name": "Mount Yong Belar",
         "countries": [
           "Malaysia"
         ],

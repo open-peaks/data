@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.471389,
+      45.946917
+    ]
+  },
+  "properties": {
+    "feet": 12185,
+    "meters": 3714,
+    "latitude": 45.946917,
+    "longitude": 7.471389,
+    "name": "La Singla",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

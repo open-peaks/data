@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.822639,
+          -17.550694
+        ]
+      },
+      "properties": {
+        "feet": 3960,
+        "meters": 1207,
+        "latitude": -17.550694,
+        "longitude": -149.822639,
+        "name": "Mount Tohivea",
+        "countries": [
+          "French Polynesia",
+          "France"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.166805,
+          -8.845973
+        ]
+      },
+      "properties": {
+        "feet": 4016,
+        "meters": 1224,
+        "latitude": -8.845973,
+        "longitude": -140.166805,
+        "name": "Tekao",
+        "countries": [
+          "French Polynesia",
+          "France"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.080417,
+          -9.796528
+        ]
+      },
+      "properties": {
+        "feet": 3904,
+        "meters": 1190,
+        "latitude": -9.796528,
+        "longitude": -139.080417,
+        "name": "Temetiu",
+        "countries": [
+          "French Polynesia",
+          "France"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.660094,
+          21.818267
+        ]
+      },
+      "properties": {
+        "feet": 6076,
+        "meters": 1852,
+        "latitude": 21.818267,
+        "longitude": 35.660094,
+        "name": "Jebel Is",
+        "countries": [
+          "Sudan"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.922222,
           21.919444
         ]

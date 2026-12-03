@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.040333,
+      46.775278
+    ]
+  },
+  "properties": {
+    "feet": 9987,
+    "meters": 3044,
+    "latitude": 46.775278,
+    "longitude": 10.040333,
+    "name": "Piz Murtera",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

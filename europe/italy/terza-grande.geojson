@@ -1,9 +1,17 @@
 {
   "type": "Feature",
-  "geometry": null,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.622294,
+      46.527594
+    ]
+  },
   "properties": {
     "feet": 8484,
     "meters": 2586,
+    "latitude": 46.527594,
+    "longitude": 12.622294,
     "name": "Terza Grande",
     "countries": [
       "Italy"

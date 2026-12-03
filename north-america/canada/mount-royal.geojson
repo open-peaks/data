@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.59125,
+      45.506806
+    ]
+  },
+  "properties": {
+    "feet": 764,
+    "meters": 233,
+    "latitude": 45.506806,
+    "longitude": -73.59125,
+    "name": "Mount Royal",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}
