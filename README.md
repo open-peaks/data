@@ -1,6 +1,6 @@
 # Open Peaks
 
-**The open mountain database. 3,900 peaks, 130+ countries, 7 continents. One GeoJSON file per mountain, free to use.**
+**The open mountain database. More than 7,300 peaks in 200+ countries and territories, on all 7 continents. One GeoJSON file per mountain, in the public domain.**
 
 [![Validate](https://github.com/open-peaks/data/actions/workflows/validate.yml/badge.svg)](https://github.com/open-peaks/data/actions/workflows/validate.yml)
 
@@ -8,9 +8,9 @@ Everest to Elbert, Kilimanjaro to the Matterhorn. Open Peaks is plain GeoJSON in
 
 | | |
 |:--|:--|
-| **3,944** peaks | **3,582** with a location, **2,975** confirmed against terrain |
-| **132** countries and territories | **797** peaks above 4,000 m |
-| **120** peaks above 7,000 m | **20** of the 8,000 m class and up |
+| **7,306** peaks | **6,883** with a location, **6,285** confirmed against terrain |
+| **208** countries and territories | **1,129** peaks above 4,000 m |
+| **183** peaks above 7,000 m | **20** of the 8,000 m class and up |
 
 ## Get every peak in one request
 
@@ -100,10 +100,10 @@ Indexes are rebuilt automatically whenever a peak changes.
 ## Data you can trust, and where it isn't
 
 - **Validated on every pull request.** `tools/validate.py` checks the schema, coordinate ranges, that feet agrees with meters, that `marker-size` matches the height, and that each peak sits under the right continent.
-- **Locations are checked against terrain.** For each peak, `tools/verify_coordinates.py` looks for a summit within 500 m of the coordinate whose height matches `meters` (within 3%) and that lies inside one of the peak's stated countries. **2,975** peaks pass. In the 2026 refresh, about 650 peaks were moved onto their true summit and 46 more were given a location for the first time, because older coordinates were rounded to the arcminute (up to 3 km off), had latitude and longitude swapped, or had a sign flipped. Passing means a summit of the right height is there, not that no neighbouring summit of similar height exists, so in dense ranges it is a strong check, not a proof.
-- **Unverified peaks are listed.** **607** peaks with a location could not be confirmed, usually because several similar summits are nearby or no summit of the listed height was found, which often means the listed height is off. They are in [`docs/coordinate-review.csv`](docs/coordinate-review.csv) with the reason and, where one exists, a suggested location. They are not fixed automatically, because a wrong guess is worse than a known gap.
-- **Some peaks have no location.** **362** peaks have `geometry: null` (valid GeoJSON) and are left out of the indexes until someone adds coordinates.
-- **Coverage is uneven.** This is a curated list, not a census. Wikidata alone holds thousands of named mountains in the Alps, the Andes and Japan that are not here, and island and tropical ranges are thin: Réunion has 2 peaks, Wikidata knows 144. Adding peaks is the most useful contribution, and every added peak goes through the terrain check.
+- **Locations are checked against terrain.** For each peak, `tools/verify_coordinates.py` looks for a summit within 500 m of the coordinate whose height matches `meters` (within 3%) and that lies inside one of the peak's stated countries. **6,285** peaks pass. The older peaks were checked in the 2026 refresh, which moved about 650 of them onto their true summit because their coordinates were rounded to the arcminute (up to 3 km off), had latitude and longitude swapped, or had a sign flipped. Every peak added since passes by construction: it is placed on the summit that matched its listed height. Passing means a summit of the right height is there, not that no neighbouring summit of similar height exists, so in dense ranges it is a strong check, not a proof.
+- **Unverified peaks are listed.** **598** peaks with a location could not be confirmed, usually because several similar summits are nearby or no summit of the listed height was found, which often means the listed height is off. They are in [`docs/coordinate-review.csv`](docs/coordinate-review.csv) with the reason and, where one exists, a suggested location. They are not fixed automatically, because a wrong guess is worse than a known gap.
+- **Some peaks have no location.** **423** peaks have `geometry: null` (valid GeoJSON) and are left out of the indexes until someone adds coordinates.
+- **Coverage is better, and still uneven.** The 2026 additions are every mountain Wikidata gives a height, coordinates and a prominence of 300 m or more for, plus the highest peaks of countries that had fewer than five. Réunion went from 2 peaks to 150. Anything lower than that, or that Wikidata has no prominence for, is mostly not here, so the Alps, the Andes and Japan still have thousands of named summits missing. Adding peaks is the most useful contribution, and every added peak goes through the terrain check.
 - **Indexes can never go stale.** CI refuses a pull request whose indexes are out of date, and a workflow rebuilds them on `master`.
 
 ## Contribute
@@ -141,12 +141,16 @@ python3 tools/verify_coordinates.py path/to/your-peak.geojson   # check the loca
 | 600 m to under 4,200 m | `medium` |
 | 4,200 m and up | `large` |
 
+## Licence
+
+The data is dedicated to the public domain under [CC0 1.0](LICENSE). Use it for anything, commercial or not, with no attribution required. Coordinates and heights are facts, and this repository only contains facts about mountains that came from sources you can reuse freely.
+
 ## Sources and thanks
 
-Peak data has been contributed by the community over the years. Coordinates were checked and corrected in 2026 against these open datasets:
+Peak data has been contributed by the community over the years. The 2026 additions and corrections drew on these open datasets:
 
-- [Copernicus GLO-30](https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model) 30 m elevation model. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
-- [Wikidata](https://www.wikidata.org/) (CC0) and [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL) for candidate locations.
+- [Wikidata](https://www.wikidata.org/) (CC0) for the peaks added in 2026 and for candidate locations. Nothing from OpenStreetMap is in the data, so there is nothing to share-alike.
+- [Copernicus GLO-30](https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model) 30 m elevation model, used to move each coordinate onto its true summit and to check it. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 - [Natural Earth](https://www.naturalearthdata.com/) (public domain) for country and state borders.
 
 ## Questions or complaints
