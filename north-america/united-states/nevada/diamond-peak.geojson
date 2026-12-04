@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.818583,
+      39.585039
+    ]
+  },
+  "properties": {
+    "feet": 10630,
+    "meters": 3240,
+    "latitude": 39.585039,
+    "longitude": -115.818583,
+    "name": "Diamond Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Nevada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

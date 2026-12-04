@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.942917,
+      52.944861
+    ]
+  },
+  "properties": {
+    "feet": 8186,
+    "meters": 2495,
+    "latitude": 52.944861,
+    "longitude": -117.942917,
+    "name": "Roche Bonhomme",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

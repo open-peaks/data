@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.865839,
+      44.149461
+    ]
+  },
+  "properties": {
+    "feet": 5023,
+    "meters": 1531,
+    "latitude": 44.149461,
+    "longitude": 10.865839,
+    "name": "Monte Grande",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

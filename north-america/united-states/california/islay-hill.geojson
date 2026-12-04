@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.622139,
+      35.245361
+    ]
+  },
+  "properties": {
+    "feet": 774,
+    "meters": 236,
+    "latitude": 35.245361,
+    "longitude": -120.622139,
+    "name": "Islay Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

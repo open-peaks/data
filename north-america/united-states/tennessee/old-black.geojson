@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -83.255161,
+      35.715394
+    ]
+  },
+  "properties": {
+    "feet": 6371,
+    "meters": 1942,
+    "latitude": 35.715394,
+    "longitude": -83.255161,
+    "name": "Old Black",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Tennessee"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

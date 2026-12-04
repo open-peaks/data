@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.002028,
+      46.359722
+    ]
+  },
+  "properties": {
+    "feet": 6709,
+    "meters": 2045,
+    "latitude": 46.359722,
+    "longitude": 7.002028,
+    "name": "Berneuse",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

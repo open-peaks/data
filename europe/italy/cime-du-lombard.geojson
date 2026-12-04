@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.351609,
+      44.126763
+    ]
+  },
+  "properties": {
+    "feet": 9324,
+    "meters": 2842,
+    "latitude": 44.126763,
+    "longitude": 7.351609,
+    "name": "Cime du Lombard",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

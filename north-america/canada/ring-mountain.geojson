@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.299139,
+      50.221261
+    ]
+  },
+  "properties": {
+    "feet": 7192,
+    "meters": 2192,
+    "latitude": 50.221261,
+    "longitude": -123.299139,
+    "name": "Ring Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

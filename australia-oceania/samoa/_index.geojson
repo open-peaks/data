@@ -29,6 +29,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -172.395972,
+          -13.539028
+        ]
+      },
+      "properties": {
+        "feet": 2323,
+        "meters": 708,
+        "latitude": -13.539028,
+        "longitude": -172.395972,
+        "name": "Mount Matavanu",
+        "countries": [
+          "Samoa"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -172.517361,
           -13.609028
         ]

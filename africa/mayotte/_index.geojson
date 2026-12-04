@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.162361,
+          -12.880139
+        ]
+      },
+      "properties": {
+        "feet": 2165,
+        "meters": 660,
+        "latitude": -12.880139,
+        "longitude": 45.162361,
+        "name": "Benara",
+        "countries": [
+          "Mayotte"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

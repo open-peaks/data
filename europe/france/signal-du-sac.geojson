@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.533593,
+      45.83966
+    ]
+  },
+  "properties": {
+    "feet": 5522,
+    "meters": 1683,
+    "latitude": 45.83966,
+    "longitude": 6.533593,
+    "name": "Signal du Sac",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

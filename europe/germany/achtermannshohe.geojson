@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.569307,
+      51.760701
+    ]
+  },
+  "properties": {
+    "feet": 3035,
+    "meters": 925,
+    "latitude": 51.760701,
+    "longitude": 10.569307,
+    "name": "Achtermannshöhe",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

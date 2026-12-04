@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.828529,
+      50.727249
+    ]
+  },
+  "properties": {
+    "feet": 1745,
+    "meters": 532,
+    "latitude": 50.727249,
+    "longitude": 9.828529,
+    "name": "Appelsberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

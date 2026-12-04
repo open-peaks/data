@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.308472,
+      47.093194
+    ]
+  },
+  "properties": {
+    "feet": 11024,
+    "meters": 3360,
+    "latitude": 47.093194,
+    "longitude": 12.308472,
+    "name": "Großer Geiger",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

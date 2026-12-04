@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.120279,
+      50.901159
+    ]
+  },
+  "properties": {
+    "feet": 1480,
+    "meters": 451,
+    "latitude": 50.901159,
+    "longitude": 14.120279,
+    "name": "Papststein",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

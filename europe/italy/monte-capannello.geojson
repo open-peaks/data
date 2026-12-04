@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.392627,
+      42.810453
+    ]
+  },
+  "properties": {
+    "feet": 1339,
+    "meters": 408,
+    "latitude": 42.810453,
+    "longitude": 10.392627,
+    "name": "Monte Capannello",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

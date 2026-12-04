@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.35402,
+      45.844122
+    ]
+  },
+  "properties": {
+    "feet": 4049,
+    "meters": 1234,
+    "latitude": 45.844122,
+    "longitude": 8.35402,
+    "name": "Monte Mazzone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

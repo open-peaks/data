@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -105.254028,
+      37.637639
+    ]
+  },
+  "properties": {
+    "feet": 11417,
+    "meters": 3480,
+    "latitude": 37.637639,
+    "longitude": -105.254028,
+    "name": "Iron Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Colorado"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

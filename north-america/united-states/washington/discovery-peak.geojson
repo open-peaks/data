@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.561427,
+      47.516339
+    ]
+  },
+  "properties": {
+    "feet": 4813,
+    "meters": 1467,
+    "latitude": 47.516339,
+    "longitude": -123.561427,
+    "name": "Discovery Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      55.801454,
+      -21.179543
+    ]
+  },
+  "properties": {
+    "feet": 2083,
+    "meters": 635,
+    "latitude": -21.179543,
+    "longitude": 55.801454,
+    "name": "Piton La Glace",
+    "countries": [
+      "Reunion"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

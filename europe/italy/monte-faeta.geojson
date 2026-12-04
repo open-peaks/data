@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.495747,
+      43.758515
+    ]
+  },
+  "properties": {
+    "feet": 2723,
+    "meters": 830,
+    "latitude": 43.758515,
+    "longitude": 10.495747,
+    "name": "Monte Faeta",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

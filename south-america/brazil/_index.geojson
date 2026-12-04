@@ -60,6 +60,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -49.321806,
+          -27.909583
+        ]
+      },
+      "properties": {
+        "feet": 5994,
+        "meters": 1827,
+        "latitude": -27.909583,
+        "longitude": -49.321806,
+        "name": "Morro da Boa Vista",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -49.474444,
           -28.125
         ]
@@ -218,6 +241,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -41.967455,
+          -13.526607
+        ]
+      },
+      "properties": {
+        "feet": 6424,
+        "meters": 1958,
+        "latitude": -13.526607,
+        "longitude": -41.967455,
+        "name": "Pico das Almas",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -36.320833,
           -5.706111
         ]
@@ -231,6 +277,75 @@
         "regions": [
           "Brazilian Highlands"
         ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37.384583,
+          -7.252917
+        ]
+      },
+      "properties": {
+        "feet": 3927,
+        "meters": 1197,
+        "latitude": -7.252917,
+        "longitude": -37.384583,
+        "name": "Pico do Jabre",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.800694,
+          -28.619028
+        ]
+      },
+      "properties": {
+        "feet": 4587,
+        "meters": 1398,
+        "latitude": -28.619028,
+        "longitude": -49.800694,
+        "name": "Pico do Monte Negro",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.115139,
+          -15.585972
+        ]
+      },
+      "properties": {
+        "feet": 4400,
+        "meters": 1341,
+        "latitude": -15.585972,
+        "longitude": -48.115139,
+        "name": "Pico do Roncador",
         "countries": [
           "Brazil"
         ],

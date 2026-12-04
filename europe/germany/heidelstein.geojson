@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.007349,
+      50.460964
+    ]
+  },
+  "properties": {
+    "feet": 3038,
+    "meters": 926,
+    "latitude": 50.460964,
+    "longitude": 10.007349,
+    "name": "Heidelstein",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

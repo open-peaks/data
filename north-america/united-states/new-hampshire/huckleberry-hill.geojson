@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.035972,
+      43.223472
+    ]
+  },
+  "properties": {
+    "feet": 505,
+    "meters": 154,
+    "latitude": 43.223472,
+    "longitude": -71.035972,
+    "name": "Huckleberry Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

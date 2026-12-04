@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.689766,
+      47.78133
+    ]
+  },
+  "properties": {
+    "feet": 7365,
+    "meters": 2245,
+    "latitude": 47.78133,
+    "longitude": -123.689766,
+    "name": "Athena",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

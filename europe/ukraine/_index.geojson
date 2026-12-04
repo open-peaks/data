@@ -52,6 +52,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.579861,
+          48.097639
+        ]
+      },
+      "properties": {
+        "feet": 6686,
+        "meters": 2038,
+        "latitude": 48.097639,
+        "longitude": 24.579861,
+        "name": "Brebeneskul",
+        "countries": [
+          "Ukraine"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.6277,
           48.0469
         ]
@@ -156,6 +179,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.556806,
+          48.099583
+        ]
+      },
+      "properties": {
+        "feet": 6614,
+        "meters": 2016,
+        "latitude": 48.099583,
+        "longitude": 24.556806,
+        "name": "Hutyn Tomnatyk",
+        "countries": [
+          "Ukraine"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.881239,
+          48.263189
+        ]
+      },
+      "properties": {
+        "feet": 1204,
+        "meters": 367,
+        "latitude": 48.263189,
+        "longitude": 38.881239,
+        "name": "Mohyla Mechetna",
+        "countries": [
+          "Ukraine"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.865359,
           48.655309
         ]
@@ -251,6 +320,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.324863,
+          47.925977
+        ]
+      },
+      "properties": {
+        "feet": 6358,
+        "meters": 1938,
+        "latitude": 47.925977,
+        "longitude": 24.324863,
+        "name": "Pip Ivan",
+        "countries": [
+          "Ukraine",
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           34.242222,
           44.612778
         ]
@@ -261,6 +354,29 @@
         "latitude": 44.612778,
         "longitude": 34.242222,
         "name": "Roman-Kosh",
+        "countries": [
+          "Ukraine"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.644306,
+          48.069306
+        ]
+      },
+      "properties": {
+        "feet": 6227,
+        "meters": 1898,
+        "latitude": 48.069306,
+        "longitude": 24.644306,
+        "name": "Smotrych",
         "countries": [
           "Ukraine"
         ],

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.936139,
+      43.493339
+    ]
+  },
+  "properties": {
+    "feet": 10095,
+    "meters": 3077,
+    "latitude": 43.493339,
+    "longitude": -114.936139,
+    "name": "Smoky Dome",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Idaho"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

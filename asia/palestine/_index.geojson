@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.105139,
+          31.57875
+        ]
+      },
+      "properties": {
+        "feet": 3366,
+        "meters": 1026,
+        "latitude": 31.57875,
+        "longitude": 35.105139,
+        "name": "Mount Nabi Yunis",
+        "countries": [
+          "Palestine"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.420694,
           31.877639
         ]
@@ -21,6 +44,29 @@
         ],
         "continent": "Asia",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.285139,
+          31.978472
+        ]
+      },
+      "properties": {
+        "feet": 3333,
+        "meters": 1016,
+        "latitude": 31.978472,
+        "longitude": 35.285139,
+        "name": "Tall Asur",
+        "countries": [
+          "Palestine"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

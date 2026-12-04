@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.154861,
+      48.33875
+    ]
+  },
+  "properties": {
+    "feet": 3100,
+    "meters": 945,
+    "latitude": 48.33875,
+    "longitude": 8.154861,
+    "name": "Brandenkopf",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

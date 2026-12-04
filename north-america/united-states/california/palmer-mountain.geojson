@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.568843,
+      36.747581
+    ]
+  },
+  "properties": {
+    "feet": 11253,
+    "meters": 3430,
+    "latitude": 36.747581,
+    "longitude": -118.568843,
+    "name": "Palmer Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

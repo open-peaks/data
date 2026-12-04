@@ -273,6 +273,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -28.618696,
+          73.09071
+        ]
+      },
+      "properties": {
+        "feet": 9744,
+        "meters": 2970,
+        "latitude": 73.09071,
+        "longitude": -28.618696,
+        "name": "Petermann Peak",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -56.082361,
           72.704306
         ]
@@ -310,6 +333,52 @@
           "North American Arctic Islands",
           "Greenland"
         ],
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.347361,
+          73.854861
+        ]
+      },
+      "properties": {
+        "feet": 2697,
+        "meters": 822,
+        "latitude": 73.854861,
+        "longitude": -56.347361,
+        "name": "Sullaassartooq",
+        "countries": [
+          "Greenland"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.523472,
+          60.372361
+        ]
+      },
+      "properties": {
+        "feet": 6096,
+        "meters": 1858,
+        "latitude": 60.372361,
+        "longitude": -44.523472,
+        "name": "Ulamertorsuaq",
         "countries": [
           "Greenland"
         ],

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.759479,
+      47.490781
+    ]
+  },
+  "properties": {
+    "feet": 4288,
+    "meters": 1307,
+    "latitude": 47.490781,
+    "longitude": -123.759479,
+    "name": "Mount O'Neil",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

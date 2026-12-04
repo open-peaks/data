@@ -60,6 +60,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          171.536139,
+          -42.943139
+        ]
+      },
+      "properties": {
+        "feet": 6014,
+        "meters": 1833,
+        "latitude": -42.943139,
+        "longitude": 171.536139,
+        "name": "Avalanche Peak",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.855417,
+          -43.282358
+        ]
+      },
+      "properties": {
+        "feet": 8136,
+        "meters": 2480,
+        "latitude": -43.282358,
+        "longitude": 170.855417,
+        "name": "Blair Peak",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.945583,
+          -41.852139
+        ]
+      },
+      "properties": {
+        "feet": 4078,
+        "meters": 1243,
+        "latitude": -41.852139,
+        "longitude": 173.945583,
+        "name": "Blue Mountain",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           168.628694,
           -45.109217
         ]
@@ -96,6 +165,29 @@
         "regions": [
           "New Zealand"
         ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.374861,
+          -45.047861
+        ]
+      },
+      "properties": {
+        "feet": 5469,
+        "meters": 1667,
+        "latitude": -45.047861,
+        "longitude": 169.374861,
+        "name": "Dunstan",
         "countries": [
           "New Zealand"
         ],
@@ -373,6 +465,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          167.85475,
+          -44.632861
+        ]
+      },
+      "properties": {
+        "feet": 5554,
+        "meters": 1693,
+        "latitude": -44.632861,
+        "longitude": 167.85475,
+        "name": "Mitre Peak",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           167.917,
           -44.6667
         ]
@@ -596,6 +711,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          167.788694,
+          -44.799861
+        ]
+      },
+      "properties": {
+        "feet": 6060,
+        "meters": 1847,
+        "latitude": -44.799861,
+        "longitude": 167.788694,
+        "name": "Mount Balloon",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           168.654,
           -44.412
         ]
@@ -660,6 +798,52 @@
         ],
         "continent": "Australia/Oceania",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.584417,
+          -42.916139
+        ]
+      },
+      "properties": {
+        "feet": 6070,
+        "meters": 1850,
+        "latitude": -42.916139,
+        "longitude": 171.584417,
+        "name": "Mount Cassidy",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.706861,
+          -45.861139
+        ]
+      },
+      "properties": {
+        "feet": 1339,
+        "meters": 408,
+        "latitude": -45.861139,
+        "longitude": 170.706861,
+        "name": "Mount Charles/Poatiri",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -1017,6 +1201,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          169.943417,
+          -43.789194
+        ]
+      },
+      "properties": {
+        "feet": 8786,
+        "meters": 2678,
+        "latitude": -43.789194,
+        "longitude": 169.943417,
+        "name": "Mount Hopkins",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.746861,
+          -42.874861
+        ]
+      },
+      "properties": {
+        "feet": 5988,
+        "meters": 1825,
+        "latitude": -42.874861,
+        "longitude": 171.746861,
+        "name": "Mount Hunt",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           167.358583,
           -45.176194
         ]
@@ -1027,6 +1257,29 @@
         "latitude": -45.176194,
         "longitude": 167.358583,
         "name": "Mount Irene",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.298139,
+          -45.562417
+        ]
+      },
+      "properties": {
+        "feet": 4711,
+        "meters": 1436,
+        "latitude": -45.562417,
+        "longitude": 167.298139,
+        "name": "Mount Kirk",
         "countries": [
           "New Zealand"
         ],
@@ -1094,6 +1347,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.518235,
+          -35.816226
+        ]
+      },
+      "properties": {
+        "feet": 1378,
+        "meters": 420,
+        "latitude": -35.816226,
+        "longitude": 174.518235,
+        "name": "Mount Manaia",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           172.63705,
           -42.363783
         ]
@@ -1109,6 +1385,75 @@
         ],
         "continent": "Australia/Oceania",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.398861,
+          -45.315583
+        ]
+      },
+      "properties": {
+        "feet": 4636,
+        "meters": 1413,
+        "latitude": -45.315583,
+        "longitude": 167.398861,
+        "name": "Mount Martin",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.219417,
+          -44.601861
+        ]
+      },
+      "properties": {
+        "feet": 4314,
+        "meters": 1315,
+        "latitude": -44.601861,
+        "longitude": 169.219417,
+        "name": "Mount Maude",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.171857,
+          -37.630187
+        ]
+      },
+      "properties": {
+        "feet": 758,
+        "meters": 231,
+        "latitude": -37.630187,
+        "longitude": 176.171857,
+        "name": "Mount Maunganui",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -1244,6 +1589,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          171.652139,
+          -42.906972
+        ]
+      },
+      "properties": {
+        "feet": 6739,
+        "meters": 2054,
+        "latitude": -42.906972,
+        "longitude": 171.652139,
+        "name": "Mount Oates",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.525139,
+          -41.286861
+        ]
+      },
+      "properties": {
+        "feet": 4741,
+        "meters": 1445,
+        "latitude": -41.286861,
+        "longitude": 172.525139,
+        "name": "Mount Olive",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           170.0645,
           -43.7256
         ]
@@ -1260,6 +1651,29 @@
         ],
         "countries": [
           "New Zealand",
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.397139,
+          -40.891694
+        ]
+      },
+      "properties": {
+        "feet": 4062,
+        "meters": 1238,
+        "latitude": -40.891694,
+        "longitude": 172.397139,
+        "name": "Mount Perry",
+        "countries": [
           "New Zealand"
         ],
         "continent": "Australia/Oceania",
@@ -1368,6 +1782,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.101861,
+          -41.090139
+        ]
+      },
+      "properties": {
+        "feet": 3947,
+        "meters": 1203,
+        "latitude": -41.090139,
+        "longitude": 174.101861,
+        "name": "Mount Stokes",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           171.199126,
           -43.459073
         ]
@@ -1378,6 +1815,29 @@
         "latitude": -43.459073,
         "longitude": 171.199126,
         "name": "Mount Sugarloaf",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.65025,
+          -42.819583
+        ]
+      },
+      "properties": {
+        "feet": 5266,
+        "meters": 1605,
+        "latitude": -42.819583,
+        "longitude": 171.65025,
+        "name": "Mount Tarapuhi",
         "countries": [
           "New Zealand"
         ],
@@ -1467,6 +1927,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          170.124139,
+          -43.692861
+        ]
+      },
+      "properties": {
+        "feet": 6752,
+        "meters": 2058,
+        "latitude": -43.692861,
+        "longitude": 170.124139,
+        "name": "Mount Wakefield",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           170.322,
           -43.49
         ]
@@ -1481,6 +1964,29 @@
           "New Zealand",
           "South Island"
         ],
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.189306,
+          -44.713861
+        ]
+      },
+      "properties": {
+        "feet": 6273,
+        "meters": 1912,
+        "latitude": -44.713861,
+        "longitude": 168.189306,
+        "name": "Mount Xenicus",
         "countries": [
           "New Zealand"
         ],
@@ -1558,6 +2064,29 @@
         "latitude": -44.848139,
         "longitude": 167.779583,
         "name": "Pariroa / Castle Mount",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.713417,
+          -38.942861
+        ]
+      },
+      "properties": {
+        "feet": 4537,
+        "meters": 1383,
+        "latitude": -38.942861,
+        "longitude": 176.713417,
+        "name": "Pohokura",
         "countries": [
           "New Zealand"
         ],
@@ -1654,6 +2183,29 @@
         "latitude": -43.108861,
         "longitude": 171.812861,
         "name": "Purple Hill",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.693139,
+          -45.008717
+        ]
+      },
+      "properties": {
+        "feet": 2976,
+        "meters": 907,
+        "latitude": -45.008717,
+        "longitude": 168.693139,
+        "name": "Queenstown Hill",
         "countries": [
           "New Zealand"
         ],
@@ -1777,6 +2329,98 @@
         "latitude": -38.694306,
         "longitude": 176.163194,
         "name": "Tauhara",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.560417,
+          -40.728583
+        ]
+      },
+      "properties": {
+        "feet": 3219,
+        "meters": 981,
+        "latitude": -40.728583,
+        "longitude": 175.560417,
+        "name": "Tawhero",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.578752,
+          -39.2665
+        ]
+      },
+      "properties": {
+        "feet": 8963,
+        "meters": 2732,
+        "latitude": -39.2665,
+        "longitude": 175.578752,
+        "name": "Te Heuheu",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.615583,
+          -45.007061
+        ]
+      },
+      "properties": {
+        "feet": 5735,
+        "meters": 1748,
+        "latitude": -45.007061,
+        "longitude": 168.615583,
+        "name": "Te-taumata-o-Hakitekura",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.290972,
+          -43.673583
+        ]
+      },
+      "properties": {
+        "feet": 8553,
+        "meters": 2607,
+        "latitude": -43.673583,
+        "longitude": 170.290972,
+        "name": "The Abbess",
         "countries": [
           "New Zealand"
         ],
@@ -1918,6 +2562,75 @@
         "latitude": -43.639802,
         "longitude": 170.147324,
         "name": "Turner peak",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.081561,
+          -44.55295
+        ]
+      },
+      "properties": {
+        "feet": 1552,
+        "meters": 473,
+        "latitude": -44.55295,
+        "longitude": 169.081561,
+        "name": "Tyrwhitt Peak",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.816583,
+          -39.266417
+        ]
+      },
+      "properties": {
+        "feet": 5072,
+        "meters": 1546,
+        "latitude": -39.266417,
+        "longitude": 175.816583,
+        "name": "Waipahihi",
+        "countries": [
+          "New Zealand"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.244417,
+          -45.882417
+        ]
+      },
+      "properties": {
+        "feet": 5164,
+        "meters": 1574,
+        "latitude": -45.882417,
+        "longitude": 167.244417,
+        "name": "White Peak",
         "countries": [
           "New Zealand"
         ],

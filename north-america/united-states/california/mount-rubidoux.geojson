@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.393139,
+      33.983761
+    ]
+  },
+  "properties": {
+    "feet": 1329,
+    "meters": 405,
+    "latitude": 33.983761,
+    "longitude": -117.393139,
+    "name": "Mount Rubidoux",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.689211,
+      47.698009
+    ]
+  },
+  "properties": {
+    "feet": 5390,
+    "meters": 1643,
+    "latitude": 47.698009,
+    "longitude": -123.689211,
+    "name": "Kimta Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      88.545031,
+      28.033776
+    ]
+  },
+  "properties": {
+    "feet": 22405,
+    "meters": 6829,
+    "latitude": 28.033776,
+    "longitude": 88.545031,
+    "name": "Chomo Yummo",
+    "countries": [
+      "India",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

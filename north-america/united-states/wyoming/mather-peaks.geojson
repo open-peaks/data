@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -107.146583,
+      44.324061
+    ]
+  },
+  "properties": {
+    "feet": 12402,
+    "meters": 3780,
+    "latitude": 44.324061,
+    "longitude": -107.146583,
+    "name": "Mather Peaks",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

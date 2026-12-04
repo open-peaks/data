@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.390977,
+      45.480509
+    ]
+  },
+  "properties": {
+    "feet": 7595,
+    "meters": 2315,
+    "latitude": 45.480509,
+    "longitude": 6.390977,
+    "name": "Roche Noire",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

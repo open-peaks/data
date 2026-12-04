@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      55.403947,
+      -21.142942
+    ]
+  },
+  "properties": {
+    "feet": 8530,
+    "meters": 2600,
+    "latitude": -21.142942,
+    "longitude": 55.403947,
+    "name": "Petit Bénare",
+    "countries": [
+      "Reunion"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

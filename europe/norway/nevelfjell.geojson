@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.567917,
+      61.204583
+    ]
+  },
+  "properties": {
+    "feet": 3583,
+    "meters": 1092,
+    "latitude": 61.204583,
+    "longitude": 10.567917,
+    "name": "Nevelfjell",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

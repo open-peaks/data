@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.550861,
+      45.454361
+    ]
+  },
+  "properties": {
+    "feet": 1089,
+    "meters": 332,
+    "latitude": 45.454361,
+    "longitude": -122.550861,
+    "name": "Mount Scott",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

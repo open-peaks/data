@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.386242,
+      42.678428
+    ]
+  },
+  "properties": {
+    "feet": 9715,
+    "meters": 2961,
+    "latitude": 42.678428,
+    "longitude": 1.386242,
+    "name": "Guins de l'Ase",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

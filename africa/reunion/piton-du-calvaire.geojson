@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      55.562302,
+      -21.356434
+    ]
+  },
+  "properties": {
+    "feet": 1181,
+    "meters": 360,
+    "latitude": -21.356434,
+    "longitude": 55.562302,
+    "name": "Piton du Calvaire",
+    "countries": [
+      "Reunion"
+    ],
+    "continent": "Africa",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

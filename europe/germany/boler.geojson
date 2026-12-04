@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.595417,
+      48.608472
+    ]
+  },
+  "properties": {
+    "feet": 2625,
+    "meters": 800,
+    "latitude": 48.608472,
+    "longitude": 9.595417,
+    "name": "Boßler",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

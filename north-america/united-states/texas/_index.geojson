@@ -62,6 +62,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -98.58105,
+          30.720861
+        ]
+      },
+      "properties": {
+        "feet": 1352,
+        "meters": 412,
+        "latitude": 30.720861,
+        "longitude": -98.58105,
+        "name": "Cap Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Texas"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.892083,
+          29.737639
+        ]
+      },
+      "properties": {
+        "feet": 1923,
+        "meters": 586,
+        "latitude": 29.737639,
+        "longitude": -98.892083,
+        "name": "Cap Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Texas"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.970694,
+          31.945417
+        ]
+      },
+      "properties": {
+        "feet": 6703,
+        "meters": 2043,
+        "latitude": 31.945417,
+        "longitude": -105.970694,
+        "name": "Cerro Alto Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Texas"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -104.858,
           31.8772
         ]
@@ -268,6 +346,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -101.401139,
+          32.724039
+        ]
+      },
+      "properties": {
+        "feet": 2851,
+        "meters": 869,
+        "latitude": 32.724039,
+        "longitude": -101.401139,
+        "name": "Mushaway Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Texas"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.493747,
+          31.902919
+        ]
+      },
+      "properties": {
+        "feet": 7192,
+        "meters": 2192,
+        "latitude": 31.902919,
+        "longitude": -106.493747,
+        "name": "North Franklin Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Texas"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.508239,
+          30.620461
+        ]
+      },
+      "properties": {
+        "feet": 1627,
+        "meters": 496,
+        "latitude": 30.620461,
+        "longitude": -98.508239,
+        "name": "Packsaddle Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Texas"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -104.817,
           32.0
         ]
@@ -317,6 +473,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.897639,
+          30.595417
+        ]
+      },
+      "properties": {
+        "feet": 5210,
+        "meters": 1588,
+        "latitude": 30.595417,
+        "longitude": -103.897639,
+        "name": "Sleeping Lion Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Texas"
         ],
         "continent": "North America",
         "marker-size": "medium",

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.789028,
+      44.478472
+    ]
+  },
+  "properties": {
+    "feet": 3284,
+    "meters": 1001,
+    "latitude": 44.478472,
+    "longitude": 8.789028,
+    "name": "Punta Martin",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

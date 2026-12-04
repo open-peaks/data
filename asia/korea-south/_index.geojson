@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          129.003194,
+          35.620417
+        ]
+      },
+      "properties": {
+        "feet": 4072,
+        "meters": 1241,
+        "latitude": 35.620417,
+        "longitude": 129.003194,
+        "name": "Gajisan",
+        "countries": [
+          "Korea, South"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           126.964306,
           37.445139
         ]

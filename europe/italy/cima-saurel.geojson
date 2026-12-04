@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.771139,
+      44.903361
+    ]
+  },
+  "properties": {
+    "feet": 8041,
+    "meters": 2451,
+    "latitude": 44.903361,
+    "longitude": 6.771139,
+    "name": "Cima Saurel",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

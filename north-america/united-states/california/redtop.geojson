@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.403059,
+      37.546189
+    ]
+  },
+  "properties": {
+    "feet": 9970,
+    "meters": 3039,
+    "latitude": 37.546189,
+    "longitude": -119.403059,
+    "name": "Redtop",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.291151,
+      47.791061
+    ]
+  },
+  "properties": {
+    "feet": 6759,
+    "meters": 2060,
+    "latitude": 47.791061,
+    "longitude": -123.291151,
+    "name": "Wellesley Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

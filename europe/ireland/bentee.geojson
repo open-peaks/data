@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -10.21625,
+      51.934583
+    ]
+  },
+  "properties": {
+    "feet": 1234,
+    "meters": 376,
+    "latitude": 51.934583,
+    "longitude": -10.21625,
+    "name": "Bentee",
+    "countries": [
+      "Ireland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

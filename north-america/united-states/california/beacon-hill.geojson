@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.561139,
+      33.934539
+    ]
+  },
+  "properties": {
+    "feet": 1020,
+    "meters": 311,
+    "latitude": 33.934539,
+    "longitude": -117.561139,
+    "name": "Beacon Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.304551,
+      37.895069
+    ]
+  },
+  "properties": {
+    "feet": 308,
+    "meters": 94,
+    "latitude": 37.895069,
+    "longitude": -122.304551,
+    "name": "Albany Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

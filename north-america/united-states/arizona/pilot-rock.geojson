@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -109.876924,
+      35.152382
+    ]
+  },
+  "properties": {
+    "feet": 6224,
+    "meters": 1897,
+    "latitude": 35.152382,
+    "longitude": -109.876924,
+    "name": "Pilot Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

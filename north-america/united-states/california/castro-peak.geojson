@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.785694,
+      34.085661
+    ]
+  },
+  "properties": {
+    "feet": 2825,
+    "meters": 861,
+    "latitude": 34.085661,
+    "longitude": -118.785694,
+    "name": "Castro Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

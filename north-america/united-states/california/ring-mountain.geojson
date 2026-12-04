@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.485583,
+      37.910394
+    ]
+  },
+  "properties": {
+    "feet": 604,
+    "meters": 184,
+    "latitude": 37.910394,
+    "longitude": -122.485583,
+    "name": "Ring Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

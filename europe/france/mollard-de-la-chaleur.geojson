@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.708472,
+      45.318472
+    ]
+  },
+  "properties": {
+    "feet": 5827,
+    "meters": 1776,
+    "latitude": 45.318472,
+    "longitude": 5.708472,
+    "name": "Mollard de la Chaleur",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.200694,
+      41.12125
+    ]
+  },
+  "properties": {
+    "feet": 1152,
+    "meters": 351,
+    "latitude": 41.12125,
+    "longitude": -74.200694,
+    "name": "Bald Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Jersey"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

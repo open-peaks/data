@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.371067,
+      48.378142
+    ]
+  },
+  "properties": {
+    "feet": 591,
+    "meters": 180,
+    "latitude": 48.378142,
+    "longitude": 4.371067,
+    "name": "Le Croît",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

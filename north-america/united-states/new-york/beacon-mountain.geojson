@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.944483,
+      41.481339
+    ]
+  },
+  "properties": {
+    "feet": 1532,
+    "meters": 467,
+    "latitude": 41.481339,
+    "longitude": -73.944483,
+    "name": "Beacon Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

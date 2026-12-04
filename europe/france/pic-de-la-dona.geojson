@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.26125,
+      42.437361
+    ]
+  },
+  "properties": {
+    "feet": 8865,
+    "meters": 2702,
+    "latitude": 42.437361,
+    "longitude": 2.26125,
+    "name": "Pic de la Dona",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

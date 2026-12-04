@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -77.927917,
+      39.032917
+    ]
+  },
+  "properties": {
+    "feet": 1926,
+    "meters": 587,
+    "latitude": 39.032917,
+    "longitude": -77.927917,
+    "name": "Paris Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Virginia"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

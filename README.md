@@ -1,6 +1,6 @@
 # Open Peaks
 
-**The open mountain database. More than 7,300 peaks in 200+ countries and territories, on all 7 continents. One GeoJSON file per mountain, in the public domain.**
+**The open mountain database. More than 12,000 peaks in 200+ countries and territories, on all 7 continents. One GeoJSON file per mountain, in the public domain.**
 
 [![Validate](https://github.com/open-peaks/data/actions/workflows/validate.yml/badge.svg)](https://github.com/open-peaks/data/actions/workflows/validate.yml)
 
@@ -8,9 +8,9 @@ Everest to Elbert, Kilimanjaro to the Matterhorn. Open Peaks is plain GeoJSON in
 
 | | |
 |:--|:--|
-| **7,306** peaks | **6,883** with a location, **6,285** confirmed against terrain |
-| **208** countries and territories | **1,129** peaks above 4,000 m |
-| **183** peaks above 7,000 m | **20** of the 8,000 m class and up |
+| **12,235** peaks | **11,812** with a location, **11,214** confirmed against terrain |
+| **215** countries and territories | **1,374** peaks above 4,000 m |
+| **220** peaks above 7,000 m | **20** of the 8,000 m class and up |
 
 ## Get every peak in one request
 
@@ -100,10 +100,10 @@ Indexes are rebuilt automatically whenever a peak changes.
 ## Data you can trust, and where it isn't
 
 - **Validated on every pull request.** `tools/validate.py` checks the schema, coordinate ranges, that feet agrees with meters, that `marker-size` matches the height, and that each peak sits under the right continent.
-- **Locations are checked against terrain.** For each peak, `tools/verify_coordinates.py` looks for a summit within 500 m of the coordinate whose height matches `meters` (within 3%) and that lies inside one of the peak's stated countries. **6,285** peaks pass. The older peaks were checked in the 2026 refresh, which moved about 650 of them onto their true summit because their coordinates were rounded to the arcminute (up to 3 km off), had latitude and longitude swapped, or had a sign flipped. Every peak added since passes by construction: it is placed on the summit that matched its listed height. Passing means a summit of the right height is there, not that no neighbouring summit of similar height exists, so in dense ranges it is a strong check, not a proof.
+- **Locations are checked against terrain.** For each peak, `tools/verify_coordinates.py` looks for a summit within 500 m of the coordinate whose height matches `meters` (within 3%) and that lies inside one of the peak's stated countries. **11,214** peaks pass. The older peaks were checked in the 2026 refresh, which moved about 650 of them onto their true summit because their coordinates were rounded to the arcminute (up to 3 km off), had latitude and longitude swapped, or had a sign flipped. Every peak added since is placed on the summit that matched its listed height, a median of 50 m from Wikidata's coordinate. Passing means a summit of the right height is there, not that no neighbouring summit of similar height exists, so in dense ranges it is a strong check, not a proof.
 - **Unverified peaks are listed.** **598** peaks with a location could not be confirmed, usually because several similar summits are nearby or no summit of the listed height was found, which often means the listed height is off. They are in [`docs/coordinate-review.csv`](docs/coordinate-review.csv) with the reason and, where one exists, a suggested location. They are not fixed automatically, because a wrong guess is worse than a known gap.
 - **Some peaks have no location.** **423** peaks have `geometry: null` (valid GeoJSON) and are left out of the indexes until someone adds coordinates.
-- **Coverage is better, and still uneven.** The 2026 additions are every mountain Wikidata gives a height, coordinates and a prominence of 300 m or more for, plus the highest peaks of countries that had fewer than five. That filter misses places where Wikidata has heights but no prominence. Réunion is the clearest case: it has 2 peaks here, and Wikidata knows about 75 summits there above 1,000 m. The Alps, the Andes and Japan likewise still have thousands of named summits missing. Adding peaks is the most useful contribution, and every added peak goes through the terrain check.
+- **Coverage is much better, and still uneven.** The 2026 additions are the Wikidata mountains that have a height and coordinates and either a prominence of 300 m or more or an entry on a climbing site (Wikidata carries a Peakbagger, SummitPost, Camptocamp, Hikr, Peakware, Mountain Project, theCrag or Canadian Rockies Database ID for them), plus the highest peaks of countries that had fewer than five. Réunion went from 2 peaks to 67. About 1,050 candidates were left out because no summit of the listed height was found near their coordinate, which usually means Wikidata has the wrong height or place. Summits that no climbing site lists and that Wikidata gives no prominence for are mostly still missing. Adding peaks is the most useful contribution, and every added peak goes through the terrain check.
 - **Indexes can never go stale.** CI refuses a pull request whose indexes are out of date, and a workflow rebuilds them on `master`.
 
 ## Contribute
@@ -117,7 +117,7 @@ pip install numpy rasterio shapely
 python3 tools/verify_coordinates.py path/to/your-peak.geojson   # check the location against terrain
 ```
 
-`validate.py` and `build_index.py` use only the Python standard library. `verify_coordinates.py` downloads a small window of elevation data and fails if no summit of the peak's listed height is near the coordinate. Add `--fix` to move a peak to the single matching summit when there is exactly one. CI runs the same check on every changed peak.
+`validate.py` and `build_index.py` use only the Python standard library. `verify_coordinates.py` downloads a small window of elevation data and fails if no summit of the peak's listed height is near the coordinate. Add `--fix` to move a peak to the single matching summit when there is exactly one. CI runs the same check on every changed peak. To add many peaks at once, `tools/add_peaks.py candidates.json` runs each candidate through the same check, writes the ones that pass, and reports the rest.
 
 | field | description | required |
 |:--|:--|:--|

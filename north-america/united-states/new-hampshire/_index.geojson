@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.252083,
+          43.783472
+        ]
+      },
+      "properties": {
+        "feet": 1854,
+        "meters": 565,
+        "latitude": 43.783472,
+        "longitude": -71.252083,
+        "name": "Bayle Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.3691,
           43.517994
         ]
@@ -16,6 +42,58 @@
         "latitude": 43.517994,
         "longitude": -71.3691,
         "name": "Belknap Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.066561,
+          44.056217
+        ]
+      },
+      "properties": {
+        "feet": 2369,
+        "meters": 722,
+        "latitude": 44.056217,
+        "longitude": -71.066561,
+        "name": "Black Cap",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.270217,
+          44.439367
+        ]
+      },
+      "properties": {
+        "feet": 3264,
+        "meters": 995,
+        "latitude": 44.439367,
+        "longitude": -71.270217,
+        "name": "Black Crescent Mountain",
         "countries": [
           "United States"
         ],
@@ -144,6 +222,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.87385,
+          42.998433
+        ]
+      },
+      "properties": {
+        "feet": 2064,
+        "meters": 629,
+        "latitude": 42.998433,
+        "longitude": -71.87385,
+        "name": "Crotched Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.520483,
           44.006097
         ]
@@ -154,6 +258,136 @@
         "latitude": 44.006097,
         "longitude": -71.520483,
         "name": "East Peak Mount Osceola",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.061861,
+          44.215739
+        ]
+      },
+      "properties": {
+        "feet": 2940,
+        "meters": 896,
+        "latitude": 44.215739,
+        "longitude": -71.061861,
+        "name": "Eastman Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.573361,
+          44.185139
+        ]
+      },
+      "properties": {
+        "feet": 4022,
+        "meters": 1226,
+        "latitude": 44.185139,
+        "longitude": -71.573361,
+        "name": "Galehead Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.378544,
+          43.52605
+        ]
+      },
+      "properties": {
+        "feet": 2241,
+        "meters": 683,
+        "latitude": 43.52605,
+        "longitude": -71.378544,
+        "name": "Gunstock Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.035972,
+          43.223472
+        ]
+      },
+      "properties": {
+        "feet": 505,
+        "meters": 154,
+        "latitude": 43.223472,
+        "longitude": -71.035972,
+        "name": "Huckleberry Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.029306,
+          43.935139
+        ]
+      },
+      "properties": {
+        "feet": 1969,
+        "meters": 600,
+        "latitude": 43.935139,
+        "longitude": -72.029306,
+        "name": "Indian Pond Mountain",
         "countries": [
           "United States"
         ],
@@ -222,6 +456,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.320694,
+          43.805694
+        ]
+      },
+      "properties": {
+        "feet": 2093,
+        "meters": 638,
+        "latitude": 43.805694,
+        "longitude": -71.320694,
+        "name": "Larcom Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.121047,
+          44.349369
+        ]
+      },
+      "properties": {
+        "feet": 3753,
+        "meters": 1144,
+        "latitude": 44.349369,
+        "longitude": -71.121047,
+        "name": "Middle Moriah Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.2914,
           44.3203
         ]
@@ -240,6 +526,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.819983,
+          44.030761
+        ]
+      },
+      "properties": {
+        "feet": 4528,
+        "meters": 1380,
+        "latitude": 44.030761,
+        "longitude": -71.819983,
+        "name": "Mount Blue (New Hampshire)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -385,6 +697,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.315694,
+          44.286139
+        ]
+      },
+      "properties": {
+        "feet": 5531,
+        "meters": 1686,
+        "latitude": 44.286139,
+        "longitude": -71.315694,
+        "name": "Mount Clay",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.293975,
+          44.404486
+        ]
+      },
+      "properties": {
+        "feet": 3251,
+        "meters": 991,
+        "latitude": 44.404486,
+        "longitude": -71.293975,
+        "name": "Mount Crescent",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.310739,
+          44.204061
+        ]
+      },
+      "properties": {
+        "feet": 3819,
+        "meters": 1164,
+        "latitude": 44.204061,
+        "longitude": -71.310739,
+        "name": "Mount Davis",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -624,6 +1014,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.312997,
+          44.801022
+        ]
+      },
+      "properties": {
+        "feet": 3471,
+        "meters": 1058,
+        "latitude": 44.801022,
+        "longitude": -71.312997,
+        "name": "Mount Kelsey",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.6445,
+          44.160844
+        ]
+      },
+      "properties": {
+        "feet": 5249,
+        "meters": 1600,
+        "latitude": 44.160844,
+        "longitude": -71.6445,
+        "name": "Mount Lafayette",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.642239,
+          44.115939
+        ]
+      },
+      "properties": {
+        "feet": 4459,
+        "meters": 1359,
+        "latitude": 44.115939,
+        "longitude": -71.642239,
+        "name": "Mount Liberty",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.2783,
           44.3283
         ]
@@ -642,6 +1110,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.163561,
+          45.063206
+        ]
+      },
+      "properties": {
+        "feet": 3383,
+        "meters": 1031,
+        "latitude": 45.063206,
+        "longitude": -71.163561,
+        "name": "Mount Magalloway",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -768,6 +1262,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.131817,
+          44.340439
+        ]
+      },
+      "properties": {
+        "feet": 4049,
+        "meters": 1234,
+        "latitude": 44.340439,
+        "longitude": -71.131817,
+        "name": "Mount Moriah",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.404658,
+          44.12215
+        ]
+      },
+      "properties": {
+        "feet": 3927,
+        "meters": 1197,
+        "latitude": 44.12215,
+        "longitude": -71.404658,
+        "name": "Mount Nancy",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.535614,
           44.001614
         ]
@@ -854,6 +1400,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.27425,
+          43.7438
+        ]
+      },
+      "properties": {
+        "feet": 2989,
+        "meters": 911,
+        "latitude": 43.7438,
+        "longitude": -71.27425,
+        "name": "Mount Shaw",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.074028,
+          43.314028
+        ]
+      },
+      "properties": {
+        "feet": 2726,
+        "meters": 831,
+        "latitude": 43.314028,
+        "longitude": -72.074028,
+        "name": "Mount Sunapee",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.446039,
+          44.210439
+        ]
+      },
+      "properties": {
+        "feet": 4052,
+        "meters": 1235,
+        "latitude": 44.210439,
+        "longitude": -71.446039,
+        "name": "Mount Tom",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.3047,
           44.2706
         ]
@@ -910,6 +1534,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.388306,
+          44.194694
+        ]
+      },
+      "properties": {
+        "feet": 3911,
+        "meters": 1192,
+        "latitude": 44.194694,
+        "longitude": -71.388306,
+        "name": "Mount Webster",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.4064,
           43.9339
         ]
@@ -929,6 +1579,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.521439,
+          44.180117
+        ]
+      },
+      "properties": {
+        "feet": 4265,
+        "meters": 1300,
+        "latitude": 44.180117,
+        "longitude": -71.521439,
+        "name": "Mount Zealand",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1145,6 +1821,162 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.561689,
+          44.222641
+        ]
+      },
+      "properties": {
+        "feet": 3812,
+        "meters": 1162,
+        "latitude": 44.222641,
+        "longitude": -71.561689,
+        "name": "Nubble Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.604949,
+          44.144259
+        ]
+      },
+      "properties": {
+        "feet": 4026,
+        "meters": 1227,
+        "latitude": 44.144259,
+        "longitude": -71.604949,
+        "name": "Owl's Head",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.919583,
+          42.732639
+        ]
+      },
+      "properties": {
+        "feet": 1818,
+        "meters": 554,
+        "latitude": 42.732639,
+        "longitude": -71.919583,
+        "name": "Pratt Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.829539,
+          43.468239
+        ]
+      },
+      "properties": {
+        "feet": 2264,
+        "meters": 690,
+        "latitude": 43.468239,
+        "longitude": -71.829539,
+        "name": "Ragged Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.498028,
+          43.900194
+        ]
+      },
+      "properties": {
+        "feet": 3980,
+        "meters": 1213,
+        "latitude": 43.900194,
+        "longitude": -71.498028,
+        "name": "Sandwich Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.594661,
+          44.028817
+        ]
+      },
+      "properties": {
+        "feet": 3773,
+        "meters": 1150,
+        "latitude": 44.028817,
+        "longitude": -71.594661,
+        "name": "Scar Ridge",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.037972,
           43.825528
         ]
@@ -1155,6 +1987,32 @@
         "latitude": 43.825528,
         "longitude": -72.037972,
         "name": "Smarts Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.176528,
+          44.290139
+        ]
+      },
+      "properties": {
+        "feet": 4419,
+        "meters": 1347,
+        "latitude": 44.290139,
+        "longitude": -71.176528,
+        "name": "South Carter Mountain",
         "countries": [
           "United States"
         ],
@@ -1190,6 +2048,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.388194,
+          44.442472
+        ]
+      },
+      "properties": {
+        "feet": 3885,
+        "meters": 1184,
+        "latitude": 44.442472,
+        "longitude": -71.388194,
+        "name": "South Weeks",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.201817,
+          44.259039
+        ]
+      },
+      "properties": {
+        "feet": 4423,
+        "meters": 1348,
+        "latitude": 44.259039,
+        "longitude": -71.201817,
+        "name": "Wildcat Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",

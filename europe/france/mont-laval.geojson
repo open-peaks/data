@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.869385,
+      45.790176
+    ]
+  },
+  "properties": {
+    "feet": 2782,
+    "meters": 848,
+    "latitude": 45.790176,
+    "longitude": 5.869385,
+    "name": "Mont Laval",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

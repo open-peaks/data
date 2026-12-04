@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.54375,
+      47.779583
+    ]
+  },
+  "properties": {
+    "feet": 4262,
+    "meters": 1299,
+    "latitude": 47.779583,
+    "longitude": -121.54375,
+    "name": "Philadelphia Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

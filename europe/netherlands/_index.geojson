@@ -29,6 +29,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.016944,
+          52.029444
+        ]
+      },
+      "properties": {
+        "feet": 295,
+        "meters": 90,
+        "latitude": 52.029444,
+        "longitude": 6.016944,
+        "name": "Posbank",
+        "countries": [
+          "Netherlands"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -62.959861,
           17.476806
         ]

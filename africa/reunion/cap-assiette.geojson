@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      55.437875,
+      -21.294981
+    ]
+  },
+  "properties": {
+    "feet": 361,
+    "meters": 110,
+    "latitude": -21.294981,
+    "longitude": 55.437875,
+    "name": "Cap Assiette",
+    "countries": [
+      "Reunion"
+    ],
+    "continent": "Africa",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

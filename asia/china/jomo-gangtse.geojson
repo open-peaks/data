@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      90.025465,
+      29.902164
+    ]
+  },
+  "properties": {
+    "feet": 23123,
+    "meters": 7048,
+    "latitude": 29.902164,
+    "longitude": 90.025465,
+    "name": "Jomo Gangtse",
+    "countries": [
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

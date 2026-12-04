@@ -107,6 +107,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.045661,
+          -18.415694
+        ]
+      },
+      "properties": {
+        "feet": 19813,
+        "meters": 6039,
+        "latitude": -18.415694,
+        "longitude": -69.045661,
+        "name": "Cerro Capurata",
+        "countries": [
+          "Bolivia",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.129828,
+          -16.389339
+        ]
+      },
+      "properties": {
+        "feet": 15207,
+        "meters": 4635,
+        "latitude": -16.389339,
+        "longitude": -68.129828,
+        "name": "Cerro Estuqueria",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.635909,
+          -18.805549
+        ]
+      },
+      "properties": {
+        "feet": 14262,
+        "meters": 4347,
+        "latitude": -18.805549,
+        "longitude": -68.635909,
+        "name": "Cerro Khasiri",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.938149,
           -16.450572
         ]
@@ -148,6 +218,52 @@
           "Andes",
           "Bolivian Andes"
         ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.412894,
+          -20.938506
+        ]
+      },
+      "properties": {
+        "feet": 18904,
+        "meters": 5762,
+        "latitude": -20.938506,
+        "longitude": -68.412894,
+        "name": "Cerro Paruma",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.749826,
+          -19.618762
+        ]
+      },
+      "properties": {
+        "feet": 15748,
+        "meters": 4800,
+        "latitude": -19.618762,
+        "longitude": -65.749826,
+        "name": "Cerro Rico",
         "countries": [
           "Bolivia"
         ],
@@ -311,6 +427,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.379861,
+          -15.985972
+        ]
+      },
+      "properties": {
+        "feet": 19928,
+        "meters": 6074,
+        "latitude": -15.985972,
+        "longitude": -68.379861,
+        "name": "Chachakumani",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.229861,
           -14.656528
         ]
@@ -324,6 +463,29 @@
         "countries": [
           "Bolivia",
           "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.036051,
+          -20.918634
+        ]
+      },
+      "properties": {
+        "feet": 18363,
+        "meters": 5597,
+        "latitude": -20.918634,
+        "longitude": -66.036051,
+        "name": "Chorolque",
+        "countries": [
+          "Bolivia"
         ],
         "continent": "South America",
         "marker-size": "large",
@@ -654,6 +816,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.074306,
+          -18.041806
+        ]
+      },
+      "properties": {
+        "feet": 18904,
+        "meters": 5762,
+        "latitude": -18.041806,
+        "longitude": -69.074306,
+        "name": "Kunturiri",
+        "countries": [
+          "Bolivia",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.8275,
           -16.530556
         ]
@@ -874,6 +1060,29 @@
         "latitude": -19.832361,
         "longitude": -67.645972,
         "name": "Tunupa volcano",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.187058,
+          -22.26435
+        ]
+      },
+      "properties": {
+        "feet": 19711,
+        "meters": 6008,
+        "latitude": -22.26435,
+        "longitude": -67.187058,
+        "name": "Uturuncu",
         "countries": [
           "Bolivia"
         ],

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.189451,
+      37.842849
+    ]
+  },
+  "properties": {
+    "feet": 12352,
+    "meters": 3765,
+    "latitude": 37.842849,
+    "longitude": -119.189451,
+    "name": "Mount Lewis",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

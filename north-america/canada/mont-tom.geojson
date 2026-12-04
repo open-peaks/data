@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -65.311961,
+      44.346861
+    ]
+  },
+  "properties": {
+    "feet": 591,
+    "meters": 180,
+    "latitude": 44.346861,
+    "longitude": -65.311961,
+    "name": "Mont Tom",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

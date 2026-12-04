@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -20.285417,
+      63.448472
+    ]
+  },
+  "properties": {
+    "feet": 741,
+    "meters": 226,
+    "latitude": 63.448472,
+    "longitude": -20.285417,
+    "name": "Stóraklif",
+    "countries": [
+      "Iceland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

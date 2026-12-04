@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.284579,
+      45.55635
+    ]
+  },
+  "properties": {
+    "feet": 11654,
+    "meters": 3552,
+    "latitude": 45.55635,
+    "longitude": 7.284579,
+    "name": "Gran Serra",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.379028,
+      43.827639
+    ]
+  },
+  "properties": {
+    "feet": 305,
+    "meters": 93,
+    "latitude": 43.827639,
+    "longitude": -73.379028,
+    "name": "Mount Independence",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Vermont"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

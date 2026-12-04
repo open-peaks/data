@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.89555,
+      44.580739
+    ]
+  },
+  "properties": {
+    "feet": 1060,
+    "meters": 323,
+    "latitude": 44.580739,
+    "longitude": -68.89555,
+    "name": "Mount Waldo",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

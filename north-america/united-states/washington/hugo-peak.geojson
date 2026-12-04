@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.29375,
+      46.840139
+    ]
+  },
+  "properties": {
+    "feet": 1752,
+    "meters": 534,
+    "latitude": 46.840139,
+    "longitude": -122.29375,
+    "name": "Hugo Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

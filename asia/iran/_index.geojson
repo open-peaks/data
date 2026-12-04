@@ -427,6 +427,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          57.465694,
+          30.069875
+        ]
+      },
+      "properties": {
+        "feet": 13855,
+        "meters": 4223,
+        "latitude": 30.069875,
+        "longitude": 57.465694,
+        "name": "Kūh-e Palvār",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           60.01125,
           28.07625
         ]

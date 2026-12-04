@@ -36,6 +36,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.824061,
+          36.154017
+        ]
+      },
+      "properties": {
+        "feet": 5203,
+        "meters": 1586,
+        "latitude": 36.154017,
+        "longitude": -81.824061,
+        "name": "Bear's Paw",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.8817,
           36.1844
         ]
@@ -55,6 +81,110 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.027594,
+          36.112639
+        ]
+      },
+      "properties": {
+        "feet": 5440,
+        "meters": 1658,
+        "latitude": 36.112639,
+        "longitude": -82.027594,
+        "name": "Big Yellow Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.874436,
+          35.327744
+        ]
+      },
+      "properties": {
+        "feet": 6214,
+        "meters": 1894,
+        "latitude": 35.327744,
+        "longitude": -82.874436,
+        "name": "Black Balsam Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.992128,
+          35.373717
+        ]
+      },
+      "properties": {
+        "feet": 5361,
+        "meters": 1634,
+        "latitude": 35.373717,
+        "longitude": -83.992128,
+        "name": "Bob Stratton Bald",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.856517,
+          35.410094
+        ]
+      },
+      "properties": {
+        "feet": 6030,
+        "meters": 1838,
+        "latitude": 35.410094,
+        "longitude": -82.856517,
+        "name": "Cold Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -118,6 +248,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.676561,
+          36.327339
+        ]
+      },
+      "properties": {
+        "feet": 5538,
+        "meters": 1688,
+        "latitude": 36.327339,
+        "longitude": -81.676561,
+        "name": "Elk Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.811389,
           36.111111
         ]
@@ -158,6 +314,32 @@
         "latitude": 35.322083,
         "longitude": -83.99375,
         "name": "Huckleberry Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.730139,
+          35.549028
+        ]
+      },
+      "properties": {
+        "feet": 2067,
+        "meters": 630,
+        "latitude": 35.549028,
+        "longitude": -81.730139,
+        "name": "Huckleberry Mountain",
         "countries": [
           "United States"
         ],
@@ -235,6 +417,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.992639,
+          35.329583
+        ]
+      },
+      "properties": {
+        "feet": 5371,
+        "meters": 1637,
+        "latitude": 35.329583,
+        "longitude": -83.992639,
+        "name": "Little Huckleberry Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.068739,
+          36.065439
+        ]
+      },
+      "properties": {
+        "feet": 5505,
+        "meters": 1678,
+        "latitude": 36.065439,
+        "longitude": -82.068739,
+        "name": "Little Yellow Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.7936,
           35.3036
         ]
@@ -301,6 +535,32 @@
         "latitude": 35.050417,
         "longitude": -83.483739,
         "name": "Mount Albert",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.472917,
+          35.586528
+        ]
+      },
+      "properties": {
+        "feet": 6188,
+        "meters": 1886,
+        "latitude": 35.586528,
+        "longitude": -83.472917,
+        "name": "Mount Collins",
         "countries": [
           "United States"
         ],
@@ -464,6 +724,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.834017,
+          36.130939
+        ]
+      },
+      "properties": {
+        "feet": 4921,
+        "meters": 1500,
+        "latitude": 36.130939,
+        "longitude": -81.834017,
+        "name": "Peak Mountain (North Carolina)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.3464,
           35.3689
         ]
@@ -483,6 +769,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.714894,
+          36.312617
+        ]
+      },
+      "properties": {
+        "feet": 5361,
+        "meters": 1634,
+        "latitude": 36.312617,
+        "longitude": -81.714894,
+        "name": "Rich Mountain Bald",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.990197,
+          35.36745
+        ]
+      },
+      "properties": {
+        "feet": 6411,
+        "meters": 1954,
+        "latitude": 35.36745,
+        "longitude": -82.990197,
+        "name": "Richland Balsam",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -610,6 +948,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.043439,
+          36.393739
+        ]
+      },
+      "properties": {
+        "feet": 2306,
+        "meters": 703,
+        "latitude": 36.393739,
+        "longitude": -81.043439,
+        "name": "Stone Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.875661,
+          36.124839
+        ]
+      },
+      "properties": {
+        "feet": 5236,
+        "meters": 1596,
+        "latitude": 36.124839,
+        "longitude": -81.875661,
+        "name": "Sugar Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.8831,
           35.8908
         ]
@@ -658,6 +1048,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.137783,
+          35.464131
+        ]
+      },
+      "properties": {
+        "feet": 6293,
+        "meters": 1918,
+        "latitude": 35.464131,
+        "longitude": -83.137783,
+        "name": "Waterrock Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
         ],
         "continent": "North America",
         "marker-size": "medium",

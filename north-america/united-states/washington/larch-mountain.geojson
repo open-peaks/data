@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.140917,
+      46.987339
+    ]
+  },
+  "properties": {
+    "feet": 2664,
+    "meters": 812,
+    "latitude": 46.987339,
+    "longitude": -123.140917,
+    "name": "Larch Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

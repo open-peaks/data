@@ -647,6 +647,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.455257,
+          38.567119
+        ]
+      },
+      "properties": {
+        "feet": 4964,
+        "meters": 1513,
+        "latitude": 38.567119,
+        "longitude": 27.455257,
+        "name": "Mount Sipylus",
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           41.302672,
           39.832928
         ]
@@ -710,6 +733,29 @@
           "Anatolia",
           "Southeast Anatolia"
         ],
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.44205,
+          36.536686
+        ]
+      },
+      "properties": {
+        "feet": 7762,
+        "meters": 2366,
+        "latitude": 36.536686,
+        "longitude": 30.44205,
+        "name": "Tahtalı Dağı",
         "countries": [
           "Turkey"
         ],

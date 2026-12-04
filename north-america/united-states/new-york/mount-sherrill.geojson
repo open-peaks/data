@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.372694,
+      42.175972
+    ]
+  },
+  "properties": {
+    "feet": 3550,
+    "meters": 1082,
+    "latitude": 42.175972,
+    "longitude": -74.372694,
+    "name": "Mount Sherrill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

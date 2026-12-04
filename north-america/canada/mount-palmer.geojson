@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.520694,
+      52.352917
+    ]
+  },
+  "properties": {
+    "feet": 10335,
+    "meters": 3150,
+    "latitude": 52.352917,
+    "longitude": -117.520694,
+    "name": "Mount Palmer",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

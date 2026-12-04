@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.487637,
+      45.185439
+    ]
+  },
+  "properties": {
+    "feet": 3540,
+    "meters": 1079,
+    "latitude": 45.185439,
+    "longitude": 7.487637,
+    "name": "Monte Bernard",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

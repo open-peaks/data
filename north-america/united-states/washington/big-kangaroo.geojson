@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.617639,
+      48.519382
+    ]
+  },
+  "properties": {
+    "feet": 8281,
+    "meters": 2524,
+    "latitude": 48.519382,
+    "longitude": -120.617639,
+    "name": "Big Kangaroo",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

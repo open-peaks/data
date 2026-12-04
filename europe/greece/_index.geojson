@@ -159,6 +159,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.502361,
+          37.772083
+        ]
+      },
+      "properties": {
+        "feet": 5299,
+        "meters": 1615,
+        "latitude": 37.772083,
+        "longitude": 22.502361,
+        "name": "Farmakás",
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.81017,
           39.95792
         ]
@@ -505,6 +528,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.743472,
+          37.982083
+        ]
+      },
+      "properties": {
+        "feet": 909,
+        "meters": 277,
+        "latitude": 37.982083,
+        "longitude": 23.743472,
+        "name": "Mount Lycabettus",
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.35,
           40.0833
         ]
@@ -519,6 +565,29 @@
           "Balkan Peninsula",
           "Greek-Albanian Ranges"
         ],
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.685139,
+          39.795972
+        ]
+      },
+      "properties": {
+        "feet": 6490,
+        "meters": 1978,
+        "latitude": 39.795972,
+        "longitude": 22.685139,
+        "name": "Mount Ossa",
         "countries": [
           "Greece"
         ],
@@ -877,6 +946,52 @@
         "latitude": 39.98875,
         "longitude": 20.80875,
         "name": "Tymfi",
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.824306,
+          38.944028
+        ]
+      },
+      "properties": {
+        "feet": 7595,
+        "meters": 2315,
+        "latitude": 38.944028,
+        "longitude": 21.824306,
+        "name": "Tymfristos",
+        "countries": [
+          "Greece"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.143894,
+          38.681081
+        ]
+      },
+      "properties": {
+        "feet": 8186,
+        "meters": 2495,
+        "latitude": 38.681081,
+        "longitude": 22.143894,
+        "name": "Vardousia",
         "countries": [
           "Greece"
         ],

@@ -60,6 +60,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.197361,
+          49.201806
+        ]
+      },
+      "properties": {
+        "feet": 8287,
+        "meters": 2526,
+        "latitude": 49.201806,
+        "longitude": 20.197361,
+        "name": "Baranie rohy",
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.155621,
           49.171716
         ]
@@ -376,6 +399,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.859861,
+          48.779583
+        ]
+      },
+      "properties": {
+        "feet": 3783,
+        "meters": 1153,
+        "latitude": 48.779583,
+        "longitude": 20.859861,
+        "name": "Kloptaň",
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.932246,
           49.236515
         ]
@@ -393,6 +439,29 @@
         "countries": [
           "Slovakia",
           "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.16125,
+          49.01625
+        ]
+      },
+      "properties": {
+        "feet": 4117,
+        "meters": 1255,
+        "latitude": 49.01625,
+        "longitude": 20.16125,
+        "name": "Kozí kameň",
+        "countries": [
+          "Slovakia"
         ],
         "continent": "Europe",
         "marker-size": "medium",

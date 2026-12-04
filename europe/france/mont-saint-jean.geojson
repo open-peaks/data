@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.212123,
+      48.425253
+    ]
+  },
+  "properties": {
+    "feet": 2461,
+    "meters": 750,
+    "latitude": 48.425253,
+    "longitude": 7.212123,
+    "name": "Mont Saint-Jean",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

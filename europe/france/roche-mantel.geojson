@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.200065,
+      45.000621
+    ]
+  },
+  "properties": {
+    "feet": 10427,
+    "meters": 3178,
+    "latitude": 45.000621,
+    "longitude": 6.200065,
+    "name": "Roche Mantel",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

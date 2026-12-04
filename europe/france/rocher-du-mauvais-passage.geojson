@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.659992,
+      48.376895
+    ]
+  },
+  "properties": {
+    "feet": 404,
+    "meters": 123,
+    "latitude": 48.376895,
+    "longitude": 2.659992,
+    "name": "Rocher du Mauvais Passage",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

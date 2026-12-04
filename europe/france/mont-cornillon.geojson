@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.433425,
+      45.71929
+    ]
+  },
+  "properties": {
+    "feet": 3340,
+    "meters": 1018,
+    "latitude": 45.71929,
+    "longitude": 6.433425,
+    "name": "Mont Cornillon",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

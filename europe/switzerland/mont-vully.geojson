@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.093908,
+      46.963828
+    ]
+  },
+  "properties": {
+    "feet": 2142,
+    "meters": 653,
+    "latitude": 46.963828,
+    "longitude": 7.093908,
+    "name": "Mont Vully",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

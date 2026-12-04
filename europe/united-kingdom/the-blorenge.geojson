@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -3.060508,
+      51.800467
+    ]
+  },
+  "properties": {
+    "feet": 1841,
+    "meters": 561,
+    "latitude": 51.800467,
+    "longitude": -3.060508,
+    "name": "The Blorenge",
+    "countries": [
+      "United Kingdom"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -6,6 +6,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -64.728194,
+          18.334028
+        ]
+      },
+      "properties": {
+        "feet": 1286,
+        "meters": 392,
+        "latitude": 18.334028,
+        "longitude": -64.728194,
+        "name": "Bordeaux Mountain",
+        "countries": [
+          "U.S. Virgin Islands",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -64.971806,
           18.356806
         ]
@@ -16,6 +40,30 @@
         "latitude": 18.356806,
         "longitude": -64.971806,
         "name": "Crown Mountain",
+        "countries": [
+          "U.S. Virgin Islands",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.811528,
+          17.76125
+        ]
+      },
+      "properties": {
+        "feet": 1161,
+        "meters": 354,
+        "latitude": 17.76125,
+        "longitude": -64.811528,
+        "name": "Mount Eagle",
         "countries": [
           "U.S. Virgin Islands",
           "United States"

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.538444,
+      48.482944
+    ]
+  },
+  "properties": {
+    "feet": 1375,
+    "meters": 419,
+    "latitude": 48.482944,
+    "longitude": -123.538444,
+    "name": "Mount Finlayson",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

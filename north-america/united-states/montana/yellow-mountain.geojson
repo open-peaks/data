@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -113.637139,
+      48.881839
+    ]
+  },
+  "properties": {
+    "feet": 8967,
+    "meters": 2733,
+    "latitude": 48.881839,
+    "longitude": -113.637139,
+    "name": "Yellow Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

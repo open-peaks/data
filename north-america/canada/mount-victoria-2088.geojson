@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.983139,
+      50.248472
+    ]
+  },
+  "properties": {
+    "feet": 6850,
+    "meters": 2088,
+    "latitude": 50.248472,
+    "longitude": -123.983139,
+    "name": "Mount Victoria",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.066561,
+      44.056217
+    ]
+  },
+  "properties": {
+    "feet": 2369,
+    "meters": 722,
+    "latitude": 44.056217,
+    "longitude": -71.066561,
+    "name": "Black Cap",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

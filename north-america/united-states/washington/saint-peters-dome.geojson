@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.109861,
+      47.677639
+    ]
+  },
+  "properties": {
+    "feet": 4475,
+    "meters": 1364,
+    "latitude": 47.677639,
+    "longitude": -123.109861,
+    "name": "Saint Peters Dome",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

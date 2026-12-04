@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      15.010898,
+      37.619664
+    ]
+  },
+  "properties": {
+    "feet": 3114,
+    "meters": 949,
+    "latitude": 37.619664,
+    "longitude": 15.010898,
+    "name": "Monti Rossi",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

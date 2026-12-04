@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -137.395417,
+      58.892917
+    ]
+  },
+  "properties": {
+    "feet": 12605,
+    "meters": 3842,
+    "latitude": 58.892917,
+    "longitude": -137.395417,
+    "name": "Mount Tlingit",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

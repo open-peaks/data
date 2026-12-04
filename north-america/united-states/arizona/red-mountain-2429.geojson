@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.875306,
+      35.523239
+    ]
+  },
+  "properties": {
+    "feet": 7969,
+    "meters": 2429,
+    "latitude": 35.523239,
+    "longitude": -111.875306,
+    "name": "Red Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

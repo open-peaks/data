@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.585641,
+      42.459057
+    ]
+  },
+  "properties": {
+    "feet": 9032,
+    "meters": 2753,
+    "latitude": 42.459057,
+    "longitude": 1.585641,
+    "name": "Tossal de la Truita",
+    "countries": [
+      "Andorra",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

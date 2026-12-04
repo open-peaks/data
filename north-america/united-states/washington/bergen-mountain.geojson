@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.337566,
+      46.610595
+    ]
+  },
+  "properties": {
+    "feet": 3770,
+    "meters": 1149,
+    "latitude": 46.610595,
+    "longitude": -122.337566,
+    "name": "Bergen Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

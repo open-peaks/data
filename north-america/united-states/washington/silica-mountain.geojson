@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.251528,
+      47.865139
+    ]
+  },
+  "properties": {
+    "feet": 5400,
+    "meters": 1646,
+    "latitude": 47.865139,
+    "longitude": -121.251528,
+    "name": "Silica Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

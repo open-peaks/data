@@ -266,6 +266,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.989272,
+          44.758883
+        ]
+      },
+      "properties": {
+        "feet": 5499,
+        "meters": 1676,
+        "latitude": 44.758883,
+        "longitude": 14.989272,
+        "name": "Rožanski kukovi",
+        "countries": [
+          "Croatia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.948611,
           45.899444
         ]

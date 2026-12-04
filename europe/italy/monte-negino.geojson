@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.424274,
+      44.365815
+    ]
+  },
+  "properties": {
+    "feet": 2234,
+    "meters": 681,
+    "latitude": 44.365815,
+    "longitude": 8.424274,
+    "name": "Monte Negino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

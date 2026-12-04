@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -77.633778,
+      -9.010861
+    ]
+  },
+  "properties": {
+    "feet": 18898,
+    "meters": 5760,
+    "latitude": -9.010861,
+    "longitude": -77.633778,
+    "name": "Pisco",
+    "countries": [
+      "Peru"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

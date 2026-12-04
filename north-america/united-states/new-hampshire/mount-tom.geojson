@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.446039,
+      44.210439
+    ]
+  },
+  "properties": {
+    "feet": 4052,
+    "meters": 1235,
+    "latitude": 44.210439,
+    "longitude": -71.446039,
+    "name": "Mount Tom",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

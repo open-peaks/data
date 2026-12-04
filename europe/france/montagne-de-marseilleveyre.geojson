@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.372035,
+      43.22344
+    ]
+  },
+  "properties": {
+    "feet": 1421,
+    "meters": 433,
+    "latitude": 43.22344,
+    "longitude": 5.372035,
+    "name": "Montagne de Marseilleveyre",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

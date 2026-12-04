@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.343781,
+      42.417036
+    ]
+  },
+  "properties": {
+    "feet": 8087,
+    "meters": 2465,
+    "latitude": 42.417036,
+    "longitude": 2.343781,
+    "name": "Costabona",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

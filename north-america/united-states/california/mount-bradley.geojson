@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.309306,
+      41.222083
+    ]
+  },
+  "properties": {
+    "feet": 5564,
+    "meters": 1696,
+    "latitude": 41.222083,
+    "longitude": -122.309306,
+    "name": "Mount Bradley",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

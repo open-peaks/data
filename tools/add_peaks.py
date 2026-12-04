@@ -57,7 +57,7 @@ RENAME = {
     "Wallis and Futuna Is.": "Wallis and Futuna", "St-Martin": "Saint Martin", "eSwatini": "Eswatini",
     "Cabo Verde": "Cape Verde", "Timor-Leste": "East Timor", "The Bahamas": "Bahamas", "Indian Ocean Ter.": "Australia",
     "Northern Cyprus": "Cyprus", "Republic of Abkhazia": "Georgia", "South Ossetia": "Georgia",
-    "Siachen Glacier": "India",
+    "Siachen Glacier": "India", "Tibet": "China",
 }
 CONT_FOLDER = {"Africa": "africa", "Antarctica": "antarctica", "Asia": "asia", "Europe": "europe",
                "North America": "north-america", "South America": "south-america", "Oceania": "australia-oceania"}
@@ -263,6 +263,8 @@ def describe(world, c, lat, lon):
             if key(n) in (key(cell["ADMIN"]), key(cell["NAME"]), key(world.spelling(cell["NAME"]))):
                 primary = n
                 break
+    if key(primary) == "france" and not (-12 <= lon <= 45 and lat >= 30):
+        return "French overseas place that Natural Earth does not resolve"
     cont = world.continent(key(primary), lat, lon, cell)
     if not cont:
         return "no continent"

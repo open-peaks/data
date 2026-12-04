@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -16.186472,
+      64.232472
+    ]
+  },
+  "properties": {
+    "feet": 4344,
+    "meters": 1324,
+    "latitude": 64.232472,
+    "longitude": -16.186472,
+    "name": "Snæfell",
+    "countries": [
+      "Iceland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

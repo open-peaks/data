@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -124.124071,
+      40.156671
+    ]
+  },
+  "properties": {
+    "feet": 4091,
+    "meters": 1247,
+    "latitude": 40.156671,
+    "longitude": -124.124071,
+    "name": "King Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

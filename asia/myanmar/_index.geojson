@@ -56,6 +56,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          98.151452,
+          27.14467
+        ]
+      },
+      "properties": {
+        "feet": 11998,
+        "meters": 3657,
+        "latitude": 27.14467,
+        "longitude": 98.151452,
+        "name": "Hkaru Bum",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           93.76125,
           23.317639
         ]

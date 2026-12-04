@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.383328,
+      50.188228
+    ]
+  },
+  "properties": {
+    "feet": 1772,
+    "meters": 540,
+    "latitude": 50.188228,
+    "longitude": 9.383328,
+    "name": "Horst",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

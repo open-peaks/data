@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.277389,
+      46.212389
+    ]
+  },
+  "properties": {
+    "feet": 2700,
+    "meters": 823,
+    "latitude": 46.212389,
+    "longitude": 14.277389,
+    "name": "Planica",
+    "countries": [
+      "Slovenia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

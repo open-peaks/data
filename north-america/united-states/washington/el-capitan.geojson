@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.375694,
+      47.842361
+    ]
+  },
+  "properties": {
+    "feet": 5328,
+    "meters": 1624,
+    "latitude": 47.842361,
+    "longitude": -121.375694,
+    "name": "El Capitan",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

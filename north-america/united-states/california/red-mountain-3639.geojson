@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.801357,
+      37.149799
+    ]
+  },
+  "properties": {
+    "feet": 11939,
+    "meters": 3639,
+    "latitude": 37.149799,
+    "longitude": -118.801357,
+    "name": "Red Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

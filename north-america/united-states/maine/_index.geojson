@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.393939,
+          45.571139
+        ]
+      },
+      "properties": {
+        "feet": 3520,
+        "meters": 1073,
+        "latitude": 45.571139,
+        "longitude": -69.393939,
+        "name": "Baker Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.369583,
           45.415694
         ]
@@ -36,6 +62,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.784761,
+          43.384517
+        ]
+      },
+      "properties": {
+        "feet": 860,
+        "meters": 262,
+        "latitude": 43.384517,
+        "longitude": -70.784761,
+        "name": "Bauneg Beg Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.1889,
           44.3333
         ]
@@ -57,6 +109,32 @@
         ],
         "continent": "North America",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.447161,
+          45.772839
+        ]
+      },
+      "properties": {
+        "feet": 3205,
+        "meters": 977,
+        "latitude": 45.772839,
+        "longitude": -69.447161,
+        "name": "Big Spencer Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -95,6 +173,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.566239,
+          44.754017
+        ]
+      },
+      "properties": {
+        "feet": 1020,
+        "meters": 311,
+        "latitude": 44.754017,
+        "longitude": -68.566239,
+        "name": "Black Cap Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.978461,
+          44.266494
+        ]
+      },
+      "properties": {
+        "feet": 1781,
+        "meters": 543,
+        "latitude": 44.266494,
+        "longitude": -70.978461,
+        "name": "Blueberry Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.4058,
           45.3769
         ]
@@ -117,6 +247,58 @@
         ],
         "continent": "North America",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.203661,
+          45.766661
+        ]
+      },
+      "properties": {
+        "feet": 3638,
+        "meters": 1109,
+        "latitude": 45.766661,
+        "longitude": -70.203661,
+        "name": "Boundary Bald Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.841339,
+          45.267239
+        ]
+      },
+      "properties": {
+        "feet": 3855,
+        "meters": 1175,
+        "latitude": 45.267239,
+        "longitude": -70.841339,
+        "name": "Boundary Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -168,6 +350,58 @@
         "countries": [
           "United States",
           "Canada"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.126283,
+          45.468661
+        ]
+      },
+      "properties": {
+        "feet": 3717,
+        "meters": 1133,
+        "latitude": 45.468661,
+        "longitude": -70.126283,
+        "name": "Coburn Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.382661,
+          45.047339
+        ]
+      },
+      "properties": {
+        "feet": 4229,
+        "meters": 1289,
+        "latitude": 45.047339,
+        "longitude": -70.382661,
+        "name": "Crocker Mountain (Maine)",
+        "countries": [
+          "United States"
         ],
         "states": [
           "Maine"
@@ -238,6 +472,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.697639,
+          43.871528
+        ]
+      },
+      "properties": {
+        "feet": 1381,
+        "meters": 421,
+        "latitude": 43.871528,
+        "longitude": -70.697639,
+        "name": "Douglas Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.599806,
+          45.121694
+        ]
+      },
+      "properties": {
+        "feet": 3789,
+        "meters": 1155,
+        "latitude": 45.121694,
+        "longitude": -70.599806,
+        "name": "East Kennebago Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.781839,
+          44.768339
+        ]
+      },
+      "properties": {
+        "feet": 3773,
+        "meters": 1150,
+        "latitude": 44.768339,
+        "longitude": -70.781839,
+        "name": "Elephant Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.665603,
+          44.601068
+        ]
+      },
+      "properties": {
+        "feet": 1030,
+        "meters": 314,
+        "latitude": 44.601068,
+        "longitude": -68.665603,
+        "name": "Great Pond Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.927328,
           45.924117
         ]
@@ -264,6 +602,191 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.815972,
+          45.222528
+        ]
+      },
+      "properties": {
+        "feet": 3776,
+        "meters": 1151,
+        "latitude": 45.222528,
+        "longitude": -70.815972,
+        "name": "Kennebago Divide",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.544439,
+          45.418839
+        ]
+      },
+      "properties": {
+        "feet": 3655,
+        "meters": 1114,
+        "latitude": 45.418839,
+        "longitude": -70.544439,
+        "name": "Kibby Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.012917,
+          45.333472
+        ]
+      },
+      "properties": {
+        "feet": 3028,
+        "meters": 923,
+        "latitude": 45.333472,
+        "longitude": -71.012917,
+        "name": "Marble Mountain",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.813739,
+          46.521517
+        ]
+      },
+      "properties": {
+        "feet": 1749,
+        "meters": 533,
+        "latitude": 46.521517,
+        "longitude": -67.813739,
+        "name": "Mars Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.68847,
+          45.475698
+        ]
+      },
+      "properties": {
+        "feet": 3271,
+        "meters": 997,
+        "latitude": 45.475698,
+        "longitude": -70.68847,
+        "name": "Merrill Mountain",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.714861,
+          45.50375
+        ]
+      },
+      "properties": {
+        "feet": 2913,
+        "meters": 888,
+        "latitude": 45.50375,
+        "longitude": -70.714861,
+        "name": "Moose Hill",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.326361,
+          44.972861
+        ]
+      },
+      "properties": {
+        "feet": 4049,
+        "meters": 1234,
+        "latitude": 44.972861,
+        "longitude": -70.326361,
+        "name": "Mount Abraham",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -70.28795,
           45.146883
         ]
@@ -274,6 +797,32 @@
         "latitude": 45.146883,
         "longitude": -70.28795,
         "name": "Mount Bigelow",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.00915,
+          45.93385
+        ]
+      },
+      "properties": {
+        "feet": 3796,
+        "meters": 1157,
+        "latitude": 45.93385,
+        "longitude": -69.00915,
+        "name": "Mount Coe",
         "countries": [
           "United States"
         ],
@@ -346,6 +895,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.89555,
+          44.580739
+        ]
+      },
+      "properties": {
+        "feet": 1060,
+        "meters": 323,
+        "latitude": 44.580739,
+        "longitude": -68.89555,
+        "name": "Mount Waldo",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.893661,
+          45.206939
+        ]
+      },
+      "properties": {
+        "feet": 2936,
+        "meters": 895,
+        "latitude": 45.206939,
+        "longitude": -69.893661,
+        "name": "Moxie Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.985161,
+          45.957161
+        ]
+      },
+      "properties": {
+        "feet": 4150,
+        "meters": 1265,
+        "latitude": 45.957161,
+        "longitude": -68.985161,
+        "name": "North Brother",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -70.953806,
           44.571028
         ]
@@ -395,6 +1022,216 @@
         ],
         "continent": "North America",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.363661,
+          45.386883
+        ]
+      },
+      "properties": {
+        "feet": 1001,
+        "meters": 305,
+        "latitude": 45.386883,
+        "longitude": -68.363661,
+        "name": "Rollins Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.001528,
+          45.344306
+        ]
+      },
+      "properties": {
+        "feet": 3192,
+        "meters": 973,
+        "latitude": 45.344306,
+        "longitude": -71.001528,
+        "name": "Saddle Hill",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.487639,
+          44.95125
+        ]
+      },
+      "properties": {
+        "feet": 4042,
+        "meters": 1232,
+        "latitude": 44.95125,
+        "longitude": -70.487639,
+        "name": "Saddleback Horn",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.457089,
+          44.958011
+        ]
+      },
+      "properties": {
+        "feet": 3655,
+        "meters": 1114,
+        "latitude": 44.958011,
+        "longitude": -70.457089,
+        "name": "Saddleback Junior",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.135861,
+          45.509639
+        ]
+      },
+      "properties": {
+        "feet": 2999,
+        "meters": 914,
+        "latitude": 45.509639,
+        "longitude": -69.135861,
+        "name": "Saddleback Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.504628,
+          44.936283
+        ]
+      },
+      "properties": {
+        "feet": 4121,
+        "meters": 1256,
+        "latitude": 44.936283,
+        "longitude": -70.504628,
+        "name": "Saddleback Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.393694,
+          45.754472
+        ]
+      },
+      "properties": {
+        "feet": 3117,
+        "meters": 950,
+        "latitude": 45.754472,
+        "longitude": -70.393694,
+        "name": "Sandy Bay Mountain",
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.826839,
+          45.169339
+        ]
+      },
+      "properties": {
+        "feet": 3783,
+        "meters": 1153,
+        "latitude": 45.169339,
+        "longitude": -70.826839,
+        "name": "Snow Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -455,6 +1292,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.37625,
+          45.036028
+        ]
+      },
+      "properties": {
+        "feet": 4052,
+        "meters": 1235,
+        "latitude": 45.036028,
+        "longitude": -70.37625,
+        "name": "South Crocker Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.333639,
+          45.002861
+        ]
+      },
+      "properties": {
+        "feet": 4009,
+        "meters": 1222,
+        "latitude": 45.002861,
+        "longitude": -70.333639,
+        "name": "Spaulding Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.954817,
+          44.290961
+        ]
+      },
+      "properties": {
+        "feet": 2887,
+        "meters": 880,
+        "latitude": 44.290961,
+        "longitude": -70.954817,
+        "name": "Speckled Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -70.313469,
           45.031551
         ]
@@ -465,6 +1380,32 @@
         "latitude": 45.031551,
         "longitude": -70.313469,
         "name": "Sugarloaf Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.896561,
+          44.549061
+        ]
+      },
+      "properties": {
+        "feet": 3337,
+        "meters": 1017,
+        "latitude": 44.549061,
+        "longitude": -70.896561,
+        "name": "Sunday River Whitecap",
         "countries": [
           "United States"
         ],
@@ -499,6 +1440,162 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.844661,
+          46.072661
+        ]
+      },
+      "properties": {
+        "feet": 3540,
+        "meters": 1079,
+        "latitude": 46.072661,
+        "longitude": -68.844661,
+        "name": "Traveler Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.549028,
+          44.750139
+        ]
+      },
+      "properties": {
+        "feet": 3054,
+        "meters": 931,
+        "latitude": 44.750139,
+        "longitude": -70.549028,
+        "name": "Tumbledown Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.989306,
+          45.313472
+        ]
+      },
+      "properties": {
+        "feet": 3051,
+        "meters": 930,
+        "latitude": 45.313472,
+        "longitude": -70.989306,
+        "name": "Twin Peaks",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.678472,
+          45.492917
+        ]
+      },
+      "properties": {
+        "feet": 3179,
+        "meters": 969,
+        "latitude": 45.492917,
+        "longitude": -70.678472,
+        "name": "Van Dyke Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.697361,
+          45.528473
+        ]
+      },
+      "properties": {
+        "feet": 2710,
+        "meters": 826,
+        "latitude": 45.528473,
+        "longitude": -70.697361,
+        "name": "Wait Benchmark",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.818339,
+          45.236061
+        ]
+      },
+      "properties": {
+        "feet": 3855,
+        "meters": 1175,
+        "latitude": 45.236061,
+        "longitude": -70.818339,
+        "name": "White Cap Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
         ],
         "continent": "North America",
         "marker-size": "medium",

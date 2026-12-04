@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      27.933472,
+      -30.634306
+    ]
+  },
+  "properties": {
+    "feet": 9846,
+    "meters": 3001,
+    "latitude": -30.634306,
+    "longitude": 27.933472,
+    "name": "Ben Macdhui",
+    "countries": [
+      "Lesotho",
+      "South Africa"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

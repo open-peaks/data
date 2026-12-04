@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.547359,
+      45.234839
+    ]
+  },
+  "properties": {
+    "feet": 5144,
+    "meters": 1568,
+    "latitude": 45.234839,
+    "longitude": 5.547359,
+    "name": "Bec de l'Orient",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

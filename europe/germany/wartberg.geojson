@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.234306,
+      49.159839
+    ]
+  },
+  "properties": {
+    "feet": 1027,
+    "meters": 313,
+    "latitude": 49.159839,
+    "longitude": 9.234306,
+    "name": "Wartberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

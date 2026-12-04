@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.667637,
+      45.650739
+    ]
+  },
+  "properties": {
+    "feet": 1345,
+    "meters": 410,
+    "latitude": 45.650739,
+    "longitude": 5.667637,
+    "name": "Mont Gela",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

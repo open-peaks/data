@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.917252,
+      46.058636
+    ]
+  },
+  "properties": {
+    "feet": 8458,
+    "meters": 2578,
+    "latitude": 46.058636,
+    "longitude": 6.917252,
+    "name": "Aiguilles du Van",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.888474,
+      47.315661
+    ]
+  },
+  "properties": {
+    "feet": 3530,
+    "meters": 1076,
+    "latitude": 47.315661,
+    "longitude": 8.888474,
+    "name": "Allmen",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

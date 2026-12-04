@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.778816,
+      45.849671
+    ]
+  },
+  "properties": {
+    "feet": 2054,
+    "meters": 626,
+    "latitude": 45.849671,
+    "longitude": 4.778816,
+    "name": "Mont Verdun",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

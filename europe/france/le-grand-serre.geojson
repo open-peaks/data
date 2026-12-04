@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.826251,
+      45.004906
+    ]
+  },
+  "properties": {
+    "feet": 7024,
+    "meters": 2141,
+    "latitude": 45.004906,
+    "longitude": 5.826251,
+    "name": "Le Grand Serre",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

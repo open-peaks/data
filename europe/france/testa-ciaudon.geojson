@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.632359,
+      44.173409
+    ]
+  },
+  "properties": {
+    "feet": 7828,
+    "meters": 2386,
+    "latitude": 44.173409,
+    "longitude": 7.632359,
+    "name": "Testa Ciaudon",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

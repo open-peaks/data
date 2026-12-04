@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.996528,
+      47.765694
+    ]
+  },
+  "properties": {
+    "feet": 4360,
+    "meters": 1329,
+    "latitude": 47.765694,
+    "longitude": -122.996528,
+    "name": "Mount Crag",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

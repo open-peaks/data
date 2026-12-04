@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -113.440976,
+      -84.797361
+    ]
+  },
+  "properties": {
+    "feet": 9810,
+    "meters": 2990,
+    "latitude": -84.797361,
+    "longitude": -113.440976,
+    "name": "Mount Schopf",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

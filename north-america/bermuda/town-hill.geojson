@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.733194,
+      32.317361
+    ]
+  },
+  "properties": {
+    "feet": 259,
+    "meters": 79,
+    "latitude": 32.317361,
+    "longitude": -64.733194,
+    "name": "Town Hill",
+    "countries": [
+      "Bermuda",
+      "United Kingdom"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

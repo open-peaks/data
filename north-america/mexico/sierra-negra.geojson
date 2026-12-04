@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -97.314306,
+      18.985694
+    ]
+  },
+  "properties": {
+    "feet": 15026,
+    "meters": 4580,
+    "latitude": 18.985694,
+    "longitude": -97.314306,
+    "name": "Sierra Negra",
+    "countries": [
+      "Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

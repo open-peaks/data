@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.887259,
+      47.510784
+    ]
+  },
+  "properties": {
+    "feet": 3012,
+    "meters": 918,
+    "latitude": 47.510784,
+    "longitude": -123.887259,
+    "name": "Higley Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

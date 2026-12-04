@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.695139,
+      48.432639
+    ]
+  },
+  "properties": {
+    "feet": 4321,
+    "meters": 1317,
+    "latitude": 48.432639,
+    "longitude": -119.695139,
+    "name": "Wright Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

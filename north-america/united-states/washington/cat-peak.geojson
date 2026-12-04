@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.680049,
+      47.900229
+    ]
+  },
+  "properties": {
+    "feet": 5915,
+    "meters": 1803,
+    "latitude": 47.900229,
+    "longitude": -123.680049,
+    "name": "Cat Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

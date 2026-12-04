@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.056495,
+      45.882959
+    ]
+  },
+  "properties": {
+    "feet": 4528,
+    "meters": 1380,
+    "latitude": 45.882959,
+    "longitude": -122.056495,
+    "name": "Soda Peaks",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

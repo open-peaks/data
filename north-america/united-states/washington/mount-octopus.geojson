@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -124.177361,
+      47.749306
+    ]
+  },
+  "properties": {
+    "feet": 2444,
+    "meters": 745,
+    "latitude": 47.749306,
+    "longitude": -124.177361,
+    "name": "Mount Octopus",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

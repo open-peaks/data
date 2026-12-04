@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.811528,
+      17.76125
+    ]
+  },
+  "properties": {
+    "feet": 1161,
+    "meters": 354,
+    "latitude": 17.76125,
+    "longitude": -64.811528,
+    "name": "Mount Eagle",
+    "countries": [
+      "U.S. Virgin Islands",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

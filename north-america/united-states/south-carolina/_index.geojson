@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.404951,
+          35.131659
+        ]
+      },
+      "properties": {
+        "feet": 1037,
+        "meters": 316,
+        "latitude": 35.131659,
+        "longitude": -81.404951,
+        "name": "Brown's Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "South Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.659888,
           34.900996
         ]

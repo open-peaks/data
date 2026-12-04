@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -20.2618,
+      63.449836
+    ]
+  },
+  "properties": {
+    "feet": 928,
+    "meters": 283,
+    "latitude": 63.449836,
+    "longitude": -20.2618,
+    "name": "Heimaklettur",
+    "countries": [
+      "Iceland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

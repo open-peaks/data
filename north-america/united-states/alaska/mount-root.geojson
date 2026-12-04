@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -137.499306,
+      58.985694
+    ]
+  },
+  "properties": {
+    "feet": 12887,
+    "meters": 3928,
+    "latitude": 58.985694,
+    "longitude": -137.499306,
+    "name": "Mount Root",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

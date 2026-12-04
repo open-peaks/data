@@ -563,6 +563,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          120.297417,
+          13.798283
+        ]
+      },
+      "properties": {
+        "feet": 2454,
+        "meters": 748,
+        "latitude": 13.798283,
+        "longitude": 120.297417,
+        "name": "Mount Benagongon",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           124.05625,
           12.76875
         ]
@@ -692,6 +715,29 @@
         "latitude": 9.199861,
         "longitude": 124.67625,
         "name": "Mount Hibok-Hibok",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.70375,
+          9.09625
+        ]
+      },
+      "properties": {
+        "feet": 6299,
+        "meters": 1920,
+        "latitude": 9.09625,
+        "longitude": 125.70375,
+        "name": "Mount Hilong-Hilong",
         "countries": [
           "Philippines"
         ],
@@ -842,6 +888,29 @@
         ],
         "continent": "Asia",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.196806,
+          14.132361
+        ]
+      },
+      "properties": {
+        "feet": 3576,
+        "meters": 1090,
+        "latitude": 14.132361,
+        "longitude": 121.196806,
+        "name": "Mount Makiling",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1401,6 +1470,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          123.444306,
+          9.822639
+        ]
+      },
+      "properties": {
+        "feet": 3323,
+        "meters": 1013,
+        "latitude": 9.822639,
+        "longitude": 123.444306,
+        "name": "Osmeña Peak",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           120.644583,
           14.216561
         ]
@@ -1490,6 +1582,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.995417,
+          14.002361
+        ]
+      },
+      "properties": {
+        "feet": 1020,
+        "meters": 311,
+        "latitude": 14.002361,
+        "longitude": 120.995417,
+        "name": "Taal Volcano",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },

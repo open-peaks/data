@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -76.309492,
+      41.308492
+    ]
+  },
+  "properties": {
+    "feet": 2448,
+    "meters": 746,
+    "latitude": 41.308492,
+    "longitude": -76.309492,
+    "name": "Red Rock Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Pennsylvania"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

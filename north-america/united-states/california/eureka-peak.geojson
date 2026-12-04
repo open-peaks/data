@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.350417,
+      34.032361
+    ]
+  },
+  "properties": {
+    "feet": 5522,
+    "meters": 1683,
+    "latitude": 34.032361,
+    "longitude": -116.350417,
+    "name": "Eureka Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

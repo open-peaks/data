@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.457041,
+      37.758245
+    ]
+  },
+  "properties": {
+    "feet": 912,
+    "meters": 278,
+    "latitude": 37.758245,
+    "longitude": -122.457041,
+    "name": "Mount Sutro",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

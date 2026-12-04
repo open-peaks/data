@@ -201,6 +201,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.8851,
+          42.03454
+        ]
+      },
+      "properties": {
+        "feet": 19925,
+        "meters": 6073,
+        "latitude": 42.03454,
+        "longitude": 79.8851,
+        "name": "Pik Erkindik",
+        "countries": [
+          "Kyrgyzstan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.884038,
           39.458349
         ]
@@ -216,6 +240,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.22001,
+          39.565453
+        ]
+      },
+      "properties": {
+        "feet": 18074,
+        "meters": 5509,
+        "latitude": 39.565453,
+        "longitude": 70.22001,
+        "name": "Pik Piramidalnyj",
+        "countries": [
+          "Kyrgyzstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -360,6 +407,29 @@
         "countries": [
           "Kyrgyzstan",
           "Uzbekistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.839863,
+          39.412119
+        ]
+      },
+      "properties": {
+        "feet": 16831,
+        "meters": 5130,
+        "latitude": 39.412119,
+        "longitude": 72.839863,
+        "name": "Yuhin Peak",
+        "countries": [
+          "Kyrgyzstan"
         ],
         "continent": "Asia",
         "marker-size": "large",

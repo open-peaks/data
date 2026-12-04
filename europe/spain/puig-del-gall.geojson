@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.215981,
+      42.249539
+    ]
+  },
+  "properties": {
+    "feet": 833,
+    "meters": 254,
+    "latitude": 42.249539,
+    "longitude": 3.215981,
+    "name": "Puig del Gall",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

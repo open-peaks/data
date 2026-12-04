@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.817339,
+      44.164083
+    ]
+  },
+  "properties": {
+    "feet": 4764,
+    "meters": 1452,
+    "latitude": 44.164083,
+    "longitude": 10.817339,
+    "name": "Monte Mancinello",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

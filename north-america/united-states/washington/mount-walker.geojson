@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.90625,
+      47.788885
+    ]
+  },
+  "properties": {
+    "feet": 2805,
+    "meters": 855,
+    "latitude": 47.788885,
+    "longitude": -122.90625,
+    "name": "Mount Walker",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

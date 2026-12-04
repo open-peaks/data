@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -5.414361,
+      35.898139
+    ]
+  },
+  "properties": {
+    "feet": 2723,
+    "meters": 830,
+    "latitude": 35.898139,
+    "longitude": -5.414361,
+    "name": "Jebel Moussa",
+    "countries": [
+      "Morocco"
+    ],
+    "continent": "Africa",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

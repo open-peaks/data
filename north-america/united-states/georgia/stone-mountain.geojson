@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -84.146117,
+      33.806083
+    ]
+  },
+  "properties": {
+    "feet": 1686,
+    "meters": 514,
+    "latitude": 33.806083,
+    "longitude": -84.146117,
+    "name": "Stone Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Georgia"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

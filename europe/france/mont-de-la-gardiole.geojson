@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.472189,
+      43.224353
+    ]
+  },
+  "properties": {
+    "feet": 1575,
+    "meters": 480,
+    "latitude": 43.224353,
+    "longitude": 5.472189,
+    "name": "Mont de la Gardiole",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

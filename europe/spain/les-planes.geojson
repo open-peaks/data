@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.986899,
+      41.418709
+    ]
+  },
+  "properties": {
+    "feet": 876,
+    "meters": 267,
+    "latitude": 41.418709,
+    "longitude": 1.986899,
+    "name": "Les Planes",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

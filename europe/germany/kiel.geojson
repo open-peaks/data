@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.469039,
+      50.407204
+    ]
+  },
+  "properties": {
+    "feet": 3091,
+    "meters": 942,
+    "latitude": 50.407204,
+    "longitude": 12.469039,
+    "name": "Kiel",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

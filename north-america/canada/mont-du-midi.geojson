@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.489028,
+      46.605136
+    ]
+  },
+  "properties": {
+    "feet": 3002,
+    "meters": 915,
+    "latitude": 46.605136,
+    "longitude": -70.489028,
+    "name": "Mont du Midi",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

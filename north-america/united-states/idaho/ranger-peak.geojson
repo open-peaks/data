@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.400139,
+      46.502339
+    ]
+  },
+  "properties": {
+    "feet": 8816,
+    "meters": 2687,
+    "latitude": 46.502339,
+    "longitude": -114.400139,
+    "name": "Ranger Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Idaho"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

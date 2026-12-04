@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -107.191861,
+      40.880117
+    ]
+  },
+  "properties": {
+    "feet": 10253,
+    "meters": 3125,
+    "latitude": 40.880117,
+    "longitude": -107.191861,
+    "name": "Columbus Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Colorado"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

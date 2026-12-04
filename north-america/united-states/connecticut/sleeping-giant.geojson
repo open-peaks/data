@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.890906,
+      41.430775
+    ]
+  },
+  "properties": {
+    "feet": 738,
+    "meters": 225,
+    "latitude": 41.430775,
+    "longitude": -72.890906,
+    "name": "Sleeping Giant",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Connecticut"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

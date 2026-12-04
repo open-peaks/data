@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.974306,
+      41.319583
+    ]
+  },
+  "properties": {
+    "feet": 899,
+    "meters": 274,
+    "latitude": 41.319583,
+    "longitude": -73.974306,
+    "name": "Anthony's Nose",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

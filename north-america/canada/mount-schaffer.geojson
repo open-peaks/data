@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.340417,
+      51.344583
+    ]
+  },
+  "properties": {
+    "feet": 8832,
+    "meters": 2692,
+    "latitude": 51.344583,
+    "longitude": -116.340417,
+    "name": "Mount Schaffer",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

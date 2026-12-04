@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.615669,
+      43.517949
+    ]
+  },
+  "properties": {
+    "feet": 3629,
+    "meters": 1106,
+    "latitude": 43.517949,
+    "longitude": 12.615669,
+    "name": "Monte Petrano",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

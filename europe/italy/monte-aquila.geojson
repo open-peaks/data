@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.566534,
+      42.458743
+    ]
+  },
+  "properties": {
+    "feet": 8196,
+    "meters": 2498,
+    "latitude": 42.458743,
+    "longitude": 13.566534,
+    "name": "Monte Aquila",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

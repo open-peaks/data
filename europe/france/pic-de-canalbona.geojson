@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.405752,
+      42.656722
+    ]
+  },
+  "properties": {
+    "feet": 9728,
+    "meters": 2965,
+    "latitude": 42.656722,
+    "longitude": 1.405752,
+    "name": "Pic de Canalbona",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

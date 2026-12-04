@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.964306,
+      38.426806
+    ]
+  },
+  "properties": {
+    "feet": 404,
+    "meters": 123,
+    "latitude": 38.426806,
+    "longitude": 14.964306,
+    "name": "Vulcanello",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

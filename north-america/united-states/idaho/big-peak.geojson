@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.728583,
+      43.668839
+    ]
+  },
+  "properties": {
+    "feet": 10046,
+    "meters": 3062,
+    "latitude": 43.668839,
+    "longitude": -114.728583,
+    "name": "Big Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Idaho"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

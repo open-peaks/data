@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      90.119861,
+      50.279583
+    ]
+  },
+  "properties": {
+    "feet": 13025,
+    "meters": 3970,
+    "latitude": 50.279583,
+    "longitude": 90.119861,
+    "name": "Mongun-Taiga",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

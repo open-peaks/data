@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.223539,
+      43.053039
+    ]
+  },
+  "properties": {
+    "feet": 3100,
+    "meters": 945,
+    "latitude": 43.053039,
+    "longitude": -73.223539,
+    "name": "Grass Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Vermont"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

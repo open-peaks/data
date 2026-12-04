@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.215276,
+      46.488298
+    ]
+  },
+  "properties": {
+    "feet": 3120,
+    "meters": 951,
+    "latitude": 46.488298,
+    "longitude": -123.215276,
+    "name": "Boistfort Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

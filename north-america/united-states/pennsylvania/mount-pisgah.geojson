@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -76.716039,
+      41.809661
+    ]
+  },
+  "properties": {
+    "feet": 2260,
+    "meters": 689,
+    "latitude": 41.809661,
+    "longitude": -76.716039,
+    "name": "Mount Pisgah",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Pennsylvania"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

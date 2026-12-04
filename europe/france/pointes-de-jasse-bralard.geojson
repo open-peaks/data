@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.940432,
+      45.141656
+    ]
+  },
+  "properties": {
+    "feet": 8284,
+    "meters": 2525,
+    "latitude": 45.141656,
+    "longitude": 5.940432,
+    "name": "Pointes de Jasse Bralard",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.899676,
+      43.234353
+    ]
+  },
+  "properties": {
+    "feet": 14872,
+    "meters": 4533,
+    "latitude": 43.234353,
+    "longitude": 42.899676,
+    "name": "Djailik",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.592677,
+      46.546117
+    ]
+  },
+  "properties": {
+    "feet": 5554,
+    "meters": 1693,
+    "latitude": 46.546117,
+    "longitude": 13.592677,
+    "name": "Göriacher Berg",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

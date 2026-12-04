@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.520342,
+      44.903169
+    ]
+  },
+  "properties": {
+    "feet": 6906,
+    "meters": 2105,
+    "latitude": 44.903169,
+    "longitude": 5.520342,
+    "name": "Roche Rousse",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

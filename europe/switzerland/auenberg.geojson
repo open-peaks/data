@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.888923,
+      47.302134
+    ]
+  },
+  "properties": {
+    "feet": 3448,
+    "meters": 1051,
+    "latitude": 47.302134,
+    "longitude": 8.888923,
+    "name": "Auenberg",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

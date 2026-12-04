@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.104539,
+      50.746506
+    ]
+  },
+  "properties": {
+    "feet": 2343,
+    "meters": 714,
+    "latitude": 50.746506,
+    "longitude": 10.104539,
+    "name": "Baier",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

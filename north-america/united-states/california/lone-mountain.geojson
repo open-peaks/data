@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.451583,
+      37.779239
+    ]
+  },
+  "properties": {
+    "feet": 420,
+    "meters": 128,
+    "latitude": 37.779239,
+    "longitude": -122.451583,
+    "name": "Lone Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

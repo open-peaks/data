@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.661161,
+      43.312619
+    ]
+  },
+  "properties": {
+    "feet": 2592,
+    "meters": 790,
+    "latitude": 43.312619,
+    "longitude": 5.661161,
+    "name": "Collines Blanches",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

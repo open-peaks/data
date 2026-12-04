@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.063194,
+      47.627917
+    ]
+  },
+  "properties": {
+    "feet": 4268,
+    "meters": 1301,
+    "latitude": 47.627917,
+    "longitude": -123.063194,
+    "name": "East Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

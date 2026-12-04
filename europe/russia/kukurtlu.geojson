@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.408194,
+      43.342361
+    ]
+  },
+  "properties": {
+    "feet": 16332,
+    "meters": 4978,
+    "latitude": 43.342361,
+    "longitude": 42.408194,
+    "name": "Kukurtlu",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

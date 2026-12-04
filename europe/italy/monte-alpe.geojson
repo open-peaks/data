@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.087252,
+      44.125416
+    ]
+  },
+  "properties": {
+    "feet": 3465,
+    "meters": 1056,
+    "latitude": 44.125416,
+    "longitude": 8.087252,
+    "name": "Monte Alpe",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.200861,
+      41.283539
+    ]
+  },
+  "properties": {
+    "feet": 9898,
+    "meters": 3017,
+    "latitude": 41.283539,
+    "longitude": -120.200861,
+    "name": "Eagle Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

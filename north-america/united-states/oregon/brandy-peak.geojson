@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.880417,
+      42.597639
+    ]
+  },
+  "properties": {
+    "feet": 5302,
+    "meters": 1616,
+    "latitude": 42.597639,
+    "longitude": -123.880417,
+    "name": "Brandy Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

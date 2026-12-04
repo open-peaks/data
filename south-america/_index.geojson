@@ -141,6 +141,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.815111,
+          -33.469389
+        ]
+      },
+      "properties": {
+        "feet": 20171,
+        "meters": 6148,
+        "latitude": -33.469389,
+        "longitude": -69.815111,
+        "name": "Alto San Juan",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.977074,
           -32.628099
         ]
@@ -441,6 +464,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.360428,
+          -26.63215
+        ]
+      },
+      "properties": {
+        "feet": 20909,
+        "meters": 6373,
+        "latitude": -26.63215,
+        "longitude": -68.360428,
+        "name": "Cerro El Cóndor",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -66.037906,
           -28.257372
         ]
@@ -674,6 +720,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.503955,
+          -49.965706
+        ]
+      },
+      "properties": {
+        "feet": 10433,
+        "meters": 3180,
+        "latitude": -49.965706,
+        "longitude": -73.503955,
+        "name": "Cerro Roma",
+        "countries": [
+          "Argentina",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.382328,
           -32.959894
         ]
@@ -878,6 +948,29 @@
           "Andes",
           "Central Argentina-Chile"
         ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.933161,
+          -27.917917
+        ]
+      },
+      "properties": {
+        "feet": 21115,
+        "meters": 6436,
+        "latitude": -27.917917,
+        "longitude": -68.933161,
+        "name": "Del Veladero",
         "countries": [
           "Argentina"
         ],
@@ -1274,6 +1367,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.086528,
+          -33.045417
+        ]
+      },
+      "properties": {
+        "feet": 19531,
+        "meters": 5953,
+        "latitude": -33.045417,
+        "longitude": -70.086528,
+        "name": "Nevado Juncal",
+        "countries": [
+          "Argentina",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -66.732639,
           -24.308194
         ]
@@ -1316,6 +1433,52 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.525794,
+          -27.207761
+        ]
+      },
+      "properties": {
+        "feet": 20390,
+        "meters": 6215,
+        "latitude": -27.207761,
+        "longitude": -68.525794,
+        "name": "Olmedo",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.28515,
+          -36.51405
+        ]
+      },
+      "properties": {
+        "feet": 12592,
+        "meters": 3838,
+        "latitude": -36.51405,
+        "longitude": -69.28515,
+        "name": "Payún",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1586,6 +1749,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -67.180839,
+          -22.813944
+        ]
+      },
+      "properties": {
+        "feet": 18396,
+        "meters": 5607,
+        "latitude": -22.813944,
+        "longitude": -67.180839,
+        "name": "Zapaleri",
+        "countries": [
+          "Argentina",
+          "Chile",
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.05,
           -18.383
         ]
@@ -1687,6 +1875,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.045661,
+          -18.415694
+        ]
+      },
+      "properties": {
+        "feet": 19813,
+        "meters": 6039,
+        "latitude": -18.415694,
+        "longitude": -69.045661,
+        "name": "Cerro Capurata",
+        "countries": [
+          "Bolivia",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.129828,
+          -16.389339
+        ]
+      },
+      "properties": {
+        "feet": 15207,
+        "meters": 4635,
+        "latitude": -16.389339,
+        "longitude": -68.129828,
+        "name": "Cerro Estuqueria",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.635909,
+          -18.805549
+        ]
+      },
+      "properties": {
+        "feet": 14262,
+        "meters": 4347,
+        "latitude": -18.805549,
+        "longitude": -68.635909,
+        "name": "Cerro Khasiri",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.938149,
           -16.450572
         ]
@@ -1728,6 +1986,52 @@
           "Andes",
           "Bolivian Andes"
         ],
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.412894,
+          -20.938506
+        ]
+      },
+      "properties": {
+        "feet": 18904,
+        "meters": 5762,
+        "latitude": -20.938506,
+        "longitude": -68.412894,
+        "name": "Cerro Paruma",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.749826,
+          -19.618762
+        ]
+      },
+      "properties": {
+        "feet": 15748,
+        "meters": 4800,
+        "latitude": -19.618762,
+        "longitude": -65.749826,
+        "name": "Cerro Rico",
         "countries": [
           "Bolivia"
         ],
@@ -1891,6 +2195,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.379861,
+          -15.985972
+        ]
+      },
+      "properties": {
+        "feet": 19928,
+        "meters": 6074,
+        "latitude": -15.985972,
+        "longitude": -68.379861,
+        "name": "Chachakumani",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.229861,
           -14.656528
         ]
@@ -1904,6 +2231,29 @@
         "countries": [
           "Bolivia",
           "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.036051,
+          -20.918634
+        ]
+      },
+      "properties": {
+        "feet": 18363,
+        "meters": 5597,
+        "latitude": -20.918634,
+        "longitude": -66.036051,
+        "name": "Chorolque",
+        "countries": [
+          "Bolivia"
         ],
         "continent": "South America",
         "marker-size": "large",
@@ -2234,6 +2584,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.074306,
+          -18.041806
+        ]
+      },
+      "properties": {
+        "feet": 18904,
+        "meters": 5762,
+        "latitude": -18.041806,
+        "longitude": -69.074306,
+        "name": "Kunturiri",
+        "countries": [
+          "Bolivia",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.8275,
           -16.530556
         ]
@@ -2467,6 +2841,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -67.187058,
+          -22.26435
+        ]
+      },
+      "properties": {
+        "feet": 19711,
+        "meters": 6008,
+        "latitude": -22.26435,
+        "longitude": -67.187058,
+        "name": "Uturuncu",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.292347,
           -16.067064
         ]
@@ -2589,6 +2986,29 @@
           "Brazilian Highlands",
           "Southern Brazilian Highlands"
         ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.321806,
+          -27.909583
+        ]
+      },
+      "properties": {
+        "feet": 5994,
+        "meters": 1827,
+        "latitude": -27.909583,
+        "longitude": -49.321806,
+        "name": "Morro da Boa Vista",
         "countries": [
           "Brazil"
         ],
@@ -2760,6 +3180,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -41.967455,
+          -13.526607
+        ]
+      },
+      "properties": {
+        "feet": 6424,
+        "meters": 1958,
+        "latitude": -13.526607,
+        "longitude": -41.967455,
+        "name": "Pico das Almas",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -36.320833,
           -5.706111
         ]
@@ -2773,6 +3216,75 @@
         "regions": [
           "Brazilian Highlands"
         ],
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37.384583,
+          -7.252917
+        ]
+      },
+      "properties": {
+        "feet": 3927,
+        "meters": 1197,
+        "latitude": -7.252917,
+        "longitude": -37.384583,
+        "name": "Pico do Jabre",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.800694,
+          -28.619028
+        ]
+      },
+      "properties": {
+        "feet": 4587,
+        "meters": 1398,
+        "latitude": -28.619028,
+        "longitude": -49.800694,
+        "name": "Pico do Monte Negro",
+        "countries": [
+          "Brazil"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.115139,
+          -15.585972
+        ]
+      },
+      "properties": {
+        "feet": 4400,
+        "meters": 1341,
+        "latitude": -15.585972,
+        "longitude": -48.115139,
+        "name": "Pico do Roncador",
         "countries": [
           "Brazil"
         ],
@@ -2942,6 +3454,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.588472,
+          -41.882083
+        ]
+      },
+      "properties": {
+        "feet": 3970,
+        "meters": 1210,
+        "latitude": -41.882083,
+        "longitude": -72.588472,
+        "name": "Apagado",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.468472,
           -21.220694
         ]
@@ -3097,6 +3632,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.107259,
+          -49.266921
+        ]
+      },
+      "properties": {
+        "feet": 8087,
+        "meters": 2465,
+        "latitude": -49.266921,
+        "longitude": -73.107259,
+        "name": "Cerro Domo Blanco",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.012639,
+          -32.976528
+        ]
+      },
+      "properties": {
+        "feet": 7290,
+        "meters": 2222,
+        "latitude": -32.976528,
+        "longitude": -71.012639,
+        "name": "Cerro El Roble",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.120694,
+          -32.954028
+        ]
+      },
+      "properties": {
+        "feet": 6168,
+        "meters": 1880,
+        "latitude": -32.954028,
+        "longitude": -71.120694,
+        "name": "Cerro La Campana",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.169861,
           -45.105139
         ]
@@ -3166,6 +3771,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.404306,
+          -24.627083
+        ]
+      },
+      "properties": {
+        "feet": 8645,
+        "meters": 2635,
+        "latitude": -24.627083,
+        "longitude": -70.404306,
+        "name": "Cerro Paranal",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.8667,
           -33.5333
         ]
@@ -3185,6 +3813,30 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.133158,
+          -49.266618
+        ]
+      },
+      "properties": {
+        "feet": 7946,
+        "meters": 2422,
+        "latitude": -49.266618,
+        "longitude": -73.133158,
+        "name": "Cerro Rincón",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -3918,6 +4570,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.495972,
+          -41.104306
+        ]
+      },
+      "properties": {
+        "feet": 8701,
+        "meters": 2652,
+        "latitude": -41.104306,
+        "longitude": -72.495972,
+        "name": "Osorno",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.9667,
           -50.9833
         ]
@@ -4115,6 +4790,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.415417,
+          -37.465417
+        ]
+      },
+      "properties": {
+        "feet": 11762,
+        "meters": 3585,
+        "latitude": -37.465417,
+        "longitude": -71.415417,
+        "name": "Sierra Velluda",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -4352,6 +5050,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.399306,
+          -41.759028
+        ]
+      },
+      "properties": {
+        "feet": 7175,
+        "meters": 2187,
+        "latitude": -41.759028,
+        "longitude": -72.399306,
+        "name": "Yate",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -5355,6 +6076,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -53.572639,
+          3.538194
+        ]
+      },
+      "properties": {
+        "feet": 2726,
+        "meters": 831,
+        "latitude": 3.538194,
+        "longitude": -53.572639,
+        "name": "Bellevue de l'Inini",
+        "countries": [
+          "French Guiana"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.084009,
+          3.022363
+        ]
+      },
+      "properties": {
+        "feet": 2710,
+        "meters": 826,
+        "latitude": 3.022363,
+        "longitude": -53.084009,
+        "name": "Mont Itoupé",
+        "countries": [
+          "French Guiana"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -60.63,
           6.083
         ]
@@ -5479,6 +6246,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.095139,
+          -13.699861
+        ]
+      },
+      "properties": {
+        "feet": 20020,
+        "meters": 6102,
+        "latitude": -13.699861,
+        "longitude": -71.095139,
+        "name": "Alcamarinayoc",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.41625,
+          -13.907917
+        ]
+      },
+      "properties": {
+        "feet": 18963,
+        "meters": 5780,
+        "latitude": -13.907917,
+        "longitude": -70.41625,
+        "name": "Allincapac",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.665621,
           -8.894731
         ]
@@ -5556,6 +6369,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.378785,
+          -14.612513
+        ]
+      },
+      "properties": {
+        "feet": 19199,
+        "meters": 5852,
+        "latitude": -14.612513,
+        "longitude": -69.378785,
+        "name": "Ananea Grande",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.326217,
+          -9.430969
+        ]
+      },
+      "properties": {
+        "feet": 18104,
+        "meters": 5518,
+        "latitude": -9.430969,
+        "longitude": -77.326217,
+        "name": "Andavite",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.783439,
+          -14.312317
+        ]
+      },
+      "properties": {
+        "feet": 17552,
+        "meters": 5350,
+        "latitude": -14.312317,
+        "longitude": -69.783439,
+        "name": "Aricoma",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.633333,
           -8.95
         ]
@@ -5610,6 +6492,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.688514,
+          -7.120279
+        ]
+      },
+      "properties": {
+        "feet": 15351,
+        "meters": 4679,
+        "latitude": -7.120279,
+        "longitude": -77.688514,
+        "name": "Cajamarquilla",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.669306,
+          -8.967639
+        ]
+      },
+      "properties": {
+        "feet": 19767,
+        "meters": 6025,
+        "latitude": -8.967639,
+        "longitude": -77.669306,
+        "name": "Caraz",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.322039,
+          -9.485693
+        ]
+      },
+      "properties": {
+        "feet": 18045,
+        "meters": 5500,
+        "latitude": -9.485693,
+        "longitude": -77.322039,
+        "name": "Carhuascancha",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -74.838,
           -14.868
         ]
@@ -5629,6 +6580,29 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.166817,
+          -15.405983
+        ]
+      },
+      "properties": {
+        "feet": 18550,
+        "meters": 5654,
+        "latitude": -15.405983,
+        "longitude": -72.166817,
+        "name": "Ch'ila",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -5664,6 +6638,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.557917,
+          -9.172917
+        ]
+      },
+      "properties": {
+        "feet": 17343,
+        "meters": 5286,
+        "latitude": -9.172917,
+        "longitude": -77.557917,
+        "name": "Chequiaraju",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.364617,
+          -13.944539
+        ]
+      },
+      "properties": {
+        "feet": 18419,
+        "meters": 5614,
+        "latitude": -13.944539,
+        "longitude": -70.364617,
+        "name": "Chichicapac",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.05625,
+          -13.234583
+        ]
+      },
+      "properties": {
+        "feet": 18143,
+        "meters": 5530,
+        "latitude": -13.234583,
+        "longitude": -72.05625,
+        "name": "Chicon",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.597933,
           -9.105374
         ]
@@ -5678,6 +6721,52 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.081806,
+          -13.725139
+        ]
+      },
+      "properties": {
+        "feet": 20033,
+        "meters": 6106,
+        "latitude": -13.725139,
+        "longitude": -71.081806,
+        "name": "Chumpe",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.490439,
+          -9.107082
+        ]
+      },
+      "properties": {
+        "feet": 19803,
+        "meters": 6036,
+        "latitude": -9.107082,
+        "longitude": -77.490439,
+        "name": "Contrahierbas",
         "countries": [
           "Peru"
         ],
@@ -5745,6 +6834,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -76.783204,
+          -10.445872
+        ]
+      },
+      "properties": {
+        "feet": 18307,
+        "meters": 5580,
+        "latitude": -10.445872,
+        "longitude": -76.783204,
+        "name": "Cule",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.410972,
           -16.29625
         ]
@@ -5759,6 +6871,29 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.253583,
+          -13.183611
+        ]
+      },
+      "properties": {
+        "feet": 17608,
+        "meters": 5367,
+        "latitude": -13.183611,
+        "longitude": -72.253583,
+        "name": "Halancoma",
         "countries": [
           "Peru"
         ],
@@ -5988,6 +7123,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.142361,
+          -16.33125
+        ]
+      },
+      "properties": {
+        "feet": 15778,
+        "meters": 4809,
+        "latitude": -16.33125,
+        "longitude": -69.142361,
+        "name": "Khapia",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.3033,
           -9.45
         ]
@@ -6002,6 +7160,29 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.735417,
+          -8.802361
+        ]
+      },
+      "properties": {
+        "feet": 17730,
+        "meters": 5404,
+        "latitude": -8.802361,
+        "longitude": -77.735417,
+        "name": "Milluacocha",
         "countries": [
           "Peru"
         ],
@@ -6096,6 +7277,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.432639,
+          -9.275691
+        ]
+      },
+      "properties": {
+        "feet": 18862,
+        "meters": 5749,
+        "latitude": -9.275691,
+        "longitude": -77.432639,
+        "name": "Paccharaju",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.742083,
+          -13.378194
+        ]
+      },
+      "properties": {
+        "feet": 18934,
+        "meters": 5771,
+        "latitude": -13.378194,
+        "longitude": -72.742083,
+        "name": "Padreyoc",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.991667,
           -11.991667
         ]
@@ -6150,6 +7377,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.24854,
+          -13.252923
+        ]
+      },
+      "properties": {
+        "feet": 11434,
+        "meters": 3485,
+        "latitude": -13.252923,
+        "longitude": -72.24854,
+        "name": "Pinkuylluna",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.633778,
+          -9.010861
+        ]
+      },
+      "properties": {
+        "feet": 18898,
+        "meters": 5760,
+        "latitude": -9.010861,
+        "longitude": -77.633778,
+        "name": "Pisco",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.978139,
+          -13.509383
+        ]
+      },
+      "properties": {
+        "feet": 11811,
+        "meters": 3600,
+        "latitude": -13.509383,
+        "longitude": -71.978139,
+        "name": "Pukamuqu",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.819167,
           -13.249167
         ]
@@ -6177,6 +7473,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.535341,
+          -13.157022
+        ]
+      },
+      "properties": {
+        "feet": 8399,
+        "meters": 2560,
+        "latitude": -13.157022,
+        "longitude": -72.535341,
+        "name": "Putucusi",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.665689,
           -8.89472
         ]
@@ -6191,6 +7510,29 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.175972,
+          -10.009583
+        ]
+      },
+      "properties": {
+        "feet": 17569,
+        "meters": 5355,
+        "latitude": -10.009583,
+        "longitude": -77.175972,
+        "name": "Raju Cutac",
         "countries": [
           "Peru"
         ],
@@ -6254,6 +7596,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.857639,
+          -15.787361
+        ]
+      },
+      "properties": {
+        "feet": 19606,
+        "meters": 5976,
+        "latitude": -15.787361,
+        "longitude": -71.857639,
+        "name": "Sabancaya",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.988472,
           -13.21375
         ]
@@ -6304,6 +7669,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.565309,
+          -13.162179
+        ]
+      },
+      "properties": {
+        "feet": 9560,
+        "meters": 2914,
+        "latitude": -13.162179,
+        "longitude": -72.565309,
+        "name": "San Miguel",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.447278,
           -15.323944
         ]
@@ -6314,6 +7702,29 @@
         "latitude": -15.323944,
         "longitude": -73.447278,
         "name": "Sara Sara",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.366528,
+          -9.586528
+        ]
+      },
+      "properties": {
+        "feet": 18711,
+        "meters": 5703,
+        "latitude": -9.586528,
+        "longitude": -77.366528,
+        "name": "Shacsha",
         "countries": [
           "Peru"
         ],
@@ -6354,6 +7765,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.607897,
+          -13.397551
+        ]
+      },
+      "properties": {
+        "feet": 17808,
+        "meters": 5428,
+        "latitude": -13.397551,
+        "longitude": -72.607897,
+        "name": "Soray",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.402917,
+          -9.262639
+        ]
+      },
+      "properties": {
+        "feet": 17536,
+        "meters": 5345,
+        "latitude": -9.262639,
+        "longitude": -77.402917,
+        "name": "Tarushcancha",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -77.397339,
           -9.347636
         ]
@@ -6368,6 +7825,52 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.593674,
+          -13.360807
+        ]
+      },
+      "properties": {
+        "feet": 19390,
+        "meters": 5910,
+        "latitude": -13.360807,
+        "longitude": -72.593674,
+        "name": "Tukarway",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.315738,
+          -9.402521
+        ]
+      },
+      "properties": {
+        "feet": 18986,
+        "meters": 5787,
+        "latitude": -9.402521,
+        "longitude": -77.315738,
+        "name": "Tullparaju",
         "countries": [
           "Peru"
         ],
@@ -6462,6 +7965,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.30171,
+          -13.873562
+        ]
+      },
+      "properties": {
+        "feet": 16522,
+        "meters": 5036,
+        "latitude": -13.873562,
+        "longitude": -71.30171,
+        "name": "Vinicunca",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -70.902222,
           -16.348611
         ]
@@ -6503,6 +8029,52 @@
           "Andes",
           "Peruvian Andes"
         ],
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.773965,
+          -10.462208
+        ]
+      },
+      "properties": {
+        "feet": 18652,
+        "meters": 5685,
+        "latitude": -10.462208,
+        "longitude": -76.773965,
+        "name": "Yarupac",
+        "countries": [
+          "Peru"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.98295,
+          -13.768506
+        ]
+      },
+      "properties": {
+        "feet": 19846,
+        "meters": 6049,
+        "latitude": -13.768506,
+        "longitude": -70.98295,
+        "name": "Yayamari",
         "countries": [
           "Peru"
         ],
@@ -6964,6 +8536,29 @@
           "Coastal South America",
           "Coastal Venezuela"
         ],
+        "countries": [
+          "Venezuela"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.507639,
+          4.755083
+        ]
+      },
+      "properties": {
+        "feet": 7858,
+        "meters": 2395,
+        "latitude": 4.755083,
+        "longitude": -64.507639,
+        "name": "Cerro Jaua",
         "countries": [
           "Venezuela"
         ],

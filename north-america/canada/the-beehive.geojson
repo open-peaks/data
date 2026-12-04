@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.244861,
+      51.41375
+    ]
+  },
+  "properties": {
+    "feet": 7448,
+    "meters": 2270,
+    "latitude": 51.41375,
+    "longitude": -116.244861,
+    "name": "The Beehive",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

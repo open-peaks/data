@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.285261,
+      43.764517
+    ]
+  },
+  "properties": {
+    "feet": 4006,
+    "meters": 1221,
+    "latitude": 43.764517,
+    "longitude": 12.285261,
+    "name": "Simoncello",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

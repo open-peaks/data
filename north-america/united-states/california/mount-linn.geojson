@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.854306,
+      40.036383
+    ]
+  },
+  "properties": {
+    "feet": 8097,
+    "meters": 2468,
+    "latitude": 40.036383,
+    "longitude": -122.854306,
+    "name": "Mount Linn",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

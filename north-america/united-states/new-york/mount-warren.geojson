@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.704306,
+      42.315139
+    ]
+  },
+  "properties": {
+    "feet": 2890,
+    "meters": 881,
+    "latitude": 42.315139,
+    "longitude": -74.704306,
+    "name": "Mount Warren",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.930327,
+      45.127533
+    ]
+  },
+  "properties": {
+    "feet": 8002,
+    "meters": 2439,
+    "latitude": 45.127533,
+    "longitude": 5.930327,
+    "name": "Petit Van",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

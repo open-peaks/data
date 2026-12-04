@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.34625,
+      47.46375
+    ]
+  },
+  "properties": {
+    "feet": 5745,
+    "meters": 1751,
+    "latitude": 47.46375,
+    "longitude": -121.34625,
+    "name": "Alaska Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

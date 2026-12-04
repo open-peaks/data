@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.68847,
+      45.475698
+    ]
+  },
+  "properties": {
+    "feet": 3271,
+    "meters": 997,
+    "latitude": 45.475698,
+    "longitude": -70.68847,
+    "name": "Merrill Mountain",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.777119,
+      45.902351
+    ]
+  },
+  "properties": {
+    "feet": 6010,
+    "meters": 1832,
+    "latitude": 45.902351,
+    "longitude": 10.777119,
+    "name": "Cima Sclapa",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

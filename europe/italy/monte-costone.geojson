@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.090972,
+      46.062917
+    ]
+  },
+  "properties": {
+    "feet": 9304,
+    "meters": 2836,
+    "latitude": 46.062917,
+    "longitude": 10.090972,
+    "name": "Monte Costone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

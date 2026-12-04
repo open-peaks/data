@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.342636,
+      45.098239
+    ]
+  },
+  "properties": {
+    "feet": 3156,
+    "meters": 962,
+    "latitude": 45.098239,
+    "longitude": 7.342636,
+    "name": "Monte Pirchiriano",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.566327,
+      45.005193
+    ]
+  },
+  "properties": {
+    "feet": 7195,
+    "meters": 2193,
+    "latitude": 45.005193,
+    "longitude": 5.566327,
+    "name": "Les Deux Sœurs",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

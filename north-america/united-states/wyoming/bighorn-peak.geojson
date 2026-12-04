@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -107.107361,
+      44.254583
+    ]
+  },
+  "properties": {
+    "feet": 12323,
+    "meters": 3756,
+    "latitude": 44.254583,
+    "longitude": -107.107361,
+    "name": "Bighorn Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.560561,
+      47.480494
+    ]
+  },
+  "properties": {
+    "feet": 4662,
+    "meters": 1421,
+    "latitude": 47.480494,
+    "longitude": -123.560561,
+    "name": "Three Peaks",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

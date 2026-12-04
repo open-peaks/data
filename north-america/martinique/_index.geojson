@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.144538,
+          14.736571
+        ]
+      },
+      "properties": {
+        "feet": 1716,
+        "meters": 523,
+        "latitude": 14.736571,
+        "longitude": -61.144538,
+        "name": "Morne des Cadets",
+        "countries": [
+          "Martinique"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

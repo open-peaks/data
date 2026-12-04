@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.268809,
+      48.782239
+    ]
+  },
+  "properties": {
+    "feet": 1348,
+    "meters": 411,
+    "latitude": 48.782239,
+    "longitude": 9.268809,
+    "name": "Württemberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

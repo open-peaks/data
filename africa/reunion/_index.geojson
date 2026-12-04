@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          55.411528,
+          -21.065972
+        ]
+      },
+      "properties": {
+        "feet": 4147,
+        "meters": 1264,
+        "latitude": -21.065972,
+        "longitude": 55.411528,
+        "name": "Bronchard",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.514312,
+          -21.094339
+        ]
+      },
+      "properties": {
+        "feet": 7080,
+        "meters": 2158,
+        "latitude": -21.094339,
+        "longitude": 55.514312,
+        "name": "Cap Anglais",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.437875,
+          -21.294981
+        ]
+      },
+      "properties": {
+        "feet": 361,
+        "meters": 110,
+        "latitude": -21.294981,
+        "longitude": 55.437875,
+        "name": "Cap Assiette",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           55.460461,
           -21.014383
         ]
@@ -16,6 +85,29 @@
         "latitude": -21.014383,
         "longitude": 55.460461,
         "name": "Cimandef",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.528373,
+          -21.16345
+        ]
+      },
+      "properties": {
+        "feet": 5230,
+        "meters": 1594,
+        "latitude": -21.16345,
+        "longitude": 55.528373,
+        "name": "Coteau de Cendres",
         "countries": [
           "Reunion"
         ],
@@ -52,6 +144,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          55.484067,
+          -21.157949
+        ]
+      },
+      "properties": {
+        "feet": 4797,
+        "meters": 1462,
+        "latitude": -21.157949,
+        "longitude": 55.484067,
+        "name": "Grand Piton",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.597641,
+          -21.155461
+        ]
+      },
+      "properties": {
+        "feet": 4662,
+        "meters": 1421,
+        "latitude": -21.155461,
+        "longitude": 55.597641,
+        "name": "Gros Piton Rond",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.828774,
+          -21.179486
+        ]
+      },
+      "properties": {
+        "feet": 587,
+        "meters": 179,
+        "latitude": -21.179486,
+        "longitude": 55.828774,
+        "name": "Gros Piton",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           55.386806,
           -21.069306
         ]
@@ -62,6 +223,236 @@
         "latitude": -21.069306,
         "longitude": 55.386806,
         "name": "Maïdo",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.559514,
+          -21.073056
+        ]
+      },
+      "properties": {
+        "feet": 6864,
+        "meters": 2092,
+        "latitude": -21.073056,
+        "longitude": 55.559514,
+        "name": "Mazerin",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.442117,
+          -21.06555
+        ]
+      },
+      "properties": {
+        "feet": 7438,
+        "meters": 2267,
+        "latitude": -21.06555,
+        "longitude": 55.442117,
+        "name": "Morne de Fourche",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.588667,
+          -21.020065
+        ]
+      },
+      "properties": {
+        "feet": 4400,
+        "meters": 1341,
+        "latitude": -21.020065,
+        "longitude": 55.588667,
+        "name": "Morne du Bras des Lianes",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.723483,
+          -21.206761
+        ]
+      },
+      "properties": {
+        "feet": 6808,
+        "meters": 2075,
+        "latitude": -21.206761,
+        "longitude": 55.723483,
+        "name": "Nez Coupé de Sainte-Rose",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.619906,
+          -21.205461
+        ]
+      },
+      "properties": {
+        "feet": 7008,
+        "meters": 2136,
+        "latitude": -21.205461,
+        "longitude": 55.619906,
+        "name": "Nez de Boeuf",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.403947,
+          -21.142942
+        ]
+      },
+      "properties": {
+        "feet": 8530,
+        "meters": 2600,
+        "latitude": -21.142942,
+        "longitude": 55.403947,
+        "name": "Petit Bénare",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.523152,
+          -21.225228
+        ]
+      },
+      "properties": {
+        "feet": 3720,
+        "meters": 1134,
+        "latitude": -21.225228,
+        "longitude": 55.523152,
+        "name": "Petits Pitons",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.517317,
+          -21.008061
+        ]
+      },
+      "properties": {
+        "feet": 5295,
+        "meters": 1614,
+        "latitude": -21.008061,
+        "longitude": 55.517317,
+        "name": "Piton Bé Massoune",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.550317,
+          -21.162227
+        ]
+      },
+      "properties": {
+        "feet": 6302,
+        "meters": 1921,
+        "latitude": -21.162227,
+        "longitude": 55.550317,
+        "name": "Piton Bleu",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.436747,
+          -21.190606
+        ]
+      },
+      "properties": {
+        "feet": 4934,
+        "meters": 1504,
+        "latitude": -21.190606,
+        "longitude": 55.436747,
+        "name": "Piton Cabris",
         "countries": [
           "Reunion"
         ],
@@ -121,6 +512,190 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          55.49905,
+          -21.044006
+        ]
+      },
+      "properties": {
+        "feet": 4449,
+        "meters": 1356,
+        "latitude": -21.044006,
+        "longitude": 55.49905,
+        "name": "Piton d'Anchaing",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.566131,
+          -21.199276
+        ]
+      },
+      "properties": {
+        "feet": 5233,
+        "meters": 1595,
+        "latitude": -21.199276,
+        "longitude": 55.566131,
+        "name": "Piton Darid",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.511228,
+          -21.315381
+        ]
+      },
+      "properties": {
+        "feet": 1312,
+        "meters": 400,
+        "latitude": -21.315381,
+        "longitude": 55.511228,
+        "name": "Piton de Bassin Martin",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.561531,
+          -21.127661
+        ]
+      },
+      "properties": {
+        "feet": 4833,
+        "meters": 1473,
+        "latitude": -21.127661,
+        "longitude": 55.561531,
+        "name": "Piton de Bébour",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.697617,
+          -21.277094
+        ]
+      },
+      "properties": {
+        "feet": 7461,
+        "meters": 2274,
+        "latitude": -21.277094,
+        "longitude": 55.697617,
+        "name": "Piton de Bert",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.556421,
+          -21.180846
+        ]
+      },
+      "properties": {
+        "feet": 5223,
+        "meters": 1592,
+        "latitude": -21.180846,
+        "longitude": 55.556421,
+        "name": "Piton de Brèdes",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.641607,
+          -21.187473
+        ]
+      },
+      "properties": {
+        "feet": 7165,
+        "meters": 2184,
+        "latitude": -21.187473,
+        "longitude": 55.641607,
+        "name": "Piton de Caille",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.695715,
+          -21.200519
+        ]
+      },
+      "properties": {
+        "feet": 5892,
+        "meters": 1796,
+        "latitude": -21.200519,
+        "longitude": 55.695715,
+        "name": "Piton de Coco",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           55.708228,
           -21.242883
         ]
@@ -135,6 +710,167 @@
           "Indian Ocean Islands",
           "Reunion Island"
         ],
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.563471,
+          -21.229878
+        ]
+      },
+      "properties": {
+        "feet": 4918,
+        "meters": 1499,
+        "latitude": -21.229878,
+        "longitude": 55.563471,
+        "name": "Piton de la Ravine Blanche",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.667098,
+          -21.197143
+        ]
+      },
+      "properties": {
+        "feet": 7753,
+        "meters": 2363,
+        "latitude": -21.197143,
+        "longitude": 55.667098,
+        "name": "Piton de la Rivière de l'Est",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.591528,
+          -21.173472
+        ]
+      },
+      "properties": {
+        "feet": 6017,
+        "meters": 1834,
+        "latitude": -21.173472,
+        "longitude": 55.591528,
+        "name": "Piton de la Source",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.702617,
+          -21.219061
+        ]
+      },
+      "properties": {
+        "feet": 7746,
+        "meters": 2361,
+        "latitude": -21.219061,
+        "longitude": 55.702617,
+        "name": "Piton de Partage",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.573301,
+          -21.190171
+        ]
+      },
+      "properties": {
+        "feet": 5617,
+        "meters": 1712,
+        "latitude": -21.190171,
+        "longitude": 55.573301,
+        "name": "Piton de Villers",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.654117,
+          -21.213361
+        ]
+      },
+      "properties": {
+        "feet": 7828,
+        "meters": 2386,
+        "latitude": -21.213361,
+        "longitude": 55.654117,
+        "name": "Piton des Basaltes",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.650972,
+          -21.20125
+        ]
+      },
+      "properties": {
+        "feet": 7822,
+        "meters": 2384,
+        "latitude": -21.20125,
+        "longitude": 55.650972,
+        "name": "Piton des Feux à Mauzac",
         "countries": [
           "Reunion"
         ],
@@ -175,6 +911,558 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          55.608194,
+          -21.15155
+        ]
+      },
+      "properties": {
+        "feet": 4170,
+        "meters": 1271,
+        "latitude": -21.15155,
+        "longitude": 55.608194,
+        "name": "Piton des Songes",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.723711,
+          -21.176966
+        ]
+      },
+      "properties": {
+        "feet": 5577,
+        "meters": 1700,
+        "latitude": -21.176966,
+        "longitude": 55.723711,
+        "name": "Piton des Trois Communes",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.574539,
+          -21.195983
+        ]
+      },
+      "properties": {
+        "feet": 5456,
+        "meters": 1663,
+        "latitude": -21.195983,
+        "longitude": 55.574539,
+        "name": "Piton Desforges",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.561,
+          -21.169201
+        ]
+      },
+      "properties": {
+        "feet": 5417,
+        "meters": 1651,
+        "latitude": -21.169201,
+        "longitude": 55.561,
+        "name": "Piton Doret",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.562302,
+          -21.356434
+        ]
+      },
+      "properties": {
+        "feet": 1181,
+        "meters": 360,
+        "latitude": -21.356434,
+        "longitude": 55.562302,
+        "name": "Piton du Calvaire",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.67148,
+          -21.263313
+        ]
+      },
+      "properties": {
+        "feet": 7448,
+        "meters": 2270,
+        "latitude": -21.263313,
+        "longitude": 55.67148,
+        "name": "Piton du Rond de Langevin",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.587661,
+          -21.203783
+        ]
+      },
+      "properties": {
+        "feet": 5758,
+        "meters": 1755,
+        "latitude": -21.203783,
+        "longitude": 55.587661,
+        "name": "Piton Dugain",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.46728,
+          -21.164812
+        ]
+      },
+      "properties": {
+        "feet": 3763,
+        "meters": 1147,
+        "latitude": -21.164812,
+        "longitude": 55.46728,
+        "name": "Piton Fougères",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.590326,
+          -21.180661
+        ]
+      },
+      "properties": {
+        "feet": 5577,
+        "meters": 1700,
+        "latitude": -21.180661,
+        "longitude": 55.590326,
+        "name": "Piton Grand-Mère",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.538783,
+          -21.216561
+        ]
+      },
+      "properties": {
+        "feet": 4501,
+        "meters": 1372,
+        "latitude": -21.216561,
+        "longitude": 55.538783,
+        "name": "Piton Hyacinthe",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.801454,
+          -21.179543
+        ]
+      },
+      "properties": {
+        "feet": 2083,
+        "meters": 635,
+        "latitude": -21.179543,
+        "longitude": 55.801454,
+        "name": "Piton La Glace",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.643098,
+          -21.214311
+        ]
+      },
+      "properties": {
+        "feet": 7680,
+        "meters": 2341,
+        "latitude": -21.214311,
+        "longitude": 55.643098,
+        "name": "Piton Lacroix",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.453835,
+          -21.057662
+        ]
+      },
+      "properties": {
+        "feet": 6158,
+        "meters": 1877,
+        "latitude": -21.057662,
+        "longitude": 55.453835,
+        "name": "Piton Marmite",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.588525,
+          -21.228323
+        ]
+      },
+      "properties": {
+        "feet": 5659,
+        "meters": 1725,
+        "latitude": -21.228323,
+        "longitude": 55.588525,
+        "name": "Piton Mathias",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.810026,
+          -21.187523
+        ]
+      },
+      "properties": {
+        "feet": 1572,
+        "meters": 479,
+        "latitude": -21.187523,
+        "longitude": 55.810026,
+        "name": "Piton Moka",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.520833,
+          -21.176045
+        ]
+      },
+      "properties": {
+        "feet": 3415,
+        "meters": 1041,
+        "latitude": -21.176045,
+        "longitude": 55.520833,
+        "name": "Piton Petit Louis",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.49025,
+          -21.003183
+        ]
+      },
+      "properties": {
+        "feet": 5906,
+        "meters": 1800,
+        "latitude": -21.003183,
+        "longitude": 55.49025,
+        "name": "Piton Plaine des Fougères",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.643112,
+          -21.221152
+        ]
+      },
+      "properties": {
+        "feet": 7657,
+        "meters": 2334,
+        "latitude": -21.221152,
+        "longitude": 55.643112,
+        "name": "Piton Rouge des Remparts",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.664192,
+          -21.210583
+        ]
+      },
+      "properties": {
+        "feet": 6266,
+        "meters": 1910,
+        "latitude": -21.210583,
+        "longitude": 55.664192,
+        "name": "Piton Rouge",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.561352,
+          -21.198351
+        ]
+      },
+      "properties": {
+        "feet": 5135,
+        "meters": 1565,
+        "latitude": -21.198351,
+        "longitude": 55.561352,
+        "name": "Piton Sahales",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.635517,
+          -21.189128
+        ]
+      },
+      "properties": {
+        "feet": 7103,
+        "meters": 2165,
+        "latitude": -21.189128,
+        "longitude": 55.635517,
+        "name": "Piton Textor",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.790222,
+          -21.182747
+        ]
+      },
+      "properties": {
+        "feet": 2802,
+        "meters": 854,
+        "latitude": -21.182747,
+        "longitude": 55.790222,
+        "name": "Piton Trois Têtes",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.575889,
+          -21.159485
+        ]
+      },
+      "properties": {
+        "feet": 5564,
+        "meters": 1696,
+        "latitude": -21.159485,
+        "longitude": 55.575889,
+        "name": "Pitons Mare à Boue",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.702406,
+          -21.219186
+        ]
+      },
+      "properties": {
+        "feet": 7572,
+        "meters": 2308,
+        "latitude": -21.219186,
+        "longitude": 55.702406,
+        "name": "Puy mi-Côte",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           55.460661,
           -21.014561
         ]
@@ -185,6 +1473,52 @@
         "latitude": -21.014561,
         "longitude": 55.460661,
         "name": "Roche Écrite",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.491228,
+          -21.131417
+        ]
+      },
+      "properties": {
+        "feet": 4708,
+        "meters": 1435,
+        "latitude": -21.131417,
+        "longitude": 55.491228,
+        "name": "Roche Merveilleuse",
+        "countries": [
+          "Reunion"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.392501,
+          -20.988686
+        ]
+      },
+      "properties": {
+        "feet": 4091,
+        "meters": 1247,
+        "latitude": -20.988686,
+        "longitude": 55.392501,
+        "name": "Roche Verre Bouteille",
         "countries": [
           "Reunion"
         ],

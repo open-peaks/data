@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.502083,
+      51.258194
+    ]
+  },
+  "properties": {
+    "feet": 10279,
+    "meters": 3133,
+    "latitude": 51.258194,
+    "longitude": -116.502083,
+    "name": "Mount Ennis",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

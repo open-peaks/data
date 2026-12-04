@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -15.609121,
+          64.781041
+        ]
+      },
+      "properties": {
+        "feet": 4436,
+        "meters": 1352,
+        "latitude": 64.781041,
+        "longitude": -15.609121,
+        "name": "Axlartindur",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -17.52125,
           64.642917
         ]
@@ -106,6 +129,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -21.832015,
+          64.033462
+        ]
+      },
+      "properties": {
+        "feet": 591,
+        "meters": 180,
+        "latitude": 64.033462,
+        "longitude": -21.832015,
+        "name": "Búrfell",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.0667,
           64.0333
         ]
@@ -159,6 +205,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -21.985417,
+          65.305972
+        ]
+      },
+      "properties": {
+        "feet": 3028,
+        "meters": 923,
+        "latitude": 65.305972,
+        "longitude": -21.985417,
+        "name": "Hafratindur",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.2618,
+          63.449836
+        ]
+      },
+      "properties": {
+        "feet": 928,
+        "meters": 283,
+        "latitude": 63.449836,
+        "longitude": -20.2618,
+        "name": "Heimaklettur",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -19.665833,
           63.992222
         ]
@@ -186,6 +278,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -20.260239,
+          63.428883
+        ]
+      },
+      "properties": {
+        "feet": 745,
+        "meters": 227,
+        "latitude": 63.428883,
+        "longitude": -20.260239,
+        "name": "Helgafell",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.35,
           65.183333
         ]
@@ -199,6 +314,29 @@
         "regions": [
           "Scandinavia/European Arctic"
         ],
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.921736,
+          64.272454
+        ]
+      },
+      "properties": {
+        "feet": 2503,
+        "meters": 763,
+        "latitude": 64.272454,
+        "longitude": -20.921736,
+        "name": "Hrafnabjörg",
         "countries": [
           "Iceland"
         ],
@@ -239,6 +377,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -16.561921,
+          64.062487
+        ]
+      },
+      "properties": {
+        "feet": 5102,
+        "meters": 1555,
+        "latitude": 64.062487,
+        "longitude": -16.561921,
+        "name": "Káratindur",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.925417,
           64.069306
         ]
@@ -266,6 +427,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -18.938472,
+          63.799583
+        ]
+      },
+      "properties": {
+        "feet": 2595,
+        "meters": 791,
+        "latitude": 63.799583,
+        "longitude": -18.938472,
+        "name": "Maelifell",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.440922,
+          63.864283
+        ]
+      },
+      "properties": {
+        "feet": 797,
+        "meters": 243,
+        "latitude": 63.864283,
+        "longitude": -22.440922,
+        "name": "Þorbjörn",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -17.655106,
           64.268161
         ]
@@ -285,6 +492,144 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.026074,
+          63.428018
+        ]
+      },
+      "properties": {
+        "feet": 1093,
+        "meters": 333,
+        "latitude": 63.428018,
+        "longitude": -19.026074,
+        "name": "Reynisfjall",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.311225,
+          64.085468
+        ]
+      },
+      "properties": {
+        "feet": 2674,
+        "meters": 815,
+        "latitude": 64.085468,
+        "longitude": -21.311225,
+        "name": "Skeggi",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.186472,
+          64.232472
+        ]
+      },
+      "properties": {
+        "feet": 4344,
+        "meters": 1324,
+        "latitude": 64.232472,
+        "longitude": -16.186472,
+        "name": "Snæfell",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.285417,
+          63.448472
+        ]
+      },
+      "properties": {
+        "feet": 741,
+        "meters": 226,
+        "latitude": 63.448472,
+        "longitude": -20.285417,
+        "name": "Stóraklif",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.198821,
+          65.60351
+        ]
+      },
+      "properties": {
+        "feet": 3980,
+        "meters": 1213,
+        "latitude": 65.60351,
+        "longitude": -18.198821,
+        "name": "Súlur",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.441354,
+          63.864188
+        ]
+      },
+      "properties": {
+        "feet": 797,
+        "meters": 243,
+        "latitude": 63.864188,
+        "longitude": -22.441354,
+        "name": "Svartsengi",
+        "countries": [
+          "Iceland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     }

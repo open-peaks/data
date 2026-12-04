@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.600877,
+      36.832827
+    ]
+  },
+  "properties": {
+    "feet": 10778,
+    "meters": 3285,
+    "latitude": 36.832827,
+    "longitude": -118.600877,
+    "name": "Mount Hutchings",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

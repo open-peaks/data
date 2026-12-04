@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.415116,
+      40.506689
+    ]
+  },
+  "properties": {
+    "feet": 7694,
+    "meters": 2345,
+    "latitude": 40.506689,
+    "longitude": -121.415116,
+    "name": "Hat Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

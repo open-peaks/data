@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.660439,
+      42.202406
+    ]
+  },
+  "properties": {
+    "feet": 774,
+    "meters": 236,
+    "latitude": 42.202406,
+    "longitude": -72.660439,
+    "name": "East Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Massachusetts"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.209583,
+      47.062639
+    ]
+  },
+  "properties": {
+    "feet": 866,
+    "meters": 264,
+    "latitude": 47.062639,
+    "longitude": -123.209583,
+    "name": "Hicklin Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

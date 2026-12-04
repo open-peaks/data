@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -124.851528,
+      50.995694
+    ]
+  },
+  "properties": {
+    "feet": 7382,
+    "meters": 2250,
+    "latitude": 50.995694,
+    "longitude": -124.851528,
+    "name": "Mount Evans",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

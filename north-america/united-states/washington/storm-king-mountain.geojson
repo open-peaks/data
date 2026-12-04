@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.159028,
+      46.648472
+    ]
+  },
+  "properties": {
+    "feet": 4698,
+    "meters": 1432,
+    "latitude": 46.648472,
+    "longitude": -122.159028,
+    "name": "Storm King Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

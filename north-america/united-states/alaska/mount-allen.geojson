@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -142.234072,
+      62.244028
+    ]
+  },
+  "properties": {
+    "feet": 9511,
+    "meters": 2899,
+    "latitude": 62.244028,
+    "longitude": -142.234072,
+    "name": "Mount Allen",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

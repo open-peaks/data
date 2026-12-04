@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.487083,
+      48.997639
+    ]
+  },
+  "properties": {
+    "feet": 840,
+    "meters": 256,
+    "latitude": 48.997639,
+    "longitude": 8.487083,
+    "name": "Turmberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.851709,
+      50.474479
+    ]
+  },
+  "properties": {
+    "feet": 2260,
+    "meters": 689,
+    "latitude": 50.474479,
+    "longitude": 9.851709,
+    "name": "Ebersberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

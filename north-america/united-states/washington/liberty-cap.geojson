@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.964861,
+      48.134306
+    ]
+  },
+  "properties": {
+    "feet": 6775,
+    "meters": 2065,
+    "latitude": 48.134306,
+    "longitude": -120.964861,
+    "name": "Liberty Cap",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      88.859177,
+      27.92816
+    ]
+  },
+  "properties": {
+    "feet": 23045,
+    "meters": 7024,
+    "latitude": 27.92816,
+    "longitude": 88.859177,
+    "name": "Shudu Tsenpa",
+    "countries": [
+      "China",
+      "India"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

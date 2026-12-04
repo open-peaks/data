@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.252917,
+      32.840139
+    ]
+  },
+  "properties": {
+    "feet": 823,
+    "meters": 251,
+    "latitude": 32.840139,
+    "longitude": -117.252917,
+    "name": "Mount Soledad",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

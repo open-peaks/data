@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.230666,
+      45.195511
+    ]
+  },
+  "properties": {
+    "feet": 8343,
+    "meters": 2543,
+    "latitude": 45.195511,
+    "longitude": 7.230666,
+    "name": "Rocca Maritano",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

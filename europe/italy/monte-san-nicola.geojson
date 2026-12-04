@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.652591,
+      42.120532
+    ]
+  },
+  "properties": {
+    "feet": 6601,
+    "meters": 2012,
+    "latitude": 42.120532,
+    "longitude": 13.652591,
+    "name": "Monte San Nicola",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.024306,
+      47.617361
+    ]
+  },
+  "properties": {
+    "feet": 2772,
+    "meters": 845,
+    "latitude": 47.617361,
+    "longitude": -123.024306,
+    "name": "Webb Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

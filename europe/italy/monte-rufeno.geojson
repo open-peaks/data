@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.891283,
+      42.792583
+    ]
+  },
+  "properties": {
+    "feet": 2408,
+    "meters": 734,
+    "latitude": 42.792583,
+    "longitude": 11.891283,
+    "name": "Monte Rufeno",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

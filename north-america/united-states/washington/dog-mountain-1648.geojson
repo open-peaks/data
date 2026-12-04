@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.501528,
+      47.607639
+    ]
+  },
+  "properties": {
+    "feet": 5407,
+    "meters": 1648,
+    "latitude": 47.607639,
+    "longitude": -121.501528,
+    "name": "Dog Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

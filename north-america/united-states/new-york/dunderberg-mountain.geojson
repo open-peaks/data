@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.986439,
+      41.285461
+    ]
+  },
+  "properties": {
+    "feet": 1086,
+    "meters": 331,
+    "latitude": 41.285461,
+    "longitude": -73.986439,
+    "name": "Dunderberg Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

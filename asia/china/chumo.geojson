@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      92.626509,
+      27.910005
+    ]
+  },
+  "properties": {
+    "feet": 22605,
+    "meters": 6890,
+    "latitude": 27.910005,
+    "longitude": 92.626509,
+    "name": "Chumo",
+    "countries": [
+      "China",
+      "India"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

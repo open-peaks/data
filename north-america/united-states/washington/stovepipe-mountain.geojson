@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.713367,
+      47.439111
+    ]
+  },
+  "properties": {
+    "feet": 3602,
+    "meters": 1098,
+    "latitude": 47.439111,
+    "longitude": -123.713367,
+    "name": "Stovepipe Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

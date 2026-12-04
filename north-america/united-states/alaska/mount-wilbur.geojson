@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -137.317239,
+      58.739622
+    ]
+  },
+  "properties": {
+    "feet": 10820,
+    "meters": 3298,
+    "latitude": 58.739622,
+    "longitude": -137.317239,
+    "name": "Mount Wilbur",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

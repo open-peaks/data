@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.533963,
+      34.311574
+    ]
+  },
+  "properties": {
+    "feet": 2772,
+    "meters": 845,
+    "latitude": 34.311574,
+    "longitude": -118.533963,
+    "name": "Mission Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

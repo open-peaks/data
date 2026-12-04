@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.36625,
+      46.656528
+    ]
+  },
+  "properties": {
+    "feet": 4354,
+    "meters": 1327,
+    "latitude": 46.656528,
+    "longitude": -122.36625,
+    "name": "The Rockies",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

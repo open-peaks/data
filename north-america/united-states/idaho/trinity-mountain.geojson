@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.429028,
+      43.599028
+    ]
+  },
+  "properties": {
+    "feet": 9452,
+    "meters": 2881,
+    "latitude": 43.599028,
+    "longitude": -115.429028,
+    "name": "Trinity Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Idaho"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

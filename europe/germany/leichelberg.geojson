@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.187199,
+      50.602348
+    ]
+  },
+  "properties": {
+    "feet": 2152,
+    "meters": 656,
+    "latitude": 50.602348,
+    "longitude": 10.187199,
+    "name": "Leichelberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

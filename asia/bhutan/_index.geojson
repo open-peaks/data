@@ -62,6 +62,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          90.024537,
+          28.14507
+        ]
+      },
+      "properties": {
+        "feet": 22851,
+        "meters": 6965,
+        "latitude": 28.14507,
+        "longitude": 90.024537,
+        "name": "Jejekangphu Kang",
+        "countries": [
+          "Bhutan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           88.150278,
           27.7025
         ]

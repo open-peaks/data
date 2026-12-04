@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.592139,
+      48.834872
+    ]
+  },
+  "properties": {
+    "feet": 8284,
+    "meters": 2525,
+    "latitude": 48.834872,
+    "longitude": -121.592139,
+    "name": "Nooksack Tower",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

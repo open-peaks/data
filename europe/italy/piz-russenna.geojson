@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.4568,
+      46.8303
+    ]
+  },
+  "properties": {
+    "feet": 9193,
+    "meters": 2802,
+    "latitude": 46.8303,
+    "longitude": 10.4568,
+    "name": "Piz Russenna",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

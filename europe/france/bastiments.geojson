@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.233001,
+      42.426084
+    ]
+  },
+  "properties": {
+    "feet": 9452,
+    "meters": 2881,
+    "latitude": 42.426084,
+    "longitude": 2.233001,
+    "name": "Bastiments",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

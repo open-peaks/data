@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.757417,
+      47.971561
+    ]
+  },
+  "properties": {
+    "feet": 5673,
+    "meters": 1729,
+    "latitude": 47.971561,
+    "longitude": -123.757417,
+    "name": "Boulder Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

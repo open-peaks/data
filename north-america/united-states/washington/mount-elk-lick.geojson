@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.257809,
+      47.688281
+    ]
+  },
+  "properties": {
+    "feet": 6516,
+    "meters": 1986,
+    "latitude": 47.688281,
+    "longitude": -123.257809,
+    "name": "Mount Elk Lick",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

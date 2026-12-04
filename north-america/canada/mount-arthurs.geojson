@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.600528,
+      49.704161
+    ]
+  },
+  "properties": {
+    "feet": 7569,
+    "meters": 2307,
+    "latitude": 49.704161,
+    "longitude": -118.600528,
+    "name": "Mount Arthurs",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      100.261139,
+      23.957917
+    ]
+  },
+  "properties": {
+    "feet": 11220,
+    "meters": 3420,
+    "latitude": 23.957917,
+    "longitude": 100.261139,
+    "name": "Hunhua Shan",
+    "countries": [
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

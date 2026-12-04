@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.234312,
+      45.400528
+    ]
+  },
+  "properties": {
+    "feet": 9485,
+    "meters": 2891,
+    "latitude": 45.400528,
+    "longitude": 7.234312,
+    "name": "Corno Bianco",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

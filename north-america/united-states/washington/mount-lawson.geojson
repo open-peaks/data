@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.588371,
+      47.656061
+    ]
+  },
+  "properties": {
+    "feet": 5420,
+    "meters": 1652,
+    "latitude": 47.656061,
+    "longitude": -123.588371,
+    "name": "Mount Lawson",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

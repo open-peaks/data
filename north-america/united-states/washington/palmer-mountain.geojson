@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.485139,
+      47.734861
+    ]
+  },
+  "properties": {
+    "feet": 5043,
+    "meters": 1537,
+    "latitude": 47.734861,
+    "longitude": -121.485139,
+    "name": "Palmer Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.821861,
+      40.089217
+    ]
+  },
+  "properties": {
+    "feet": 6913,
+    "meters": 2107,
+    "latitude": 40.089217,
+    "longitude": -111.821861,
+    "name": "West Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Utah"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

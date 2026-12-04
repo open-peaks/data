@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.394583,
+      34.724583
+    ]
+  },
+  "properties": {
+    "feet": 2507,
+    "meters": 764,
+    "latitude": 34.724583,
+    "longitude": 139.394583,
+    "name": "Mount Mihara",
+    "countries": [
+      "Japan"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

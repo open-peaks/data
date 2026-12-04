@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.427449,
+      37.950563
+    ]
+  },
+  "properties": {
+    "feet": 10295,
+    "meters": 3138,
+    "latitude": 37.950563,
+    "longitude": -119.427449,
+    "name": "Cold Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

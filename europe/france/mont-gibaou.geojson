@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.5699,
+      43.241352
+    ]
+  },
+  "properties": {
+    "feet": 1306,
+    "meters": 398,
+    "latitude": 43.241352,
+    "longitude": 5.5699,
+    "name": "Mont Gibaou",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

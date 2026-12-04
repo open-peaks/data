@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.575231,
+      45.987572
+    ]
+  },
+  "properties": {
+    "feet": 12172,
+    "meters": 3710,
+    "latitude": 45.987572,
+    "longitude": 7.575231,
+    "name": "Tête Blanche",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.592819,
+      50.411722
+    ]
+  },
+  "properties": {
+    "feet": 2103,
+    "meters": 641,
+    "latitude": 50.411722,
+    "longitude": 10.592819,
+    "name": "Kleiner Gleichberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

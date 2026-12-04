@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.105861,
+      38.400339
+    ]
+  },
+  "properties": {
+    "feet": 2822,
+    "meters": 860,
+    "latitude": 38.400339,
+    "longitude": -122.105861,
+    "name": "Mount Vaca",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

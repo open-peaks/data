@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -113.841417,
+      48.855683
+    ]
+  },
+  "properties": {
+    "feet": 8839,
+    "meters": 2694,
+    "latitude": 48.855683,
+    "longitude": -113.841417,
+    "name": "Mount Kipp",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

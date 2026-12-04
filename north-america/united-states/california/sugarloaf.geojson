@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.658851,
+      36.730361
+    ]
+  },
+  "properties": {
+    "feet": 7953,
+    "meters": 2424,
+    "latitude": 36.730361,
+    "longitude": -118.658851,
+    "name": "Sugarloaf",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

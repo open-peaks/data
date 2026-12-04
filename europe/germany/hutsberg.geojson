@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.243411,
+      50.550581
+    ]
+  },
+  "properties": {
+    "feet": 2096,
+    "meters": 639,
+    "latitude": 50.550581,
+    "longitude": 10.243411,
+    "name": "Hutsberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

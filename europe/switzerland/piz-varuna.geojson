@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.993194,
+      46.352361
+    ]
+  },
+  "properties": {
+    "feet": 11329,
+    "meters": 3453,
+    "latitude": 46.352361,
+    "longitude": 9.993194,
+    "name": "Piz Varuna",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

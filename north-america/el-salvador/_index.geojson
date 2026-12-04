@@ -103,6 +103,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.531306,
+          13.435972
+        ]
+      },
+      "properties": {
+        "feet": 3845,
+        "meters": 1172,
+        "latitude": 13.435972,
+        "longitude": -88.531306,
+        "name": "Taburete",
+        "countries": [
+          "El Salvador"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.6326,
           13.81341
         ]

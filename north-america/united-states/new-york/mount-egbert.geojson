@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.692639,
+      41.564306
+    ]
+  },
+  "properties": {
+    "feet": 1329,
+    "meters": 405,
+    "latitude": 41.564306,
+    "longitude": -73.692639,
+    "name": "Mount Egbert",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

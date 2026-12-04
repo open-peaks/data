@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.957083,
+      44.431528
+    ]
+  },
+  "properties": {
+    "feet": 1667,
+    "meters": 508,
+    "latitude": 44.431528,
+    "longitude": -72.957083,
+    "name": "Huckleberry Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Vermont"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

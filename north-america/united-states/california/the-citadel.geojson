@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.612672,
+      37.063977
+    ]
+  },
+  "properties": {
+    "feet": 11739,
+    "meters": 3578,
+    "latitude": 37.063977,
+    "longitude": -118.612672,
+    "name": "The Citadel",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

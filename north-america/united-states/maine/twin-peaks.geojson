@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.989306,
+      45.313472
+    ]
+  },
+  "properties": {
+    "feet": 3051,
+    "meters": 930,
+    "latitude": 45.313472,
+    "longitude": -70.989306,
+    "name": "Twin Peaks",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

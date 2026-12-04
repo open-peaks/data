@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.33837,
+      47.832451
+    ]
+  },
+  "properties": {
+    "feet": 7018,
+    "meters": 2139,
+    "latitude": 47.832451,
+    "longitude": -123.33837,
+    "name": "Head Cameron",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

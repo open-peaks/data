@@ -142,6 +142,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.888511,
+          46.136321
+        ]
+      },
+      "properties": {
+        "feet": 4268,
+        "meters": 1301,
+        "latitude": 46.136321,
+        "longitude": 25.888511,
+        "name": "Ciomadul Mare",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.923611,
           45.522778
         ]
@@ -487,6 +510,29 @@
         "latitude": 45.366111,
         "longitude": 22.894444,
         "name": "Peleaga",
+        "countries": [
+          "Romania"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.634306,
+          47.597083
+        ]
+      },
+      "properties": {
+        "feet": 7556,
+        "meters": 2303,
+        "latitude": 47.597083,
+        "longitude": 24.634306,
+        "name": "Pietrosul Rodnei",
         "countries": [
           "Romania"
         ],

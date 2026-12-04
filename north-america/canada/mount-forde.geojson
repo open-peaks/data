@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -137.177083,
+      59.03125
+    ]
+  },
+  "properties": {
+    "feet": 6883,
+    "meters": 2098,
+    "latitude": 59.03125,
+    "longitude": -137.177083,
+    "name": "Mount Forde",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.771981,
+      47.484111
+    ]
+  },
+  "properties": {
+    "feet": 3832,
+    "meters": 1168,
+    "latitude": 47.484111,
+    "longitude": -123.771981,
+    "name": "Wooded Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

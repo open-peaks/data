@@ -60,6 +60,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -7.621566,
+          30.705022
+        ]
+      },
+      "properties": {
+        "feet": 10840,
+        "meters": 3304,
+        "latitude": 30.705022,
+        "longitude": -7.621566,
+        "name": "Jbel Siroua",
+        "countries": [
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.274861,
+          35.358194
+        ]
+      },
+      "properties": {
+        "feet": 6319,
+        "meters": 1926,
+        "latitude": 35.358194,
+        "longitude": -5.274861,
+        "name": "Jebel Kelti",
+        "countries": [
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.414361,
+          35.898139
+        ]
+      },
+      "properties": {
+        "feet": 2723,
+        "meters": 830,
+        "latitude": 35.898139,
+        "longitude": -5.414361,
+        "name": "Jebel Moussa",
+        "countries": [
+          "Morocco"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -6.444306,
           31.509028
         ]

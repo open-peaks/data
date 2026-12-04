@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.212917,
+      46.403194
+    ]
+  },
+  "properties": {
+    "feet": 2356,
+    "meters": 718,
+    "latitude": 46.403194,
+    "longitude": -123.212917,
+    "name": "Ferrier Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

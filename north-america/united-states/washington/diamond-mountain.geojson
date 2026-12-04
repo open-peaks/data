@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.299197,
+      47.740507
+    ]
+  },
+  "properties": {
+    "feet": 6821,
+    "meters": 2079,
+    "latitude": 47.740507,
+    "longitude": -123.299197,
+    "name": "Diamond Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.582189,
+      37.185627
+    ]
+  },
+  "properties": {
+    "feet": 11713,
+    "meters": 3570,
+    "latitude": 37.185627,
+    "longitude": -118.582189,
+    "name": "Table Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

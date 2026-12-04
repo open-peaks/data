@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -107.950761,
+      37.835689
+    ]
+  },
+  "properties": {
+    "feet": 13120,
+    "meters": 3999,
+    "latitude": 37.835689,
+    "longitude": -107.950761,
+    "name": "Lizard Head",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Colorado"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

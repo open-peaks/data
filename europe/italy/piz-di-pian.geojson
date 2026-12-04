@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.271456,
+      46.454911
+    ]
+  },
+  "properties": {
+    "feet": 10361,
+    "meters": 3158,
+    "latitude": 46.454911,
+    "longitude": 9.271456,
+    "name": "Piz di Pian",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

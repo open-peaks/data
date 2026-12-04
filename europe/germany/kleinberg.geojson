@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.876549,
+      50.736341
+    ]
+  },
+  "properties": {
+    "feet": 1713,
+    "meters": 522,
+    "latitude": 50.736341,
+    "longitude": 9.876549,
+    "name": "Kleinberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

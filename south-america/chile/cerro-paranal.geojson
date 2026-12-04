@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.404306,
+      -24.627083
+    ]
+  },
+  "properties": {
+    "feet": 8645,
+    "meters": 2635,
+    "latitude": -24.627083,
+    "longitude": -70.404306,
+    "name": "Cerro Paranal",
+    "countries": [
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

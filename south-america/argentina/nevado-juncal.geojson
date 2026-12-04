@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.086528,
+      -33.045417
+    ]
+  },
+  "properties": {
+    "feet": 19531,
+    "meters": 5953,
+    "latitude": -33.045417,
+    "longitude": -70.086528,
+    "name": "Nevado Juncal",
+    "countries": [
+      "Argentina",
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

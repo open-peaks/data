@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.315417,
+      68.07375
+    ]
+  },
+  "properties": {
+    "feet": 1594,
+    "meters": 486,
+    "latitude": 68.07375,
+    "longitude": 29.315417,
+    "name": "Korvatunturi",
+    "countries": [
+      "Finland",
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

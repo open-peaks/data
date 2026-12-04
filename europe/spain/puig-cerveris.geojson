@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.222916,
+      42.337916
+    ]
+  },
+  "properties": {
+    "feet": 7241,
+    "meters": 2207,
+    "latitude": 42.337916,
+    "longitude": 2.222916,
+    "name": "Puig Cerverís",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

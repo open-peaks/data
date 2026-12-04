@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.962359,
+      44.619606
+    ]
+  },
+  "properties": {
+    "feet": 10912,
+    "meters": 3326,
+    "latitude": 44.619606,
+    "longitude": 6.962359,
+    "name": "Monte Salza",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

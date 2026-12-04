@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.254861,
+      47.152361
+    ]
+  },
+  "properties": {
+    "feet": 7234,
+    "meters": 2205,
+    "latitude": 47.152361,
+    "longitude": 9.254861,
+    "name": "Selun",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.39125,
+      50.083194
+    ]
+  },
+  "properties": {
+    "feet": 1086,
+    "meters": 331,
+    "latitude": 50.083194,
+    "longitude": 14.39125,
+    "name": "Petřín",
+    "countries": [
+      "Czech Republic"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

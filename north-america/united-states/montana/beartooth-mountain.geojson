@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -109.56875,
+      45.060694
+    ]
+  },
+  "properties": {
+    "feet": 12356,
+    "meters": 3766,
+    "latitude": 45.060694,
+    "longitude": -109.56875,
+    "name": "Beartooth Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

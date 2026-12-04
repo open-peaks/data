@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.592361,
+      46.332083
+    ]
+  },
+  "properties": {
+    "feet": 5108,
+    "meters": 1557,
+    "latitude": 46.332083,
+    "longitude": -121.592361,
+    "name": "Green Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

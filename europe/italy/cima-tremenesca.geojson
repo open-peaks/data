@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.799719,
+      46.370421
+    ]
+  },
+  "properties": {
+    "feet": 9472,
+    "meters": 2887,
+    "latitude": 46.370421,
+    "longitude": 10.799719,
+    "name": "Cima Tremenesca",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

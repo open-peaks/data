@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.314867,
+      44.264113
+    ]
+  },
+  "properties": {
+    "feet": 3130,
+    "meters": 954,
+    "latitude": 44.264113,
+    "longitude": 8.314867,
+    "name": "Monte Alto",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

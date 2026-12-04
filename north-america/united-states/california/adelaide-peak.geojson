@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.202139,
+      33.623439
+    ]
+  },
+  "properties": {
+    "feet": 2280,
+    "meters": 695,
+    "latitude": 33.623439,
+    "longitude": -117.202139,
+    "name": "Adelaide Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

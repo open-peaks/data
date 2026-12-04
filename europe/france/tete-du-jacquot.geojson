@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.456826,
+      43.389863
+    ]
+  },
+  "properties": {
+    "feet": 1781,
+    "meters": 543,
+    "latitude": 43.389863,
+    "longitude": 5.456826,
+    "name": "Tête du Jacquot",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

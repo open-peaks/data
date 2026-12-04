@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.945972,
+      47.753472
+    ]
+  },
+  "properties": {
+    "feet": 3770,
+    "meters": 1149,
+    "latitude": 47.753472,
+    "longitude": -122.945972,
+    "name": "Buck Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

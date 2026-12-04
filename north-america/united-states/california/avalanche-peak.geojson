@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.582457,
+      36.765631
+    ]
+  },
+  "properties": {
+    "feet": 10056,
+    "meters": 3065,
+    "latitude": 36.765631,
+    "longitude": -118.582457,
+    "name": "Avalanche Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

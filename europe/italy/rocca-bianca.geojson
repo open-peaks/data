@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.959301,
+      44.665117
+    ]
+  },
+  "properties": {
+    "feet": 10052,
+    "meters": 3064,
+    "latitude": 44.665117,
+    "longitude": 6.959301,
+    "name": "Rocca Bianca",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

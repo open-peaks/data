@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.950139,
+      43.149861
+    ]
+  },
+  "properties": {
+    "feet": 1916,
+    "meters": 584,
+    "latitude": 43.149861,
+    "longitude": 5.950139,
+    "name": "Mont Faron",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

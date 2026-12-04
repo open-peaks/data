@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.794589,
+      46.147787
+    ]
+  },
+  "properties": {
+    "feet": 6526,
+    "meters": 1989,
+    "latitude": 46.147787,
+    "longitude": 6.794589,
+    "name": "La Berthe",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

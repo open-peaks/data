@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.043921,
+      45.935171
+    ]
+  },
+  "properties": {
+    "feet": 4259,
+    "meters": 1298,
+    "latitude": 45.935171,
+    "longitude": -122.043921,
+    "name": "Sister Rocks",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

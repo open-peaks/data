@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      55.828774,
+      -21.179486
+    ]
+  },
+  "properties": {
+    "feet": 587,
+    "meters": 179,
+    "latitude": -21.179486,
+    "longitude": 55.828774,
+    "name": "Gros Piton",
+    "countries": [
+      "Reunion"
+    ],
+    "continent": "Africa",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

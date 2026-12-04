@@ -141,6 +141,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.815111,
+          -33.469389
+        ]
+      },
+      "properties": {
+        "feet": 20171,
+        "meters": 6148,
+        "latitude": -33.469389,
+        "longitude": -69.815111,
+        "name": "Alto San Juan",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.977074,
           -32.628099
         ]
@@ -441,6 +464,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.360428,
+          -26.63215
+        ]
+      },
+      "properties": {
+        "feet": 20909,
+        "meters": 6373,
+        "latitude": -26.63215,
+        "longitude": -68.360428,
+        "name": "Cerro El Cóndor",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -66.037906,
           -28.257372
         ]
@@ -674,6 +720,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.503955,
+          -49.965706
+        ]
+      },
+      "properties": {
+        "feet": 10433,
+        "meters": 3180,
+        "latitude": -49.965706,
+        "longitude": -73.503955,
+        "name": "Cerro Roma",
+        "countries": [
+          "Argentina",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.382328,
           -32.959894
         ]
@@ -878,6 +948,29 @@
           "Andes",
           "Central Argentina-Chile"
         ],
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.933161,
+          -27.917917
+        ]
+      },
+      "properties": {
+        "feet": 21115,
+        "meters": 6436,
+        "latitude": -27.917917,
+        "longitude": -68.933161,
+        "name": "Del Veladero",
         "countries": [
           "Argentina"
         ],
@@ -1274,6 +1367,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.086528,
+          -33.045417
+        ]
+      },
+      "properties": {
+        "feet": 19531,
+        "meters": 5953,
+        "latitude": -33.045417,
+        "longitude": -70.086528,
+        "name": "Nevado Juncal",
+        "countries": [
+          "Argentina",
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -66.732639,
           -24.308194
         ]
@@ -1316,6 +1433,52 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.525794,
+          -27.207761
+        ]
+      },
+      "properties": {
+        "feet": 20390,
+        "meters": 6215,
+        "latitude": -27.207761,
+        "longitude": -68.525794,
+        "name": "Olmedo",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.28515,
+          -36.51405
+        ]
+      },
+      "properties": {
+        "feet": 12592,
+        "meters": 3838,
+        "latitude": -36.51405,
+        "longitude": -69.28515,
+        "name": "Payún",
+        "countries": [
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1578,6 +1741,31 @@
         ],
         "continent": "South America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.180839,
+          -22.813944
+        ]
+      },
+      "properties": {
+        "feet": 18396,
+        "meters": 5607,
+        "latitude": -22.813944,
+        "longitude": -67.180839,
+        "name": "Zapaleri",
+        "countries": [
+          "Argentina",
+          "Chile",
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     }

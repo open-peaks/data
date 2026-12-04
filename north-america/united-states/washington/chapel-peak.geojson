@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.500031,
+      47.434669
+    ]
+  },
+  "properties": {
+    "feet": 3983,
+    "meters": 1214,
+    "latitude": 47.434669,
+    "longitude": -123.500031,
+    "name": "Chapel Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

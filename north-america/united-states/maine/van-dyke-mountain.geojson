@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.678472,
+      45.492917
+    ]
+  },
+  "properties": {
+    "feet": 3179,
+    "meters": 969,
+    "latitude": 45.492917,
+    "longitude": -70.678472,
+    "name": "Van Dyke Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.97875,
+      48.744028
+    ]
+  },
+  "properties": {
+    "feet": 6745,
+    "meters": 2056,
+    "latitude": 48.744028,
+    "longitude": -120.97875,
+    "name": "Little Jack",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

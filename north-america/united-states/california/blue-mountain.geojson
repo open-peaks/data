@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.197861,
+      38.848617
+    ]
+  },
+  "properties": {
+    "feet": 8773,
+    "meters": 2674,
+    "latitude": 38.848617,
+    "longitude": -120.197861,
+    "name": "Blue Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

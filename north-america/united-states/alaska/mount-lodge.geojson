@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -137.542278,
+      59.106733
+    ]
+  },
+  "properties": {
+    "feet": 10548,
+    "meters": 3215,
+    "latitude": 59.106733,
+    "longitude": -137.542278,
+    "name": "Mount Lodge",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

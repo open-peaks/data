@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.092361,
+      45.813472
+    ]
+  },
+  "properties": {
+    "feet": 840,
+    "meters": 256,
+    "latitude": 45.813472,
+    "longitude": -72.092361,
+    "name": "Mont Proulx",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

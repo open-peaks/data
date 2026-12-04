@@ -56,6 +56,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -86.984521,
+          12.742302
+        ]
+      },
+      "properties": {
+        "feet": 2917,
+        "meters": 889,
+        "latitude": 12.742302,
+        "longitude": -86.984521,
+        "name": "Cerro Moyotepe",
+        "countries": [
+          "Nicaragua"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -86.701944,
           12.506111
         ]
@@ -69,6 +92,29 @@
         "regions": [
           "Nicaragua - Honduras - El Salvador Ranges"
         ],
+        "countries": [
+          "Nicaragua"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.044003,
+          12.703233
+        ]
+      },
+      "properties": {
+        "feet": 3625,
+        "meters": 1105,
+        "latitude": 12.703233,
+        "longitude": -87.044003,
+        "name": "Chonco",
         "countries": [
           "Nicaragua"
         ],

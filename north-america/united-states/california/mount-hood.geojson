@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.553139,
+      38.460317
+    ]
+  },
+  "properties": {
+    "feet": 2733,
+    "meters": 833,
+    "latitude": 38.460317,
+    "longitude": -122.553139,
+    "name": "Mount Hood",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

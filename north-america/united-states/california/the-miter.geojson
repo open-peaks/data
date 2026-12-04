@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.264789,
+      36.535039
+    ]
+  },
+  "properties": {
+    "feet": 12769,
+    "meters": 3892,
+    "latitude": 36.535039,
+    "longitude": -118.264789,
+    "name": "The Miter",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

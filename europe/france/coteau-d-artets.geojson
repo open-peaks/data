@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.493842,
+      45.209215
+    ]
+  },
+  "properties": {
+    "feet": 1995,
+    "meters": 608,
+    "latitude": 45.209215,
+    "longitude": 5.493842,
+    "name": "Coteau d'Artets",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

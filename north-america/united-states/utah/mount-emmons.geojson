@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -110.303861,
+      40.711839
+    ]
+  },
+  "properties": {
+    "feet": 13442,
+    "meters": 4097,
+    "latitude": 40.711839,
+    "longitude": -110.303861,
+    "name": "Mount Emmons",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Utah"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

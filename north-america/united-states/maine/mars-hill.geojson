@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -67.813739,
+      46.521517
+    ]
+  },
+  "properties": {
+    "feet": 1749,
+    "meters": 533,
+    "latitude": 46.521517,
+    "longitude": -67.813739,
+    "name": "Mars Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.122639,
+      46.568472
+    ]
+  },
+  "properties": {
+    "feet": 4337,
+    "meters": 1322,
+    "latitude": 46.568472,
+    "longitude": -122.122639,
+    "name": "Johnson Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

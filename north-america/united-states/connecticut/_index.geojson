@@ -6,6 +6,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.760139,
+          41.559028
+        ]
+      },
+      "properties": {
+        "feet": 689,
+        "meters": 210,
+        "latitude": 41.559028,
+        "longitude": -72.760139,
+        "name": "Chauncey Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.740972,
+          41.549861
+        ]
+      },
+      "properties": {
+        "feet": 892,
+        "meters": 272,
+        "latitude": 41.549861,
+        "longitude": -72.740972,
+        "name": "Higby Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.904028,
+          41.812361
+        ]
+      },
+      "properties": {
+        "feet": 735,
+        "meters": 224,
+        "latitude": 41.812361,
+        "longitude": -72.904028,
+        "name": "Huckleberry Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.762639,
+          41.57375
+        ]
+      },
+      "properties": {
+        "feet": 722,
+        "meters": 220,
+        "latitude": 41.57375,
+        "longitude": -72.762639,
+        "name": "Lamentation Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.481972,
           42.051083
         ]
@@ -29,6 +133,136 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.83405,
+          41.686228
+        ]
+      },
+      "properties": {
+        "feet": 600,
+        "meters": 183,
+        "latitude": 41.686228,
+        "longitude": -72.83405,
+        "name": "Pinnacle Rock",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.822383,
+          41.617361
+        ]
+      },
+      "properties": {
+        "feet": 761,
+        "meters": 232,
+        "latitude": 41.617361,
+        "longitude": -72.822383,
+        "name": "Ragged Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.832383,
+          41.700117
+        ]
+      },
+      "properties": {
+        "feet": 751,
+        "meters": 229,
+        "latitude": 41.700117,
+        "longitude": -72.832383,
+        "name": "Rattlesnake Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.824339,
+          41.603472
+        ]
+      },
+      "properties": {
+        "feet": 531,
+        "meters": 162,
+        "latitude": 41.603472,
+        "longitude": -72.824339,
+        "name": "Short Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.890906,
+          41.430775
+        ]
+      },
+      "properties": {
+        "feet": 738,
+        "meters": 225,
+        "latitude": 41.430775,
+        "longitude": -72.890906,
+        "name": "Sleeping Giant",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Connecticut"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },

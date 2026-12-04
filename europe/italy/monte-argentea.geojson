@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.640529,
+      44.434418
+    ]
+  },
+  "properties": {
+    "feet": 3550,
+    "meters": 1082,
+    "latitude": 44.434418,
+    "longitude": 8.640529,
+    "name": "Monte Argentea",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

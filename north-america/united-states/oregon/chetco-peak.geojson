@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.942556,
+      42.135833
+    ]
+  },
+  "properties": {
+    "feet": 4672,
+    "meters": 1424,
+    "latitude": 42.135833,
+    "longitude": -123.942556,
+    "name": "Chetco Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

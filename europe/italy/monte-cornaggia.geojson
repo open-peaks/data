@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.506561,
+      45.827917
+    ]
+  },
+  "properties": {
+    "feet": 3025,
+    "meters": 922,
+    "latitude": 45.827917,
+    "longitude": 8.506561,
+    "name": "Monte Cornaggia",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

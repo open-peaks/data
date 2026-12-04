@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.139861,
+      48.874583
+    ]
+  },
+  "properties": {
+    "feet": 6959,
+    "meters": 2121,
+    "latitude": 48.874583,
+    "longitude": -111.139861,
+    "name": "Mount Brown",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.025514,
+      42.466655
+    ]
+  },
+  "properties": {
+    "feet": 6611,
+    "meters": 2015,
+    "latitude": 42.466655,
+    "longitude": 13.025514,
+    "name": "Monte Elefante",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

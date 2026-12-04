@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      139.001806,
+      34.862917
+    ]
+  },
+  "properties": {
+    "feet": 4613,
+    "meters": 1406,
+    "latitude": 34.862917,
+    "longitude": 139.001806,
+    "name": "Mount Amagi",
+    "countries": [
+      "Japan"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

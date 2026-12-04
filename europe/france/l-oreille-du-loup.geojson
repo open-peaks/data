@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.857079,
+      44.985443
+    ]
+  },
+  "properties": {
+    "feet": 7523,
+    "meters": 2293,
+    "latitude": 44.985443,
+    "longitude": 5.857079,
+    "name": "L'Oreille du Loup",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

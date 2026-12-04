@@ -99,6 +99,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          69.792386,
+          36.256749
+        ]
+      },
+      "properties": {
+        "feet": 16719,
+        "meters": 5096,
+        "latitude": 36.256749,
+        "longitude": 69.792386,
+        "name": "Kuh-e Fergardi",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.200697,
+          33.107787
+        ]
+      },
+      "properties": {
+        "feet": 13684,
+        "meters": 4171,
+        "latitude": 33.107787,
+        "longitude": 64.200697,
+        "name": "Kuh-e Jang Qal’eh",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.610051,
+          35.485727
+        ]
+      },
+      "properties": {
+        "feet": 16818,
+        "meters": 5126,
+        "latitude": 35.485727,
+        "longitude": 69.610051,
+        "name": "Kuh-e Kokzaro Zaghicha",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.441905,
+          36.245191
+        ]
+      },
+      "properties": {
+        "feet": 14209,
+        "meters": 4331,
+        "latitude": 36.245191,
+        "longitude": 69.441905,
+        "name": "Kuh-e  Mogholan",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.626123,
+          33.661757
+        ]
+      },
+      "properties": {
+        "feet": 15584,
+        "meters": 4750,
+        "latitude": 33.661757,
+        "longitude": 67.626123,
+        "name": "Kuh-e Sefid",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           71.08065,
           35.930539
         ]
@@ -109,6 +224,29 @@
         "latitude": 35.930539,
         "longitude": 71.08065,
         "name": "Kuh-e Shashgal",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.417679,
+          34.148313
+        ]
+      },
+      "properties": {
+        "feet": 14009,
+        "meters": 4270,
+        "latitude": 34.148313,
+        "longitude": 69.417679,
+        "name": "Kuh-e Soltan Saheb",
         "countries": [
           "Afghanistan"
         ],
@@ -341,6 +479,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          67.047905,
+          33.621877
+        ]
+      },
+      "properties": {
+        "feet": 15758,
+        "meters": 4803,
+        "latitude": 33.621877,
+        "longitude": 67.047905,
+        "name": "Shah Tus Aqa Ghar",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           50.542361,
           26.038194
         ]
@@ -374,6 +535,29 @@
         "latitude": 21.950069,
         "longitude": 92.514549,
         "name": "Keokradong",
+        "countries": [
+          "Bangladesh"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.521077,
+          21.818543
+        ]
+      },
+      "properties": {
+        "feet": 2589,
+        "meters": 789,
+        "latitude": 21.818543,
+        "longitude": 92.521077,
+        "name": "Tazing Dong",
         "countries": [
           "Bangladesh"
         ],
@@ -429,6 +613,30 @@
           "Himalaya",
           "Bhutan Himalaya"
         ],
+        "countries": [
+          "Bhutan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.024537,
+          28.14507
+        ]
+      },
+      "properties": {
+        "feet": 22851,
+        "meters": 6965,
+        "latitude": 28.14507,
+        "longitude": 90.024537,
+        "name": "Jejekangphu Kang",
         "countries": [
           "Bhutan",
           "China"
@@ -780,6 +988,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          90.537725,
+          29.952627
+        ]
+      },
+      "properties": {
+        "feet": 20571,
+        "meters": 6270,
+        "latitude": 29.952627,
+        "longitude": 90.537725,
+        "name": "Beu-tse",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           88.335664,
           43.802266
         ]
@@ -955,6 +1186,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          81.103827,
+          35.38486
+        ]
+      },
+      "properties": {
+        "feet": 22648,
+        "meters": 6903,
+        "latitude": 35.38486,
+        "longitude": 81.103827,
+        "name": "Chongshe Shan",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           76.428472,
           35.917361
         ]
@@ -965,6 +1219,53 @@
         "latitude": 35.917361,
         "longitude": 76.428472,
         "name": "Chongtar Kangri",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.626509,
+          27.910005
+        ]
+      },
+      "properties": {
+        "feet": 22605,
+        "meters": 6890,
+        "latitude": 27.910005,
+        "longitude": 92.626509,
+        "name": "Chumo",
+        "countries": [
+          "China",
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.285021,
+          28.315033
+        ]
+      },
+      "properties": {
+        "feet": 22808,
+        "meters": 6952,
+        "latitude": 28.315033,
+        "longitude": 86.285021,
+        "name": "Colangma",
         "countries": [
           "China"
         ],
@@ -1251,6 +1552,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.811723,
+          28.08846
+        ]
+      },
+      "properties": {
+        "feet": 22726,
+        "meters": 6927,
+        "latitude": 28.08846,
+        "longitude": 86.811723,
+        "name": "Hongxing Ri",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           110.05,
           34.29
         ]
@@ -1313,6 +1637,29 @@
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.261139,
+          23.957917
+        ]
+      },
+      "properties": {
+        "feet": 11220,
+        "meters": 3420,
+        "latitude": 23.957917,
+        "longitude": 100.261139,
+        "name": "Hunhua Shan",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1463,6 +1810,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          90.025465,
+          29.902164
+        ]
+      },
+      "properties": {
+        "feet": 23123,
+        "meters": 7048,
+        "latitude": 29.902164,
+        "longitude": 90.025465,
+        "name": "Jomo Gangtse",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           81.3167,
           31.0667
         ]
@@ -1478,6 +1848,53 @@
         ],
         "countries": [
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.206581,
+          28.850565
+        ]
+      },
+      "properties": {
+        "feet": 21896,
+        "meters": 6674,
+        "latitude": 28.850565,
+        "longitude": 90.206581,
+        "name": "Kalurong",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.078988,
+          27.916614
+        ]
+      },
+      "properties": {
+        "feet": 25190,
+        "meters": 7678,
+        "latitude": 27.916614,
+        "longitude": 87.078988,
+        "name": "Kangchungtse",
+        "countries": [
+          "China",
+          "Nepal"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -1552,6 +1969,30 @@
         ],
         "countries": [
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.207083,
+          34.902083
+        ]
+      },
+      "properties": {
+        "feet": 22559,
+        "meters": 6876,
+        "latitude": 34.902083,
+        "longitude": 78.207083,
+        "name": "Kataklik Kangri",
+        "countries": [
+          "China",
+          "India"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -1708,6 +2149,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          75.111528,
+          38.231528
+        ]
+      },
+      "properties": {
+        "feet": 23058,
+        "meters": 7028,
+        "latitude": 38.231528,
+        "longitude": 75.111528,
+        "name": "Koskulak Tagh",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.593399,
+          35.994358
+        ]
+      },
+      "properties": {
+        "feet": 21588,
+        "meters": 6580,
+        "latitude": 35.994358,
+        "longitude": 81.593399,
+        "name": "Kotaklik Shan",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.167067,
+          35.811859
+        ]
+      },
+      "properties": {
+        "feet": 21709,
+        "meters": 6617,
+        "latitude": 35.811859,
+        "longitude": 76.167067,
+        "name": "Kruksum",
+        "countries": [
+          "China",
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           82.750172,
           29.766494
         ]
@@ -1721,6 +2232,29 @@
         "countries": [
           "China",
           "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.122057,
+          38.294346
+        ]
+      },
+      "properties": {
+        "feet": 23570,
+        "meters": 7184,
+        "latitude": 38.294346,
+        "longitude": 75.122057,
+        "name": "Kuksay Tagh",
+        "countries": [
+          "China"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -1755,6 +2289,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          85.157283,
+          28.497566
+        ]
+      },
+      "properties": {
+        "feet": 21811,
+        "meters": 6648,
+        "latitude": 28.497566,
+        "longitude": 85.157283,
+        "name": "Langbo Kangri",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.683611,
           28.381389
         ]
@@ -1772,6 +2329,29 @@
         "countries": [
           "China",
           "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.318533,
+          28.303778
+        ]
+      },
+      "properties": {
+        "feet": 23202,
+        "meters": 7072,
+        "latitude": 28.303778,
+        "longitude": 86.318533,
+        "name": "Lapche Kang II",
+        "countries": [
+          "China"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -1919,6 +2499,30 @@
         "name": "Lopchin",
         "countries": [
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.259509,
+          28.896394
+        ]
+      },
+      "properties": {
+        "feet": 22602,
+        "meters": 6889,
+        "latitude": 28.896394,
+        "longitude": 84.259509,
+        "name": "Lugula Himal",
+        "countries": [
+          "China",
+          "Nepal"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -2100,6 +2704,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          78.395239,
+          32.529983
+        ]
+      },
+      "properties": {
+        "feet": 22290,
+        "meters": 6794,
+        "latitude": 32.529983,
+        "longitude": 78.395239,
+        "name": "Mount Gya",
+        "countries": [
+          "China",
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.726099,
+          39.671551
+        ]
+      },
+      "properties": {
+        "feet": 6617,
+        "meters": 2017,
+        "latitude": 39.671551,
+        "longitude": 113.726099,
+        "name": "Mount Heng",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           90.559053,
           30.388731
         ]
@@ -2133,6 +2784,29 @@
         "latitude": 36.257083,
         "longitude": 117.102917,
         "name": "Mount Tai",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.566806,
+          39.080694
+        ]
+      },
+      "properties": {
+        "feet": 10043,
+        "meters": 3061,
+        "latitude": 39.080694,
+        "longitude": 113.566806,
+        "name": "Mount Wutai",
         "countries": [
           "China"
         ],
@@ -2253,6 +2927,29 @@
         "regions": [
           "Kunlun"
         ],
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.648392,
+          35.805022
+        ]
+      },
+      "properties": {
+        "feet": 22913,
+        "meters": 6984,
+        "latitude": 35.805022,
+        "longitude": 76.648392,
+        "name": "Nakpo Kangri",
         "countries": [
           "China"
         ],
@@ -2465,6 +3162,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.964927,
+          27.955641
+        ]
+      },
+      "properties": {
+        "feet": 24902,
+        "meters": 7590,
+        "latitude": 27.955641,
+        "longitude": 86.964927,
+        "name": "Peak 38",
+        "countries": [
+          "China",
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.235929,
+          28.302832
+        ]
+      },
+      "properties": {
+        "feet": 22375,
+        "meters": 6820,
+        "latitude": 28.302832,
+        "longitude": 86.235929,
+        "name": "Peak 6820",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.809721,
           28.354998
         ]
@@ -2515,6 +3259,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.267036,
+          42.122377
+        ]
+      },
+      "properties": {
+        "feet": 22310,
+        "meters": 6800,
+        "latitude": 42.122377,
+        "longitude": 80.267036,
+        "name": "Pik Druzhba",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.132867,
+          41.886065
+        ]
+      },
+      "properties": {
+        "feet": 21112,
+        "meters": 6435,
+        "latitude": 41.886065,
+        "longitude": 80.132867,
+        "name": "Pik Kaschkar",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           75.162194,
           37.563639
         ]
@@ -2538,6 +3328,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.295079,
+          42.062154
+        ]
+      },
+      "properties": {
+        "feet": 22356,
+        "meters": 6814,
+        "latitude": 42.062154,
+        "longitude": 80.295079,
+        "name": "Pik Rapassov",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.261897,
+          42.162991
+        ]
+      },
+      "properties": {
+        "feet": 20745,
+        "meters": 6323,
+        "latitude": 42.162991,
+        "longitude": 80.261897,
+        "name": "Pik Thorez",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.250021,
+          42.053164
+        ]
+      },
+      "properties": {
+        "feet": 22549,
+        "meters": 6873,
+        "latitude": 42.053164,
+        "longitude": 80.250021,
+        "name": "Pik Voennih Topografov",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.72125,
           28.389861
         ]
@@ -2548,6 +3407,29 @@
         "latitude": 28.389861,
         "longitude": 85.72125,
         "name": "Porong Ri",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.312857,
+          35.651617
+        ]
+      },
+      "properties": {
+        "feet": 22841,
+        "meters": 6962,
+        "latitude": 35.651617,
+        "longitude": 82.312857,
+        "name": "Qong Muztagh",
         "countries": [
           "China"
         ],
@@ -2636,6 +3518,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          82.035739,
+          36.216897
+        ]
+      },
+      "properties": {
+        "feet": 21952,
+        "meters": 6691,
+        "latitude": 36.216897,
+        "longitude": 82.035739,
+        "name": "Selik Gulam Muztag",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           93.784951,
           30.903964
         ]
@@ -2646,6 +3551,29 @@
         "latitude": 30.903964,
         "longitude": 93.784951,
         "name": "Sepu Kangri",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.062051,
+          31.697916
+        ]
+      },
+      "properties": {
+        "feet": 22382,
+        "meters": 6822,
+        "latitude": 31.697916,
+        "longitude": 85.062051,
+        "name": "Shahkangshan",
         "countries": [
           "China"
         ],
@@ -2675,6 +3603,30 @@
         ],
         "countries": [
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.859177,
+          27.92816
+        ]
+      },
+      "properties": {
+        "feet": 23045,
+        "meters": 7024,
+        "latitude": 27.92816,
+        "longitude": 88.859177,
+        "name": "Shudu Tsenpa",
+        "countries": [
+          "China",
+          "India"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -2725,6 +3677,30 @@
         ],
         "countries": [
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.438183,
+          35.862377
+        ]
+      },
+      "properties": {
+        "feet": 23402,
+        "meters": 7133,
+        "latitude": 35.862377,
+        "longitude": 76.438183,
+        "name": "Summa Ri II",
+        "countries": [
+          "China",
+          "Pakistan"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -2852,6 +3828,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.824885,
+          28.078451
+        ]
+      },
+      "properties": {
+        "feet": 22661,
+        "meters": 6907,
+        "latitude": 28.078451,
+        "longitude": 86.824885,
+        "name": "Tongqiang Ri",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           87.384167,
           36.4125
         ]
@@ -2867,6 +3866,54 @@
         ],
         "countries": [
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.742639,
+          35.686806
+        ]
+      },
+      "properties": {
+        "feet": 23415,
+        "meters": 7137,
+        "latitude": 35.686806,
+        "longitude": 76.742639,
+        "name": "Urdok II",
+        "countries": [
+          "China",
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.72875,
+          35.704583
+        ]
+      },
+      "properties": {
+        "feet": 23786,
+        "meters": 7250,
+        "latitude": 35.704583,
+        "longitude": 76.72875,
+        "name": "Urdok Kangri",
+        "countries": [
+          "China",
+          "Pakistan"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -2996,6 +4043,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          85.772781,
+          28.374167
+        ]
+      },
+      "properties": {
+        "feet": 24163,
+        "meters": 7365,
+        "latitude": 28.374167,
+        "longitude": 85.772781,
+        "name": "Yebokangal Ri",
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           100.167,
           0.0
         ]
@@ -3009,6 +4079,29 @@
         "regions": [
           "Parallel Gorges Area"
         ],
+        "countries": [
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.178275,
+          35.371545
+        ]
+      },
+      "properties": {
+        "feet": 22238,
+        "meters": 6778,
+        "latitude": 35.371545,
+        "longitude": 81.178275,
+        "name": "Yurung Shan",
         "countries": [
           "China"
         ],
@@ -3309,6 +4402,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.599861,
+          30.932639
+        ]
+      },
+      "properties": {
+        "feet": 24131,
+        "meters": 7355,
+        "latitude": 30.932639,
+        "longitude": 79.599861,
+        "name": "Abi Gamin",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           80.651983,
           30.28529
         ]
@@ -3377,6 +4493,75 @@
           "Indian Subcontinent",
           "Cardamom Hills"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.636406,
+          35.077556
+        ]
+      },
+      "properties": {
+        "feet": 23018,
+        "meters": 7016,
+        "latitude": 35.077556,
+        "longitude": 77.636406,
+        "name": "Aq Tash",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.899424,
+          34.606017
+        ]
+      },
+      "properties": {
+        "feet": 22274,
+        "meters": 6789,
+        "latitude": 34.606017,
+        "longitude": 77.899424,
+        "name": "Argan Kangri",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.722861,
+          18.228139
+        ]
+      },
+      "properties": {
+        "feet": 5512,
+        "meters": 1680,
+        "latitude": 18.228139,
+        "longitude": 82.722861,
+        "name": "Arma Konda",
         "countries": [
           "India"
         ],
@@ -3490,6 +4675,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.802639,
+          34.884583
+        ]
+      },
+      "properties": {
+        "feet": 23022,
+        "meters": 7017,
+        "latitude": 34.884583,
+        "longitude": 77.802639,
+        "name": "Chamshen Kangri",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           80.041051,
           30.290984
         ]
@@ -3531,6 +4739,76 @@
           "Himalaya",
           "Garhwal Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.545031,
+          28.033776
+        ]
+      },
+      "properties": {
+        "feet": 22405,
+        "meters": 6829,
+        "latitude": 28.033776,
+        "longitude": 88.545031,
+        "name": "Chomo Yummo",
+        "countries": [
+          "India",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.539614,
+          35.198272
+        ]
+      },
+      "properties": {
+        "feet": 22979,
+        "meters": 7004,
+        "latitude": 35.198272,
+        "longitude": 77.539614,
+        "name": "Chong Kumdan II",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.584669,
+          35.194074
+        ]
+      },
+      "properties": {
+        "feet": 23199,
+        "meters": 7071,
+        "latitude": 35.194074,
+        "longitude": 77.584669,
+        "name": "Chong Kumdan",
         "countries": [
           "India"
         ],
@@ -3630,6 +4908,29 @@
           "Central Asia Ranges",
           "Karakoram"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.307889,
+          33.674889
+        ]
+      },
+      "properties": {
+        "feet": 21565,
+        "meters": 6573,
+        "latitude": 33.674889,
+        "longitude": 76.307889,
+        "name": "Doda",
         "countries": [
           "India"
         ],
@@ -3778,6 +5079,29 @@
         ],
         "countries": [
           "India",
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.441357,
+          33.397647
+        ]
+      },
+      "properties": {
+        "feet": 21289,
+        "meters": 6489,
+        "latitude": 33.397647,
+        "longitude": 78.441357,
+        "name": "Gangra Ri",
+        "countries": [
           "India"
         ],
         "continent": "Asia",
@@ -3948,6 +5272,29 @@
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.763103,
+          23.436418
+        ]
+      },
+      "properties": {
+        "feet": 5312,
+        "meters": 1619,
+        "latitude": 23.436418,
+        "longitude": 92.763103,
+        "name": "Hmuifang",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -4183,6 +5530,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.077639,
+          30.744028
+        ]
+      },
+      "properties": {
+        "feet": 4813,
+        "meters": 1467,
+        "latitude": 30.744028,
+        "longitude": 77.077639,
+        "name": "Karoh Peak",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           79.0667,
           30.7833
         ]
@@ -4224,6 +5594,52 @@
           "Himalaya",
           "Garhwal Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.656528,
+          27.985972
+        ]
+      },
+      "properties": {
+        "feet": 22602,
+        "meters": 6889,
+        "latitude": 27.985972,
+        "longitude": 88.656528,
+        "name": "Khangchengyao",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.400929,
+          31.452525
+        ]
+      },
+      "properties": {
+        "feet": 19790,
+        "meters": 6032,
+        "latitude": 31.452525,
+        "longitude": 78.400929,
+        "name": "Kinnaur Kailash",
         "countries": [
           "India"
         ],
@@ -4710,6 +6126,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.411124,
+          32.545183
+        ]
+      },
+      "properties": {
+        "feet": 21381,
+        "meters": 6517,
+        "latitude": 32.545183,
+        "longitude": 77.411124,
+        "name": "Mulkila",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           76.390024,
           32.287392
         ]
@@ -4948,6 +6387,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.180883,
+          35.441817
+        ]
+      },
+      "properties": {
+        "feet": 23064,
+        "meters": 7030,
+        "latitude": 35.441817,
+        "longitude": 77.180883,
+        "name": "Padmanabh",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           80.425417,
           30.214306
         ]
@@ -5013,6 +6475,29 @@
         "latitude": 32.090482,
         "longitude": 77.734412,
         "name": "Parbati Parbat",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.175005,
+          27.821702
+        ]
+      },
+      "properties": {
+        "feet": 23369,
+        "meters": 7123,
+        "latitude": 27.821702,
+        "longitude": 88.175005,
+        "name": "Pathibara",
         "countries": [
           "India"
         ],
@@ -5289,6 +6774,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.784709,
+          34.845347
+        ]
+      },
+      "properties": {
+        "feet": 24590,
+        "meters": 7495,
+        "latitude": 34.845347,
+        "longitude": 77.784709,
+        "name": "Saser Kangri III",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.75,
           34.8667
         ]
@@ -5326,6 +6834,52 @@
         "latitude": 30.845844,
         "longitude": 79.21323,
         "name": "Satopanth",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.829028,
+          35.170417
+        ]
+      },
+      "properties": {
+        "feet": 22749,
+        "meters": 6934,
+        "latitude": 35.170417,
+        "longitude": 77.829028,
+        "name": "Shahi Kangri",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.054778,
+          32.433463
+        ]
+      },
+      "properties": {
+        "feet": 20344,
+        "meters": 6201,
+        "latitude": 32.433463,
+        "longitude": 77.054778,
+        "name": "Shikar Beh",
         "countries": [
           "India"
         ],
@@ -5464,6 +7018,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.996528,
+          30.365139
+        ]
+      },
+      "properties": {
+        "feet": 24390,
+        "meters": 7434,
+        "latitude": 30.365139,
+        "longitude": 79.996528,
+        "name": "Sunanda Devi",
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           74.540106,
           33.680417
         ]
@@ -5503,6 +7080,30 @@
         ],
         "countries": [
           "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.76719,
+          28.176644
+        ]
+      },
+      "properties": {
+        "feet": 21831,
+        "meters": 6654,
+        "latitude": 28.176644,
+        "longitude": 92.76719,
+        "name": "Takpa Shiri",
+        "countries": [
+          "India",
+          "China"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -5554,6 +7155,29 @@
           "Himalaya",
           "Garhwal Himalaya"
         ],
+        "countries": [
+          "India"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.621806,
+          35.147361
+        ]
+      },
+      "properties": {
+        "feet": 22520,
+        "meters": 6864,
+        "latitude": 35.147361,
+        "longitude": 77.621806,
+        "name": "Thangman Kangri",
         "countries": [
           "India"
         ],
@@ -5738,6 +7362,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.362361,
+          -7.846806
+        ]
+      },
+      "properties": {
+        "feet": 4091,
+        "meters": 1247,
+        "latitude": -7.846806,
+        "longitude": 114.362361,
+        "name": "Baluran",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.944417,
+          -5.316913
+        ]
+      },
+      "properties": {
+        "feet": 9285,
+        "meters": 2830,
+        "latitude": -5.316913,
+        "longitude": 119.944417,
+        "name": "Bawakaraeng Mountain",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           120.024306,
           -3.384861
         ]
@@ -5807,6 +7477,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.127917,
+          -4.015694
+        ]
+      },
+      "properties": {
+        "feet": 10410,
+        "meters": 3173,
+        "latitude": -4.015694,
+        "longitude": 103.127917,
+        "name": "Dempo",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.333194,
+          0.809028
+        ]
+      },
+      "properties": {
+        "feet": 5627,
+        "meters": 1715,
+        "latitude": 0.809028,
+        "longitude": 127.333194,
+        "name": "Gamalama",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.816761,
+          4.810639
+        ]
+      },
+      "properties": {
+        "feet": 9465,
+        "meters": 2885,
+        "latitude": 4.810639,
+        "longitude": 96.816761,
+        "name": "Geureudong",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           115.5,
           -8.35
         ]
@@ -5821,6 +7560,29 @@
           "Malay Archipelago",
           "Nusa Tengarra"
         ],
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.424188,
+          -8.41171
+        ]
+      },
+      "properties": {
+        "feet": 7795,
+        "meters": 2376,
+        "latitude": -8.41171,
+        "longitude": 116.424188,
+        "name": "Gunung Barujari",
         "countries": [
           "Indonesia"
         ],
@@ -5871,6 +7633,29 @@
           "Southeast Asia",
           "Malay Peninsula"
         ],
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.841528,
+          -7.142917
+        ]
+      },
+      "properties": {
+        "feet": 7379,
+        "meters": 2249,
+        "latitude": -7.142917,
+        "longitude": 107.841528,
+        "name": "Gunung Guntur",
         "countries": [
           "Indonesia"
         ],
@@ -6003,6 +7788,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          124.795417,
+          1.354583
+        ]
+      },
+      "properties": {
+        "feet": 5184,
+        "meters": 1580,
+        "latitude": 1.354583,
+        "longitude": 124.795417,
+        "name": "Kentur Lokon",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           100.473472,
           -0.380417
         ]
@@ -6049,6 +7857,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.81625,
+          -8.260695
+        ]
+      },
+      "properties": {
+        "feet": 4560,
+        "meters": 1390,
+        "latitude": -8.260695,
+        "longitude": 114.81625,
+        "name": "Mont Patas",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.429639,
+          -8.280339
+        ]
+      },
+      "properties": {
+        "feet": 7057,
+        "meters": 2151,
+        "latitude": -8.280339,
+        "longitude": 115.429639,
+        "name": "Mount Abang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           125.44762,
           3.68253
         ]
@@ -6059,6 +7913,29 @@
         "latitude": 3.68253,
         "longitude": 125.44762,
         "name": "Mount Awu",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.377083,
+          -8.237083
+        ]
+      },
+      "properties": {
+        "feet": 5633,
+        "meters": 1717,
+        "latitude": -8.237083,
+        "longitude": 115.377083,
+        "name": "Mount Batur",
         "countries": [
           "Indonesia"
         ],
@@ -6146,6 +8023,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          125.03125,
+          1.453194
+        ]
+      },
+      "properties": {
+        "feet": 6545,
+        "meters": 1995,
+        "latitude": 1.453194,
+        "longitude": 125.03125,
+        "name": "Mount Klabat",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.261861,
+          -8.062839
+        ]
+      },
+      "properties": {
+        "feet": 9183,
+        "meters": 2799,
+        "latitude": -8.062839,
+        "longitude": 114.261861,
+        "name": "Mount Merapi (Ijen)",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.964861,
+          -6.770694
+        ]
+      },
+      "properties": {
+        "feet": 9905,
+        "meters": 3019,
+        "latitude": -6.770694,
+        "longitude": 106.964861,
+        "name": "Mount Pangrango",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           116.458554,
           -8.410225
         ]
@@ -6194,6 +8140,29 @@
         ],
         "continent": "Asia",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.367361,
+          2.304306
+        ]
+      },
+      "properties": {
+        "feet": 2379,
+        "meters": 725,
+        "latitude": 2.304306,
+        "longitude": 125.367361,
+        "name": "Mount Ruang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -6298,6 +8267,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          107.74375,
+          -6.875972
+        ]
+      },
+      "properties": {
+        "feet": 6020,
+        "meters": 1835,
+        "latitude": -6.875972,
+        "longitude": 107.74375,
+        "name": "Mountain Manglayang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           110.439583,
           -7.454028
         ]
@@ -6331,6 +8323,52 @@
         "latitude": -7.383472,
         "longitude": 110.070972,
         "name": "Mountain Sumbing",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.960139,
+          -6.764583
+        ]
+      },
+      "properties": {
+        "feet": 5525,
+        "meters": 1684,
+        "latitude": -6.764583,
+        "longitude": 107.960139,
+        "name": "Mountain Tampomas",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.399861,
+          -7.36125
+        ]
+      },
+      "properties": {
+        "feet": 6214,
+        "meters": 1894,
+        "latitude": -7.36125,
+        "longitude": 110.399861,
+        "name": "Mountain Telomoyo",
         "countries": [
           "Indonesia"
         ],
@@ -6847,6 +8885,29 @@
         "latitude": 29.511806,
         "longitude": 57.27125,
         "name": "Kūh-e Hezār",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.465694,
+          30.069875
+        ]
+      },
+      "properties": {
+        "feet": 13855,
+        "meters": 4223,
+        "latitude": 30.069875,
+        "longitude": 57.465694,
+        "name": "Kūh-e Palvār",
         "countries": [
           "Iran"
         ],
@@ -7387,6 +9448,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          142.808194,
+          42.539583
+        ]
+      },
+      "properties": {
+        "feet": 6043,
+        "meters": 1842,
+        "latitude": 42.539583,
+        "longitude": 142.808194,
+        "name": "1839 Metre Summit",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.228472,
+          35.645972
+        ]
+      },
+      "properties": {
+        "feet": 10463,
+        "meters": 3189,
+        "latitude": 35.645972,
+        "longitude": 138.228472,
+        "name": "Ainodake",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           138.157361,
           35.461528
         ]
@@ -7455,6 +9562,29 @@
           "Japanese Archipelago",
           "Honshu"
         ],
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.655417,
+          35.227639
+        ]
+      },
+      "properties": {
+        "feet": 4642,
+        "meters": 1415,
+        "latitude": 35.227639,
+        "longitude": 137.655417,
+        "name": "Chausuyama",
         "countries": [
           "Japan"
         ],
@@ -7915,6 +10045,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.283194,
+          37.633472
+        ]
+      },
+      "properties": {
+        "feet": 5669,
+        "meters": 1728,
+        "latitude": 37.633472,
+        "longitude": 140.283194,
+        "name": "Mount Adatara",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.001806,
+          34.862917
+        ]
+      },
+      "properties": {
+        "feet": 4613,
+        "meters": 1406,
+        "latitude": 34.862917,
+        "longitude": 139.001806,
+        "name": "Mount Amagi",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           131.1039,
           32.8844
         ]
@@ -7929,6 +10105,52 @@
           "Japanese Archipelago",
           "Kyushu"
         ],
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.634028,
+          35.060139
+        ]
+      },
+      "properties": {
+        "feet": 3031,
+        "meters": 924,
+        "latitude": 35.060139,
+        "longitude": 135.634028,
+        "name": "Mount Atago",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.412917,
+          36.541806
+        ]
+      },
+      "properties": {
+        "feet": 7723,
+        "meters": 2354,
+        "latitude": 36.541806,
+        "longitude": 138.412917,
+        "name": "Mount Azumaya",
         "countries": [
           "Japan"
         ],
@@ -7988,6 +10210,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.288688,
+          36.955063
+        ]
+      },
+      "properties": {
+        "feet": 7730,
+        "meters": 2356,
+        "latitude": 36.955063,
+        "longitude": 139.288688,
+        "name": "Mount Hiuchigatake",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           134.317619,
           34.515489
         ]
@@ -7998,6 +10243,121 @@
         "latitude": 34.515489,
         "longitude": 134.317619,
         "name": "Mount Hoshigajō",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.707361,
+          37.854861
+        ]
+      },
+      "properties": {
+        "feet": 6906,
+        "meters": 2105,
+        "latitude": 37.854861,
+        "longitude": 139.707361,
+        "name": "Mount Iide",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.130972,
+          36.736528
+        ]
+      },
+      "properties": {
+        "feet": 6289,
+        "meters": 1917,
+        "latitude": 36.736528,
+        "longitude": 138.130972,
+        "name": "Mount Iizuna",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.678831,
+          34.678314
+        ]
+      },
+      "properties": {
+        "feet": 2106,
+        "meters": 642,
+        "latitude": 34.678314,
+        "longitude": 135.678831,
+        "name": "Mount Ikoma",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.115417,
+          33.767361
+        ]
+      },
+      "properties": {
+        "feet": 6503,
+        "meters": 1982,
+        "latitude": 33.767361,
+        "longitude": 133.115417,
+        "name": "Mount Ishizuchi",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.302917,
+          40.65625
+        ]
+      },
+      "properties": {
+        "feet": 5331,
+        "meters": 1625,
+        "latitude": 40.65625,
+        "longitude": 140.302917,
+        "name": "Mount Iwaki",
         "countries": [
           "Japan"
         ],
@@ -8103,6 +10463,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          130.861806,
+          31.93375
+        ]
+      },
+      "properties": {
+        "feet": 5577,
+        "meters": 1700,
+        "latitude": 31.93375,
+        "longitude": 130.861806,
+        "name": "Mount Karakuni",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.670972,
+          35.868472
+        ]
+      },
+      "properties": {
+        "feet": 8533,
+        "meters": 2601,
+        "latitude": 35.868472,
+        "longitude": 138.670972,
+        "name": "Mount Kitaokusenjō",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           138.320139,
           36.087639
         ]
@@ -8199,6 +10605,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          144.009028,
+          43.386528
+        ]
+      },
+      "properties": {
+        "feet": 4918,
+        "meters": 1499,
+        "latitude": 43.386528,
+        "longitude": 144.009028,
+        "name": "Mount Meakan",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.470417,
           42.904306
         ]
@@ -8214,6 +10643,52 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.394583,
+          34.724583
+        ]
+      },
+      "properties": {
+        "feet": 2507,
+        "meters": 764,
+        "latitude": 34.724583,
+        "longitude": 139.394583,
+        "name": "Mount Mihara",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.805694,
+          34.514861
+        ]
+      },
+      "properties": {
+        "feet": 459,
+        "meters": 140,
+        "latitude": 34.514861,
+        "longitude": 135.805694,
+        "name": "Mount Miminashi",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -8260,6 +10735,29 @@
         ],
         "continent": "Asia",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.690417,
+          36.845972
+        ]
+      },
+      "properties": {
+        "feet": 7037,
+        "meters": 2145,
+        "latitude": 36.845972,
+        "longitude": 138.690417,
+        "name": "Mount Naeba",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -8383,6 +10881,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.536806,
+          36.811528
+        ]
+      },
+      "properties": {
+        "feet": 8146,
+        "meters": 2483,
+        "latitude": 36.811528,
+        "longitude": 139.536806,
+        "name": "Mount Nyohō",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.164861,
+          43.454028
+        ]
+      },
+      "properties": {
+        "feet": 4495,
+        "meters": 1370,
+        "latitude": 43.454028,
+        "longitude": 144.164861,
+        "name": "Mount Oakan",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           124.183472,
           24.427361
         ]
@@ -8475,6 +11019,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          145.122083,
+          44.075694
+        ]
+      },
+      "properties": {
+        "feet": 5446,
+        "meters": 1660,
+        "latitude": 44.075694,
+        "longitude": 145.122083,
+        "name": "Mount Rausu",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           141.015694,
           45.372606
         ]
@@ -8508,6 +11075,29 @@
         "latitude": 45.180178,
         "longitude": 141.241506,
         "name": "Mount Rishiri",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.26375,
+          34.777917
+        ]
+      },
+      "properties": {
+        "feet": 3054,
+        "meters": 931,
+        "latitude": 34.777917,
+        "longitude": 135.26375,
+        "name": "Mount Rokkō",
         "countries": [
           "Japan"
         ],
@@ -8590,6 +11180,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.377361,
+          42.690417
+        ]
+      },
+      "properties": {
+        "feet": 3415,
+        "meters": 1041,
+        "latitude": 42.690417,
+        "longitude": 141.377361,
+        "name": "Mount Tarumae",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           134.094583,
           33.854583
         ]
@@ -8600,6 +11213,29 @@
         "latitude": 33.854583,
         "longitude": 134.094583,
         "name": "Mount Tsurugi",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.298555,
+          32.761481
+        ]
+      },
+      "properties": {
+        "feet": 4875,
+        "meters": 1486,
+        "latitude": 32.761481,
+        "longitude": 130.298555,
+        "name": "Mount Unzen",
         "countries": [
           "Japan"
         ],
@@ -8636,6 +11272,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          137.817083,
+          35.719028
+        ]
+      },
+      "properties": {
+        "feet": 9396,
+        "meters": 2864,
+        "latitude": 35.719028,
+        "longitude": 137.817083,
+        "name": "Mount Utsugi",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           133.02125,
           34.239028
         ]
@@ -8651,6 +11310,29 @@
         ],
         "continent": "Asia",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.544849,
+          36.468989
+        ]
+      },
+      "properties": {
+        "feet": 9600,
+        "meters": 2926,
+        "latitude": 36.468989,
+        "longitude": 137.544849,
+        "name": "Mount Yakushi",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -8705,6 +11387,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          135.877994,
+          34.350261
+        ]
+      },
+      "properties": {
+        "feet": 2224,
+        "meters": 678,
+        "latitude": 34.350261,
+        "longitude": 135.877994,
+        "name": "Mount Yoshino",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.802639,
           42.828472
         ]
@@ -8738,6 +11443,29 @@
         "latitude": 34.234726,
         "longitude": 134.814049,
         "name": "Mount Yuzuruha",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.439806,
+          38.143639
+        ]
+      },
+      "properties": {
+        "feet": 6040,
+        "meters": 1841,
+        "latitude": 38.143639,
+        "longitude": 140.439806,
+        "name": "Mount Zaō",
         "countries": [
           "Japan"
         ],
@@ -9216,6 +11944,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.097233,
+          43.090569
+        ]
+      },
+      "properties": {
+        "feet": 13156,
+        "meters": 4010,
+        "latitude": 43.090569,
+        "longitude": 77.097233,
+        "name": "Abay mountain",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.120264,
           43.08615
         ]
@@ -9226,6 +11977,29 @@
         "latitude": 43.08615,
         "longitude": 77.120264,
         "name": "Almaty peak",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.173006,
+          42.284439
+        ]
+      },
+      "properties": {
+        "feet": 19163,
+        "meters": 5841,
+        "latitude": 42.284439,
+        "longitude": 80.173006,
+        "name": "Bayankol",
         "countries": [
           "Kazakhstan"
         ],
@@ -9253,6 +12027,29 @@
           "Mongolia Ranges",
           "Altai"
         ],
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5416,
+          43.110289
+        ]
+      },
+      "properties": {
+        "feet": 14298,
+        "meters": 4358,
+        "latitude": 43.110289,
+        "longitude": 77.5416,
+        "name": "Kassin peak",
         "countries": [
           "Kazakhstan"
         ],
@@ -9294,6 +12091,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.114253,
+          43.074967
+        ]
+      },
+      "properties": {
+        "feet": 13747,
+        "meters": 4190,
+        "latitude": 43.074967,
+        "longitude": 77.114253,
+        "name": "Manshuk Mametova peak",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           80.287519,
           42.256464
         ]
@@ -9310,6 +12130,29 @@
         "countries": [
           "Kazakhstan",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.207989,
+          42.282605
+        ]
+      },
+      "properties": {
+        "feet": 18901,
+        "meters": 5761,
+        "latitude": 42.282605,
+        "longitude": 80.207989,
+        "name": "Qazaqstan peak",
+        "countries": [
+          "Kazakhstan"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -9369,6 +12212,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.2503,
+          42.218668
+        ]
+      },
+      "properties": {
+        "feet": 21775,
+        "meters": 6637,
+        "latitude": 42.218668,
+        "longitude": 80.2503,
+        "name": "Shatior",
+        "countries": [
+          "Kazakhstan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.233747,
+          43.075761
+        ]
+      },
+      "properties": {
+        "feet": 14590,
+        "meters": 4447,
+        "latitude": 43.075761,
+        "longitude": 77.233747,
+        "name": "Suleiman Stalsky peak",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.340139,
           43.11875
         ]
@@ -9384,6 +12274,52 @@
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.546964,
+          43.112483
+        ]
+      },
+      "properties": {
+        "feet": 14291,
+        "meters": 4356,
+        "latitude": 43.112483,
+        "longitude": 77.546964,
+        "name": "Turgenev peak",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.933714,
+          43.055156
+        ]
+      },
+      "properties": {
+        "feet": 12073,
+        "meters": 3680,
+        "latitude": 43.055156,
+        "longitude": 76.933714,
+        "name": "Ulqen Almaty peak",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -9436,6 +12372,29 @@
         "countries": [
           "Korea, North",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.003194,
+          35.620417
+        ]
+      },
+      "properties": {
+        "feet": 4072,
+        "meters": 1241,
+        "latitude": 35.620417,
+        "longitude": 129.003194,
+        "name": "Gajisan",
+        "countries": [
+          "Korea, South"
         ],
         "continent": "Asia",
         "marker-size": "medium",
@@ -9757,6 +12716,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.8851,
+          42.03454
+        ]
+      },
+      "properties": {
+        "feet": 19925,
+        "meters": 6073,
+        "latitude": 42.03454,
+        "longitude": 79.8851,
+        "name": "Pik Erkindik",
+        "countries": [
+          "Kyrgyzstan",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.884038,
           39.458349
         ]
@@ -9772,6 +12755,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.22001,
+          39.565453
+        ]
+      },
+      "properties": {
+        "feet": 18074,
+        "meters": 5509,
+        "latitude": 39.565453,
+        "longitude": 70.22001,
+        "name": "Pik Piramidalnyj",
+        "countries": [
+          "Kyrgyzstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -9919,6 +12925,52 @@
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.839863,
+          39.412119
+        ]
+      },
+      "properties": {
+        "feet": 16831,
+        "meters": 5130,
+        "latitude": 39.412119,
+        "longitude": 72.839863,
+        "name": "Yuhin Peak",
+        "countries": [
+          "Kyrgyzstan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.151528,
+          18.980694
+        ]
+      },
+      "properties": {
+        "feet": 9249,
+        "meters": 2819,
+        "latitude": 18.980694,
+        "longitude": 103.151528,
+        "name": "Phou Bia",
+        "countries": [
+          "Laos"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -10427,6 +13479,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          101.573031,
+          5.228289
+        ]
+      },
+      "properties": {
+        "feet": 7001,
+        "meters": 2134,
+        "latitude": 5.228289,
+        "longitude": 101.573031,
+        "name": "Mount Chamah",
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           116.558194,
           6.074861
         ]
@@ -10441,6 +13516,29 @@
           "Malay Archipelago",
           "Borneo"
         ],
+        "countries": [
+          "Malaysia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.899861,
+          3.266531
+        ]
+      },
+      "properties": {
+        "feet": 4898,
+        "meters": 1493,
+        "latitude": 3.266531,
+        "longitude": 101.899861,
+        "name": "Mount Nuang",
         "countries": [
           "Malaysia"
         ],
@@ -11053,6 +14151,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          98.151452,
+          27.14467
+        ]
+      },
+      "properties": {
+        "feet": 11998,
+        "meters": 3657,
+        "latitude": 27.14467,
+        "longitude": 98.151452,
+        "name": "Hkaru Bum",
+        "countries": [
+          "Myanmar"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           93.76125,
           23.317639
         ]
@@ -11408,6 +14529,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          84.083417,
+          28.536807
+        ]
+      },
+      "properties": {
+        "feet": 24688,
+        "meters": 7525,
+        "latitude": 28.536807,
+        "longitude": 84.083417,
+        "name": "Annapurna IV",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           83.805857,
           28.518629
         ]
@@ -11476,6 +14620,29 @@
           "Himalaya",
           "Western Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.941528,
+          28.60125
+        ]
+      },
+      "properties": {
+        "feet": 23425,
+        "meters": 7140,
+        "latitude": 28.60125,
+        "longitude": 83.941528,
+        "name": "Asapurna",
         "countries": [
           "Nepal"
         ],
@@ -11566,6 +14733,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          85.186224,
+          28.276904
+        ]
+      },
+      "properties": {
+        "feet": 19344,
+        "meters": 5896,
+        "latitude": 28.276904,
+        "longitude": 85.186224,
+        "name": "Bhrānge",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           81.018941,
           29.957627
         ]
@@ -11626,6 +14816,53 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.415523,
+          27.90815
+        ]
+      },
+      "properties": {
+        "feet": 20528,
+        "meters": 6257,
+        "latitude": 27.90815,
+        "longitude": 86.415523,
+        "name": "Chekigo",
+        "countries": [
+          "Nepal",
+          "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.159714,
+          28.873921
+        ]
+      },
+      "properties": {
+        "feet": 21624,
+        "meters": 6591,
+        "latitude": 28.873921,
+        "longitude": 84.159714,
+        "name": "Chhiv Himal",
         "countries": [
           "Nepal"
         ],
@@ -11893,6 +15130,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          85.778472,
+          28.175694
+        ]
+      },
+      "properties": {
+        "feet": 22854,
+        "meters": 6966,
+        "latitude": 28.175694,
+        "longitude": 85.778472,
+        "name": "Dorje Lhakpa",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.100381,
+          27.826232
+        ]
+      },
+      "properties": {
+        "feet": 22575,
+        "meters": 6881,
+        "latitude": 27.826232,
+        "longitude": 88.100381,
+        "name": "Drohmo",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.126963,
           28.391551
         ]
@@ -11935,6 +15218,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.67849,
+          28.169846
+        ]
+      },
+      "properties": {
+        "feet": 20955,
+        "meters": 6387,
+        "latitude": 28.169846,
+        "longitude": 85.67849,
+        "name": "Gangchempo",
         "countries": [
           "Nepal"
         ],
@@ -12014,6 +15320,29 @@
         "countries": [
           "Nepal",
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.366282,
+          28.734148
+        ]
+      },
+      "properties": {
+        "feet": 23091,
+        "meters": 7038,
+        "latitude": 28.734148,
+        "longitude": 84.366282,
+        "name": "Gyaji Kang",
+        "countries": [
+          "Nepal"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -12186,6 +15515,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.300139,
+          28.658194
+        ]
+      },
+      "properties": {
+        "feet": 22904,
+        "meters": 6981,
+        "latitude": 28.658194,
+        "longitude": 84.300139,
+        "name": "Kang Guru",
         "countries": [
           "Nepal"
         ],
@@ -12449,6 +15801,29 @@
         "latitude": 27.757697,
         "longitude": 86.595532,
         "name": "Khatang",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.919028,
+          28.777917
+        ]
+      },
+      "properties": {
+        "feet": 21273,
+        "meters": 6484,
+        "latitude": 28.777917,
+        "longitude": 83.919028,
+        "name": "Khatung Kang",
         "countries": [
           "Nepal"
         ],
@@ -13254,6 +16629,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          85.079306,
+          28.345416
+        ]
+      },
+      "properties": {
+        "feet": 23307,
+        "meters": 7104,
+        "latitude": 28.345416,
+        "longitude": 85.079306,
+        "name": "Pabil",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           84.482083,
           28.719028
         ]
@@ -13480,6 +16878,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          83.990713,
+          28.814607
+        ]
+      },
+      "properties": {
+        "feet": 20079,
+        "meters": 6120,
+        "latitude": 28.814607,
+        "longitude": 83.990713,
+        "name": "Purkung",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           83.145833,
           28.7475
         ]
@@ -13494,6 +16915,29 @@
           "Himalaya",
           "Central Nepal Himalaya"
         ],
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.01694,
+          28.800654
+        ]
+      },
+      "properties": {
+        "feet": 21211,
+        "meters": 6465,
+        "latitude": 28.800654,
+        "longitude": 84.01694,
+        "name": "Putrun Himal",
         "countries": [
           "Nepal"
         ],
@@ -13634,6 +17078,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          86.983597,
+          27.949439
+        ]
+      },
+      "properties": {
+        "feet": 24465,
+        "meters": 7457,
+        "latitude": 27.949439,
+        "longitude": 86.983597,
+        "name": "Shar Tse",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           83.9,
           28.583333
         ]
@@ -13671,6 +17138,52 @@
         "latitude": 27.875161,
         "longitude": 86.508752,
         "name": "Takargo",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.888013,
+          28.607013
+        ]
+      },
+      "properties": {
+        "feet": 23517,
+        "meters": 7168,
+        "latitude": 28.607013,
+        "longitude": 83.888013,
+        "name": "Tarke Kang",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.629383,
+          28.852846
+        ]
+      },
+      "properties": {
+        "feet": 20951,
+        "meters": 6386,
+        "latitude": 28.852846,
+        "longitude": 83.629383,
+        "name": "Tashi Kang",
         "countries": [
           "Nepal"
         ],
@@ -13920,6 +17433,29 @@
         "latitude": 28.745123,
         "longitude": 83.557859,
         "name": "Tukuche Peak",
+        "countries": [
+          "Nepal"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.800694,
+          28.57875
+        ]
+      },
+      "properties": {
+        "feet": 25089,
+        "meters": 7647,
+        "latitude": 28.57875,
+        "longitude": 83.800694,
+        "name": "Varaha Shikhar",
         "countries": [
           "Nepal"
         ],
@@ -14352,6 +17888,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          74.485978,
+          36.534305
+        ]
+      },
+      "properties": {
+        "feet": 24915,
+        "meters": 7594,
+        "latitude": 36.534305,
+        "longitude": 74.485978,
+        "name": "Batura IV",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           74.522581,
           36.510326
         ]
@@ -14452,6 +18011,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          74.633788,
+          35.955521
+        ]
+      },
+      "properties": {
+        "feet": 20154,
+        "meters": 6143,
+        "latitude": 35.955521,
+        "longitude": 74.633788,
+        "name": "Bilchar Dobani",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           76.565417,
           35.812917
         ]
@@ -14479,6 +18061,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          75.131966,
+          36.299596
+        ]
+      },
+      "properties": {
+        "feet": 23406,
+        "meters": 7134,
+        "latitude": 36.299596,
+        "longitude": 75.131966,
+        "name": "Bularung Sar",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.327083,
           36.154861
         ]
@@ -14489,6 +18094,29 @@
         "latitude": 36.154861,
         "longitude": 72.327083,
         "name": "Buni Zom",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.891455,
+          36.728202
+        ]
+      },
+      "properties": {
+        "feet": 21050,
+        "meters": 6416,
+        "latitude": 36.728202,
+        "longitude": 73.891455,
+        "name": "Chiantar Sar",
         "countries": [
           "Pakistan"
         ],
@@ -14575,6 +18203,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          76.088123,
+          35.728232
+        ]
+      },
+      "properties": {
+        "feet": 22208,
+        "meters": 6769,
+        "latitude": 35.728232,
+        "longitude": 76.088123,
+        "name": "Choricho",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           74.660172,
           36.120728
         ]
@@ -14585,6 +18236,29 @@
         "latitude": 36.120728,
         "longitude": 74.660172,
         "name": "Diran Peak",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.88125,
+          35.542361
+        ]
+      },
+      "properties": {
+        "feet": 19488,
+        "meters": 5940,
+        "latitude": 35.542361,
+        "longitude": 74.88125,
+        "name": "Dofana",
         "countries": [
           "Pakistan"
         ],
@@ -15062,6 +18736,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          74.318072,
+          36.624072
+        ]
+      },
+      "properties": {
+        "feet": 23432,
+        "meters": 7142,
+        "latitude": 36.624072,
+        "longitude": 74.318072,
+        "name": "Kampire Dior",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           75.440352,
           36.140185
         ]
@@ -15346,6 +19043,29 @@
           "Central Asia Ranges",
           "Karakoram"
         ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.190645,
+          36.202868
+        ]
+      },
+      "properties": {
+        "feet": 24114,
+        "meters": 7350,
+        "latitude": 36.202868,
+        "longitude": 75.190645,
+        "name": "Kunyang Chhish West",
         "countries": [
           "Pakistan"
         ],
@@ -15798,6 +19518,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          74.556057,
+          36.503659
+        ]
+      },
+      "properties": {
+        "feet": 24452,
+        "meters": 7453,
+        "latitude": 36.503659,
+        "longitude": 74.556057,
+        "name": "Muchu Chhish",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           76.3608,
           35.8283
         ]
@@ -15839,6 +19582,29 @@
           "Himalaya",
           "Punjab Himalaya"
         ],
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.358555,
+          36.638043
+        ]
+      },
+      "properties": {
+        "feet": 23018,
+        "meters": 7016,
+        "latitude": 36.638043,
+        "longitude": 74.358555,
+        "name": "Pamri Sar",
         "countries": [
           "Pakistan"
         ],
@@ -16168,6 +19934,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          71.868583,
+          36.432694
+        ]
+      },
+      "properties": {
+        "feet": 23921,
+        "meters": 7291,
+        "latitude": 36.432694,
+        "longitude": 71.868583,
+        "name": "Shingeik Zom",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           76.442083,
           35.354028
         ]
@@ -16336,6 +20125,75 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.821394,
+          36.26625
+        ]
+      },
+      "properties": {
+        "feet": 24278,
+        "meters": 7400,
+        "latitude": 36.26625,
+        "longitude": 71.821394,
+        "name": "Terich Mir West III",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.814317,
+          36.270472
+        ]
+      },
+      "properties": {
+        "feet": 24075,
+        "meters": 7338,
+        "latitude": 36.270472,
+        "longitude": 71.814317,
+        "name": "Terich Mir West IV",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.282786,
+          35.781222
+        ]
+      },
+      "properties": {
+        "feet": 19849,
+        "meters": 6050,
+        "latitude": 35.781222,
+        "longitude": 72.282786,
+        "name": "Thalo Zom",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -16555,6 +20413,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.105139,
+          31.57875
+        ]
+      },
+      "properties": {
+        "feet": 3366,
+        "meters": 1026,
+        "latitude": 31.57875,
+        "longitude": 35.105139,
+        "name": "Mount Nabi Yunis",
+        "countries": [
+          "Palestine"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.420694,
           31.877639
         ]
@@ -16570,6 +20451,29 @@
         ],
         "continent": "Asia",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.285139,
+          31.978472
+        ]
+      },
+      "properties": {
+        "feet": 3333,
+        "meters": 1016,
+        "latitude": 31.978472,
+        "longitude": 35.285139,
+        "name": "Tall Asur",
+        "countries": [
+          "Palestine"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -17186,6 +21090,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          120.297417,
+          13.798283
+        ]
+      },
+      "properties": {
+        "feet": 2454,
+        "meters": 748,
+        "latitude": 13.798283,
+        "longitude": 120.297417,
+        "name": "Mount Benagongon",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           124.05625,
           12.76875
         ]
@@ -17315,6 +21242,29 @@
         "latitude": 9.199861,
         "longitude": 124.67625,
         "name": "Mount Hibok-Hibok",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.70375,
+          9.09625
+        ]
+      },
+      "properties": {
+        "feet": 6299,
+        "meters": 1920,
+        "latitude": 9.09625,
+        "longitude": 125.70375,
+        "name": "Mount Hilong-Hilong",
         "countries": [
           "Philippines"
         ],
@@ -17465,6 +21415,29 @@
         ],
         "continent": "Asia",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.196806,
+          14.132361
+        ]
+      },
+      "properties": {
+        "feet": 3576,
+        "meters": 1090,
+        "latitude": 14.132361,
+        "longitude": 121.196806,
+        "name": "Mount Makiling",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -18024,6 +21997,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          123.444306,
+          9.822639
+        ]
+      },
+      "properties": {
+        "feet": 3323,
+        "meters": 1013,
+        "latitude": 9.822639,
+        "longitude": 123.444306,
+        "name": "Osmeña Peak",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           120.644583,
           14.216561
         ]
@@ -18113,6 +22109,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.995417,
+          14.002361
+        ]
+      },
+      "properties": {
+        "feet": 1020,
+        "meters": 311,
+        "latitude": 14.002361,
+        "longitude": 120.995417,
+        "name": "Taal Volcano",
+        "countries": [
+          "Philippines"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -18712,6 +22731,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          160.269306,
+          54.595694
+        ]
+      },
+      "properties": {
+        "feet": 6089,
+        "meters": 1856,
+        "latitude": 54.595694,
+        "longitude": 160.269306,
+        "name": "Krasheninnikov",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           160.532361,
           54.752917
         ]
@@ -18758,6 +22800,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          90.119861,
+          50.279583
+        ]
+      },
+      "properties": {
+        "feet": 13025,
+        "meters": 3970,
+        "latitude": 50.279583,
+        "longitude": 90.119861,
+        "name": "Mongun-Taiga",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.142083,
+          50.851806
+        ]
+      },
+      "properties": {
+        "feet": 5279,
+        "meters": 1609,
+        "latitude": 50.851806,
+        "longitude": 143.142083,
+        "name": "Mount Lopatin",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           158.199028,
           52.448139
         ]
@@ -18781,6 +22869,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          134.199306,
+          43.695694
+        ]
+      },
+      "properties": {
+        "feet": 6083,
+        "meters": 1854,
+        "latitude": 43.695694,
+        "longitude": 134.199306,
+        "name": "Oblachnaya",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           157.338194,
           52.542639
         ]
@@ -18791,6 +22902,29 @@
         "latitude": 52.542639,
         "longitude": 157.338194,
         "name": "Opala",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.200694,
+          48.090139
+        ]
+      },
+      "properties": {
+        "feet": 4908,
+        "meters": 1496,
+        "latitude": 48.090139,
+        "longitude": 153.200694,
+        "name": "Sarychev Peak",
         "countries": [
           "Russia"
         ],
@@ -19146,6 +23280,98 @@
         "name": "Mount Si'on",
         "countries": [
           "Syria"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.078577,
+          23.232953
+        ]
+      },
+      "properties": {
+        "feet": 9961,
+        "meters": 3036,
+        "latitude": 23.232953,
+        "longitude": 121.078577,
+        "name": "Bulaksang Mountain",
+        "countries": [
+          "Taiwan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.174028,
+          23.484028
+        ]
+      },
+      "properties": {
+        "feet": 11296,
+        "meters": 3443,
+        "latitude": 23.484028,
+        "longitude": 121.174028,
+        "name": "Mashi Mountain",
+        "countries": [
+          "Taiwan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.200695,
+          23.982917
+        ]
+      },
+      "properties": {
+        "feet": 8583,
+        "meters": 2616,
+        "latitude": 23.982917,
+        "longitude": 121.200695,
+        "name": "Mount Mhebu",
+        "countries": [
+          "Taiwan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.676528,
+          22.857083
+        ]
+      },
+      "properties": {
+        "feet": 4678,
+        "meters": 1426,
+        "latitude": 22.857083,
+        "longitude": 120.676528,
+        "name": "Mount Weiliao",
+        "countries": [
+          "Taiwan"
         ],
         "continent": "Asia",
         "marker-size": "medium",
@@ -19617,6 +23843,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          72.417207,
+          38.625431
+        ]
+      },
+      "properties": {
+        "feet": 20594,
+        "meters": 6277,
+        "latitude": 38.625431,
+        "longitude": 72.417207,
+        "name": "Parrota",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.187875,
           37.888525
         ]
@@ -20032,6 +24281,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          72.381962,
+          38.567999
+        ]
+      },
+      "properties": {
+        "feet": 22064,
+        "meters": 6725,
+        "latitude": 38.567999,
+        "longitude": 72.381962,
+        "name": "Pik Fikkera",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           72.071698,
           38.810991
         ]
@@ -20425,6 +24697,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          72.498798,
+          37.113328
+        ]
+      },
+      "properties": {
+        "feet": 21539,
+        "meters": 6565,
+        "latitude": 37.113328,
+        "longitude": 72.498798,
+        "name": "Pik Tajikistan",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           71.08375,
           39.449583
         ]
@@ -20459,6 +24754,29 @@
         "latitude": 39.235541,
         "longitude": 71.910234,
         "name": "Sat Peak",
+        "countries": [
+          "Tajikistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.403032,
+          38.629817
+        ]
+      },
+      "properties": {
+        "feet": 20531,
+        "meters": 6258,
+        "latitude": 38.629817,
+        "longitude": 72.403032,
+        "name": "Tartu Ülikool 350",
         "countries": [
           "Tajikistan"
         ],
@@ -20545,6 +24863,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          99.141426,
+          20.076112
+        ]
+      },
+      "properties": {
+        "feet": 7497,
+        "meters": 2285,
+        "latitude": 20.076112,
+        "longitude": 99.141426,
+        "name": "Doi Pha Hom Pok",
+        "countries": [
+          "Thailand"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           99.729306,
           8.494306
         ]
@@ -20560,6 +24901,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.316694,
+          7.881664
+        ]
+      },
+      "properties": {
+        "feet": 1736,
+        "meters": 529,
+        "latitude": 7.881664,
+        "longitude": 98.316694,
+        "name": "Khao Mai Thao Sip Song",
+        "countries": [
+          "Thailand"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -21209,6 +25573,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.455257,
+          38.567119
+        ]
+      },
+      "properties": {
+        "feet": 4964,
+        "meters": 1513,
+        "latitude": 38.567119,
+        "longitude": 27.455257,
+        "name": "Mount Sipylus",
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           41.302672,
           39.832928
         ]
@@ -21272,6 +25659,29 @@
           "Anatolia",
           "Southeast Anatolia"
         ],
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.44205,
+          36.536686
+        ]
+      },
+      "properties": {
+        "feet": 7762,
+        "meters": 2366,
+        "latitude": 36.536686,
+        "longitude": 30.44205,
+        "name": "Tahtalı Dağı",
         "countries": [
           "Turkey"
         ],
@@ -21465,6 +25875,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          56.152056,
+          25.944056
+        ]
+      },
+      "properties": {
+        "feet": 5548,
+        "meters": 1691,
+        "latitude": 25.944056,
+        "longitude": 56.152056,
+        "name": "Jabal ar Rahrah",
+        "countries": [
+          "United Arab Emirates"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           56.182142,
           26.019134
         ]
@@ -21477,6 +25910,30 @@
         "name": "Jabal Hadaba",
         "countries": [
           "United Arab Emirates"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.78211,
+          24.05671
+        ]
+      },
+      "properties": {
+        "feet": 3635,
+        "meters": 1108,
+        "latitude": 24.05671,
+        "longitude": 55.78211,
+        "name": "Jabal Hafit",
+        "countries": [
+          "United Arab Emirates",
+          "Oman"
         ],
         "continent": "Asia",
         "marker-size": "medium",
@@ -21545,6 +26002,29 @@
         "latitude": 25.926528,
         "longitude": 56.117083,
         "name": "Jabal Raḩabah",
+        "countries": [
+          "United Arab Emirates"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.128722,
+          25.649
+        ]
+      },
+      "properties": {
+        "feet": 5010,
+        "meters": 1527,
+        "latitude": 25.649,
+        "longitude": 56.128722,
+        "name": "Jabal Yibir",
         "countries": [
           "United Arab Emirates"
         ],

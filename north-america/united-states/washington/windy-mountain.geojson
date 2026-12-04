@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.166639,
+      47.730494
+    ]
+  },
+  "properties": {
+    "feet": 5387,
+    "meters": 1642,
+    "latitude": 47.730494,
+    "longitude": -121.166639,
+    "name": "Windy Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

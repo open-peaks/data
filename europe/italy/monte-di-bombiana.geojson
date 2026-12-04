@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.978339,
+      44.219939
+    ]
+  },
+  "properties": {
+    "feet": 2897,
+    "meters": 883,
+    "latitude": 44.219939,
+    "longitude": 10.978339,
+    "name": "Monte di Bombiana",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

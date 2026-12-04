@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.4091,
+      42.831483
+    ]
+  },
+  "properties": {
+    "feet": 1381,
+    "meters": 421,
+    "latitude": 42.831483,
+    "longitude": 10.4091,
+    "name": "Monte Serra",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -56,6 +56,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.588472,
+          -41.882083
+        ]
+      },
+      "properties": {
+        "feet": 3970,
+        "meters": 1210,
+        "latitude": -41.882083,
+        "longitude": -72.588472,
+        "name": "Apagado",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.468472,
           -21.220694
         ]
@@ -211,6 +234,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.107259,
+          -49.266921
+        ]
+      },
+      "properties": {
+        "feet": 8087,
+        "meters": 2465,
+        "latitude": -49.266921,
+        "longitude": -73.107259,
+        "name": "Cerro Domo Blanco",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.012639,
+          -32.976528
+        ]
+      },
+      "properties": {
+        "feet": 7290,
+        "meters": 2222,
+        "latitude": -32.976528,
+        "longitude": -71.012639,
+        "name": "Cerro El Roble",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.120694,
+          -32.954028
+        ]
+      },
+      "properties": {
+        "feet": 6168,
+        "meters": 1880,
+        "latitude": -32.954028,
+        "longitude": -71.120694,
+        "name": "Cerro La Campana",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.169861,
           -45.105139
         ]
@@ -280,6 +373,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.404306,
+          -24.627083
+        ]
+      },
+      "properties": {
+        "feet": 8645,
+        "meters": 2635,
+        "latitude": -24.627083,
+        "longitude": -70.404306,
+        "name": "Cerro Paranal",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -69.8667,
           -33.5333
         ]
@@ -299,6 +415,30 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.133158,
+          -49.266618
+        ]
+      },
+      "properties": {
+        "feet": 7946,
+        "meters": 2422,
+        "latitude": -49.266618,
+        "longitude": -73.133158,
+        "name": "Cerro Rincón",
+        "countries": [
+          "Chile",
+          "Argentina"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1032,6 +1172,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.495972,
+          -41.104306
+        ]
+      },
+      "properties": {
+        "feet": 8701,
+        "meters": 2652,
+        "latitude": -41.104306,
+        "longitude": -72.495972,
+        "name": "Osorno",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.9667,
           -50.9833
         ]
@@ -1229,6 +1392,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.415417,
+          -37.465417
+        ]
+      },
+      "properties": {
+        "feet": 11762,
+        "meters": 3585,
+        "latitude": -37.465417,
+        "longitude": -71.415417,
+        "name": "Sierra Velluda",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1466,6 +1652,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.399306,
+          -41.759028
+        ]
+      },
+      "properties": {
+        "feet": 7175,
+        "meters": 2187,
+        "latitude": -41.759028,
+        "longitude": -72.399306,
+        "name": "Yate",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.503011,
+      36.736191
+    ]
+  },
+  "properties": {
+    "feet": 12169,
+    "meters": 3709,
+    "latitude": 36.736191,
+    "longitude": -118.503011,
+    "name": "Cross Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

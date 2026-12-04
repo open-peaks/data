@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.87175,
+      45.455394
+    ]
+  },
+  "properties": {
+    "feet": 764,
+    "meters": 233,
+    "latitude": 45.455394,
+    "longitude": -122.87175,
+    "name": "Cooper Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

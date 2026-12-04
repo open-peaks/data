@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -67.180839,
+      -22.813944
+    ]
+  },
+  "properties": {
+    "feet": 18396,
+    "meters": 5607,
+    "latitude": -22.813944,
+    "longitude": -67.180839,
+    "name": "Zapaleri",
+    "countries": [
+      "Argentina",
+      "Chile",
+      "Bolivia"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

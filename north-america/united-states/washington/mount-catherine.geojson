@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.426522,
+      47.372437
+    ]
+  },
+  "properties": {
+    "feet": 5052,
+    "meters": 1540,
+    "latitude": 47.372437,
+    "longitude": -121.426522,
+    "name": "Mount Catherine",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

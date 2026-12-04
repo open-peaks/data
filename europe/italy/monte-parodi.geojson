@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.77795,
+      44.109583
+    ]
+  },
+  "properties": {
+    "feet": 2208,
+    "meters": 673,
+    "latitude": 44.109583,
+    "longitude": 9.77795,
+    "name": "Monte Parodi",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

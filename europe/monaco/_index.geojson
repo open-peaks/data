@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.402839,
+          43.732741
+        ]
+      },
+      "properties": {
+        "feet": 1886,
+        "meters": 575,
+        "latitude": 43.732741,
+        "longitude": 7.402839,
+        "name": "Tête de Chien",
+        "countries": [
+          "Monaco",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

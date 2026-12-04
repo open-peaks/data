@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.022112,
+      45.687263
+    ]
+  },
+  "properties": {
+    "feet": 4498,
+    "meters": 1371,
+    "latitude": 45.687263,
+    "longitude": 6.022112,
+    "name": "Le Molard",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

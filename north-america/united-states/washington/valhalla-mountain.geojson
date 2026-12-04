@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.140417,
+      47.789583
+    ]
+  },
+  "properties": {
+    "feet": 5203,
+    "meters": 1586,
+    "latitude": 47.789583,
+    "longitude": -121.140417,
+    "name": "Valhalla Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

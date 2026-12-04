@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.322119,
+      33.631549
+    ]
+  },
+  "properties": {
+    "feet": 1444,
+    "meters": 440,
+    "latitude": 33.631549,
+    "longitude": -117.322119,
+    "name": "Rome Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

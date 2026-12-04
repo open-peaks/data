@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.495511,
+      44.574621
+    ]
+  },
+  "properties": {
+    "feet": 10443,
+    "meters": 3183,
+    "latitude": 44.574621,
+    "longitude": -114.495511,
+    "name": "White Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Idaho"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

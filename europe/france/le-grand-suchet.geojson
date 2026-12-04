@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.955141,
+      45.790461
+    ]
+  },
+  "properties": {
+    "feet": 4039,
+    "meters": 1231,
+    "latitude": 45.790461,
+    "longitude": 2.955141,
+    "name": "Le Grand Suchet",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

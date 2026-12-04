@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.926061,
+      44.052339
+    ]
+  },
+  "properties": {
+    "feet": 3625,
+    "meters": 1105,
+    "latitude": 44.052339,
+    "longitude": -72.926061,
+    "name": "Mount Grant",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Vermont"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

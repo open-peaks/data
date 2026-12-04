@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -75.893533,
+      41.179556
+    ]
+  },
+  "properties": {
+    "feet": 1870,
+    "meters": 570,
+    "latitude": 41.179556,
+    "longitude": -75.893533,
+    "name": "Haystack Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Pennsylvania"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

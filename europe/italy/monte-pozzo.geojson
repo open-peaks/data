@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.567739,
+      43.846972
+    ]
+  },
+  "properties": {
+    "feet": 1870,
+    "meters": 570,
+    "latitude": 43.846972,
+    "longitude": 7.567739,
+    "name": "Monte Pozzo",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

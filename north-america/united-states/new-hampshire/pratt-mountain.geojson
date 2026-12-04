@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.919583,
+      42.732639
+    ]
+  },
+  "properties": {
+    "feet": 1818,
+    "meters": 554,
+    "latitude": 42.732639,
+    "longitude": -71.919583,
+    "name": "Pratt Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

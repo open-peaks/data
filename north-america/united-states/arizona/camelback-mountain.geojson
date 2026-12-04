@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.961674,
+      33.514349
+    ]
+  },
+  "properties": {
+    "feet": 2707,
+    "meters": 825,
+    "latitude": 33.514349,
+    "longitude": -111.961674,
+    "name": "Camelback Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

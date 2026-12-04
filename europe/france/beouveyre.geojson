@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.364284,
+      43.223123
+    ]
+  },
+  "properties": {
+    "feet": 1201,
+    "meters": 366,
+    "latitude": 43.223123,
+    "longitude": 5.364284,
+    "name": "Béouveyre",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

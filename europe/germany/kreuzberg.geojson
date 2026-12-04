@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.980239,
+      50.368572
+    ]
+  },
+  "properties": {
+    "feet": 3045,
+    "meters": 928,
+    "latitude": 50.368572,
+    "longitude": 9.980239,
+    "name": "Kreuzberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

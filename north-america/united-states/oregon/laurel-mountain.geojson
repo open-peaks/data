@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.570639,
+      44.923917
+    ]
+  },
+  "properties": {
+    "feet": 3593,
+    "meters": 1095,
+    "latitude": 44.923917,
+    "longitude": -123.570639,
+    "name": "Laurel Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

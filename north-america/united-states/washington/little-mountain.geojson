@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.150271,
+      46.471354
+    ]
+  },
+  "properties": {
+    "feet": 1581,
+    "meters": 482,
+    "latitude": 46.471354,
+    "longitude": -123.150271,
+    "name": "Little Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.001528,
+      45.344306
+    ]
+  },
+  "properties": {
+    "feet": 3192,
+    "meters": 973,
+    "latitude": 45.344306,
+    "longitude": -71.001528,
+    "name": "Saddle Hill",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

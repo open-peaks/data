@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.373248,
+      44.780499
+    ]
+  },
+  "properties": {
+    "feet": 1516,
+    "meters": 462,
+    "latitude": 44.780499,
+    "longitude": 7.373248,
+    "name": "Rocca di Cavour",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

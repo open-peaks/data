@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.217422,
+      42.268739
+    ]
+  },
+  "properties": {
+    "feet": 1450,
+    "meters": 442,
+    "latitude": 42.268739,
+    "longitude": 3.217422,
+    "name": "Puig Rodó",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

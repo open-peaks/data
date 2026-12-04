@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.343194,
+      37.783472
+    ]
+  },
+  "properties": {
+    "feet": 13566,
+    "meters": 4135,
+    "latitude": 37.783472,
+    "longitude": -118.343194,
+    "name": "Mount Dubois",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.86576,
+      45.893321
+    ]
+  },
+  "properties": {
+    "feet": 3468,
+    "meters": 1057,
+    "latitude": 45.893321,
+    "longitude": 5.86576,
+    "name": "Montagne du Gros Foug",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

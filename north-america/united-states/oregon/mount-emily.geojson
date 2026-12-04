@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.091972,
+      45.437761
+    ]
+  },
+  "properties": {
+    "feet": 6115,
+    "meters": 1864,
+    "latitude": 45.437761,
+    "longitude": -118.091972,
+    "name": "Mount Emily",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

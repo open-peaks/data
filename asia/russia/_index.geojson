@@ -455,6 +455,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          160.269306,
+          54.595694
+        ]
+      },
+      "properties": {
+        "feet": 6089,
+        "meters": 1856,
+        "latitude": 54.595694,
+        "longitude": 160.269306,
+        "name": "Krasheninnikov",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           160.532361,
           54.752917
         ]
@@ -501,6 +524,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          90.119861,
+          50.279583
+        ]
+      },
+      "properties": {
+        "feet": 13025,
+        "meters": 3970,
+        "latitude": 50.279583,
+        "longitude": 90.119861,
+        "name": "Mongun-Taiga",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.142083,
+          50.851806
+        ]
+      },
+      "properties": {
+        "feet": 5279,
+        "meters": 1609,
+        "latitude": 50.851806,
+        "longitude": 143.142083,
+        "name": "Mount Lopatin",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           158.199028,
           52.448139
         ]
@@ -524,6 +593,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          134.199306,
+          43.695694
+        ]
+      },
+      "properties": {
+        "feet": 6083,
+        "meters": 1854,
+        "latitude": 43.695694,
+        "longitude": 134.199306,
+        "name": "Oblachnaya",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           157.338194,
           52.542639
         ]
@@ -534,6 +626,29 @@
         "latitude": 52.542639,
         "longitude": 157.338194,
         "name": "Opala",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.200694,
+          48.090139
+        ]
+      },
+      "properties": {
+        "feet": 4908,
+        "meters": 1496,
+        "latitude": 48.090139,
+        "longitude": 153.200694,
+        "name": "Sarychev Peak",
         "countries": [
           "Russia"
         ],

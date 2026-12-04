@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.935972,
+      33.428314
+    ]
+  },
+  "properties": {
+    "feet": 1398,
+    "meters": 426,
+    "latitude": 33.428314,
+    "longitude": -111.935972,
+    "name": "Tempe Butte",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

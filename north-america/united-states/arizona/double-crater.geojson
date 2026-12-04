@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.448917,
+      35.345183
+    ]
+  },
+  "properties": {
+    "feet": 8005,
+    "meters": 2440,
+    "latitude": 35.345183,
+    "longitude": -111.448917,
+    "name": "Double Crater",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

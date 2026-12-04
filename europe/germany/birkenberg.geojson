@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.403239,
+      51.462383
+    ]
+  },
+  "properties": {
+    "feet": 1749,
+    "meters": 533,
+    "latitude": 51.462383,
+    "longitude": 10.403239,
+    "name": "Birkenberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

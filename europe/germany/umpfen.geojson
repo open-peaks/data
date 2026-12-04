@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.163206,
+      50.644817
+    ]
+  },
+  "properties": {
+    "feet": 2300,
+    "meters": 701,
+    "latitude": 50.644817,
+    "longitude": 10.163206,
+    "name": "Umpfen",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

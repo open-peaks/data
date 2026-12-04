@@ -66,6 +66,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.74875,
+          40.049583
+        ]
+      },
+      "properties": {
+        "feet": 2316,
+        "meters": 706,
+        "latitude": 40.049583,
+        "longitude": -77.74875,
+        "name": "Clarks Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.9803,
           40.6456
         ]
@@ -85,6 +111,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.893533,
+          41.179556
+        ]
+      },
+      "properties": {
+        "feet": 1870,
+        "meters": 570,
+        "latitude": 41.179556,
+        "longitude": -75.893533,
+        "name": "Haystack Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
         ],
         "continent": "North America",
         "marker-size": "small",
@@ -145,6 +197,188 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.129028,
+          40.959583
+        ]
+      },
+      "properties": {
+        "feet": 1460,
+        "meters": 445,
+        "latitude": 40.959583,
+        "longitude": -75.129028,
+        "name": "Mount Minsi",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.716039,
+          41.809661
+        ]
+      },
+      "properties": {
+        "feet": 2260,
+        "meters": 689,
+        "latitude": 41.809661,
+        "longitude": -76.716039,
+        "name": "Mount Pisgah",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.560422,
+          41.715099
+        ]
+      },
+      "properties": {
+        "feet": 2694,
+        "meters": 821,
+        "latitude": 41.715099,
+        "longitude": -75.560422,
+        "name": "North Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.554306,
+          41.319583
+        ]
+      },
+      "properties": {
+        "feet": 2585,
+        "meters": 788,
+        "latitude": 41.319583,
+        "longitude": -76.554306,
+        "name": "North Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.309492,
+          41.308492
+        ]
+      },
+      "properties": {
+        "feet": 2448,
+        "meters": 746,
+        "latitude": 41.308492,
+        "longitude": -76.309492,
+        "name": "Red Rock Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.91515,
+          40.61155
+        ]
+      },
+      "properties": {
+        "feet": 1634,
+        "meters": 498,
+        "latitude": 40.61155,
+        "longitude": -75.91515,
+        "name": "The Pinnacle",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.68125,
+          39.845972
+        ]
+      },
+      "properties": {
+        "feet": 2789,
+        "meters": 850,
+        "latitude": 39.845972,
+        "longitude": -78.68125,
+        "name": "Wills Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Pennsylvania"
         ],
         "continent": "North America",
         "marker-size": "medium",

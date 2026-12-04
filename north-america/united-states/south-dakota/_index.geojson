@@ -36,6 +36,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -103.743861,
+          43.870139
+        ]
+      },
+      "properties": {
+        "feet": 7165,
+        "meters": 2184,
+        "latitude": 43.870139,
+        "longitude": -103.743861,
+        "name": "Bear Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "South Dakota"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -103.533,
           43.8667
         ]
@@ -55,6 +81,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.481521,
+          43.744651
+        ]
+      },
+      "properties": {
+        "feet": 6010,
+        "meters": 1832,
+        "latitude": 43.744651,
+        "longitude": -103.481521,
+        "name": "Mount Coolidge",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "South Dakota"
         ],
         "continent": "North America",
         "marker-size": "medium",

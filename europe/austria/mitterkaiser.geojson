@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.348472,
+      47.565972
+    ]
+  },
+  "properties": {
+    "feet": 6585,
+    "meters": 2007,
+    "latitude": 47.565972,
+    "longitude": 12.348472,
+    "name": "Mitterkaiser",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

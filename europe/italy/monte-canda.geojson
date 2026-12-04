@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.353961,
+      44.174983
+    ]
+  },
+  "properties": {
+    "feet": 3799,
+    "meters": 1158,
+    "latitude": 44.174983,
+    "longitude": 11.353961,
+    "name": "Monte Canda",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

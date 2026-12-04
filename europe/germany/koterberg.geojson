@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.32425,
+      51.8555
+    ]
+  },
+  "properties": {
+    "feet": 1627,
+    "meters": 496,
+    "latitude": 51.8555,
+    "longitude": 9.32425,
+    "name": "Köterberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

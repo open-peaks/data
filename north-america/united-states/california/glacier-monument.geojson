@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.505511,
+      36.798411
+    ]
+  },
+  "properties": {
+    "feet": 11152,
+    "meters": 3399,
+    "latitude": 36.798411,
+    "longitude": -118.505511,
+    "name": "Glacier Monument",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

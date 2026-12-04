@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -113.977361,
+      40.795694
+    ]
+  },
+  "properties": {
+    "feet": 5988,
+    "meters": 1825,
+    "latitude": 40.795694,
+    "longitude": -113.977361,
+    "name": "Volcano Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Utah"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

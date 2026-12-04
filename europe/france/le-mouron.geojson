@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.154305,
+      44.678243
+    ]
+  },
+  "properties": {
+    "feet": 4820,
+    "meters": 1469,
+    "latitude": 44.678243,
+    "longitude": 6.154305,
+    "name": "Le Mouron",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

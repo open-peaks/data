@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.848761,
+      41.146761
+    ]
+  },
+  "properties": {
+    "feet": 1421,
+    "meters": 433,
+    "latitude": 41.146761,
+    "longitude": -74.848761,
+    "name": "Blue Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Jersey"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.270483,
+      47.446061
+    ]
+  },
+  "properties": {
+    "feet": 6686,
+    "meters": 2038,
+    "latitude": 47.446061,
+    "longitude": -121.270483,
+    "name": "Three Queens",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

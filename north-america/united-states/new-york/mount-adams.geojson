@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.025661,
+      44.086839
+    ]
+  },
+  "properties": {
+    "feet": 3520,
+    "meters": 1073,
+    "latitude": 44.086839,
+    "longitude": -74.025661,
+    "name": "Mount Adams",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}
