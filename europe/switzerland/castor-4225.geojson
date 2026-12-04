@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.793192,
+      45.920722
+    ]
+  },
+  "properties": {
+    "feet": 13862,
+    "meters": 4225,
+    "latitude": 45.920722,
+    "longitude": 7.793192,
+    "name": "Castor",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

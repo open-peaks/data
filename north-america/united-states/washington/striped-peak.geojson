@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.685139,
+      48.156917
+    ]
+  },
+  "properties": {
+    "feet": 1165,
+    "meters": 355,
+    "latitude": 48.156917,
+    "longitude": -123.685139,
+    "name": "Striped Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

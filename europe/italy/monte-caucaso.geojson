@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.225466,
+      44.456401
+    ]
+  },
+  "properties": {
+    "feet": 4085,
+    "meters": 1245,
+    "latitude": 44.456401,
+    "longitude": 9.225466,
+    "name": "Monte Caucaso",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

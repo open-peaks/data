@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.810916,
+      45.514276
+    ]
+  },
+  "properties": {
+    "feet": 4675,
+    "meters": 1425,
+    "latitude": 45.514276,
+    "longitude": 5.810916,
+    "name": "Mont Grelle",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.442694,
+      45.273916
+    ]
+  },
+  "properties": {
+    "feet": 8235,
+    "meters": 2510,
+    "latitude": 45.273916,
+    "longitude": 6.442694,
+    "name": "Pic du Génie",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

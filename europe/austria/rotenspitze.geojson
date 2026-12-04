@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.943983,
+      46.775394
+    ]
+  },
+  "properties": {
+    "feet": 11132,
+    "meters": 3393,
+    "latitude": 46.775394,
+    "longitude": 10.943983,
+    "name": "Rötenspitze",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

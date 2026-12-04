@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.683646,
+      49.009871
+    ]
+  },
+  "properties": {
+    "feet": 1680,
+    "meters": 512,
+    "latitude": 49.009871,
+    "longitude": 7.683646,
+    "name": "Wasserstein",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

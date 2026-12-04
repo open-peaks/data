@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -110.94725,
+      44.632106
+    ]
+  },
+  "properties": {
+    "feet": 8235,
+    "meters": 2510,
+    "latitude": 44.632106,
+    "longitude": -110.94725,
+    "name": "Mount Haynes",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

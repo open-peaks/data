@@ -138,6 +138,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          51.502917,
+          36.169306
+        ]
+      },
+      "properties": {
+        "feet": 14288,
+        "meters": 4355,
+        "latitude": 36.169306,
+        "longitude": 51.502917,
+        "name": "Azad Kuh",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           52.115021,
           35.785165
         ]
@@ -391,6 +414,29 @@
         "latitude": 29.511806,
         "longitude": 57.27125,
         "name": "Kūh-e Hezār",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.465694,
+          30.069875
+        ]
+      },
+      "properties": {
+        "feet": 13855,
+        "meters": 4223,
+        "latitude": 30.069875,
+        "longitude": 57.465694,
+        "name": "Kūh-e Palvār",
         "countries": [
           "Iran"
         ],

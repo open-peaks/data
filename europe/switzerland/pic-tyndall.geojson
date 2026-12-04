@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.656637,
+      45.976651
+    ]
+  },
+  "properties": {
+    "feet": 13914,
+    "meters": 4241,
+    "latitude": 45.976651,
+    "longitude": 7.656637,
+    "name": "Pic Tyndall",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

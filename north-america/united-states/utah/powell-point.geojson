@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.900799,
+      37.688356
+    ]
+  },
+  "properties": {
+    "feet": 10207,
+    "meters": 3111,
+    "latitude": 37.688356,
+    "longitude": -111.900799,
+    "name": "Powell Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Utah"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

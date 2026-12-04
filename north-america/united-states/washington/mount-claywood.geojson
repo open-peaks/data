@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.370317,
+      47.800789
+    ]
+  },
+  "properties": {
+    "feet": 6837,
+    "meters": 2084,
+    "latitude": 47.800789,
+    "longitude": -123.370317,
+    "name": "Mount Claywood",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

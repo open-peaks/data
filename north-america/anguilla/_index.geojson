@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.070139,
+          18.209028
+        ]
+      },
+      "properties": {
+        "feet": 213,
+        "meters": 65,
+        "latitude": 18.209028,
+        "longitude": -63.070139,
+        "name": "Crocus Hill",
+        "countries": [
+          "Anguilla",
+          "United Kingdom"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

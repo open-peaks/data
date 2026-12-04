@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.435939,
+      44.879571
+    ]
+  },
+  "properties": {
+    "feet": 4875,
+    "meters": 1486,
+    "latitude": 44.879571,
+    "longitude": 3.435939,
+    "name": "Truc de la Garde",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

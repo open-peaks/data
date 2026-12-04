@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.360972,
+      48.689583
+    ]
+  },
+  "properties": {
+    "feet": 2677,
+    "meters": 816,
+    "latitude": 48.689583,
+    "longitude": -122.360972,
+    "name": "Lookout Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

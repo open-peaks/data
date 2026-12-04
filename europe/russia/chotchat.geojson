@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.780332,
+      43.200549
+    ]
+  },
+  "properties": {
+    "feet": 12260,
+    "meters": 3737,
+    "latitude": 43.200549,
+    "longitude": 42.780332,
+    "name": "Chotchat",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

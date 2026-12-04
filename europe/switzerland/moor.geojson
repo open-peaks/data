@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.35865,
+      47.232838
+    ]
+  },
+  "properties": {
+    "feet": 7684,
+    "meters": 2342,
+    "latitude": 47.232838,
+    "longitude": 9.35865,
+    "name": "Moor",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

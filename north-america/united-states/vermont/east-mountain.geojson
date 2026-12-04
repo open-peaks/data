@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.771172,
+      44.665394
+    ]
+  },
+  "properties": {
+    "feet": 3438,
+    "meters": 1048,
+    "latitude": 44.665394,
+    "longitude": -71.771172,
+    "name": "East Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Vermont"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

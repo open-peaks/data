@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.468005,
+      44.971526
+    ]
+  },
+  "properties": {
+    "feet": 5000,
+    "meters": 1524,
+    "latitude": 44.971526,
+    "longitude": 5.468005,
+    "name": "Puy de Bois-en-Vercors",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

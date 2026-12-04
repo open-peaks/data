@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.640861,
+      34.256961
+    ]
+  },
+  "properties": {
+    "feet": 2313,
+    "meters": 705,
+    "latitude": 34.256961,
+    "longitude": -118.640861,
+    "name": "Chatsworth Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

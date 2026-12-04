@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.667083,
+      38.384028
+    ]
+  },
+  "properties": {
+    "feet": 11234,
+    "meters": 3424,
+    "latitude": 38.384028,
+    "longitude": -119.667083,
+    "name": "Stanislaus Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

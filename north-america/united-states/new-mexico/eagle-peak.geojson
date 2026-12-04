@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -108.576861,
+      33.677039
+    ]
+  },
+  "properties": {
+    "feet": 9800,
+    "meters": 2987,
+    "latitude": 33.677039,
+    "longitude": -108.576861,
+    "name": "Eagle Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

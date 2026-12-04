@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.148849,
+      45.369484
+    ]
+  },
+  "properties": {
+    "feet": 10673,
+    "meters": 3253,
+    "latitude": 45.369484,
+    "longitude": 7.148849,
+    "name": "Pointe du Grand Méan",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -109.61875,
+      45.127083
+    ]
+  },
+  "properties": {
+    "feet": 12356,
+    "meters": 3766,
+    "latitude": 45.127083,
+    "longitude": -109.61875,
+    "name": "Bowback Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

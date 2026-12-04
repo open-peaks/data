@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.525975,
+      49.068481
+    ]
+  },
+  "properties": {
+    "feet": 2260,
+    "meters": 689,
+    "latitude": 49.068481,
+    "longitude": 10.525975,
+    "name": "Hesselberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

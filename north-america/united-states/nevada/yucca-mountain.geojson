@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.485139,
+      36.940339
+    ]
+  },
+  "properties": {
+    "feet": 6706,
+    "meters": 2044,
+    "latitude": 36.940339,
+    "longitude": -116.485139,
+    "name": "Yucca Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Nevada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      86.983597,
+      27.949439
+    ]
+  },
+  "properties": {
+    "feet": 24465,
+    "meters": 7457,
+    "latitude": 27.949439,
+    "longitude": 86.983597,
+    "name": "Shar Tse",
+    "countries": [
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

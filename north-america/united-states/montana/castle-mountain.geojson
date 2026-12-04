@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -109.63125,
+      45.098472
+    ]
+  },
+  "properties": {
+    "feet": 12618,
+    "meters": 3846,
+    "latitude": 45.098472,
+    "longitude": -109.63125,
+    "name": "Castle Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

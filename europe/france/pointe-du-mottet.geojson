@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.414544,
+      45.429115
+    ]
+  },
+  "properties": {
+    "feet": 8504,
+    "meters": 2592,
+    "latitude": 45.429115,
+    "longitude": 6.414544,
+    "name": "Pointe du Mottet",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -78,6 +78,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -66.553228,
+          18.152128
+        ]
+      },
+      "properties": {
+        "feet": 3953,
+        "meters": 1205,
+        "latitude": 18.152128,
+        "longitude": -66.553228,
+        "name": "Cerro Maravilla",
+        "countries": [
+          "Puerto Rico",
+          "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -66.532361,
           18.177917
         ]

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.8815,
+      43.154707
+    ]
+  },
+  "properties": {
+    "feet": 13612,
+    "meters": 4149,
+    "latitude": 43.154707,
+    "longitude": 42.8815,
+    "name": "Bashili",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

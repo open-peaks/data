@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.245972,
+      38.040972
+    ]
+  },
+  "properties": {
+    "feet": 11050,
+    "meters": 3368,
+    "latitude": 38.040972,
+    "longitude": -119.245972,
+    "name": "Mount Olsen",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

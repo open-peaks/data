@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.404583,
+      51.206528
+    ]
+  },
+  "properties": {
+    "feet": 10699,
+    "meters": 3261,
+    "latitude": 51.206528,
+    "longitude": -116.404583,
+    "name": "Sentry Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

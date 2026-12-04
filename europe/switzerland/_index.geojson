@@ -56,6 +56,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.006098,
+          46.000074
+        ]
+      },
+      "properties": {
+        "feet": 10833,
+        "meters": 3302,
+        "latitude": 46.000074,
+        "longitude": 7.006098,
+        "name": "Aiguille du Midi",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.917252,
+          46.058636
+        ]
+      },
+      "properties": {
+        "feet": 8458,
+        "meters": 2578,
+        "latitude": 46.058636,
+        "longitude": 6.917252,
+        "name": "Aiguilles du Van",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.489306,
           46.497361
         ]
@@ -120,6 +168,52 @@
           "Southern Alps",
           "Pennine Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.888474,
+          47.315661
+        ]
+      },
+      "properties": {
+        "feet": 3530,
+        "meters": 1076,
+        "latitude": 47.315661,
+        "longitude": 8.888474,
+        "name": "Allmen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.994028,
+          46.087083
+        ]
+      },
+      "properties": {
+        "feet": 10915,
+        "meters": 3327,
+        "latitude": 46.087083,
+        "longitude": 7.994028,
+        "name": "Almagellhorn",
         "countries": [
           "Switzerland"
         ],
@@ -206,6 +300,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.029421,
+          47.303819
+        ]
+      },
+      "properties": {
+        "feet": 4088,
+        "meters": 1246,
+        "latitude": 47.303819,
+        "longitude": 9.029421,
+        "name": "Alplispitz",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.420431,
+          47.433421
+        ]
+      },
+      "properties": {
+        "feet": 2070,
+        "meters": 631,
+        "latitude": 47.433421,
+        "longitude": 8.420431,
+        "name": "Altberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.164297,
+          46.531871
+        ]
+      },
+      "properties": {
+        "feet": 11362,
+        "meters": 3463,
+        "latitude": 46.531871,
+        "longitude": 8.164297,
+        "name": "Altmann",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.343879,
           47.249449
         ]
@@ -220,6 +383,29 @@
           "Northern Alps",
           "Saint Gallen Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.414313,
+          47.109739
+        ]
+      },
+      "properties": {
+        "feet": 7687,
+        "meters": 2343,
+        "latitude": 47.109739,
+        "longitude": 9.414313,
+        "name": "Alvier",
         "countries": [
           "Switzerland"
         ],
@@ -256,6 +442,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.072639,
+          46.790461
+        ]
+      },
+      "properties": {
+        "feet": 7270,
+        "meters": 2216,
+        "latitude": 46.790461,
+        "longitude": 8.072639,
+        "name": "Arnihaaggen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.888923,
+          47.302134
+        ]
+      },
+      "properties": {
+        "feet": 3448,
+        "meters": 1051,
+        "latitude": 47.302134,
+        "longitude": 8.888923,
+        "name": "Auenberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.928556,
+          46.742139
+        ]
+      },
+      "properties": {
+        "feet": 7011,
+        "meters": 2137,
+        "latitude": 46.742139,
+        "longitude": 7.928556,
+        "name": "Augstmatthorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.886806,
           47.295139
         ]
@@ -266,6 +521,29 @@
         "latitude": 47.295139,
         "longitude": 8.886806,
         "name": "Bachtel",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.879746,
+          47.28767
+        ]
+      },
+      "properties": {
+        "feet": 3179,
+        "meters": 969,
+        "latitude": 47.28767,
+        "longitude": 8.879746,
+        "name": "Bachtelhörnli",
         "countries": [
           "Switzerland"
         ],
@@ -518,6 +796,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.299871,
+          46.071811
+        ]
+      },
+      "properties": {
+        "feet": 10574,
+        "meters": 3223,
+        "latitude": 46.071811,
+        "longitude": 7.299871,
+        "name": "Bec des Rosses",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.518366,
           46.167895
         ]
@@ -582,6 +883,29 @@
           "Northern Alps",
           "Urner Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.002028,
+          46.359722
+        ]
+      },
+      "properties": {
+        "feet": 6709,
+        "meters": 2045,
+        "latitude": 46.359722,
+        "longitude": 7.002028,
+        "name": "Berneuse",
         "countries": [
           "Switzerland"
         ],
@@ -765,6 +1089,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.882088,
+          47.322639
+        ]
+      },
+      "properties": {
+        "feet": 2359,
+        "meters": 719,
+        "latitude": 47.322639,
+        "longitude": 7.882088,
+        "name": "Born",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.126047,
           46.294699
         ]
@@ -799,6 +1146,29 @@
         "latitude": 46.967639,
         "longitude": 8.946528,
         "name": "Bös Fulen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.993056,
+          46.198583
+        ]
+      },
+      "properties": {
+        "feet": 10722,
+        "meters": 3268,
+        "latitude": 46.198583,
+        "longitude": 7.993056,
+        "name": "Böshorn",
         "countries": [
           "Switzerland"
         ],
@@ -955,6 +1325,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.983413,
+          47.117699
+        ]
+      },
+      "properties": {
+        "feet": 5827,
+        "meters": 1776,
+        "latitude": 47.117699,
+        "longitude": 8.983413,
+        "name": "Brüggler",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.745917,
           46.125944
         ]
@@ -965,6 +1358,29 @@
         "latitude": 46.125944,
         "longitude": 7.745917,
         "name": "Brunegghorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.974089,
+          47.084328
+        ]
+      },
+      "properties": {
+        "feet": 6998,
+        "meters": 2133,
+        "latitude": 47.084328,
+        "longitude": 8.974089,
+        "name": "Brünnelistock",
         "countries": [
           "Switzerland"
         ],
@@ -1011,6 +1427,29 @@
         "latitude": 46.63125,
         "longitude": 9.30675,
         "name": "Bruschghorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.905049,
+          47.341239
+        ]
+      },
+      "properties": {
+        "feet": 3491,
+        "meters": 1064,
+        "latitude": 47.341239,
+        "longitude": 8.905049,
+        "name": "Bschlis Gipfel",
         "countries": [
           "Switzerland"
         ],
@@ -1143,6 +1582,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.064111,
+          46.135083
+        ]
+      },
+      "properties": {
+        "feet": 7310,
+        "meters": 2228,
+        "latitude": 46.135083,
+        "longitude": 9.064111,
+        "name": "Camoghè",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.793192,
+          45.920722
+        ]
+      },
+      "properties": {
+        "feet": 13862,
+        "meters": 4225,
+        "latitude": 45.920722,
+        "longitude": 7.793192,
+        "name": "Castor",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.993479,
+          46.102041
+        ]
+      },
+      "properties": {
+        "feet": 5354,
+        "meters": 1632,
+        "latitude": 46.102041,
+        "longitude": 8.993479,
+        "name": "Caval Drossa",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.974528,
           46.784333
         ]
@@ -1153,6 +1662,29 @@
         "latitude": 46.784333,
         "longitude": 8.974528,
         "name": "Cavistrau",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.035417,
+          47.121944
+        ]
+      },
+      "properties": {
+        "feet": 5092,
+        "meters": 1552,
+        "latitude": 47.121944,
+        "longitude": 7.035417,
+        "name": "Chasseral Ouest",
         "countries": [
           "Switzerland"
         ],
@@ -1189,6 +1721,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.947381,
+          47.345599
+        ]
+      },
+      "properties": {
+        "feet": 2890,
+        "meters": 881,
+        "latitude": 47.345599,
+        "longitude": 8.947381,
+        "name": "Chatzenböl",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.46363,
+          46.679093
+        ]
+      },
+      "properties": {
+        "feet": 10505,
+        "meters": 3202,
+        "latitude": 46.679093,
+        "longitude": 8.46363,
+        "name": "Chelenalphorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.038978,
+          47.309373
+        ]
+      },
+      "properties": {
+        "feet": 3901,
+        "meters": 1189,
+        "latitude": 47.309373,
+        "longitude": 9.038978,
+        "name": "Chellenspitz",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.164202,
           45.874145
         ]
@@ -1202,6 +1803,75 @@
         "countries": [
           "Switzerland",
           "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.146177,
+          46.277124
+        ]
+      },
+      "properties": {
+        "feet": 7625,
+        "meters": 2324,
+        "latitude": 46.277124,
+        "longitude": 7.146177,
+        "name": "Cheval Blanc",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.777521,
+          46.750819
+        ]
+      },
+      "properties": {
+        "feet": 10121,
+        "meters": 3085,
+        "latitude": 46.750819,
+        "longitude": 8.777521,
+        "name": "Chli Oberälpler",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.941107,
+          47.374749
+        ]
+      },
+      "properties": {
+        "feet": 3520,
+        "meters": 1073,
+        "latitude": 47.374749,
+        "longitude": 8.941107,
+        "name": "Chlihörnli",
+        "countries": [
+          "Switzerland"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -1282,6 +1952,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.955559,
+          47.282371
+        ]
+      },
+      "properties": {
+        "feet": 3783,
+        "meters": 1153,
+        "latitude": 47.282371,
+        "longitude": 8.955559,
+        "name": "Chrineberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.774861,
           46.955139
         ]
@@ -1292,6 +1985,29 @@
         "latitude": 46.955139,
         "longitude": 9.774861,
         "name": "Chrüz",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.740939,
+          46.714361
+        ]
+      },
+      "properties": {
+        "feet": 8881,
+        "meters": 2707,
+        "latitude": 46.714361,
+        "longitude": 8.740939,
+        "name": "Chrüzlistock",
         "countries": [
           "Switzerland"
         ],
@@ -1492,6 +2208,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.944089,
+          46.130609
+        ]
+      },
+      "properties": {
+        "feet": 4134,
+        "meters": 1260,
+        "latitude": 46.130609,
+        "longitude": 8.944089,
+        "name": "Cima di Medeglia",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.977,
           46.513639
         ]
@@ -1538,6 +2277,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.962319,
+          46.045161
+        ]
+      },
+      "properties": {
+        "feet": 2320,
+        "meters": 707,
+        "latitude": 46.045161,
+        "longitude": 8.962319,
+        "name": "Collina di san Bernardo",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.310972,
+          45.942639
+        ]
+      },
+      "properties": {
+        "feet": 13566,
+        "meters": 4135,
+        "latitude": 45.942639,
+        "longitude": 7.310972,
+        "name": "Combin de la Tsessette",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.290694,
+          45.937917
+        ]
+      },
+      "properties": {
+        "feet": 13727,
+        "meters": 4184,
+        "latitude": 45.937917,
+        "longitude": 7.290694,
+        "name": "Combin de Valsorey",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.672014,
           46.612189
         ]
@@ -1550,6 +2358,54 @@
         "name": "Corn da Tinizong",
         "countries": [
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.809811,
+          46.211821
+        ]
+      },
+      "properties": {
+        "feet": 7218,
+        "meters": 2200,
+        "latitude": 46.211821,
+        "longitude": 6.809811,
+        "name": "Cornebois",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.891761,
+          46.084906
+        ]
+      },
+      "properties": {
+        "feet": 8406,
+        "meters": 2562,
+        "latitude": 46.084906,
+        "longitude": 6.891761,
+        "name": "Cornes du Chamois",
+        "countries": [
+          "Switzerland",
+          "France"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -1618,6 +2474,29 @@
         "latitude": 46.57125,
         "longitude": 9.867917,
         "name": "Crasta Mora",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.082471,
+          45.908551
+        ]
+      },
+      "properties": {
+        "feet": 7510,
+        "meters": 2289,
+        "latitude": 45.908551,
+        "longitude": 7.082471,
+        "name": "Crêtet de la Perche",
         "countries": [
           "Switzerland"
         ],
@@ -1848,6 +2727,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.772444,
+          46.345306
+        ]
+      },
+      "properties": {
+        "feet": 6847,
+        "meters": 2087,
+        "latitude": 46.345306,
+        "longitude": 6.772444,
+        "name": "Dent du Lan",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.103278,
           46.210139
         ]
@@ -1904,6 +2807,29 @@
         "latitude": 46.161006,
         "longitude": 6.923469,
         "name": "Dents du Midi",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.190694,
+          46.304583
+        ]
+      },
+      "properties": {
+        "feet": 10551,
+        "meters": 3216,
+        "latitude": 46.304583,
+        "longitude": 7.190694,
+        "name": "Diablerets",
         "countries": [
           "Switzerland"
         ],
@@ -1990,6 +2916,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.162043,
+          46.64468
+        ]
+      },
+      "properties": {
+        "feet": 10315,
+        "meters": 3144,
+        "latitude": 46.64468,
+        "longitude": 8.162043,
+        "name": "Dossen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.371452,
+          47.082448
+        ]
+      },
+      "properties": {
+        "feet": 2461,
+        "meters": 750,
+        "latitude": 47.082448,
+        "longitude": 8.371452,
+        "name": "Dotteberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.823722,
           46.581944
         ]
@@ -2000,6 +2972,29 @@
         "latitude": 46.581944,
         "longitude": 7.823722,
         "name": "Drättehorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.020389,
+          46.478139
+        ]
+      },
+      "properties": {
+        "feet": 12503,
+        "meters": 3811,
+        "latitude": 46.478139,
+        "longitude": 8.020389,
+        "name": "Dreieckhorn",
         "countries": [
           "Switzerland"
         ],
@@ -2266,6 +3261,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.115,
+          46.612917
+        ]
+      },
+      "properties": {
+        "feet": 9915,
+        "meters": 3022,
+        "latitude": 46.612917,
+        "longitude": 9.115,
+        "name": "Faltschonhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.130611,
           46.547917
         ]
@@ -2276,6 +3294,29 @@
         "latitude": 46.547917,
         "longitude": 9.130611,
         "name": "Fanellhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.480881,
+          47.314161
+        ]
+      },
+      "properties": {
+        "feet": 4941,
+        "meters": 1506,
+        "latitude": 47.314161,
+        "longitude": 9.480881,
+        "name": "Fänerenspitz",
         "countries": [
           "Switzerland"
         ],
@@ -2326,6 +3367,52 @@
           "Northern Alps",
           "Berner Oberland"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.882756,
+          46.049254
+        ]
+      },
+      "properties": {
+        "feet": 12753,
+        "meters": 3887,
+        "latitude": 46.049254,
+        "longitude": 7.882756,
+        "name": "Feechopf",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.92016,
+          46.628791
+        ]
+      },
+      "properties": {
+        "feet": 10046,
+        "meters": 3062,
+        "latitude": 46.628791,
+        "longitude": 8.92016,
+        "name": "Fil Liung",
         "countries": [
           "Switzerland"
         ],
@@ -2439,6 +3526,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.914306,
+          46.021528
+        ]
+      },
+      "properties": {
+        "feet": 12451,
+        "meters": 3795,
+        "latitude": 46.021528,
+        "longitude": 7.914306,
+        "name": "Fluchthorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.9417,
           46.7358
         ]
@@ -2478,6 +3588,99 @@
         ],
         "countries": [
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.204108,
+          47.156208
+        ]
+      },
+      "properties": {
+        "feet": 5587,
+        "meters": 1703,
+        "latitude": 47.156208,
+        "longitude": 9.204108,
+        "name": "Flügespitz",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.938136,
+          46.099769
+        ]
+      },
+      "properties": {
+        "feet": 8868,
+        "meters": 2703,
+        "latitude": 46.099769,
+        "longitude": 6.938136,
+        "name": "Fontanabran",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.823611,
+          47.001009
+        ]
+      },
+      "properties": {
+        "feet": 7267,
+        "meters": 2215,
+        "latitude": 47.001009,
+        "longitude": 8.823611,
+        "name": "Forstberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.699861,
+          45.954306
+        ]
+      },
+      "properties": {
+        "feet": 11322,
+        "meters": 3451,
+        "latitude": 45.954306,
+        "longitude": 7.699861,
+        "name": "Furgghorn",
+        "countries": [
+          "Switzerland",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -2681,6 +3884,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.422869,
+          47.101677
+        ]
+      },
+      "properties": {
+        "feet": 7579,
+        "meters": 2310,
+        "latitude": 47.101677,
+        "longitude": 9.422869,
+        "name": "Gauschla",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.334583,
           46.34625
         ]
@@ -2691,6 +3917,29 @@
         "latitude": 46.34625,
         "longitude": 7.334583,
         "name": "Geltenhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.043472,
+          46.024861
+        ]
+      },
+      "properties": {
+        "feet": 9462,
+        "meters": 2884,
+        "latitude": 46.024861,
+        "longitude": 7.043472,
+        "name": "Génépi",
         "countries": [
           "Switzerland"
         ],
@@ -2773,6 +4022,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.426211,
+          46.62596
+        ]
+      },
+      "properties": {
+        "feet": 10843,
+        "meters": 3305,
+        "latitude": 46.62596,
+        "longitude": 8.426211,
+        "name": "Gletschhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.26125,
           46.762306
         ]
@@ -2783,6 +4055,75 @@
         "latitude": 46.762306,
         "longitude": 8.26125,
         "name": "Glogghüs",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.434861,
+          47.06875
+        ]
+      },
+      "properties": {
+        "feet": 6004,
+        "meters": 1830,
+        "latitude": 47.06875,
+        "longitude": 9.434861,
+        "name": "Gonzen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.784585,
+          45.983243
+        ]
+      },
+      "properties": {
+        "feet": 10285,
+        "meters": 3135,
+        "latitude": 45.983243,
+        "longitude": 7.784585,
+        "name": "Gornergrat",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.023702,
+          46.03915
+        ]
+      },
+      "properties": {
+        "feet": 8583,
+        "meters": 2616,
+        "latitude": 46.03915,
+        "longitude": 7.023702,
+        "name": "Grand Bec",
         "countries": [
           "Switzerland"
         ],
@@ -2886,6 +4227,52 @@
         "regions": [
           "Western Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.07075,
+          45.968389
+        ]
+      },
+      "properties": {
+        "feet": 10338,
+        "meters": 3151,
+        "latitude": 45.968389,
+        "longitude": 7.07075,
+        "name": "Grande Pointe des Planereuses",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.027917,
+          46.505694
+        ]
+      },
+      "properties": {
+        "feet": 10696,
+        "meters": 3260,
+        "latitude": 46.505694,
+        "longitude": 9.027917,
+        "name": "Grauhorn",
         "countries": [
           "Switzerland"
         ],
@@ -3264,6 +4651,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.419222,
+          46.856583
+        ]
+      },
+      "properties": {
+        "feet": 8438,
+        "meters": 2572,
+        "latitude": 46.856583,
+        "longitude": 8.419222,
+        "name": "Gross Walenstock",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.098108,
           46.493406
         ]
@@ -3324,6 +4734,52 @@
           "Northern Alps",
           "Berner Oberland"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.688917,
+          47.029778
+        ]
+      },
+      "properties": {
+        "feet": 6227,
+        "meters": 1898,
+        "latitude": 47.029778,
+        "longitude": 8.688917,
+        "name": "Grosser Mythen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.073741,
+          46.526251
+        ]
+      },
+      "properties": {
+        "feet": 12674,
+        "meters": 3863,
+        "latitude": 46.526251,
+        "longitude": 8.073741,
+        "name": "Grünegghorn",
         "countries": [
           "Switzerland"
         ],
@@ -3433,6 +4889,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.961881,
+          47.285999
+        ]
+      },
+      "properties": {
+        "feet": 3967,
+        "meters": 1209,
+        "latitude": 47.285999,
+        "longitude": 8.961881,
+        "name": "Guntliberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.19625,
           46.79875
         ]
@@ -3483,6 +4962,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.566806,
+          47.774861
+        ]
+      },
+      "properties": {
+        "feet": 2992,
+        "meters": 912,
+        "latitude": 47.774861,
+        "longitude": 8.566806,
+        "name": "Hagen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.042361,
           46.836528
         ]
@@ -3493,6 +4995,29 @@
         "latitude": 46.836528,
         "longitude": 8.042361,
         "name": "Haglere",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.002949,
+          47.388881
+        ]
+      },
+      "properties": {
+        "feet": 3068,
+        "meters": 935,
+        "latitude": 47.388881,
+        "longitude": 9.002949,
+        "name": "Hamberg",
         "countries": [
           "Switzerland"
         ],
@@ -3703,6 +5228,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.974202,
+          47.341933
+        ]
+      },
+      "properties": {
+        "feet": 3570,
+        "meters": 1088,
+        "latitude": 47.341933,
+        "longitude": 8.974202,
+        "name": "Hirzegg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.851778,
           46.689417
         ]
@@ -3899,6 +5447,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.48525,
+          47.283694
+        ]
+      },
+      "properties": {
+        "feet": 5886,
+        "meters": 1794,
+        "latitude": 47.283694,
+        "longitude": 9.48525,
+        "name": "Hoher Kasten",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.557978,
+          47.786761
+        ]
+      },
+      "properties": {
+        "feet": 3051,
+        "meters": 930,
+        "latitude": 47.786761,
+        "longitude": 8.557978,
+        "name": "Hoher Randen",
+        "countries": [
+          "Switzerland",
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.900583,
           46.786917
         ]
@@ -3909,6 +5504,29 @@
         "latitude": 46.786917,
         "longitude": 7.900583,
         "name": "Hohgant",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.966241,
+          47.385361
+        ]
+      },
+      "properties": {
+        "feet": 3268,
+        "meters": 996,
+        "latitude": 47.385361,
+        "longitude": 8.966241,
+        "name": "Hohgrat",
         "countries": [
           "Switzerland"
         ],
@@ -3945,6 +5563,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.802806,
+          45.988889
+        ]
+      },
+      "properties": {
+        "feet": 10738,
+        "meters": 3273,
+        "latitude": 45.988889,
+        "longitude": 7.802806,
+        "name": "Hohtälli",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.804306,
           46.803472
         ]
@@ -3955,6 +5596,52 @@
         "latitude": 46.803472,
         "longitude": 7.804306,
         "name": "Honegg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.941889,
+          47.370861
+        ]
+      },
+      "properties": {
+        "feet": 3717,
+        "meters": 1133,
+        "latitude": 47.370861,
+        "longitude": 8.941889,
+        "name": "Hörnli",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.973316,
+          47.316539
+        ]
+      },
+      "properties": {
+        "feet": 3553,
+        "meters": 1083,
+        "latitude": 47.316539,
+        "longitude": 8.973316,
+        "name": "Hübschegg",
         "countries": [
           "Switzerland"
         ],
@@ -4068,6 +5755,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.948859,
+          47.313001
+        ]
+      },
+      "properties": {
+        "feet": 4042,
+        "meters": 1232,
+        "latitude": 47.313001,
+        "longitude": 8.948859,
+        "name": "Hüttchopf",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.559472,
           46.491667
         ]
@@ -4118,6 +5828,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.061669,
+          47.025061
+        ]
+      },
+      "properties": {
+        "feet": 1978,
+        "meters": 603,
+        "latitude": 47.025061,
+        "longitude": 7.061669,
+        "name": "Jolimont",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.962087,
           46.53705
         ]
@@ -4132,6 +5865,29 @@
           "Northern Alps",
           "Berner Oberland"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.586179,
+          47.027371
+        ]
+      },
+      "properties": {
+        "feet": 6965,
+        "meters": 2123,
+        "latitude": 47.027371,
+        "longitude": 9.586179,
+        "name": "Kamm",
         "countries": [
           "Switzerland"
         ],
@@ -4252,6 +6008,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.116184,
+          47.316419
+        ]
+      },
+      "properties": {
+        "feet": 3760,
+        "meters": 1146,
+        "latitude": 47.316419,
+        "longitude": 9.116184,
+        "name": "Köbelisberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.329469,
           47.291361
         ]
@@ -4344,6 +6123,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.794589,
+          46.147787
+        ]
+      },
+      "properties": {
+        "feet": 6526,
+        "meters": 1989,
+        "latitude": 46.147787,
+        "longitude": 6.794589,
+        "name": "La Berthe",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.099583,
           46.425139
         ]
@@ -4381,6 +6184,29 @@
           "Southern Alps",
           "Pennine Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.075297,
+          45.928201
+        ]
+      },
+      "properties": {
+        "feet": 8671,
+        "meters": 2643,
+        "latitude": 45.928201,
+        "longitude": 7.075297,
+        "name": "La Maye",
         "countries": [
           "Switzerland"
         ],
@@ -4448,6 +6274,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.860791,
+          46.349031
+        ]
+      },
+      "properties": {
+        "feet": 5049,
+        "meters": 1539,
+        "latitude": 46.349031,
+        "longitude": 6.860791,
+        "name": "La Suche",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.129694,
           45.9155
         ]
@@ -4458,6 +6307,29 @@
         "latitude": 45.9155,
         "longitude": 7.129694,
         "name": "La Tsavre",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.897011,
+          46.057421
+        ]
+      },
+      "properties": {
+        "feet": 8176,
+        "meters": 2492,
+        "latitude": 46.057421,
+        "longitude": 6.897011,
+        "name": "La Veudale",
         "countries": [
           "Switzerland"
         ],
@@ -4617,6 +6489,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.872641,
+          46.052039
+        ]
+      },
+      "properties": {
+        "feet": 9288,
+        "meters": 2831,
+        "latitude": 46.052039,
+        "longitude": 6.872641,
+        "name": "Le Cheval Blanc",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.039322,
           46.684261
         ]
@@ -4690,6 +6586,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.85775,
+          46.276673
+        ]
+      },
+      "properties": {
+        "feet": 6463,
+        "meters": 1970,
+        "latitude": 46.276673,
+        "longitude": 6.85775,
+        "name": "Le Morclan",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.370192,
           46.015494
         ]
@@ -4704,6 +6624,75 @@
           "Southern Alps",
           "Pennine Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.056477,
+          45.991471
+        ]
+      },
+      "properties": {
+        "feet": 10971,
+        "meters": 3344,
+        "latitude": 45.991471,
+        "longitude": 7.056477,
+        "name": "Le Portalet",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.20975,
+          46.462722
+        ]
+      },
+      "properties": {
+        "feet": 7497,
+        "meters": 2285,
+        "latitude": 46.462722,
+        "longitude": 7.20975,
+        "name": "Le Rubli",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.724315,
+          46.928708
+        ]
+      },
+      "properties": {
+        "feet": 4803,
+        "meters": 1464,
+        "latitude": 46.928708,
+        "longitude": 6.724315,
+        "name": "Le Soliat",
         "countries": [
           "Switzerland"
         ],
@@ -4763,6 +6752,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.649583,
+          46.207639
+        ]
+      },
+      "properties": {
+        "feet": 9902,
+        "meters": 3018,
+        "latitude": 46.207639,
+        "longitude": 7.649583,
+        "name": "Le Toûno",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.868444,
           46.104639
         ]
@@ -4806,6 +6818,54 @@
         ],
         "countries": [
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.981528,
+          46.019583
+        ]
+      },
+      "properties": {
+        "feet": 8793,
+        "meters": 2680,
+        "latitude": 46.019583,
+        "longitude": 6.981528,
+        "name": "Les Grandes Otanes",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.891801,
+          46.085041
+        ]
+      },
+      "properties": {
+        "feet": 8520,
+        "meters": 2597,
+        "latitude": 46.085041,
+        "longitude": 6.891801,
+        "name": "Les Taureaux",
+        "countries": [
+          "Switzerland",
+          "France"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -4937,6 +6997,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.283389,
+          47.223029
+        ]
+      },
+      "properties": {
+        "feet": 6519,
+        "meters": 1987,
+        "latitude": 47.223029,
+        "longitude": 9.283389,
+        "name": "Lütispitz",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.400173,
+          46.672489
+        ]
+      },
+      "properties": {
+        "feet": 11027,
+        "meters": 3361,
+        "latitude": 46.672489,
+        "longitude": 8.400173,
+        "name": "Maasplanggstock",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.831389,
           46.36625
         ]
@@ -4970,6 +7076,29 @@
         "latitude": 46.691917,
         "longitude": 8.311083,
         "name": "Mährenhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.937917,
+          46.618195
+        ]
+      },
+      "properties": {
+        "feet": 7687,
+        "meters": 2343,
+        "latitude": 46.618195,
+        "longitude": 7.937917,
+        "name": "Männlichen",
         "countries": [
           "Switzerland"
         ],
@@ -5108,6 +7237,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.954194,
+          46.198611
+        ]
+      },
+      "properties": {
+        "feet": 10650,
+        "meters": 3246,
+        "latitude": 46.198611,
+        "longitude": 7.954194,
+        "name": "Mattwaldhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.574583,
+          46.465417
+        ]
+      },
+      "properties": {
+        "feet": 10381,
+        "meters": 3164,
+        "latitude": 46.465417,
+        "longitude": 9.574583,
+        "name": "Mazzaspitz",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.7425,
           46.057222
         ]
@@ -5122,6 +7297,52 @@
           "Southern Alps",
           "Pennine Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.187361,
+          46.971806
+        ]
+      },
+      "properties": {
+        "feet": 6289,
+        "meters": 1917,
+        "latitude": 46.971806,
+        "longitude": 8.187361,
+        "name": "Mittaggüpfi",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.93275,
+          46.497833
+        ]
+      },
+      "properties": {
+        "feet": 12772,
+        "meters": 3893,
+        "latitude": 46.497833,
+        "longitude": 7.93275,
+        "name": "Mittaghorn",
         "countries": [
           "Switzerland"
         ],
@@ -5254,6 +7475,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.344306,
+          45.915139
+        ]
+      },
+      "properties": {
+        "feet": 10981,
+        "meters": 3347,
+        "latitude": 45.915139,
+        "longitude": 7.344306,
+        "name": "Mont Avril",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.417278,
           45.992944
         ]
@@ -5281,6 +7526,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.814831,
+          46.377825
+        ]
+      },
+      "properties": {
+        "feet": 3629,
+        "meters": 1106,
+        "latitude": 46.377825,
+        "longitude": 6.814831,
+        "name": "Mont Cornin",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.00625,
           46.077361
         ]
@@ -5291,6 +7559,29 @@
         "latitude": 46.077361,
         "longitude": 7.00625,
         "name": "Mont de l'Arpille",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.130312,
+          45.934399
+        ]
+      },
+      "properties": {
+        "feet": 9416,
+        "meters": 2870,
+        "latitude": 45.934399,
+        "longitude": 7.130312,
+        "name": "Mont de la Fouly",
         "countries": [
           "Switzerland"
         ],
@@ -5478,6 +7769,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.904861,
+          46.124583
+        ]
+      },
+      "properties": {
+        "feet": 10030,
+        "meters": 3057,
+        "latitude": 46.124583,
+        "longitude": 6.904861,
+        "name": "Mont Ruan",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.847284,
+          46.127597
+        ]
+      },
+      "properties": {
+        "feet": 8773,
+        "meters": 2674,
+        "latitude": 46.127597,
+        "longitude": 6.847284,
+        "name": "Mont Sageroux",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.309861,
           46.594861
         ]
@@ -5488,6 +7826,98 @@
         "latitude": 46.594861,
         "longitude": 6.309861,
         "name": "Mont Tendre",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.093908,
+          46.963828
+        ]
+      },
+      "properties": {
+        "feet": 2142,
+        "meters": 653,
+        "latitude": 46.963828,
+        "longitude": 7.093908,
+        "name": "Mont Vully",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.011944,
+          46.107639
+        ]
+      },
+      "properties": {
+        "feet": 5958,
+        "meters": 1816,
+        "latitude": 46.107639,
+        "longitude": 9.011944,
+        "name": "Monte Bar",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.987649,
+          46.008991
+        ]
+      },
+      "properties": {
+        "feet": 3035,
+        "meters": 925,
+        "latitude": 46.008991,
+        "longitude": 8.987649,
+        "name": "Monte Brè",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.350472,
+          46.557333
+        ]
+      },
+      "properties": {
+        "feet": 9534,
+        "meters": 2906,
+        "latitude": 46.557333,
+        "longitude": 10.350472,
+        "name": "Monte Forcola",
         "countries": [
           "Switzerland"
         ],
@@ -5654,6 +8084,29 @@
         "latitude": 46.354306,
         "longitude": 8.714028,
         "name": "Monte Zucchero",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.35865,
+          47.232838
+        ]
+      },
+      "properties": {
+        "feet": 7684,
+        "meters": 2342,
+        "latitude": 47.232838,
+        "longitude": 9.35865,
+        "name": "Moor",
         "countries": [
           "Switzerland"
         ],
@@ -6009,6 +8462,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.122247,
+          47.492617
+        ]
+      },
+      "properties": {
+        "feet": 2411,
+        "meters": 735,
+        "latitude": 47.492617,
+        "longitude": 9.122247,
+        "name": "Nollen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.869934,
           45.941993
         ]
@@ -6060,6 +8536,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.174348,
+          46.531554
+        ]
+      },
+      "properties": {
+        "feet": 11913,
+        "meters": 3631,
+        "latitude": 46.531554,
+        "longitude": 8.174348,
+        "name": "Oberaarhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.769861,
           46.742917
         ]
@@ -6070,6 +8569,29 @@
         "latitude": 46.742917,
         "longitude": 8.769861,
         "name": "Oberalpstock",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.544536,
+          46.927706
+        ]
+      },
+      "properties": {
+        "feet": 6946,
+        "meters": 2117,
+        "latitude": 46.927706,
+        "longitude": 8.544536,
+        "name": "Oberbauenstock",
         "countries": [
           "Switzerland"
         ],
@@ -6160,6 +8682,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.361492,
+          47.263089
+        ]
+      },
+      "properties": {
+        "feet": 7195,
+        "meters": 2193,
+        "latitude": 47.263089,
+        "longitude": 9.361492,
+        "name": "Öhrli",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.221639,
           46.32925
         ]
@@ -6237,6 +8782,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.360421,
+          46.897639
+        ]
+      },
+      "properties": {
+        "feet": 10190,
+        "meters": 3106,
+        "latitude": 46.897639,
+        "longitude": 9.360421,
+        "name": "Panärahörner",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.871389,
           45.919722
         ]
@@ -6257,6 +8825,29 @@
         ],
         "continent": "Europe",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.810972,
+          46.843194
+        ]
+      },
+      "properties": {
+        "feet": 8760,
+        "meters": 2670,
+        "latitude": 46.843194,
+        "longitude": 9.810972,
+        "name": "Parsenn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -6307,6 +8898,30 @@
         ],
         "countries": [
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.054306,
+          45.915472
+        ]
+      },
+      "properties": {
+        "feet": 11017,
+        "meters": 3358,
+        "latitude": 45.915472,
+        "longitude": 7.054306,
+        "name": "Petit Grépillon",
+        "countries": [
+          "Switzerland",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -6387,6 +9002,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.656637,
+          45.976651
+        ]
+      },
+      "properties": {
+        "feet": 13914,
+        "meters": 4241,
+        "latitude": 45.976651,
+        "longitude": 7.656637,
+        "name": "Pic Tyndall",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.20042,
           46.11802
         ]
@@ -6455,6 +9094,29 @@
           "Southern Alps",
           "Pennine Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.576583,
+          46.535639
+        ]
+      },
+      "properties": {
+        "feet": 10509,
+        "meters": 3203,
+        "latitude": 46.535639,
+        "longitude": 9.576583,
+        "name": "Piz Arblatsch",
         "countries": [
           "Switzerland"
         ],
@@ -6583,6 +9245,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.978222,
+          46.387778
+        ]
+      },
+      "properties": {
+        "feet": 11831,
+        "meters": 3606,
+        "latitude": 46.387778,
+        "longitude": 9.978222,
+        "name": "Piz Cambrena",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.848472,
           46.793428
         ]
@@ -6595,6 +9280,30 @@
         "name": "Piz Cambrialas",
         "countries": [
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.999583,
+          46.283194
+        ]
+      },
+      "properties": {
+        "feet": 10180,
+        "meters": 3103,
+        "latitude": 46.283194,
+        "longitude": 9.999583,
+        "name": "Piz Cancian",
+        "countries": [
+          "Switzerland",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -6709,6 +9418,29 @@
         "latitude": 46.603917,
         "longitude": 9.49775,
         "name": "Piz Curvér",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.729861,
+          46.382639
+        ]
+      },
+      "properties": {
+        "feet": 10364,
+        "meters": 3159,
+        "latitude": 46.382639,
+        "longitude": 9.729861,
+        "name": "Piz da la Margna",
         "countries": [
           "Switzerland"
         ],
@@ -6998,6 +9730,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.954583,
+          46.693889
+        ]
+      },
+      "properties": {
+        "feet": 10272,
+        "meters": 3131,
+        "latitude": 46.693889,
+        "longitude": 9.954583,
+        "name": "Piz Grialetsch",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.470861,
           46.531361
         ]
@@ -7144,6 +9899,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.196389,
+          46.698056
+        ]
+      },
+      "properties": {
+        "feet": 9993,
+        "meters": 3046,
+        "latitude": 46.698056,
+        "longitude": 10.196389,
+        "name": "Piz Laschadurella",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.071389,
           46.798889
         ]
@@ -7157,6 +9935,29 @@
         "regions": [
           "Northern Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.344167,
+          46.770028
+        ]
+      },
+      "properties": {
+        "feet": 10187,
+        "meters": 3105,
+        "latitude": 46.770028,
+        "longitude": 10.344167,
+        "name": "Piz Lischana",
         "countries": [
           "Switzerland"
         ],
@@ -7296,6 +10097,52 @@
         "latitude": 46.775278,
         "longitude": 10.040333,
         "name": "Piz Murtera",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.787306,
+          46.506389
+        ]
+      },
+      "properties": {
+        "feet": 10026,
+        "meters": 3056,
+        "latitude": 46.506389,
+        "longitude": 9.787306,
+        "name": "Piz Nair",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.680587,
+          46.484261
+        ]
+      },
+      "properties": {
+        "feet": 9544,
+        "meters": 2909,
+        "latitude": 46.484261,
+        "longitude": 9.680587,
+        "name": "Piz Neir",
         "countries": [
           "Switzerland"
         ],
@@ -7616,6 +10463,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.105528,
+          46.707861
+        ]
+      },
+      "properties": {
+        "feet": 7579,
+        "meters": 2310,
+        "latitude": 46.707861,
+        "longitude": 9.105528,
+        "name": "Piz Sezner",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.843417,
           46.453
         ]
@@ -7778,6 +10648,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.991248,
+          46.78515
+        ]
+      },
+      "properties": {
+        "feet": 10174,
+        "meters": 3101,
+        "latitude": 46.78515,
+        "longitude": 8.991248,
+        "name": "Piz Tumpiv",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.334601,
           46.587059
         ]
@@ -7864,6 +10757,30 @@
         "name": "Piz Vadret",
         "countries": [
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.993194,
+          46.352361
+        ]
+      },
+      "properties": {
+        "feet": 11329,
+        "meters": 3453,
+        "latitude": 46.352361,
+        "longitude": 9.993194,
+        "name": "Piz Varuna",
+        "countries": [
+          "Switzerland",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -8002,6 +10919,29 @@
         "latitude": 46.42964,
         "longitude": 8.726358,
         "name": "Pizzo Campo Tencia",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.720306,
+          46.459194
+        ]
+      },
+      "properties": {
+        "feet": 8901,
+        "meters": 2713,
+        "latitude": 46.459194,
+        "longitude": 8.720306,
+        "name": "Pizzo Campolungo",
         "countries": [
           "Switzerland"
         ],
@@ -8154,6 +11094,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.018278,
+          46.529028
+        ]
+      },
+      "properties": {
+        "feet": 10266,
+        "meters": 3129,
+        "latitude": 46.529028,
+        "longitude": 9.018278,
+        "name": "Pizzo di Cassimoi",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.055667,
           46.296139
         ]
@@ -8164,6 +11127,29 @@
         "latitude": 46.296139,
         "longitude": 9.055667,
         "name": "Pizzo Di Claro",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.893472,
+          46.239583
+        ]
+      },
+      "properties": {
+        "feet": 8012,
+        "meters": 2442,
+        "latitude": 46.239583,
+        "longitude": 8.893472,
+        "name": "Pizzo di Vogorno",
         "countries": [
           "Switzerland"
         ],
@@ -8458,6 +11444,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.042861,
+          46.002
+        ]
+      },
+      "properties": {
+        "feet": 10732,
+        "meters": 3271,
+        "latitude": 46.002,
+        "longitude": 7.042861,
+        "name": "Pointe d'Orny",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.397917,
+          45.943639
+        ]
+      },
+      "properties": {
+        "feet": 11165,
+        "meters": 3403,
+        "latitude": 45.943639,
+        "longitude": 7.397917,
+        "name": "Pointe d'Otemma",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.88625,
           46.257639
         ]
@@ -8468,6 +11500,100 @@
         "latitude": 46.257639,
         "longitude": 6.88625,
         "name": "Pointe de Bellevue",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.240139,
+          45.994539
+        ]
+      },
+      "properties": {
+        "feet": 10538,
+        "meters": 3212,
+        "latitude": 45.994539,
+        "longitude": 7.240139,
+        "name": "Pointe de Boveire",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.791541,
+          46.162979
+        ]
+      },
+      "properties": {
+        "feet": 7546,
+        "meters": 2300,
+        "latitude": 46.162979,
+        "longitude": 6.791541,
+        "name": "Pointe de Fornet",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.791103,
+          46.156679
+        ]
+      },
+      "properties": {
+        "feet": 7129,
+        "meters": 2173,
+        "latitude": 46.156679,
+        "longitude": 6.791103,
+        "name": "Pointe de la Léchère",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.034126,
+          46.028813
+        ]
+      },
+      "properties": {
+        "feet": 9062,
+        "meters": 2762,
+        "latitude": 46.028813,
+        "longitude": 7.034126,
+        "name": "Pointe de Prosom",
         "countries": [
           "Switzerland"
         ],
@@ -8508,6 +11634,101 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.882771,
+          46.070171
+        ]
+      },
+      "properties": {
+        "feet": 9114,
+        "meters": 2778,
+        "latitude": 46.070171,
+        "longitude": 6.882771,
+        "name": "Pointe des Cavales",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.990194,
+          46.003111
+        ]
+      },
+      "properties": {
+        "feet": 10177,
+        "meters": 3102,
+        "latitude": 46.003111,
+        "longitude": 6.990194,
+        "name": "Pointe des Grands",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.816091,
+          46.190709
+        ]
+      },
+      "properties": {
+        "feet": 7470,
+        "meters": 2277,
+        "latitude": 46.190709,
+        "longitude": 6.816091,
+        "name": "Pointe des Mossettes",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.886624,
+          46.097201
+        ]
+      },
+      "properties": {
+        "feet": 9731,
+        "meters": 2966,
+        "latitude": 46.097201,
+        "longitude": 6.886624,
+        "name": "Pointe des Rosses",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.3659,
           46.03895
         ]
@@ -8522,6 +11743,100 @@
           "Southern Alps",
           "Pennine Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.835411,
+          46.239531
+        ]
+      },
+      "properties": {
+        "feet": 6070,
+        "meters": 1850,
+        "latitude": 46.239531,
+        "longitude": 6.835411,
+        "name": "Pointe du Midi",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.975951,
+          46.040469
+        ]
+      },
+      "properties": {
+        "feet": 7474,
+        "meters": 2278,
+        "latitude": 46.040469,
+        "longitude": 6.975951,
+        "name": "Pointe du Van",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.035556,
+          45.93875
+        ]
+      },
+      "properties": {
+        "feet": 12073,
+        "meters": 3680,
+        "latitude": 45.93875,
+        "longitude": 7.035556,
+        "name": "Pointe Kurz",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.023472,
+          46.039306
+        ]
+      },
+      "properties": {
+        "feet": 8855,
+        "meters": 2699,
+        "latitude": 46.039306,
+        "longitude": 7.023472,
+        "name": "Pointe Ronde",
         "countries": [
           "Switzerland"
         ],
@@ -8797,6 +12112,52 @@
         "latitude": 47.071,
         "longitude": 9.028361,
         "name": "Rautispitz",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.956871,
+          47.373069
+        ]
+      },
+      "properties": {
+        "feet": 3399,
+        "meters": 1036,
+        "latitude": 47.373069,
+        "longitude": 8.956871,
+        "name": "Regelsberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.400417,
+          46.766667
+        ]
+      },
+      "properties": {
+        "feet": 9852,
+        "meters": 3003,
+        "latitude": 46.766667,
+        "longitude": 8.400417,
+        "name": "Reissend Nollen",
         "countries": [
           "Switzerland"
         ],
@@ -9276,6 +12637,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.974857,
+          47.347479
+        ]
+      },
+      "properties": {
+        "feet": 3766,
+        "meters": 1148,
+        "latitude": 47.347479,
+        "longitude": 8.974857,
+        "name": "Roten",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.343473,
           46.800461
         ]
@@ -9286,6 +12670,29 @@
         "latitude": 46.800461,
         "longitude": 8.343473,
         "name": "Rotsandnollen",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.017614,
+          47.280317
+        ]
+      },
+      "properties": {
+        "feet": 4216,
+        "meters": 1285,
+        "latitude": 47.280317,
+        "longitude": 9.017614,
+        "name": "Rotstein",
         "countries": [
           "Switzerland"
         ],
@@ -9399,6 +12806,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.68475,
+          46.739917
+        ]
+      },
+      "properties": {
+        "feet": 9068,
+        "meters": 2764,
+        "latitude": 46.739917,
+        "longitude": 9.68475,
+        "name": "Sandhubel",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.343333,
           47.249167
         ]
@@ -9499,6 +12929,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.390459,
+          47.276169
+        ]
+      },
+      "properties": {
+        "feet": 6316,
+        "meters": 1925,
+        "latitude": 47.276169,
+        "longitude": 9.390459,
+        "name": "Schäfler",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.705139,
           46.084861
         ]
@@ -9513,6 +12966,29 @@
           "Southern Alps",
           "Pennine Alps"
         ],
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.866694,
+          47.460279
+        ]
+      },
+      "properties": {
+        "feet": 2927,
+        "meters": 892,
+        "latitude": 47.460279,
+        "longitude": 8.866694,
+        "name": "Schauenberg Castle",
         "countries": [
           "Switzerland"
         ],
@@ -9622,6 +13098,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.987867,
+          47.319519
+        ]
+      },
+      "properties": {
+        "feet": 4049,
+        "meters": 1234,
+        "latitude": 47.319519,
+        "longitude": 8.987867,
+        "name": "Schindelberghöchi",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.946806,
           46.451528
         ]
@@ -9668,6 +13167,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.021609,
+          47.353119
+        ]
+      },
+      "properties": {
+        "feet": 3389,
+        "meters": 1033,
+        "latitude": 47.353119,
+        "longitude": 9.021609,
+        "name": "Schlosshöchi",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.334306,
           46.867083
         ]
@@ -9678,6 +13200,98 @@
         "latitude": 46.867083,
         "longitude": 8.334306,
         "name": "Schluchberg",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.882413,
+          47.326489
+        ]
+      },
+      "properties": {
+        "feet": 3071,
+        "meters": 936,
+        "latitude": 47.326489,
+        "longitude": 8.882413,
+        "name": "Schmärbööl",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.979778,
+          47.325472
+        ]
+      },
+      "properties": {
+        "feet": 4236,
+        "meters": 1291,
+        "latitude": 47.325472,
+        "longitude": 8.979778,
+        "name": "Schnebelhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.655243,
+          46.672317
+        ]
+      },
+      "properties": {
+        "feet": 9098,
+        "meters": 2773,
+        "latitude": 46.672317,
+        "longitude": 8.655243,
+        "name": "Schneehüenerstock",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.631214,
+          46.014272
+        ]
+      },
+      "properties": {
+        "feet": 11391,
+        "meters": 3472,
+        "latitude": 46.014272,
+        "longitude": 7.631214,
+        "name": "Schönbielhorn",
         "countries": [
           "Switzerland"
         ],
@@ -9883,6 +13497,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.254861,
+          47.152361
+        ]
+      },
+      "properties": {
+        "feet": 7234,
+        "meters": 2205,
+        "latitude": 47.152361,
+        "longitude": 9.254861,
+        "name": "Selun",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.877026,
           45.927125
         ]
@@ -9960,6 +13597,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.939891,
+          46.067299
+        ]
+      },
+      "properties": {
+        "feet": 6765,
+        "meters": 2062,
+        "latitude": 46.067299,
+        "longitude": 6.939891,
+        "name": "Six Jeur",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.951833,
           46.548278
         ]
@@ -9970,6 +13630,75 @@
         "latitude": 46.548278,
         "longitude": 8.951833,
         "name": "Sosto",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.048377,
+          46.395842
+        ]
+      },
+      "properties": {
+        "feet": 7510,
+        "meters": 2289,
+        "latitude": 46.395842,
+        "longitude": 8.048377,
+        "name": "Sparrhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.979833,
+          46.406444
+        ]
+      },
+      "properties": {
+        "feet": 9908,
+        "meters": 3020,
+        "latitude": 46.406444,
+        "longitude": 7.979833,
+        "name": "Sparrhorn",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.769528,
+          46.183611
+        ]
+      },
+      "properties": {
+        "feet": 9803,
+        "meters": 2988,
+        "latitude": 46.183611,
+        "longitude": 7.769528,
+        "name": "Sparruhorn",
         "countries": [
           "Switzerland"
         ],
@@ -10294,6 +14023,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.885319,
+          47.349779
+        ]
+      },
+      "properties": {
+        "feet": 3166,
+        "meters": 965,
+        "latitude": 47.349779,
+        "longitude": 8.885319,
+        "name": "Tännler",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.857222,
           46.083611
         ]
@@ -10313,6 +14065,221 @@
         ],
         "continent": "Europe",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.575231,
+          45.987572
+        ]
+      },
+      "properties": {
+        "feet": 12172,
+        "meters": 3710,
+        "latitude": 45.987572,
+        "longitude": 7.575231,
+        "name": "Tête Blanche",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.966389,
+          46.030972
+        ]
+      },
+      "properties": {
+        "feet": 7615,
+        "meters": 2321,
+        "latitude": 46.030972,
+        "longitude": 6.966389,
+        "name": "Tête de Balme",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.076333,
+          45.894917
+        ]
+      },
+      "properties": {
+        "feet": 8904,
+        "meters": 2714,
+        "latitude": 45.894917,
+        "longitude": 7.076333,
+        "name": "Tête de Ferret",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.802154,
+          46.314928
+        ]
+      },
+      "properties": {
+        "feet": 6083,
+        "meters": 1854,
+        "latitude": 46.314928,
+        "longitude": 6.802154,
+        "name": "Tête de l'Avalanche",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.785044,
+          46.336371
+        ]
+      },
+      "properties": {
+        "feet": 7700,
+        "meters": 2347,
+        "latitude": 46.336371,
+        "longitude": 6.785044,
+        "name": "Tête de Lantsenaire",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.873137,
+          46.125871
+        ]
+      },
+      "properties": {
+        "feet": 8363,
+        "meters": 2549,
+        "latitude": 46.125871,
+        "longitude": 6.873137,
+        "name": "Tête des Ottans",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.877009,
+          46.063581
+        ]
+      },
+      "properties": {
+        "feet": 8970,
+        "meters": 2734,
+        "latitude": 46.063581,
+        "longitude": 6.877009,
+        "name": "Tête du Grenairon",
+        "countries": [
+          "Switzerland",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.088389,
+          46.158917
+        ]
+      },
+      "properties": {
+        "feet": 7661,
+        "meters": 2335,
+        "latitude": 46.158917,
+        "longitude": 7.088389,
+        "name": "Tête du Portail",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.708833,
+          45.94975
+        ]
+      },
+      "properties": {
+        "feet": 11381,
+        "meters": 3469,
+        "latitude": 45.94975,
+        "longitude": 7.708833,
+        "name": "Theodulhorn",
+        "countries": [
+          "Switzerland",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -10440,6 +14407,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.964583,
+          47.306528
+        ]
+      },
+      "properties": {
+        "feet": 3786,
+        "meters": 1154,
+        "latitude": 47.306528,
+        "longitude": 8.964583,
+        "name": "Tössstock",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.00825,
           46.373917
         ]
@@ -10452,6 +14442,30 @@
         "name": "Tour d'Aï",
         "countries": [
           "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.895001,
+          46.107991
+        ]
+      },
+      "properties": {
+        "feet": 9610,
+        "meters": 2929,
+        "latitude": 46.107991,
+        "longitude": 6.895001,
+        "name": "Tour de Prazon",
+        "countries": [
+          "Switzerland",
+          "France"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -10971,6 +14985,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.961869,
+          47.328421
+        ]
+      },
+      "properties": {
+        "feet": 3957,
+        "meters": 1206,
+        "latitude": 47.328421,
+        "longitude": 8.961869,
+        "name": "Warten",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.0857,
           46.2663
         ]
@@ -11232,6 +15269,29 @@
         "latitude": 46.400417,
         "longitude": 7.52875,
         "name": "Wildstrubel",
+        "countries": [
+          "Switzerland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.916719,
+          47.347849
+        ]
+      },
+      "properties": {
+        "feet": 3215,
+        "meters": 980,
+        "latitude": 47.347849,
+        "longitude": 8.916719,
+        "name": "Wilgupf",
         "countries": [
           "Switzerland"
         ],

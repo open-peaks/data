@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.225839,
+      50.837261
+    ]
+  },
+  "properties": {
+    "feet": 1260,
+    "meters": 384,
+    "latitude": 50.837261,
+    "longitude": 10.225839,
+    "name": "Der Winterkasten",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

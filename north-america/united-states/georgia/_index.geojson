@@ -6,6 +6,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.745017,
+          33.732183
+        ]
+      },
+      "properties": {
+        "feet": 1070,
+        "meters": 326,
+        "latitude": 33.732183,
+        "longitude": -83.745017,
+        "name": "Alcovy Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.648417,
+          34.313539
+        ]
+      },
+      "properties": {
+        "feet": 2303,
+        "meters": 702,
+        "latitude": 34.313539,
+        "longitude": -84.648417,
+        "name": "Bear Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.320694,
+          34.751806
+        ]
+      },
+      "properties": {
+        "feet": 4075,
+        "meters": 1242,
+        "latitude": 34.751806,
+        "longitude": -84.320694,
+        "name": "Big Bald Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.205017,
+          34.613261
+        ]
+      },
+      "properties": {
+        "feet": 3599,
+        "meters": 1097,
+        "latitude": 34.613261,
+        "longitude": -84.205017,
+        "name": "Black Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.265939,
+          33.436661
+        ]
+      },
+      "properties": {
+        "feet": 1545,
+        "meters": 471,
+        "latitude": 33.436661,
+        "longitude": -85.265939,
+        "name": "Blackjack Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.9369,
           34.7398
         ]
@@ -96,6 +226,240 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.375744,
+          34.529086
+        ]
+      },
+      "properties": {
+        "feet": 1736,
+        "meters": 529,
+        "latitude": 34.529086,
+        "longitude": -83.375744,
+        "name": "Currahee Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.669805,
+          34.86214
+        ]
+      },
+      "properties": {
+        "feet": 3694,
+        "meters": 1126,
+        "latitude": 34.86214,
+        "longitude": -84.669805,
+        "name": "Grassy Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.620417,
+          34.984861
+        ]
+      },
+      "properties": {
+        "feet": 4567,
+        "meters": 1392,
+        "latitude": 34.984861,
+        "longitude": -83.620417,
+        "name": "Hightower Bald",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.579517,
+          33.976075
+        ]
+      },
+      "properties": {
+        "feet": 1808,
+        "meters": 551,
+        "latitude": 33.976075,
+        "longitude": -84.579517,
+        "name": "Kennesaw Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.392869,
+          34.863297
+        ]
+      },
+      "properties": {
+        "feet": 2392,
+        "meters": 729,
+        "latitude": 34.863297,
+        "longitude": -85.392869,
+        "name": "Lookout Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.636683,
+          34.321561
+        ]
+      },
+      "properties": {
+        "feet": 2339,
+        "meters": 713,
+        "latitude": 34.321561,
+        "longitude": -84.636683,
+        "name": "Pine Log Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.745075,
+          34.176903
+        ]
+      },
+      "properties": {
+        "feet": 1562,
+        "meters": 476,
+        "latitude": 34.176903,
+        "longitude": -84.745075,
+        "name": "Pine Mountain (Bartow County, Georgia)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.299861,
+          34.965694
+        ]
+      },
+      "properties": {
+        "feet": 4695,
+        "meters": 1431,
+        "latitude": 34.965694,
+        "longitude": -83.299861,
+        "name": "Rabun Bald",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.342961,
+          34.743739
+        ]
+      },
+      "properties": {
+        "feet": 4039,
+        "meters": 1231,
+        "latitude": 34.743739,
+        "longitude": -84.342961,
+        "name": "Rich Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -84.3077,
           34.5066
         ]
@@ -119,6 +483,32 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.160461,
+          34.236561
+        ]
+      },
+      "properties": {
+        "feet": 1946,
+        "meters": 593,
+        "latitude": 34.236561,
+        "longitude": -84.160461,
+        "name": "Sawnee Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -157,6 +547,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -84.146117,
+          33.806083
+        ]
+      },
+      "properties": {
+        "feet": 1686,
+        "meters": 514,
+        "latitude": 33.806083,
+        "longitude": -84.146117,
+        "name": "Stone Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.6838,
           34.8012
         ]
@@ -176,6 +592,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.652639,
+          34.823194
+        ]
+      },
+      "properties": {
+        "feet": 3809,
+        "meters": 1161,
+        "latitude": 34.823194,
+        "longitude": -83.652639,
+        "name": "Young Lick",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
         ],
         "continent": "North America",
         "marker-size": "medium",

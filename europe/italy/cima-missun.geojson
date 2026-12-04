@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.695964,
+      44.100089
+    ]
+  },
+  "properties": {
+    "feet": 7730,
+    "meters": 2356,
+    "latitude": 44.100089,
+    "longitude": 7.695964,
+    "name": "Cima Missun",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

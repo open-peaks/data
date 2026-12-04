@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.342538,
+      45.704685
+    ]
+  },
+  "properties": {
+    "feet": 5600,
+    "meters": 1707,
+    "latitude": 45.704685,
+    "longitude": 6.342538,
+    "name": "Pointe de la Deuva",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

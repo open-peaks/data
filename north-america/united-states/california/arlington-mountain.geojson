@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.471528,
+      33.871528
+    ]
+  },
+  "properties": {
+    "feet": 1857,
+    "meters": 566,
+    "latitude": 33.871528,
+    "longitude": -117.471528,
+    "name": "Arlington Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.475861,
+      36.669239
+    ]
+  },
+  "properties": {
+    "feet": 13524,
+    "meters": 4122,
+    "latitude": 36.669239,
+    "longitude": -118.475861,
+    "name": "Thunder Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -112.83125,
+      37.681528
+    ]
+  },
+  "properties": {
+    "feet": 11312,
+    "meters": 3448,
+    "latitude": 37.681528,
+    "longitude": -112.83125,
+    "name": "Brian Head",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Utah"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

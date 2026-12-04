@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.075972,
+      49.38625
+    ]
+  },
+  "properties": {
+    "feet": 4039,
+    "meters": 1231,
+    "latitude": 49.38625,
+    "longitude": -123.075972,
+    "name": "Grouse Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

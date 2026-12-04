@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.576159,
+      47.783839
+    ]
+  },
+  "properties": {
+    "feet": 5988,
+    "meters": 1825,
+    "latitude": 47.783839,
+    "longitude": -123.576159,
+    "name": "Mount Barnes",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

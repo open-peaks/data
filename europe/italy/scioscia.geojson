@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.265919,
+      45.835189
+    ]
+  },
+  "properties": {
+    "feet": 2188,
+    "meters": 667,
+    "latitude": 45.835189,
+    "longitude": 9.265919,
+    "name": "Scioscia",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

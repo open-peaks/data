@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.269375,
+      44.945135
+    ]
+  },
+  "properties": {
+    "feet": 4049,
+    "meters": 1234,
+    "latitude": 44.945135,
+    "longitude": 7.269375,
+    "name": "Monte Parpaiola",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

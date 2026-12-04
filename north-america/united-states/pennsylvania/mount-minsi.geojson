@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -75.129028,
+      40.959583
+    ]
+  },
+  "properties": {
+    "feet": 1460,
+    "meters": 445,
+    "latitude": 40.959583,
+    "longitude": -75.129028,
+    "name": "Mount Minsi",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Pennsylvania"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

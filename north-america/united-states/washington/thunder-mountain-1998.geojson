@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.132017,
+      47.655422
+    ]
+  },
+  "properties": {
+    "feet": 6555,
+    "meters": 1998,
+    "latitude": 47.655422,
+    "longitude": -121.132017,
+    "name": "Thunder Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

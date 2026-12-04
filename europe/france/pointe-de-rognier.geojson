@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2184,
+      45.423242
+    ]
+  },
+  "properties": {
+    "feet": 7680,
+    "meters": 2341,
+    "latitude": 45.423242,
+    "longitude": 6.2184,
+    "name": "Pointe de Rognier",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

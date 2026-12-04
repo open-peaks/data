@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.966389,
+      46.030972
+    ]
+  },
+  "properties": {
+    "feet": 7615,
+    "meters": 2321,
+    "latitude": 46.030972,
+    "longitude": 6.966389,
+    "name": "Tête de Balme",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

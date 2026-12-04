@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.043751,
+      47.23485
+    ]
+  },
+  "properties": {
+    "feet": 1503,
+    "meters": 458,
+    "latitude": 47.23485,
+    "longitude": 6.043751,
+    "name": "Mont de Brégille",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

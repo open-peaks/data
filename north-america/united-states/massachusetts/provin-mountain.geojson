@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.703761,
+      42.085394
+    ]
+  },
+  "properties": {
+    "feet": 600,
+    "meters": 183,
+    "latitude": 42.085394,
+    "longitude": -72.703761,
+    "name": "Provin Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Massachusetts"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

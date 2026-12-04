@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.832361,
+      45.914583
+    ]
+  },
+  "properties": {
+    "feet": 3691,
+    "meters": 1125,
+    "latitude": 45.914583,
+    "longitude": -121.832361,
+    "name": "The Wart",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

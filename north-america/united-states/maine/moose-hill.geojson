@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.714861,
+      45.50375
+    ]
+  },
+  "properties": {
+    "feet": 2913,
+    "meters": 888,
+    "latitude": 45.50375,
+    "longitude": -70.714861,
+    "name": "Moose Hill",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

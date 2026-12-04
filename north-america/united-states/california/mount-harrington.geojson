@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.733298,
+      36.868968
+    ]
+  },
+  "properties": {
+    "feet": 11010,
+    "meters": 3356,
+    "latitude": 36.868968,
+    "longitude": -118.733298,
+    "name": "Mount Harrington",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

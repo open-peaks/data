@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.156528,
+      46.147083
+    ]
+  },
+  "properties": {
+    "feet": 8018,
+    "meters": 2444,
+    "latitude": 46.147083,
+    "longitude": 8.156528,
+    "name": "Cima Verosso",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

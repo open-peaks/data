@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.326361,
+      44.972861
+    ]
+  },
+  "properties": {
+    "feet": 4049,
+    "meters": 1234,
+    "latitude": 44.972861,
+    "longitude": -70.326361,
+    "name": "Mount Abraham",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

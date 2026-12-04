@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.131817,
+      44.340439
+    ]
+  },
+  "properties": {
+    "feet": 4049,
+    "meters": 1234,
+    "latitude": 44.340439,
+    "longitude": -71.131817,
+    "name": "Mount Moriah",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

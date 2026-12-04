@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.463772,
+      44.231239
+    ]
+  },
+  "properties": {
+    "feet": 5774,
+    "meters": 1760,
+    "latitude": 44.231239,
+    "longitude": 10.463772,
+    "name": "Monte Giovarello",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

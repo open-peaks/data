@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.925417,
+      45.465139
+    ]
+  },
+  "properties": {
+    "feet": 6342,
+    "meters": 1933,
+    "latitude": 45.465139,
+    "longitude": 5.925417,
+    "name": "Mont Granier",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

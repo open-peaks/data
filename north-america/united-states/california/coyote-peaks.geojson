@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.447172,
+      36.312283
+    ]
+  },
+  "properties": {
+    "feet": 10892,
+    "meters": 3320,
+    "latitude": 36.312283,
+    "longitude": -118.447172,
+    "name": "Coyote Peaks",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

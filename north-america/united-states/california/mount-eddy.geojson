@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.479306,
+      41.319861
+    ]
+  },
+  "properties": {
+    "feet": 9035,
+    "meters": 2754,
+    "latitude": 41.319861,
+    "longitude": -122.479306,
+    "name": "Mount Eddy",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

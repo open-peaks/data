@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.801728,
+      44.891092
+    ]
+  },
+  "properties": {
+    "feet": 7953,
+    "meters": 2424,
+    "latitude": 44.891092,
+    "longitude": 6.801728,
+    "name": "Cima Fournier",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

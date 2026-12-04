@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -137.608572,
+      59.244572
+    ]
+  },
+  "properties": {
+    "feet": 8881,
+    "meters": 2707,
+    "latitude": 59.244572,
+    "longitude": -137.608572,
+    "name": "Mount Hay",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

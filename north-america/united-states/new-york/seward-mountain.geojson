@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.199561,
+      44.159839
+    ]
+  },
+  "properties": {
+    "feet": 4360,
+    "meters": 1329,
+    "latitude": 44.159839,
+    "longitude": -74.199561,
+    "name": "Seward Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

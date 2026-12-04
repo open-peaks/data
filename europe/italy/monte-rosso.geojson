@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.352939,
+      45.337028
+    ]
+  },
+  "properties": {
+    "feet": 5830,
+    "meters": 1777,
+    "latitude": 45.337028,
+    "longitude": 7.352939,
+    "name": "Monte Rosso",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.620139,
+      42.280139
+    ]
+  },
+  "properties": {
+    "feet": 827,
+    "meters": 252,
+    "latitude": 42.280139,
+    "longitude": -72.620139,
+    "name": "Mount Nonotuck",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Massachusetts"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.800417,
+      33.679861
+    ]
+  },
+  "properties": {
+    "feet": 4068,
+    "meters": 1240,
+    "latitude": 33.679861,
+    "longitude": -111.800417,
+    "name": "East End Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

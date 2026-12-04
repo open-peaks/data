@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.980451,
+      45.809361
+    ]
+  },
+  "properties": {
+    "feet": 3760,
+    "meters": 1146,
+    "latitude": 45.809361,
+    "longitude": 2.980451,
+    "name": "Puy des Goules",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

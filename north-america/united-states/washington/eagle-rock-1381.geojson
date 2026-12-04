@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.37875,
+      47.547083
+    ]
+  },
+  "properties": {
+    "feet": 4531,
+    "meters": 1381,
+    "latitude": 47.547083,
+    "longitude": -120.37875,
+    "name": "Eagle Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

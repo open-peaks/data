@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.291786,
+      43.760524
+    ]
+  },
+  "properties": {
+    "feet": 3950,
+    "meters": 1204,
+    "latitude": 43.760524,
+    "longitude": 12.291786,
+    "name": "Sasso di Simone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

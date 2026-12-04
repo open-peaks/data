@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -84.648417,
+      34.313539
+    ]
+  },
+  "properties": {
+    "feet": 2303,
+    "meters": 702,
+    "latitude": 34.313539,
+    "longitude": -84.648417,
+    "name": "Bear Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Georgia"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

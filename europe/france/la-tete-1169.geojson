@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.298284,
+      45.694329
+    ]
+  },
+  "properties": {
+    "feet": 3835,
+    "meters": 1169,
+    "latitude": 45.694329,
+    "longitude": 6.298284,
+    "name": "La Tête",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

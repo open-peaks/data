@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.601943,
+      44.314077
+    ]
+  },
+  "properties": {
+    "feet": 2306,
+    "meters": 703,
+    "latitude": 44.314077,
+    "longitude": -73.601943,
+    "name": "Mount Fay",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

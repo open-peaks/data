@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.806806,
+      34.001528
+    ]
+  },
+  "properties": {
+    "feet": 203,
+    "meters": 62,
+    "latitude": 34.001528,
+    "longitude": -118.806806,
+    "name": "Point Dume",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

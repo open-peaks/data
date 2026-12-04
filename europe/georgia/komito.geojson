@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      45.599305,
+      42.532639
+    ]
+  },
+  "properties": {
+    "feet": 13980,
+    "meters": 4261,
+    "latitude": 42.532639,
+    "longitude": 45.599305,
+    "name": "Komito",
+    "countries": [
+      "Georgia",
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.468161,
+      42.630765
+    ]
+  },
+  "properties": {
+    "feet": 8963,
+    "meters": 2732,
+    "latitude": 42.630765,
+    "longitude": 1.468161,
+    "name": "Pic de Cabanyó",
+    "countries": [
+      "Andorra",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

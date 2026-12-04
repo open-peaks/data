@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.327816,
+      47.825231
+    ]
+  },
+  "properties": {
+    "feet": 7192,
+    "meters": 2192,
+    "latitude": 47.825231,
+    "longitude": -123.327816,
+    "name": "Mount Cameron",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

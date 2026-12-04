@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -90.234806,
+      79.340139
+    ]
+  },
+  "properties": {
+    "feet": 3740,
+    "meters": 1140,
+    "latitude": 79.340139,
+    "longitude": -90.234806,
+    "name": "Monkhead Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.299583,
+      47.372917
+    ]
+  },
+  "properties": {
+    "feet": 1496,
+    "meters": 456,
+    "latitude": 47.372917,
+    "longitude": -123.299583,
+    "name": "Grisdale Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

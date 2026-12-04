@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.576072,
+      34.018469
+    ]
+  },
+  "properties": {
+    "feet": 1808,
+    "meters": 551,
+    "latitude": 34.018469,
+    "longitude": -119.576072,
+    "name": "El Montañon",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

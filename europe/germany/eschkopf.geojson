@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.854027,
+      49.311828
+    ]
+  },
+  "properties": {
+    "feet": 1995,
+    "meters": 608,
+    "latitude": 49.311828,
+    "longitude": 7.854027,
+    "name": "Eschkopf",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

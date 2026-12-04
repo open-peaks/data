@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.840424,
+      45.678441
+    ]
+  },
+  "properties": {
+    "feet": 9462,
+    "meters": 2884,
+    "latitude": 45.678441,
+    "longitude": 6.840424,
+    "name": "Pointe du Lac sans Fond",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

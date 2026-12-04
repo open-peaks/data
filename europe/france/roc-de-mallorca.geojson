@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.705734,
+      42.616142
+    ]
+  },
+  "properties": {
+    "feet": 1453,
+    "meters": 443,
+    "latitude": 42.616142,
+    "longitude": 2.705734,
+    "name": "Roc de Mallorca",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

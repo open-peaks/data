@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.777417,
+      47.905539
+    ]
+  },
+  "properties": {
+    "feet": 5479,
+    "meters": 1670,
+    "latitude": 47.905539,
+    "longitude": -123.777417,
+    "name": "Bogachiel Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

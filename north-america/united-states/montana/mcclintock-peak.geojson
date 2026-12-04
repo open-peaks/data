@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -113.473139,
+      48.525139
+    ]
+  },
+  "properties": {
+    "feet": 8284,
+    "meters": 2525,
+    "latitude": 48.525139,
+    "longitude": -113.473139,
+    "name": "McClintock Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

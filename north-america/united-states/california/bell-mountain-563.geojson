@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.151861,
+      33.658761
+    ]
+  },
+  "properties": {
+    "feet": 1847,
+    "meters": 563,
+    "latitude": 33.658761,
+    "longitude": -117.151861,
+    "name": "Bell Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

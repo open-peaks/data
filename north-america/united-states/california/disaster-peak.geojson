@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.734028,
+      38.44875
+    ]
+  },
+  "properties": {
+    "feet": 10046,
+    "meters": 3062,
+    "latitude": 38.44875,
+    "longitude": -119.734028,
+    "name": "Disaster Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -6,6 +6,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          121.078577,
+          23.232953
+        ]
+      },
+      "properties": {
+        "feet": 9961,
+        "meters": 3036,
+        "latitude": 23.232953,
+        "longitude": 121.078577,
+        "name": "Bulaksang Mountain",
+        "countries": [
+          "Taiwan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.174028,
+          23.484028
+        ]
+      },
+      "properties": {
+        "feet": 11296,
+        "meters": 3443,
+        "latitude": 23.484028,
+        "longitude": 121.174028,
+        "name": "Mashi Mountain",
+        "countries": [
+          "Taiwan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.200695,
+          23.982917
+        ]
+      },
+      "properties": {
+        "feet": 8583,
+        "meters": 2616,
+        "latitude": 23.982917,
+        "longitude": 121.200695,
+        "name": "Mount Mhebu",
+        "countries": [
+          "Taiwan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.676528,
+          22.857083
+        ]
+      },
+      "properties": {
+        "feet": 4678,
+        "meters": 1426,
+        "latitude": 22.857083,
+        "longitude": 120.676528,
+        "name": "Mount Weiliao",
+        "countries": [
+          "Taiwan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           121.553472,
           25.170972
         ]

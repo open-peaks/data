@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.873137,
+      46.125871
+    ]
+  },
+  "properties": {
+    "feet": 8363,
+    "meters": 2549,
+    "latitude": 46.125871,
+    "longitude": 6.873137,
+    "name": "Tête des Ottans",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

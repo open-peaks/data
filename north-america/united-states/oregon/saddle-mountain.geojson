@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.675139,
+      45.964794
+    ]
+  },
+  "properties": {
+    "feet": 3287,
+    "meters": 1002,
+    "latitude": 45.964794,
+    "longitude": -123.675139,
+    "name": "Saddle Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

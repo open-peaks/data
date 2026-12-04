@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.405965,
+      45.344224
+    ]
+  },
+  "properties": {
+    "feet": 8888,
+    "meters": 2709,
+    "latitude": 45.344224,
+    "longitude": 6.405965,
+    "name": "Pointe de la Pallaz",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

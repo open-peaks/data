@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      165.72458,
+      -83.22292
+    ]
+  },
+  "properties": {
+    "feet": 10531,
+    "meters": 3210,
+    "latitude": -83.22292,
+    "longitude": 165.72458,
+    "name": "Mount Lloyd",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

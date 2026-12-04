@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.871417,
+      37.499039
+    ]
+  },
+  "properties": {
+    "feet": 2664,
+    "meters": 812,
+    "latitude": 37.499039,
+    "longitude": -121.871417,
+    "name": "Mount Allison",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

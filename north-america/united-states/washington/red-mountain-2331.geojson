@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.882083,
+      48.154306
+    ]
+  },
+  "properties": {
+    "feet": 7648,
+    "meters": 2331,
+    "latitude": 48.154306,
+    "longitude": -120.882083,
+    "name": "Red Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -90.880694,
+      14.475139
+    ]
+  },
+  "properties": {
+    "feet": 12352,
+    "meters": 3765,
+    "latitude": 14.475139,
+    "longitude": -90.880694,
+    "name": "Volcán de Fuego",
+    "countries": [
+      "Guatemala"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

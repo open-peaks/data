@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.075972,
+      51.411528
+    ]
+  },
+  "properties": {
+    "feet": 1555,
+    "meters": 474,
+    "latitude": 51.411528,
+    "longitude": 11.075972,
+    "name": "Kulpenberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

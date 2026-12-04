@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.857074,
+      33.649329
+    ]
+  },
+  "properties": {
+    "feet": 1473,
+    "meters": 449,
+    "latitude": 33.649329,
+    "longitude": -115.857074,
+    "name": "Buried Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

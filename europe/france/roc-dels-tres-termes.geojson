@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.933056,
+      42.474544
+    ]
+  },
+  "properties": {
+    "feet": 3704,
+    "meters": 1129,
+    "latitude": 42.474544,
+    "longitude": 2.933056,
+    "name": "Roc dels Tres Termes",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

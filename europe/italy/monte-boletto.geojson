@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.142421,
+      45.833694
+    ]
+  },
+  "properties": {
+    "feet": 4058,
+    "meters": 1237,
+    "latitude": 45.833694,
+    "longitude": 9.142421,
+    "name": "Monte Boletto",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

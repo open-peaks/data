@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.143472,
+      42.326006
+    ]
+  },
+  "properties": {
+    "feet": 3163,
+    "meters": 964,
+    "latitude": 42.326006,
+    "longitude": 12.143472,
+    "name": "Monte Fogliano",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

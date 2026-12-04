@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.612356,
+      41.835481
+    ]
+  },
+  "properties": {
+    "feet": 7313,
+    "meters": 2229,
+    "latitude": 41.835481,
+    "longitude": -123.612356,
+    "name": "Preston Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

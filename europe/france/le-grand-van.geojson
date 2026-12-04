@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.933257,
+      45.133942
+    ]
+  },
+  "properties": {
+    "feet": 8031,
+    "meters": 2448,
+    "latitude": 45.133942,
+    "longitude": 5.933257,
+    "name": "Le Grand Van",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

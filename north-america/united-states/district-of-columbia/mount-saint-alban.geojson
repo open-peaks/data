@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -77.070972,
+      38.930694
+    ]
+  },
+  "properties": {
+    "feet": 381,
+    "meters": 116,
+    "latitude": 38.930694,
+    "longitude": -77.070972,
+    "name": "Mount Saint Alban",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "District of Columbia"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

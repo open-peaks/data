@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.526583,
+      36.015939
+    ]
+  },
+  "properties": {
+    "feet": 6142,
+    "meters": 1872,
+    "latitude": 36.015939,
+    "longitude": -118.526583,
+    "name": "Sentinel Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

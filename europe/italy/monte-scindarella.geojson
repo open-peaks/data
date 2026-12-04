@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.583454,
+      42.428789
+    ]
+  },
+  "properties": {
+    "feet": 7326,
+    "meters": 2233,
+    "latitude": 42.428789,
+    "longitude": 13.583454,
+    "name": "Monte Scindarella",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

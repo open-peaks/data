@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.371806,
+      45.829306
+    ]
+  },
+  "properties": {
+    "feet": 6033,
+    "meters": 1839,
+    "latitude": 45.829306,
+    "longitude": 6.371806,
+    "name": "Montagne de Sulens",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

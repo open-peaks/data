@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.40755,
+      47.475239
+    ]
+  },
+  "properties": {
+    "feet": 4652,
+    "meters": 1418,
+    "latitude": 47.475239,
+    "longitude": -123.40755,
+    "name": "Mount Tebo",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

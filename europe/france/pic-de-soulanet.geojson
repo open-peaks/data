@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.576119,
+      42.643241
+    ]
+  },
+  "properties": {
+    "feet": 8478,
+    "meters": 2584,
+    "latitude": 42.643241,
+    "longitude": 1.576119,
+    "name": "Pic de Soulanet",
+    "countries": [
+      "France",
+      "Andorra"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

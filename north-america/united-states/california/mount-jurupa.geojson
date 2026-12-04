@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.442861,
+      34.032717
+    ]
+  },
+  "properties": {
+    "feet": 2224,
+    "meters": 678,
+    "latitude": 34.032717,
+    "longitude": -117.442861,
+    "name": "Mount Jurupa",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

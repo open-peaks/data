@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.900484,
+      45.747605
+    ]
+  },
+  "properties": {
+    "feet": 2785,
+    "meters": 849,
+    "latitude": 45.747605,
+    "longitude": 5.900484,
+    "name": "Mont de Corsuet",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

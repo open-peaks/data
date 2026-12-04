@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.592833,
+      50.388667
+    ]
+  },
+  "properties": {
+    "feet": 2228,
+    "meters": 679,
+    "latitude": 50.388667,
+    "longitude": 10.592833,
+    "name": "Großer Gleichberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

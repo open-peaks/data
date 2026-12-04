@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -5.069583,
+      55.522917
+    ]
+  },
+  "properties": {
+    "feet": 1030,
+    "meters": 314,
+    "latitude": 55.522917,
+    "longitude": -5.069583,
+    "name": "Holy Island",
+    "countries": [
+      "United Kingdom"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

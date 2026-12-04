@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.902527,
+      45.680797
+    ]
+  },
+  "properties": {
+    "feet": 8665,
+    "meters": 2641,
+    "latitude": 45.680797,
+    "longitude": 6.902527,
+    "name": "Monte Belvedere",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

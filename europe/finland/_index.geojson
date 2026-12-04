@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.725464,
+          66.397955
+        ]
+      },
+      "properties": {
+        "feet": 794,
+        "meters": 242,
+        "latitude": 66.397955,
+        "longitude": 23.725464,
+        "name": "Aavasaksa",
+        "countries": [
+          "Finland"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.174583,
           69.223472
         ]
@@ -21,6 +44,30 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.315417,
+          68.07375
+        ]
+      },
+      "properties": {
+        "feet": 1594,
+        "meters": 486,
+        "latitude": 68.07375,
+        "longitude": 29.315417,
+        "name": "Korvatunturi",
+        "countries": [
+          "Finland",
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },

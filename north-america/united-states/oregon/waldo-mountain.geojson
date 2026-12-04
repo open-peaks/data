@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.098838,
+      43.765361
+    ]
+  },
+  "properties": {
+    "feet": 6362,
+    "meters": 1939,
+    "latitude": 43.765361,
+    "longitude": -122.098838,
+    "name": "Waldo Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

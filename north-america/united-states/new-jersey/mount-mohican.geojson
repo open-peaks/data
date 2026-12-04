@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -75.042617,
+      41.014861
+    ]
+  },
+  "properties": {
+    "feet": 1581,
+    "meters": 482,
+    "latitude": 41.014861,
+    "longitude": -75.042617,
+    "name": "Mount Mohican",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Jersey"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

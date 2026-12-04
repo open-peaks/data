@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.600533,
+      43.163733
+    ]
+  },
+  "properties": {
+    "feet": 230,
+    "meters": 70,
+    "latitude": 43.163733,
+    "longitude": 5.600533,
+    "name": "Le Capucin",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

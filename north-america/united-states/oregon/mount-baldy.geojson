@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.261583,
+      44.963061
+    ]
+  },
+  "properties": {
+    "feet": 413,
+    "meters": 126,
+    "latitude": 44.963061,
+    "longitude": -123.261583,
+    "name": "Mount Baldy",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

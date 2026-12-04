@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.182711,
+      44.028264
+    ]
+  },
+  "properties": {
+    "feet": 1716,
+    "meters": 523,
+    "latitude": 44.028264,
+    "longitude": 8.182711,
+    "name": "Monte Bignone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.851528,
+      37.532361
+    ]
+  },
+  "properties": {
+    "feet": 12592,
+    "meters": 3838,
+    "latitude": 37.532361,
+    "longitude": -118.851528,
+    "name": "Mount Baldwin",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

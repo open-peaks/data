@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.506733,
+      42.645275
+    ]
+  },
+  "properties": {
+    "feet": 9147,
+    "meters": 2788,
+    "latitude": 42.645275,
+    "longitude": 1.506733,
+    "name": "Pic de l'Arbella",
+    "countries": [
+      "France",
+      "Andorra"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

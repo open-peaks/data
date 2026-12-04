@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.332381,
+      47.440714
+    ]
+  },
+  "properties": {
+    "feet": 6240,
+    "meters": 1902,
+    "latitude": 47.440714,
+    "longitude": -121.332381,
+    "name": "Alta Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

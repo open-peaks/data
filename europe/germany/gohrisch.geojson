@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.112061,
+      50.900683
+    ]
+  },
+  "properties": {
+    "feet": 1470,
+    "meters": 448,
+    "latitude": 50.900683,
+    "longitude": 14.112061,
+    "name": "Gohrisch",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -69.135861,
+      45.509639
+    ]
+  },
+  "properties": {
+    "feet": 2999,
+    "meters": 914,
+    "latitude": 45.509639,
+    "longitude": -69.135861,
+    "name": "Saddleback Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

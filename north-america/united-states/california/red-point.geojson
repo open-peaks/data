@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.527385,
+      36.968977
+    ]
+  },
+  "properties": {
+    "feet": 11883,
+    "meters": 3622,
+    "latitude": 36.968977,
+    "longitude": -118.527385,
+    "name": "Red Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

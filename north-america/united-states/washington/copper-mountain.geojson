@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.291967,
+      47.523007
+    ]
+  },
+  "properties": {
+    "feet": 5397,
+    "meters": 1645,
+    "latitude": 47.523007,
+    "longitude": -123.291967,
+    "name": "Copper Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

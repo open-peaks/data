@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.269587,
+      48.395094
+    ]
+  },
+  "properties": {
+    "feet": 3602,
+    "meters": 1098,
+    "latitude": 48.395094,
+    "longitude": 7.269587,
+    "name": "Champ du Feu",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

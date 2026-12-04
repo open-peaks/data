@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.284028,
+      51.350694
+    ]
+  },
+  "properties": {
+    "feet": 10833,
+    "meters": 3302,
+    "latitude": 51.350694,
+    "longitude": -116.284028,
+    "name": "Glacier Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

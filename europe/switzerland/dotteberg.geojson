@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.371452,
+      47.082448
+    ]
+  },
+  "properties": {
+    "feet": 2461,
+    "meters": 750,
+    "latitude": 47.082448,
+    "longitude": 8.371452,
+    "name": "Dotteberg",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

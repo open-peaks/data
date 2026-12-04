@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.047083,
+      47.49875
+    ]
+  },
+  "properties": {
+    "feet": 3648,
+    "meters": 1112,
+    "latitude": 47.49875,
+    "longitude": -71.047083,
+    "name": "Mont de la Québécoise",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

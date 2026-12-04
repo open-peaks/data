@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.629028,
+      47.015417
+    ]
+  },
+  "properties": {
+    "feet": 10791,
+    "meters": 3289,
+    "latitude": 47.015417,
+    "longitude": 11.629028,
+    "name": "Hohe Wand",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

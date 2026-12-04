@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.732897,
+      45.436793
+    ]
+  },
+  "properties": {
+    "feet": 9285,
+    "meters": 2830,
+    "latitude": 45.436793,
+    "longitude": 6.732897,
+    "name": "Pointe de Méribel",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

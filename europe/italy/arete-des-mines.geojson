@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.991429,
+      45.555599
+    ]
+  },
+  "properties": {
+    "feet": 10240,
+    "meters": 3121,
+    "latitude": 45.555599,
+    "longitude": 6.991429,
+    "name": "Arête des Mines",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

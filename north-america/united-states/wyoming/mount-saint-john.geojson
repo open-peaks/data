@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -110.772861,
+      43.782039
+    ]
+  },
+  "properties": {
+    "feet": 11434,
+    "meters": 3485,
+    "latitude": 43.782039,
+    "longitude": -110.772861,
+    "name": "Mount Saint John",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

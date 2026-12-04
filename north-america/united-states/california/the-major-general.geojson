@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.258394,
+      36.511779
+    ]
+  },
+  "properties": {
+    "feet": 12402,
+    "meters": 3780,
+    "latitude": 36.511779,
+    "longitude": -118.258394,
+    "name": "The Major General",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

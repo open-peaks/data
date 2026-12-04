@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.125094,
+      50.889417
+    ]
+  },
+  "properties": {
+    "feet": 1470,
+    "meters": 448,
+    "latitude": 50.889417,
+    "longitude": 10.125094,
+    "name": "Lehnberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

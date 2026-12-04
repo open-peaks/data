@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.999583,
+      46.283194
+    ]
+  },
+  "properties": {
+    "feet": 10180,
+    "meters": 3103,
+    "latitude": 46.283194,
+    "longitude": 9.999583,
+    "name": "Piz Cancian",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

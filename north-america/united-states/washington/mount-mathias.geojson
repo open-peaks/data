@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.677273,
+      47.804669
+    ]
+  },
+  "properties": {
+    "feet": 7146,
+    "meters": 2178,
+    "latitude": 47.804669,
+    "longitude": -123.677273,
+    "name": "Mount Mathias",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

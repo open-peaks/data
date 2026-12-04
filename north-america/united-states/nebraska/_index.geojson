@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -103.348131,
+          41.703999
+        ]
+      },
+      "properties": {
+        "feet": 4114,
+        "meters": 1254,
+        "latitude": 41.703999,
+        "longitude": -103.348131,
+        "name": "Chimney Rock",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nebraska"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -104.031264,
           41.007235
         ]

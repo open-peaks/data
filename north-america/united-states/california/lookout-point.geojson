@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.32135,
+      36.891459
+    ]
+  },
+  "properties": {
+    "feet": 10187,
+    "meters": 3105,
+    "latitude": 36.891459,
+    "longitude": -118.32135,
+    "name": "Lookout Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

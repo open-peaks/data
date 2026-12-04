@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.700861,
+      37.437339
+    ]
+  },
+  "properties": {
+    "feet": 3957,
+    "meters": 1206,
+    "latitude": 37.437339,
+    "longitude": -121.700861,
+    "name": "Black Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

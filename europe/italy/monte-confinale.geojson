@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.505694,
+      46.449306
+    ]
+  },
+  "properties": {
+    "feet": 11056,
+    "meters": 3370,
+    "latitude": 46.449306,
+    "longitude": 10.505694,
+    "name": "Monte Confinale",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

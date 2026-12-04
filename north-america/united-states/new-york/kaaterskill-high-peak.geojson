@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.080555,
+      42.162172
+    ]
+  },
+  "properties": {
+    "feet": 3645,
+    "meters": 1111,
+    "latitude": 42.162172,
+    "longitude": -74.080555,
+    "name": "Kaaterskill High Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

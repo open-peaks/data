@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.429117,
+      46.785154
+    ]
+  },
+  "properties": {
+    "feet": 9364,
+    "meters": 2854,
+    "latitude": 46.785154,
+    "longitude": 10.429117,
+    "name": "Piz dals Corvs",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

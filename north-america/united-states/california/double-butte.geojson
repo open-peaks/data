@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.123221,
+      33.723771
+    ]
+  },
+  "properties": {
+    "feet": 2579,
+    "meters": 786,
+    "latitude": 33.723771,
+    "longitude": -117.123221,
+    "name": "Double Butte",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

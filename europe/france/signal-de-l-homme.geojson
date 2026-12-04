@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.085987,
+      45.066041
+    ]
+  },
+  "properties": {
+    "feet": 7139,
+    "meters": 2176,
+    "latitude": 45.066041,
+    "longitude": 6.085987,
+    "name": "Signal de l'Homme",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

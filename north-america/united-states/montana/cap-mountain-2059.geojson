@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.861806,
+      46.857917
+    ]
+  },
+  "properties": {
+    "feet": 6755,
+    "meters": 2059,
+    "latitude": 46.857917,
+    "longitude": -111.861806,
+    "name": "Cap Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

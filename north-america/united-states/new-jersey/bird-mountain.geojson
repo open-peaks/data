@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.858483,
+      41.141261
+    ]
+  },
+  "properties": {
+    "feet": 1496,
+    "meters": 456,
+    "latitude": 41.141261,
+    "longitude": -74.858483,
+    "name": "Bird Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Jersey"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

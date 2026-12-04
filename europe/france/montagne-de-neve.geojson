@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.394402,
+      44.846104
+    ]
+  },
+  "properties": {
+    "feet": 5433,
+    "meters": 1656,
+    "latitude": 44.846104,
+    "longitude": 5.394402,
+    "name": "Montagne de Nève",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

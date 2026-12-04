@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.922083,
+      43.129861
+    ]
+  },
+  "properties": {
+    "feet": 4475,
+    "meters": 1364,
+    "latitude": 43.129861,
+    "longitude": 12.922083,
+    "name": "Monte Vermenone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

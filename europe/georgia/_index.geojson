@@ -185,6 +185,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          43.168784,
+          42.720678
+        ]
+      },
+      "properties": {
+        "feet": 11686,
+        "meters": 3562,
+        "latitude": 42.720678,
+        "longitude": 43.168784,
+        "name": "Chumkara",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           41.7167,
           43.2333
         ]
@@ -289,6 +312,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          45.599305,
+          42.532639
+        ]
+      },
+      "properties": {
+        "feet": 13980,
+        "meters": 4261,
+        "latitude": 42.532639,
+        "longitude": 45.599305,
+        "name": "Komito",
+        "countries": [
+          "Georgia",
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           43.2167,
           43.05
         ]
@@ -378,6 +425,53 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.416806,
+          42.719306
+        ]
+      },
+      "properties": {
+        "feet": 15682,
+        "meters": 4780,
+        "latitude": 42.719306,
+        "longitude": 44.416806,
+        "name": "Mount Dzhimara",
+        "countries": [
+          "Georgia",
+          "Russia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.512083,
+          42.672639
+        ]
+      },
+      "properties": {
+        "feet": 14016,
+        "meters": 4272,
+        "latitude": 42.672639,
+        "longitude": 44.512083,
+        "name": "Mount Stepan Bandera",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },

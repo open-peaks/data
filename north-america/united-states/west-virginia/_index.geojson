@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -79.570139,
+          39.147339
+        ]
+      },
+      "properties": {
+        "feet": 3652,
+        "meters": 1113,
+        "latitude": 39.147339,
+        "longitude": -79.570139,
+        "name": "Backbone Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.931287,
           38.448185
         ]
@@ -25,6 +51,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.666217,
+          38.940461
+        ]
+      },
+      "properties": {
+        "feet": 2963,
+        "meters": 903,
+        "latitude": 38.940461,
+        "longitude": -78.666217,
+        "name": "Big Schloss",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -56,6 +108,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.993472,
+          37.640694
+        ]
+      },
+      "properties": {
+        "feet": 2500,
+        "meters": 762,
+        "latitude": 37.640694,
+        "longitude": -81.993472,
+        "name": "Horsepen Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.704943,
+          37.773589
+        ]
+      },
+      "properties": {
+        "feet": 3921,
+        "meters": 1195,
+        "latitude": 37.773589,
+        "longitude": -80.704943,
+        "name": "Keeney Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -114,6 +218,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.912451,
+          37.702481
+        ]
+      },
+      "properties": {
+        "feet": 3291,
+        "meters": 1003,
+        "latitude": 37.702481,
+        "longitude": -80.912451,
+        "name": "Swell Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.194033,
+          39.438571
+        ]
+      },
+      "properties": {
+        "feet": 2165,
+        "meters": 660,
+        "latitude": 39.438571,
+        "longitude": -78.194033,
+        "name": "Third Hill Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.983533,
+          38.39248
+        ]
+      },
+      "properties": {
+        "feet": 4849,
+        "meters": 1478,
+        "latitude": 38.39248,
+        "longitude": -79.983533,
+        "name": "Thorny Flat",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
         ],
         "continent": "North America",
         "marker-size": "medium",

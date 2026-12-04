@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -69.045661,
+      -18.415694
+    ]
+  },
+  "properties": {
+    "feet": 19813,
+    "meters": 6039,
+    "latitude": -18.415694,
+    "longitude": -69.045661,
+    "name": "Cerro Capurata",
+    "countries": [
+      "Bolivia",
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.264083,
+      44.157483
+    ]
+  },
+  "properties": {
+    "feet": 3904,
+    "meters": 1190,
+    "latitude": 44.157483,
+    "longitude": 11.264083,
+    "name": "Monte Bastione",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      80.207989,
+      42.282605
+    ]
+  },
+  "properties": {
+    "feet": 18901,
+    "meters": 5761,
+    "latitude": 42.282605,
+    "longitude": 80.207989,
+    "name": "Qazaqstan peak",
+    "countries": [
+      "Kazakhstan"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

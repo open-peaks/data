@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.90849,
+      45.129563
+    ]
+  },
+  "properties": {
+    "feet": 7300,
+    "meters": 2225,
+    "latitude": 45.129563,
+    "longitude": 5.90849,
+    "name": "Casse Rousse",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

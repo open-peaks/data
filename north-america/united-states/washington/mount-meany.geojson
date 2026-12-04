@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.598101,
+      47.750779
+    ]
+  },
+  "properties": {
+    "feet": 6644,
+    "meters": 2025,
+    "latitude": 47.750779,
+    "longitude": -123.598101,
+    "name": "Mount Meany",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

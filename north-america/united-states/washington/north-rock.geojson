@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.067083,
+      47.637917
+    ]
+  },
+  "properties": {
+    "feet": 4245,
+    "meters": 1294,
+    "latitude": 47.637917,
+    "longitude": -123.067083,
+    "name": "North Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

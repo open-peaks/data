@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.811306,
+      33.605128
+    ]
+  },
+  "properties": {
+    "feet": 1168,
+    "meters": 356,
+    "latitude": 33.605128,
+    "longitude": -117.811306,
+    "name": "Signal Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

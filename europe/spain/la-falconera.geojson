@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.894613,
+      41.250561
+    ]
+  },
+  "properties": {
+    "feet": 420,
+    "meters": 128,
+    "latitude": 41.250561,
+    "longitude": 1.894613,
+    "name": "La Falconera",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

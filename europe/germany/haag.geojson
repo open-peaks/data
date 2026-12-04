@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.715449,
+      50.321994
+    ]
+  },
+  "properties": {
+    "feet": 1919,
+    "meters": 585,
+    "latitude": 50.321994,
+    "longitude": 9.715449,
+    "name": "Haag",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

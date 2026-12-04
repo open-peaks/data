@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.40972,
+      43.386393
+    ]
+  },
+  "properties": {
+    "feet": 1772,
+    "meters": 540,
+    "latitude": 43.386393,
+    "longitude": 5.40972,
+    "name": "Le Petit Sanguin",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

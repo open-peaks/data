@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -147.146139,
+      61.485439
+    ]
+  },
+  "properties": {
+    "feet": 12520,
+    "meters": 3816,
+    "latitude": 61.485439,
+    "longitude": -147.146139,
+    "name": "Mount Thor",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

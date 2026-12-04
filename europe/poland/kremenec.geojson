@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      22.567528,
+      49.088556
+    ]
+  },
+  "properties": {
+    "feet": 4006,
+    "meters": 1221,
+    "latitude": 49.088556,
+    "longitude": 22.567528,
+    "name": "Kremenec",
+    "countries": [
+      "Poland",
+      "Ukraine",
+      "Slovakia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

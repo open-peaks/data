@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -83.483739,
+      35.050417
+    ]
+  },
+  "properties": {
+    "feet": 5200,
+    "meters": 1585,
+    "latitude": 35.050417,
+    "longitude": -83.483739,
+    "name": "Mount Albert",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "North Carolina"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

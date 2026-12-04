@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.222417,
+      48.910828
+    ]
+  },
+  "properties": {
+    "feet": 3428,
+    "meters": 1045,
+    "latitude": 48.910828,
+    "longitude": -122.222417,
+    "name": "Sumas Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

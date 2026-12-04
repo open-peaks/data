@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.426258,
+      43.383899
+    ]
+  },
+  "properties": {
+    "feet": 1936,
+    "meters": 590,
+    "latitude": 43.383899,
+    "longitude": 5.426258,
+    "name": "La Grande Étoile",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

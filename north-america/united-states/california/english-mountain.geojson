@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.55125,
+      39.446528
+    ]
+  },
+  "properties": {
+    "feet": 8376,
+    "meters": 2553,
+    "latitude": 39.446528,
+    "longitude": -120.55125,
+    "name": "English Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

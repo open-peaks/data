@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.593852,
+      42.632713
+    ]
+  },
+  "properties": {
+    "feet": 8999,
+    "meters": 2743,
+    "latitude": 42.632713,
+    "longitude": 1.593852,
+    "name": "Pic du Sal",
+    "countries": [
+      "France",
+      "Andorra"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

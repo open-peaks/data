@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      80.2503,
+      42.218668
+    ]
+  },
+  "properties": {
+    "feet": 21775,
+    "meters": 6637,
+    "latitude": 42.218668,
+    "longitude": 80.2503,
+    "name": "Shatior",
+    "countries": [
+      "Kazakhstan",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

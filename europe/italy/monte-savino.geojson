@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.909505,
+      44.298046
+    ]
+  },
+  "properties": {
+    "feet": 3570,
+    "meters": 1088,
+    "latitude": 44.298046,
+    "longitude": 7.909505,
+    "name": "Monte Savino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

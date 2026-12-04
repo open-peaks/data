@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.183111,
+      48.34475
+    ]
+  },
+  "properties": {
+    "feet": 3166,
+    "meters": 965,
+    "latitude": 48.34475,
+    "longitude": 7.183111,
+    "name": "Climont",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

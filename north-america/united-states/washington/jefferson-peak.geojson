@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.231969,
+      47.561619
+    ]
+  },
+  "properties": {
+    "feet": 5719,
+    "meters": 1743,
+    "latitude": 47.561619,
+    "longitude": -123.231969,
+    "name": "Jefferson Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

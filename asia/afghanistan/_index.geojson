@@ -52,6 +52,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          72.16177,
+          36.659472
+        ]
+      },
+      "properties": {
+        "feet": 23091,
+        "meters": 7038,
+        "latitude": 36.659472,
+        "longitude": 72.16177,
+        "name": "Kohe Urgunt",
+        "countries": [
+          "Afghanistan",
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           70.983194,
           36.17875
         ]
@@ -75,6 +99,121 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          69.792386,
+          36.256749
+        ]
+      },
+      "properties": {
+        "feet": 16719,
+        "meters": 5096,
+        "latitude": 36.256749,
+        "longitude": 69.792386,
+        "name": "Kuh-e Fergardi",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          64.200697,
+          33.107787
+        ]
+      },
+      "properties": {
+        "feet": 13684,
+        "meters": 4171,
+        "latitude": 33.107787,
+        "longitude": 64.200697,
+        "name": "Kuh-e Jang Qal’eh",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.610051,
+          35.485727
+        ]
+      },
+      "properties": {
+        "feet": 16818,
+        "meters": 5126,
+        "latitude": 35.485727,
+        "longitude": 69.610051,
+        "name": "Kuh-e Kokzaro Zaghicha",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.441905,
+          36.245191
+        ]
+      },
+      "properties": {
+        "feet": 14209,
+        "meters": 4331,
+        "latitude": 36.245191,
+        "longitude": 69.441905,
+        "name": "Kuh-e  Mogholan",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.626123,
+          33.661757
+        ]
+      },
+      "properties": {
+        "feet": 15584,
+        "meters": 4750,
+        "latitude": 33.661757,
+        "longitude": 67.626123,
+        "name": "Kuh-e Sefid",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           71.08065,
           35.930539
         ]
@@ -85,6 +224,29 @@
         "latitude": 35.930539,
         "longitude": 71.08065,
         "name": "Kuh-e Shashgal",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.417679,
+          34.148313
+        ]
+      },
+      "properties": {
+        "feet": 14009,
+        "meters": 4270,
+        "latitude": 34.148313,
+        "longitude": 69.417679,
+        "name": "Kuh-e Soltan Saheb",
         "countries": [
           "Afghanistan"
         ],
@@ -283,6 +445,52 @@
         "countries": [
           "Afghanistan",
           "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.625417,
+          34.642639
+        ]
+      },
+      "properties": {
+        "feet": 16562,
+        "meters": 5048,
+        "latitude": 34.642639,
+        "longitude": 67.625417,
+        "name": "Shāh Fōlādī",
+        "countries": [
+          "Afghanistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.047905,
+          33.621877
+        ]
+      },
+      "properties": {
+        "feet": 15758,
+        "meters": 4803,
+        "latitude": 33.621877,
+        "longitude": 67.047905,
+        "name": "Shah Tus Aqa Ghar",
+        "countries": [
+          "Afghanistan"
         ],
         "continent": "Asia",
         "marker-size": "large",

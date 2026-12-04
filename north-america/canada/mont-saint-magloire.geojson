@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.416808,
+      46.606808
+    ]
+  },
+  "properties": {
+    "feet": 3002,
+    "meters": 915,
+    "latitude": 46.606808,
+    "longitude": -70.416808,
+    "name": "Mont Saint-Magloire",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

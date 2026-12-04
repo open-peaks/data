@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.154408,
+      48.179212
+    ]
+  },
+  "properties": {
+    "feet": 3625,
+    "meters": 1105,
+    "latitude": 48.179212,
+    "longitude": 7.154408,
+    "name": "La Grande Roche",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

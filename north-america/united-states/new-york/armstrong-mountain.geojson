@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.849694,
+      44.134661
+    ]
+  },
+  "properties": {
+    "feet": 4400,
+    "meters": 1341,
+    "latitude": 44.134661,
+    "longitude": -73.849694,
+    "name": "Armstrong Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

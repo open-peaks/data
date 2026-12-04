@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.03818,
+      42.473609
+    ]
+  },
+  "properties": {
+    "feet": 3261,
+    "meters": 994,
+    "latitude": 42.473609,
+    "longitude": 3.03818,
+    "name": "Puig de Sallafort",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

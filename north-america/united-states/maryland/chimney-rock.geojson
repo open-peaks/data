@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -77.432917,
+      39.629583
+    ]
+  },
+  "properties": {
+    "feet": 1401,
+    "meters": 427,
+    "latitude": 39.629583,
+    "longitude": -77.432917,
+    "name": "Chimney Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maryland"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

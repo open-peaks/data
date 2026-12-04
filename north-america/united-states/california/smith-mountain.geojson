@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.686917,
+      36.018517
+    ]
+  },
+  "properties": {
+    "feet": 5915,
+    "meters": 1803,
+    "latitude": 36.018517,
+    "longitude": -116.686917,
+    "name": "Smith Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

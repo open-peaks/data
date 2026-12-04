@@ -1,4 +1,28 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.61875,
+          41.783194
+        ]
+      },
+      "properties": {
+        "feet": 3383,
+        "meters": 1031,
+        "latitude": 41.783194,
+        "longitude": 27.61875,
+        "name": "Mahya Dağı",
+        "countries": [
+          "Turkey"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
 }

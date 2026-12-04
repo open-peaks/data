@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.253472,
+      51.367917
+    ]
+  },
+  "properties": {
+    "feet": 9469,
+    "meters": 2886,
+    "latitude": 51.367917,
+    "longitude": -116.253472,
+    "name": "The Mitre",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

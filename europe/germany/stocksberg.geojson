@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.403191,
+      49.067039
+    ]
+  },
+  "properties": {
+    "feet": 1768,
+    "meters": 539,
+    "latitude": 49.067039,
+    "longitude": 9.403191,
+    "name": "Stocksberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

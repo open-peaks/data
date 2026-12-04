@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.81125,
+      37.567083
+    ]
+  },
+  "properties": {
+    "feet": 10843,
+    "meters": 3305,
+    "latitude": 37.567083,
+    "longitude": -118.81125,
+    "name": "McGee Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

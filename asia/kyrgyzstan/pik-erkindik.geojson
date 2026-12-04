@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      79.8851,
+      42.03454
+    ]
+  },
+  "properties": {
+    "feet": 19925,
+    "meters": 6073,
+    "latitude": 42.03454,
+    "longitude": 79.8851,
+    "name": "Pik Erkindik",
+    "countries": [
+      "Kyrgyzstan",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.259861,
+      37.239028
+    ]
+  },
+  "properties": {
+    "feet": 8087,
+    "meters": 2465,
+    "latitude": 37.239028,
+    "longitude": -119.259861,
+    "name": "Black Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

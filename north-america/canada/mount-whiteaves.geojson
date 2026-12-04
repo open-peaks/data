@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.798472,
+      51.724028
+    ]
+  },
+  "properties": {
+    "feet": 10335,
+    "meters": 3150,
+    "latitude": 51.724028,
+    "longitude": -116.798472,
+    "name": "Mount Whiteaves",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

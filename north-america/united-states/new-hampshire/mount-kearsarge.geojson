@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.857139,
+      43.383261
+    ]
+  },
+  "properties": {
+    "feet": 2936,
+    "meters": 895,
+    "latitude": 43.383261,
+    "longitude": -71.857139,
+    "name": "Mount Kearsarge",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

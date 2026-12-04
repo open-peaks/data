@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -110.776306,
+      42.724294
+    ]
+  },
+  "properties": {
+    "feet": 10906,
+    "meters": 3324,
+    "latitude": 42.724294,
+    "longitude": -110.776306,
+    "name": "Mount Fitzpatrick",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

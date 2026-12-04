@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.73875,
+      45.28875
+    ]
+  },
+  "properties": {
+    "feet": 5810,
+    "meters": 1771,
+    "latitude": 45.28875,
+    "longitude": 5.73875,
+    "name": "Pinéa",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

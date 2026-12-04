@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.714444,
+      46.293139
+    ]
+  },
+  "properties": {
+    "feet": 10925,
+    "meters": 3330,
+    "latitude": 46.293139,
+    "longitude": 9.714444,
+    "name": "Monte Sissone",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

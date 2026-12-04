@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -19.026074,
+      63.428018
+    ]
+  },
+  "properties": {
+    "feet": 1093,
+    "meters": 333,
+    "latitude": 63.428018,
+    "longitude": -19.026074,
+    "name": "Reynisfjall",
+    "countries": [
+      "Iceland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

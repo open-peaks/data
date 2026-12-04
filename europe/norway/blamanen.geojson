@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.366528,
+      60.403472
+    ]
+  },
+  "properties": {
+    "feet": 1818,
+    "meters": 554,
+    "latitude": 60.403472,
+    "longitude": 5.366528,
+    "name": "Blåmanen",
+    "countries": [
+      "Norway"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

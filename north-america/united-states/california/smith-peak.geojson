@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.735139,
+      37.926939
+    ]
+  },
+  "properties": {
+    "feet": 7756,
+    "meters": 2364,
+    "latitude": 37.926939,
+    "longitude": -119.735139,
+    "name": "Smith Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

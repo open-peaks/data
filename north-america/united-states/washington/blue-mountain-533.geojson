@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.465019,
+      46.828293
+    ]
+  },
+  "properties": {
+    "feet": 1749,
+    "meters": 533,
+    "latitude": 46.828293,
+    "longitude": -123.465019,
+    "name": "Blue Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

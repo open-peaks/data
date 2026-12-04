@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.689967,
+      37.080357
+    ]
+  },
+  "properties": {
+    "feet": 12956,
+    "meters": 3949,
+    "latitude": 37.080357,
+    "longitude": -118.689967,
+    "name": "Scylla",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

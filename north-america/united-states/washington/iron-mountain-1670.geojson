@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.715139,
+      47.412083
+    ]
+  },
+  "properties": {
+    "feet": 5479,
+    "meters": 1670,
+    "latitude": 47.412083,
+    "longitude": -120.715139,
+    "name": "Iron Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

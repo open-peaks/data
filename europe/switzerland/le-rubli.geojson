@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.20975,
+      46.462722
+    ]
+  },
+  "properties": {
+    "feet": 7497,
+    "meters": 2285,
+    "latitude": 46.462722,
+    "longitude": 7.20975,
+    "name": "Le Rubli",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

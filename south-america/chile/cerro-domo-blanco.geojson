@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.107259,
+      -49.266921
+    ]
+  },
+  "properties": {
+    "feet": 8087,
+    "meters": 2465,
+    "latitude": -49.266921,
+    "longitude": -73.107259,
+    "name": "Cerro Domo Blanco",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

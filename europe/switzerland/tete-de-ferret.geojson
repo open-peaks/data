@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.076333,
+      45.894917
+    ]
+  },
+  "properties": {
+    "feet": 8904,
+    "meters": 2714,
+    "latitude": 45.894917,
+    "longitude": 7.076333,
+    "name": "Tête de Ferret",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

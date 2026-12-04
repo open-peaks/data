@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -157.811333,
+          21.259861
+        ]
+      },
+      "properties": {
+        "feet": 761,
+        "meters": 232,
+        "latitude": 21.259861,
+        "longitude": -157.811333,
+        "name": "Diamond Head",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -156.177,
           20.7047
         ]
@@ -45,6 +71,32 @@
         "latitude": 21.507917,
         "longitude": -158.142639,
         "name": "Kaʻala",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.868139,
+          21.106261
+        ]
+      },
+      "properties": {
+        "feet": 4970,
+        "meters": 1515,
+        "latitude": 21.106261,
+        "longitude": -156.868139,
+        "name": "Kamakou",
         "countries": [
           "United States"
         ],
@@ -200,6 +252,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -155.200861,
+          19.367217
+        ]
+      },
+      "properties": {
+        "feet": 3360,
+        "meters": 1024,
+        "latitude": 19.367217,
+        "longitude": -155.200861,
+        "name": "Mauna Ulu",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -159.498194,
           22.070972
         ]
@@ -244,6 +322,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.586417,
+          20.890183
+        ]
+      },
+      "properties": {
+        "feet": 5787,
+        "meters": 1764,
+        "latitude": 20.890183,
+        "longitude": -156.586417,
+        "name": "Puu Kukui",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -161.927283,
+          23.063006
+        ]
+      },
+      "properties": {
+        "feet": 853,
+        "meters": 260,
+        "latitude": 23.063006,
+        "longitude": -161.927283,
+        "name": "Tanager Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Hawaii"
         ],
         "continent": "Australia/Oceania",
         "marker-size": "small",

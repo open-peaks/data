@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      4.440614,
+      45.396311
+    ]
+  },
+  "properties": {
+    "feet": 3291,
+    "meters": 1003,
+    "latitude": 45.396311,
+    "longitude": 4.440614,
+    "name": "Le Frioul",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

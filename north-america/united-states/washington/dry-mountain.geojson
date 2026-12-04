@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.379306,
+      47.47625
+    ]
+  },
+  "properties": {
+    "feet": 4537,
+    "meters": 1383,
+    "latitude": 47.47625,
+    "longitude": -123.379306,
+    "name": "Dry Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.755636,
+      38.543553
+    ]
+  },
+  "properties": {
+    "feet": 10935,
+    "meters": 3333,
+    "latitude": 38.543553,
+    "longitude": -119.755636,
+    "name": "Highland Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -137.520694,
+      58.891806
+    ]
+  },
+  "properties": {
+    "feet": 13615,
+    "meters": 4150,
+    "latitude": 58.891806,
+    "longitude": -137.520694,
+    "name": "Mount Quincy Adams",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

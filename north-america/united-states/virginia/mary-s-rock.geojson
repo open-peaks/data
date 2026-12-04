@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -78.317383,
+      38.649883
+    ]
+  },
+  "properties": {
+    "feet": 3514,
+    "meters": 1071,
+    "latitude": 38.649883,
+    "longitude": -78.317383,
+    "name": "Mary's Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Virginia"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

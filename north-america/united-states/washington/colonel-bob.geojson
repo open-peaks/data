@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.746217,
+      47.488206
+    ]
+  },
+  "properties": {
+    "feet": 4501,
+    "meters": 1372,
+    "latitude": 47.488206,
+    "longitude": -123.746217,
+    "name": "Colonel Bob",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

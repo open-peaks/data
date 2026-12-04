@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.157735,
+      45.35793
+    ]
+  },
+  "properties": {
+    "feet": 11237,
+    "meters": 3425,
+    "latitude": 45.35793,
+    "longitude": 7.157735,
+    "name": "Pointe Francesetti",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

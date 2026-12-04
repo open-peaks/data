@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.363661,
+      45.386883
+    ]
+  },
+  "properties": {
+    "feet": 1001,
+    "meters": 305,
+    "latitude": 45.386883,
+    "longitude": -68.363661,
+    "name": "Rollins Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

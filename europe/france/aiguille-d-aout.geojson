@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.688444,
+      45.383244
+    ]
+  },
+  "properties": {
+    "feet": 8383,
+    "meters": 2555,
+    "latitude": 45.383244,
+    "longitude": 6.688444,
+    "name": "Aiguille d'Août",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      113.566806,
+      39.080694
+    ]
+  },
+  "properties": {
+    "feet": 10043,
+    "meters": 3061,
+    "latitude": 39.080694,
+    "longitude": 113.566806,
+    "name": "Mount Wutai",
+    "countries": [
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

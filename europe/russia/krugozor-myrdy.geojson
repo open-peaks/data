@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      42.136065,
+      43.286186
+    ]
+  },
+  "properties": {
+    "feet": 11401,
+    "meters": 3475,
+    "latitude": 43.286186,
+    "longitude": 42.136065,
+    "name": "Krugozor Myrdy",
+    "countries": [
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

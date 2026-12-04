@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.441799,
+      46.766951
+    ]
+  },
+  "properties": {
+    "feet": 9501,
+    "meters": 2896,
+    "latitude": 46.766951,
+    "longitude": 10.441799,
+    "name": "Griankopf",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

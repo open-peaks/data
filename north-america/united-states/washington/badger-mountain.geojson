@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.321664,
+      46.234483
+    ]
+  },
+  "properties": {
+    "feet": 1594,
+    "meters": 486,
+    "latitude": 46.234483,
+    "longitude": -119.321664,
+    "name": "Badger Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.309379,
+      42.717739
+    ]
+  },
+  "properties": {
+    "feet": 8540,
+    "meters": 2603,
+    "latitude": 42.717739,
+    "longitude": 1.309379,
+    "name": "Pui del Cap de l'Estany",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -6.283472,
+      53.105139
+    ]
+  },
+  "properties": {
+    "feet": 1952,
+    "meters": 595,
+    "latitude": 53.105139,
+    "longitude": -6.283472,
+    "name": "Luggala",
+    "countries": [
+      "Ireland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

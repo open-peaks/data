@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.316786,
+      47.563936
+    ]
+  },
+  "properties": {
+    "feet": 5997,
+    "meters": 1828,
+    "latitude": 47.563936,
+    "longitude": -123.316786,
+    "name": "Mount Cruiser",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

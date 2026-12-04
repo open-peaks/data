@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.224583,
+      47.667083
+    ]
+  },
+  "properties": {
+    "feet": 5502,
+    "meters": 1677,
+    "latitude": 47.667083,
+    "longitude": -121.224583,
+    "name": "Mount Sawyer",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

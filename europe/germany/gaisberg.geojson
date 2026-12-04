@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.704939,
+      49.402961
+    ]
+  },
+  "properties": {
+    "feet": 1234,
+    "meters": 376,
+    "latitude": 49.402961,
+    "longitude": 8.704939,
+    "name": "Gaisberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

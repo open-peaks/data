@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.470139,
+      48.588472
+    ]
+  },
+  "properties": {
+    "feet": 2543,
+    "meters": 775,
+    "latitude": 48.588472,
+    "longitude": 9.470139,
+    "name": "Teckberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

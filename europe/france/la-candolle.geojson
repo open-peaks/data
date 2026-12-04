@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.515551,
+      43.267889
+    ]
+  },
+  "properties": {
+    "feet": 1325,
+    "meters": 404,
+    "latitude": 43.267889,
+    "longitude": 5.515551,
+    "name": "La Candolle",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

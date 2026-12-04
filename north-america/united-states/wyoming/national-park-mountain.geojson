@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -110.871028,
+      44.637039
+    ]
+  },
+  "properties": {
+    "feet": 7549,
+    "meters": 2301,
+    "latitude": 44.637039,
+    "longitude": -110.871028,
+    "name": "National Park Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

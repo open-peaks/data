@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -107.445972,
+      33.664939
+    ]
+  },
+  "properties": {
+    "feet": 10341,
+    "meters": 3152,
+    "latitude": 33.664939,
+    "longitude": -107.445972,
+    "name": "West Blue Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

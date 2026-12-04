@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.682639,
+      46.449583
+    ]
+  },
+  "properties": {
+    "feet": 10925,
+    "meters": 3330,
+    "latitude": 46.449583,
+    "longitude": 10.682639,
+    "name": "Köllkuppe",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

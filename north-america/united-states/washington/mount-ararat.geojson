@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.852181,
+      46.789131
+    ]
+  },
+  "properties": {
+    "feet": 6014,
+    "meters": 1833,
+    "latitude": 46.789131,
+    "longitude": -121.852181,
+    "name": "Mount Ararat",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

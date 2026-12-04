@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -109.119306,
+      44.665694
+    ]
+  },
+  "properties": {
+    "feet": 8123,
+    "meters": 2476,
+    "latitude": 44.665694,
+    "longitude": -109.119306,
+    "name": "Heart Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.307378,
+      43.714403
+    ]
+  },
+  "properties": {
+    "feet": 1214,
+    "meters": 370,
+    "latitude": 43.714403,
+    "longitude": 7.307378,
+    "name": "Mont Vinaigrier",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

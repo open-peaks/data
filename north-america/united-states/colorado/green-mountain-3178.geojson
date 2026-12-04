@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -105.300409,
+      39.305687
+    ]
+  },
+  "properties": {
+    "feet": 10427,
+    "meters": 3178,
+    "latitude": 39.305687,
+    "longitude": -105.300409,
+    "name": "Green Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Colorado"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

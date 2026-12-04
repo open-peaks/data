@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -99.222845,
+      19.245252
+    ]
+  },
+  "properties": {
+    "feet": 10187,
+    "meters": 3105,
+    "latitude": 19.245252,
+    "longitude": -99.222845,
+    "name": "Xítle",
+    "countries": [
+      "Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

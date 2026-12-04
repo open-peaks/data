@@ -30,6 +30,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -170.689906,
+          -14.264906
+        ]
+      },
+      "properties": {
+        "feet": 1611,
+        "meters": 491,
+        "latitude": -14.264906,
+        "longitude": -170.689906,
+        "name": "Mount ʻAlava",
+        "countries": [
+          "American Samoa",
+          "United States"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -169.620972,
           -14.170417
         ]

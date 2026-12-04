@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.486329,
+      43.258099
+    ]
+  },
+  "properties": {
+    "feet": 1870,
+    "meters": 570,
+    "latitude": 43.258099,
+    "longitude": 5.486329,
+    "name": "Mont Lantin",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

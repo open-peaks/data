@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.001247,
+      44.842606
+    ]
+  },
+  "properties": {
+    "feet": 10039,
+    "meters": 3060,
+    "latitude": 44.842606,
+    "longitude": 7.001247,
+    "name": "Grand Queyron",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

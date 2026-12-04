@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.502917,
+      48.434306
+    ]
+  },
+  "properties": {
+    "feet": 1450,
+    "meters": 442,
+    "latitude": 48.434306,
+    "longitude": -119.502917,
+    "name": "Coleman Butte",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -80,6 +80,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.842083,
+          5.021806
+        ]
+      },
+      "properties": {
+        "feet": 7910,
+        "meters": 2411,
+        "latitude": 5.021806,
+        "longitude": 9.842083,
+        "name": "Mount Manengouba",
+        "countries": [
+          "Cameroon"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.51875,
           6.200139
         ]

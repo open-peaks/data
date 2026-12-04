@@ -33,6 +33,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.518278,
+          14.797236
+        ]
+      },
+      "properties": {
+        "feet": 10489,
+        "meters": 3197,
+        "latitude": 14.797236,
+        "longitude": -91.518278,
+        "name": "Almolonga",
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -91.1833,
           14.5833
         ]
@@ -120,6 +143,29 @@
         "latitude": 14.726561,
         "longitude": -91.297328,
         "name": "Santa Clara",
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.552083,
+          14.757361
+        ]
+      },
+      "properties": {
+        "feet": 12375,
+        "meters": 3772,
+        "latitude": 14.757361,
+        "longitude": -91.552083,
+        "name": "Santa María",
         "countries": [
           "Guatemala"
         ],
@@ -255,6 +301,29 @@
           "Central American Ranges",
           "Guatemala Ranges"
         ],
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.880694,
+          14.475139
+        ]
+      },
+      "properties": {
+        "feet": 12352,
+        "meters": 3765,
+        "latitude": 14.475139,
+        "longitude": -90.880694,
+        "name": "Volcán de Fuego",
         "countries": [
           "Guatemala"
         ],

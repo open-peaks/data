@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.033916,
+      47.812733
+    ]
+  },
+  "properties": {
+    "feet": 5092,
+    "meters": 1552,
+    "latitude": 47.812733,
+    "longitude": -123.033916,
+    "name": "Hamilton Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

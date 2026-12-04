@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.23125,
+      42.875417
+    ]
+  },
+  "properties": {
+    "feet": 7326,
+    "meters": 2233,
+    "latitude": 42.875417,
+    "longitude": 13.23125,
+    "name": "Monte Porche",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

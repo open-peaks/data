@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.872694,
+      40.909961
+    ]
+  },
+  "properties": {
+    "feet": 8094,
+    "meters": 2467,
+    "latitude": 40.909961,
+    "longitude": -122.872694,
+    "name": "Granite Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

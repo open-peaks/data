@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.510972,
+      49.355139
+    ]
+  },
+  "properties": {
+    "feet": 5085,
+    "meters": 1550,
+    "latitude": 49.355139,
+    "longitude": -122.510972,
+    "name": "Blanshard Peak",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -84.529306,
+          35.000417
+        ]
+      },
+      "properties": {
+        "feet": 4226,
+        "meters": 1288,
+        "latitude": 35.000417,
+        "longitude": -84.529306,
+        "name": "Big Frog Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Tennessee"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.352361,
           36.265694
         ]
@@ -112,6 +138,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.255161,
+          35.715394
+        ]
+      },
+      "properties": {
+        "feet": 6371,
+        "meters": 1942,
+        "latitude": 35.715394,
+        "longitude": -83.255161,
+        "name": "Old Black",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Tennessee"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.558161,
+          35.191783
+        ]
+      },
+      "properties": {
+        "feet": 3022,
+        "meters": 921,
+        "latitude": 35.191783,
+        "longitude": -84.558161,
+        "name": "Oswald Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Tennessee"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.565419,
+          35.566247
+        ]
+      },
+      "properties": {
+        "feet": 5607,
+        "meters": 1709,
+        "latitude": 35.566247,
+        "longitude": -83.565419,
+        "name": "Silers Bald",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Tennessee"
         ],
         "continent": "North America",
         "marker-size": "medium",

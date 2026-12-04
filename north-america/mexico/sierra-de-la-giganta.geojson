@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.585417,
+      26.106253
+    ]
+  },
+  "properties": {
+    "feet": 5472,
+    "meters": 1668,
+    "latitude": 26.106253,
+    "longitude": -111.585417,
+    "name": "Sierra de la Giganta",
+    "countries": [
+      "Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.416583,
+      35.878961
+    ]
+  },
+  "properties": {
+    "feet": 4724,
+    "meters": 1440,
+    "latitude": 35.878961,
+    "longitude": -116.416583,
+    "name": "Ibex Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

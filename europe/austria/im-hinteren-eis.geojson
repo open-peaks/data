@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.783194,
+      46.795694
+    ]
+  },
+  "properties": {
+    "feet": 10728,
+    "meters": 3270,
+    "latitude": 46.795694,
+    "longitude": 10.783194,
+    "name": "Im Hinteren Eis",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

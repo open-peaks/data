@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.356049,
+      45.053982
+    ]
+  },
+  "properties": {
+    "feet": 2602,
+    "meters": 793,
+    "latitude": 45.053982,
+    "longitude": 5.356049,
+    "name": "Mont Baret",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

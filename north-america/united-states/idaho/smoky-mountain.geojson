@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -113.680417,
+      42.059261
+    ]
+  },
+  "properties": {
+    "feet": 7579,
+    "meters": 2310,
+    "latitude": 42.059261,
+    "longitude": -113.680417,
+    "name": "Smoky Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Idaho"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

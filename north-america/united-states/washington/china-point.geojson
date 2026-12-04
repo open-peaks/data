@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.09625,
+      47.411806
+    ]
+  },
+  "properties": {
+    "feet": 2730,
+    "meters": 832,
+    "latitude": 47.411806,
+    "longitude": -121.09625,
+    "name": "China Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

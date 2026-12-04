@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.987867,
+      47.319519
+    ]
+  },
+  "properties": {
+    "feet": 4049,
+    "meters": 1234,
+    "latitude": 47.319519,
+    "longitude": 8.987867,
+    "name": "Schindelberghöchi",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

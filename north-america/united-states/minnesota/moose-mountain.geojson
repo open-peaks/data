@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -90.734828,
+      47.651528
+    ]
+  },
+  "properties": {
+    "feet": 1690,
+    "meters": 515,
+    "latitude": 47.651528,
+    "longitude": -90.734828,
+    "name": "Moose Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Minnesota"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

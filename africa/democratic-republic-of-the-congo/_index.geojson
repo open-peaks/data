@@ -30,6 +30,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.688561,
+          -2.250117
+        ]
+      },
+      "properties": {
+        "feet": 10853,
+        "meters": 3308,
+        "latitude": -2.250117,
+        "longitude": 28.688561,
+        "name": "Kahuzi",
+        "countries": [
+          "Democratic Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.420012,
           -1.463463
         ]
@@ -45,6 +68,29 @@
         ],
         "continent": "Africa",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.25375,
+          -1.518472
+        ]
+      },
+      "properties": {
+        "feet": 11385,
+        "meters": 3470,
+        "latitude": -1.518472,
+        "longitude": 29.25375,
+        "name": "Mount Nyiragongo",
+        "countries": [
+          "Democratic Republic of the Congo"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

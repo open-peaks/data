@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.374139,
+      37.507539
+    ]
+  },
+  "properties": {
+    "feet": 3353,
+    "meters": 1022,
+    "latitude": 37.507539,
+    "longitude": -121.374139,
+    "name": "Mount Oso",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

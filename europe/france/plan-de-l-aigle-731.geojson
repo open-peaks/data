@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.551401,
+      43.342102
+    ]
+  },
+  "properties": {
+    "feet": 2398,
+    "meters": 731,
+    "latitude": 43.342102,
+    "longitude": 5.551401,
+    "name": "Plan de l'Aigle",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.187639,
+      47.877361
+    ]
+  },
+  "properties": {
+    "feet": 5902,
+    "meters": 1799,
+    "latitude": 47.877361,
+    "longitude": -121.187639,
+    "name": "Fortune Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.22531,
+      47.787727
+    ]
+  },
+  "properties": {
+    "feet": 6942,
+    "meters": 2116,
+    "latitude": 47.787727,
+    "longitude": -123.22531,
+    "name": "Little Mystery",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

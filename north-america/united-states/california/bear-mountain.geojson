@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.639528,
+      35.206328
+    ]
+  },
+  "properties": {
+    "feet": 6916,
+    "meters": 2108,
+    "latitude": 35.206328,
+    "longitude": -118.639528,
+    "name": "Bear Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.574641,
+      43.358811
+    ]
+  },
+  "properties": {
+    "feet": 2060,
+    "meters": 628,
+    "latitude": 43.358811,
+    "longitude": 5.574641,
+    "name": "Mont du Marseillais",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -35,6 +35,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.432917,
+          39.629583
+        ]
+      },
+      "properties": {
+        "feet": 1401,
+        "meters": 427,
+        "latitude": 39.629583,
+        "longitude": -77.432917,
+        "name": "Chimney Rock",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maryland"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.8975,
           39.5814
         ]
@@ -54,6 +80,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.627083,
+          39.448472
+        ]
+      },
+      "properties": {
+        "feet": 1759,
+        "meters": 536,
+        "latitude": 39.448472,
+        "longitude": -77.627083,
+        "name": "Lambs Knoll",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maryland"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.620994,
+          39.619572
+        ]
+      },
+      "properties": {
+        "feet": 2185,
+        "meters": 666,
+        "latitude": 39.619572,
+        "longitude": -78.620994,
+        "name": "Warrior Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maryland"
         ],
         "continent": "North America",
         "marker-size": "medium",

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      87.078988,
+      27.916614
+    ]
+  },
+  "properties": {
+    "feet": 25190,
+    "meters": 7678,
+    "latitude": 27.916614,
+    "longitude": 87.078988,
+    "name": "Kangchungtse",
+    "countries": [
+      "China",
+      "Nepal"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

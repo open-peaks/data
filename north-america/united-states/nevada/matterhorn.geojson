@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.37409,
+      41.810879
+    ]
+  },
+  "properties": {
+    "feet": 10843,
+    "meters": 3305,
+    "latitude": 41.810879,
+    "longitude": -115.37409,
+    "name": "Matterhorn",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Nevada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

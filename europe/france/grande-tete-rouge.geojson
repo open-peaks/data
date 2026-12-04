@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.508499,
+      43.335381
+    ]
+  },
+  "properties": {
+    "feet": 1706,
+    "meters": 520,
+    "latitude": 43.335381,
+    "longitude": 5.508499,
+    "name": "Grande tête Rouge",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.867143,
+      45.506167
+    ]
+  },
+  "properties": {
+    "feet": 4656,
+    "meters": 1419,
+    "latitude": 45.506167,
+    "longitude": 5.867143,
+    "name": "Le Corbeley",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

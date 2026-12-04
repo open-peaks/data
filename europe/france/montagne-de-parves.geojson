@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.728244,
+      45.741141
+    ]
+  },
+  "properties": {
+    "feet": 1975,
+    "meters": 602,
+    "latitude": 45.741141,
+    "longitude": 5.728244,
+    "name": "Montagne de Parves",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

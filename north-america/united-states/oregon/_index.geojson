@@ -121,6 +121,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.139728,
+          44.82675
+        ]
+      },
+      "properties": {
+        "feet": 5564,
+        "meters": 1696,
+        "latitude": 44.82675,
+        "longitude": -122.139728,
+        "name": "Battle Ax",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.3307,
           42.386
         ]
@@ -237,6 +263,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -121.748425,
+          44.265858
+        ]
+      },
+      "properties": {
+        "feet": 7257,
+        "meters": 2212,
+        "latitude": 44.265858,
+        "longitude": -121.748425,
+        "name": "Black Crater",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.656028,
+          43.575272
+        ]
+      },
+      "properties": {
+        "feet": 5994,
+        "meters": 1827,
+        "latitude": 43.575272,
+        "longitude": -122.656028,
+        "name": "Bohemia Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.225363,
+          42.208971
+        ]
+      },
+      "properties": {
+        "feet": 3422,
+        "meters": 1043,
+        "latitude": 42.208971,
+        "longitude": -124.225363,
+        "name": "Bosley Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.880417,
+          42.597639
+        ]
+      },
+      "properties": {
+        "feet": 5302,
+        "meters": 1616,
+        "latitude": 42.597639,
+        "longitude": -123.880417,
+        "name": "Brandy Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.699462,
           44.08293
         ]
@@ -316,6 +446,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.143536,
+          44.281379
+        ]
+      },
+      "properties": {
+        "feet": 5354,
+        "meters": 1632,
+        "latitude": 44.281379,
+        "longitude": -122.143536,
+        "name": "Carpenter Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.942556,
+          42.135833
+        ]
+      },
+      "properties": {
+        "feet": 4672,
+        "meters": 1424,
+        "latitude": 42.135833,
+        "longitude": -123.942556,
+        "name": "Chetco Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -409,6 +591,32 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.87175,
+          45.455394
+        ]
+      },
+      "properties": {
+        "feet": 764,
+        "meters": 233,
+        "latitude": 45.455394,
+        "longitude": -122.87175,
+        "name": "Cooper Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -653,6 +861,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.395328,
+          45.222483
+        ]
+      },
+      "properties": {
+        "feet": 8963,
+        "meters": 2732,
+        "latitude": 45.222483,
+        "longitude": -117.395328,
+        "name": "Elkhorn Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.643998,
           44.869282
         ]
@@ -743,6 +977,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.123203,
+          42.90385
+        ]
+      },
+      "properties": {
+        "feet": 7976,
+        "meters": 2431,
+        "latitude": 42.90385,
+        "longitude": -122.123203,
+        "name": "Garfield Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.877606,
           42.49475
         ]
@@ -762,6 +1022,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.074555,
+          43.557503
+        ]
+      },
+      "properties": {
+        "feet": 6385,
+        "meters": 1946,
+        "latitude": 43.557503,
+        "longitude": -120.074555,
+        "name": "Glass Buttes",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.673583,
+          44.424017
+        ]
+      },
+      "properties": {
+        "feet": 3606,
+        "meters": 1099,
+        "latitude": 44.424017,
+        "longitude": -123.673583,
+        "name": "Grass Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.954861,
+          44.438139
+        ]
+      },
+      "properties": {
+        "feet": 5630,
+        "meters": 1716,
+        "latitude": 44.438139,
+        "longitude": -120.954861,
+        "name": "Grizzly Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -803,6 +1141,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -121.031528,
+          43.009306
+        ]
+      },
+      "properties": {
+        "feet": 7188,
+        "meters": 2191,
+        "latitude": 43.009306,
+        "longitude": -121.031528,
+        "name": "Hager Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.783936,
           42.402164
         ]
@@ -822,6 +1186,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.873253,
+          44.399703
+        ]
+      },
+      "properties": {
+        "feet": 5522,
+        "meters": 1683,
+        "latitude": 44.399703,
+        "longitude": -121.873253,
+        "name": "Hayrick Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.303781,
+          45.847029
+        ]
+      },
+      "properties": {
+        "feet": 610,
+        "meters": 186,
+        "latitude": 45.847029,
+        "longitude": -119.303781,
+        "name": "Hermiston Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.706139,
+          42.243139
+        ]
+      },
+      "properties": {
+        "feet": 6204,
+        "meters": 1891,
+        "latitude": 42.243139,
+        "longitude": -121.706139,
+        "name": "Hogback Mountain (Klamath County, Oregon)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -923,6 +1365,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.995972,
+          44.61875
+        ]
+      },
+      "properties": {
+        "feet": 6093,
+        "meters": 1857,
+        "latitude": 44.61875,
+        "longitude": -118.995972,
+        "name": "Huckleberry Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.194861,
+          45.53375
+        ]
+      },
+      "properties": {
+        "feet": 5131,
+        "meters": 1564,
+        "latitude": 45.53375,
+        "longitude": -118.194861,
+        "name": "Huckleberry Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.314632,
+          42.845921
+        ]
+      },
+      "properties": {
+        "feet": 6375,
+        "meters": 1943,
+        "latitude": 42.845921,
+        "longitude": -122.314632,
+        "name": "Huckleberry Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.4358,
+          42.678861
+        ]
+      },
+      "properties": {
+        "feet": 1765,
+        "meters": 538,
+        "latitude": 42.678861,
+        "longitude": -124.4358,
+        "name": "Humbug Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.1363,
           44.24288
         ]
@@ -1012,6 +1558,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.088194,
+          45.532639
+        ]
+      },
+      "properties": {
+        "feet": 4062,
+        "meters": 1238,
+        "latitude": 45.532639,
+        "longitude": -122.088194,
+        "name": "Larch Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.570639,
+          44.923917
+        ]
+      },
+      "properties": {
+        "feet": 3593,
+        "meters": 1095,
+        "latitude": 44.923917,
+        "longitude": -123.570639,
+        "name": "Laurel Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.356033,
           43.917857
         ]
@@ -1042,6 +1640,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -121.524101,
+          45.342479
+        ]
+      },
+      "properties": {
+        "feet": 6535,
+        "meters": 1992,
+        "latitude": 45.342479,
+        "longitude": -121.524101,
+        "name": "Lookout Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.495417,
+          44.289028
+        ]
+      },
+      "properties": {
+        "feet": 8018,
+        "meters": 2444,
+        "latitude": 44.289028,
+        "longitude": -118.495417,
+        "name": "Lookout Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.255861,
+          43.234861
+        ]
+      },
+      "properties": {
+        "feet": 6526,
+        "meters": 1989,
+        "latitude": 43.234861,
+        "longitude": -117.255861,
+        "name": "Mahogany Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.964814,
           43.627034
         ]
@@ -1061,6 +1737,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.084861,
+          44.010861
+        ]
+      },
+      "properties": {
+        "feet": 2661,
+        "meters": 811,
+        "latitude": 44.010861,
+        "longitude": -117.084861,
+        "name": "Malheur Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1222,6 +1924,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.261583,
+          44.963061
+        ]
+      },
+      "properties": {
+        "feet": 413,
+        "meters": 126,
+        "latitude": 44.963061,
+        "longitude": -123.261583,
+        "name": "Mount Baldy",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.091972,
+          45.437761
+        ]
+      },
+      "properties": {
+        "feet": 6115,
+        "meters": 1864,
+        "latitude": 45.437761,
+        "longitude": -118.091972,
+        "name": "Mount Emily",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.730865,
           45.307734
         ]
@@ -1271,6 +2025,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.178861,
+          45.260583
+        ]
+      },
+      "properties": {
+        "feet": 8261,
+        "meters": 2518,
+        "latitude": 45.260583,
+        "longitude": -117.178861,
+        "name": "Mount Howard",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.320361,
+          44.83695
+        ]
+      },
+      "properties": {
+        "feet": 8327,
+        "meters": 2538,
+        "latitude": 44.83695,
+        "longitude": -118.320361,
+        "name": "Mount Ireland",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1429,6 +2235,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.550861,
+          45.454361
+        ]
+      },
+      "properties": {
+        "feet": 1089,
+        "meters": 332,
+        "latitude": 45.454361,
+        "longitude": -122.550861,
+        "name": "Mount Scott",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.016306,
           42.922963
         ]
@@ -1451,6 +2283,32 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.721778,
+          45.438306
+        ]
+      },
+      "properties": {
+        "feet": 978,
+        "meters": 298,
+        "latitude": 45.438306,
+        "longitude": -122.721778,
+        "name": "Mount Sylvania",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -1579,6 +2437,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.093241,
+          42.204629
+        ]
+      },
+      "properties": {
+        "feet": 4396,
+        "meters": 1340,
+        "latitude": 42.204629,
+        "longitude": -123.093241,
+        "name": "Negro Ben Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.25885,
           43.68997
         ]
@@ -1658,6 +2542,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.846556,
+          42.298611
+        ]
+      },
+      "properties": {
+        "feet": 5098,
+        "meters": 1554,
+        "latitude": 42.298611,
+        "longitude": -123.846556,
+        "name": "Pearsoll Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1759,6 +2669,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.650694,
+          42.099583
+        ]
+      },
+      "properties": {
+        "feet": 8638,
+        "meters": 2633,
+        "latitude": 42.099583,
+        "longitude": -118.650694,
+        "name": "Pueblo Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.671861,
+          43.163639
+        ]
+      },
+      "properties": {
+        "feet": 5420,
+        "meters": 1652,
+        "latitude": 43.163639,
+        "longitude": -122.671861,
+        "name": "Quartz Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.245,
           45.0646
         ]
@@ -1789,6 +2751,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.10375,
+          44.816806
+        ]
+      },
+      "properties": {
+        "feet": 9088,
+        "meters": 2770,
+        "latitude": 44.816806,
+        "longitude": -118.10375,
+        "name": "Rock Creek Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.547758,
+          45.664972
+        ]
+      },
+      "properties": {
+        "feet": 3707,
+        "meters": 1130,
+        "latitude": 45.664972,
+        "longitude": -123.547758,
+        "name": "Rogers Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.785837,
+          42.354443
+        ]
+      },
+      "properties": {
+        "feet": 3576,
+        "meters": 1090,
+        "latitude": 42.354443,
+        "longitude": -122.785837,
+        "name": "Roxy Ann Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.292926,
           45.245026
         ]
@@ -1808,6 +2848,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.675139,
+          45.964794
+        ]
+      },
+      "properties": {
+        "feet": 3287,
+        "meters": 1002,
+        "latitude": 45.964794,
+        "longitude": -123.675139,
+        "name": "Saddle Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -2056,6 +3122,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.603213,
+          43.691826
+        ]
+      },
+      "properties": {
+        "feet": 4196,
+        "meters": 1279,
+        "latitude": 43.691826,
+        "longitude": -122.603213,
+        "name": "Swastika Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.315887,
           44.333672
         ]
@@ -2206,6 +3298,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.041007,
+          45.230489
+        ]
+      },
+      "properties": {
+        "feet": 4774,
+        "meters": 1455,
+        "latitude": 45.230489,
+        "longitude": -122.041007,
+        "name": "Tumala Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.642534,
           44.005115
         ]
@@ -2228,6 +3346,32 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.358472,
+          42.541806
+        ]
+      },
+      "properties": {
+        "feet": 1227,
+        "meters": 374,
+        "latitude": 42.541806,
+        "longitude": -124.358472,
+        "name": "Ulmer Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },
@@ -2266,6 +3410,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.237917,
+          42.64625
+        ]
+      },
+      "properties": {
+        "feet": 7316,
+        "meters": 2230,
+        "latitude": 42.64625,
+        "longitude": -122.237917,
+        "name": "Venus",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.56104,
           44.71373
         ]
@@ -2285,6 +3455,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.098838,
+          43.765361
+        ]
+      },
+      "properties": {
+        "feet": 6362,
+        "meters": 1939,
+        "latitude": 43.765361,
+        "longitude": -122.098838,
+        "name": "Waldo Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -2345,6 +3541,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.825139,
+          43.923761
+        ]
+      },
+      "properties": {
+        "feet": 6306,
+        "meters": 1922,
+        "latitude": 43.923761,
+        "longitude": -121.825139,
+        "name": "Williamson Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Oregon"
         ],
         "continent": "North America",
         "marker-size": "medium",

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.814992,
+      43.157141
+    ]
+  },
+  "properties": {
+    "feet": 1407,
+    "meters": 429,
+    "latitude": 43.157141,
+    "longitude": 5.814992,
+    "name": "Le Gros Cerveau",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

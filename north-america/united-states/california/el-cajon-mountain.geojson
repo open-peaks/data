@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.820139,
+      32.914939
+    ]
+  },
+  "properties": {
+    "feet": 3648,
+    "meters": 1112,
+    "latitude": 32.914939,
+    "longitude": -116.820139,
+    "name": "El Cajon Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

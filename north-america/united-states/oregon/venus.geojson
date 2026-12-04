@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.237917,
+      42.64625
+    ]
+  },
+  "properties": {
+    "feet": 7316,
+    "meters": 2230,
+    "latitude": 42.64625,
+    "longitude": -122.237917,
+    "name": "Venus",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

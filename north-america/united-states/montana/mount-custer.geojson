@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.058139,
+      48.979883
+    ]
+  },
+  "properties": {
+    "feet": 8885,
+    "meters": 2708,
+    "latitude": 48.979883,
+    "longitude": -114.058139,
+    "name": "Mount Custer",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

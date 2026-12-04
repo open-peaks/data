@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.148972,
+      38.121572
+    ]
+  },
+  "properties": {
+    "feet": 3199,
+    "meters": 975,
+    "latitude": 38.121572,
+    "longitude": 13.148972,
+    "name": "Mount Longa",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

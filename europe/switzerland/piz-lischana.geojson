@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.344167,
+      46.770028
+    ]
+  },
+  "properties": {
+    "feet": 10187,
+    "meters": 3105,
+    "latitude": 46.770028,
+    "longitude": 10.344167,
+    "name": "Piz Lischana",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

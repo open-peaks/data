@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.350593,
+      47.768839
+    ]
+  },
+  "properties": {
+    "feet": 6302,
+    "meters": 1921,
+    "latitude": 47.768839,
+    "longitude": -123.350593,
+    "name": "Sentinels Sister",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

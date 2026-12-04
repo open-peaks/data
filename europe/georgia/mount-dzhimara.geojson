@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      44.416806,
+      42.719306
+    ]
+  },
+  "properties": {
+    "feet": 15682,
+    "meters": 4780,
+    "latitude": 42.719306,
+    "longitude": 44.416806,
+    "name": "Mount Dzhimara",
+    "countries": [
+      "Georgia",
+      "Russia"
+    ],
+    "continent": "Europe",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

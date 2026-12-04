@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.407627,
+      43.390837
+    ]
+  },
+  "properties": {
+    "feet": 1785,
+    "meters": 544,
+    "latitude": 43.390837,
+    "longitude": 5.407627,
+    "name": "Le Grand Sanguin",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

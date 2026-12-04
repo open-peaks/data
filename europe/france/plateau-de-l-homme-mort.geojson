@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.387112,
+      43.218441
+    ]
+  },
+  "properties": {
+    "feet": 1299,
+    "meters": 396,
+    "latitude": 43.218441,
+    "longitude": 5.387112,
+    "name": "Plateau de l'Homme Mort",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.071668,
+      45.406147
+    ]
+  },
+  "properties": {
+    "feet": 11014,
+    "meters": 3357,
+    "latitude": 45.406147,
+    "longitude": 7.071668,
+    "name": "Ouille Noire",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

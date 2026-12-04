@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.96131,
+      45.789925
+    ]
+  },
+  "properties": {
+    "feet": 3930,
+    "meters": 1198,
+    "latitude": 45.789925,
+    "longitude": 2.96131,
+    "name": "Petit Suchet",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

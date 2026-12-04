@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      86.415523,
+      27.90815
+    ]
+  },
+  "properties": {
+    "feet": 20528,
+    "meters": 6257,
+    "latitude": 27.90815,
+    "longitude": 86.415523,
+    "name": "Chekigo",
+    "countries": [
+      "Nepal",
+      "China"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

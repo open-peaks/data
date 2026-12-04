@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.874886,
+      45.822179
+    ]
+  },
+  "properties": {
+    "feet": 3215,
+    "meters": 980,
+    "latitude": 45.822179,
+    "longitude": 5.874886,
+    "name": "Montagne de Cessens",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

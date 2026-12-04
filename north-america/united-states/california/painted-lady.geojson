@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.399191,
+      36.792563
+    ]
+  },
+  "properties": {
+    "feet": 12119,
+    "meters": 3694,
+    "latitude": 36.792563,
+    "longitude": -118.399191,
+    "name": "Painted Lady",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

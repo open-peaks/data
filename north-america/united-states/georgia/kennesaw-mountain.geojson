@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -84.579517,
+      33.976075
+    ]
+  },
+  "properties": {
+    "feet": 1808,
+    "meters": 551,
+    "latitude": 33.976075,
+    "longitude": -84.579517,
+    "name": "Kennesaw Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Georgia"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

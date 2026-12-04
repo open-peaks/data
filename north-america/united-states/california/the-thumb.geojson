@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.446116,
+      37.071341
+    ]
+  },
+  "properties": {
+    "feet": 13356,
+    "meters": 4071,
+    "latitude": 37.071341,
+    "longitude": -118.446116,
+    "name": "The Thumb",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.985161,
+      45.957161
+    ]
+  },
+  "properties": {
+    "feet": 4150,
+    "meters": 1265,
+    "latitude": 45.957161,
+    "longitude": -68.985161,
+    "name": "North Brother",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

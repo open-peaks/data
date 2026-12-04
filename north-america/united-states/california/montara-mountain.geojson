@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.427139,
+      37.52975
+    ]
+  },
+  "properties": {
+    "feet": 1900,
+    "meters": 579,
+    "latitude": 37.52975,
+    "longitude": -122.427139,
+    "name": "Montara Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

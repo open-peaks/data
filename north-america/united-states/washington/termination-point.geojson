@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.963194,
+      45.992361
+    ]
+  },
+  "properties": {
+    "feet": 3980,
+    "meters": 1213,
+    "latitude": 45.992361,
+    "longitude": -121.963194,
+    "name": "Termination Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

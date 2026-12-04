@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.348939,
+      42.173939
+    ]
+  },
+  "properties": {
+    "feet": 3609,
+    "meters": 1100,
+    "latitude": 42.173939,
+    "longitude": -74.348939,
+    "name": "North Dome (New York)",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

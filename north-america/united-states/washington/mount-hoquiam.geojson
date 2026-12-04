@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.593093,
+      47.520501
+    ]
+  },
+  "properties": {
+    "feet": 4843,
+    "meters": 1476,
+    "latitude": 47.520501,
+    "longitude": -123.593093,
+    "name": "Mount Hoquiam",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.137259,
+      44.118578
+    ]
+  },
+  "properties": {
+    "feet": 4823,
+    "meters": 1470,
+    "latitude": 44.118578,
+    "longitude": 10.137259,
+    "name": "Monte Borla",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

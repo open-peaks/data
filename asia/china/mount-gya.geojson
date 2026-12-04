@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      78.395239,
+      32.529983
+    ]
+  },
+  "properties": {
+    "feet": 22290,
+    "meters": 6794,
+    "latitude": 32.529983,
+    "longitude": 78.395239,
+    "name": "Mount Gya",
+    "countries": [
+      "China",
+      "India"
+    ],
+    "continent": "Asia",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

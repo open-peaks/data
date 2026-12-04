@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.880983,
+      50.665739
+    ]
+  },
+  "properties": {
+    "feet": 2825,
+    "meters": 861,
+    "latitude": 50.665739,
+    "longitude": 10.880983,
+    "name": "Kickelhahn",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

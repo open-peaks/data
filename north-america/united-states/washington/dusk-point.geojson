@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.469306,
+      47.41125
+    ]
+  },
+  "properties": {
+    "feet": 3255,
+    "meters": 992,
+    "latitude": 47.41125,
+    "longitude": -123.469306,
+    "name": "Dusk Point",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

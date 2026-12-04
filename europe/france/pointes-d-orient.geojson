@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.452275,
+      45.106817
+    ]
+  },
+  "properties": {
+    "feet": 9675,
+    "meters": 2949,
+    "latitude": 45.106817,
+    "longitude": 6.452275,
+    "name": "Pointes d'Orient",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

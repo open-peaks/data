@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.579028,
+      48.132083
+    ]
+  },
+  "properties": {
+    "feet": 5400,
+    "meters": 1646,
+    "latitude": 48.132083,
+    "longitude": -121.579028,
+    "name": "Helena Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

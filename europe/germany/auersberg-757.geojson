@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.009639,
+      50.597617
+    ]
+  },
+  "properties": {
+    "feet": 2484,
+    "meters": 757,
+    "latitude": 50.597617,
+    "longitude": 10.009639,
+    "name": "Auersberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

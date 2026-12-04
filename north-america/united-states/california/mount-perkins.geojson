@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.381419,
+      36.927091
+    ]
+  },
+  "properties": {
+    "feet": 12572,
+    "meters": 3832,
+    "latitude": 36.927091,
+    "longitude": -118.381419,
+    "name": "Mount Perkins",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

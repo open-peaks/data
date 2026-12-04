@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.43165,
+      40.243117
+    ]
+  },
+  "properties": {
+    "feet": 4800,
+    "meters": 1463,
+    "latitude": 40.243117,
+    "longitude": 9.43165,
+    "name": "Monte Corrasi",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

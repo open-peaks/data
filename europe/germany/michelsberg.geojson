@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.824587,
+      50.512917
+    ]
+  },
+  "properties": {
+    "feet": 1923,
+    "meters": 586,
+    "latitude": 50.512917,
+    "longitude": 6.824587,
+    "name": "Michelsberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

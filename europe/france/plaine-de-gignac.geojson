@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.245809,
+      43.373983
+    ]
+  },
+  "properties": {
+    "feet": 794,
+    "meters": 242,
+    "latitude": 43.373983,
+    "longitude": 5.245809,
+    "name": "Plaine de Gignac",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.010972,
+      47.923261
+    ]
+  },
+  "properties": {
+    "feet": 4278,
+    "meters": 1304,
+    "latitude": 47.923261,
+    "longitude": -123.010972,
+    "name": "Mount Zion",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

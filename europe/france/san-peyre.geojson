@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.937637,
+      43.525139
+    ]
+  },
+  "properties": {
+    "feet": 430,
+    "meters": 131,
+    "latitude": 43.525139,
+    "longitude": 6.937637,
+    "name": "San Peyre",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

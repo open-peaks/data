@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.443194,
+      46.687083
+    ]
+  },
+  "properties": {
+    "feet": 3530,
+    "meters": 1076,
+    "latitude": 46.687083,
+    "longitude": -122.443194,
+    "name": "Lookout Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

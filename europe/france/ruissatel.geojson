@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.530973,
+      43.312813
+    ]
+  },
+  "properties": {
+    "feet": 1480,
+    "meters": 451,
+    "latitude": 43.312813,
+    "longitude": 5.530973,
+    "name": "Ruissatel",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

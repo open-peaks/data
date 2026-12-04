@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.419861,
+      33.375239
+    ]
+  },
+  "properties": {
+    "feet": 2126,
+    "meters": 648,
+    "latitude": 33.375239,
+    "longitude": -118.419861,
+    "name": "Mount Orizaba",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

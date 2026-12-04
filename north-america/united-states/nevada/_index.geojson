@@ -36,6 +36,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.115417,
+          38.534539
+        ]
+      },
+      "properties": {
+        "feet": 9547,
+        "meters": 2910,
+        "latitude": 38.534539,
+        "longitude": -119.115417,
+        "name": "Bald Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.044139,
+          35.931139
+        ]
+      },
+      "properties": {
+        "feet": 5092,
+        "meters": 1552,
+        "latitude": 35.931139,
+        "longitude": -115.044139,
+        "name": "Black Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.469689,
+          36.033727
+        ]
+      },
+      "properties": {
+        "feet": 6283,
+        "meters": 1915,
+        "latitude": 36.033727,
+        "longitude": -115.469689,
+        "name": "Black Velvet Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -115.394863,
           36.102331
         ]
@@ -118,6 +196,214 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -115.442651,
+          36.166219
+        ]
+      },
+      "properties": {
+        "feet": 4938,
+        "meters": 1505,
+        "latitude": 36.166219,
+        "longitude": -115.442651,
+        "name": "Calico Hills",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.425022,
+          38.90905
+        ]
+      },
+      "properties": {
+        "feet": 11519,
+        "meters": 3511,
+        "latitude": 38.90905,
+        "longitude": -115.425022,
+        "name": "Currant Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.759139,
+          39.365339
+        ]
+      },
+      "properties": {
+        "feet": 9977,
+        "meters": 3041,
+        "latitude": 39.365339,
+        "longitude": -117.759139,
+        "name": "Desatoya Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.818583,
+          39.585039
+        ]
+      },
+      "properties": {
+        "feet": 10630,
+        "meters": 3240,
+        "latitude": 39.585039,
+        "longitude": -115.818583,
+        "name": "Diamond Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.730309,
+          41.661423
+        ]
+      },
+      "properties": {
+        "feet": 9432,
+        "meters": 2875,
+        "latitude": 41.661423,
+        "longitude": -118.730309,
+        "name": "Duffer Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.997791,
+          36.179034
+        ]
+      },
+      "properties": {
+        "feet": 4055,
+        "meters": 1236,
+        "latitude": 36.179034,
+        "longitude": -114.997791,
+        "name": "Frenchman Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.180694,
+          36.400694
+        ]
+      },
+      "properties": {
+        "feet": 6942,
+        "meters": 2116,
+        "latitude": 36.400694,
+        "longitude": -115.180694,
+        "name": "Gass Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.589139,
+          41.667961
+        ]
+      },
+      "properties": {
+        "feet": 9738,
+        "meters": 2968,
+        "latitude": 41.667961,
+        "longitude": -117.589139,
+        "name": "Granite Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.150139,
           36.965161
         ]
@@ -128,6 +414,370 @@
         "latitude": 36.965161,
         "longitude": -117.150139,
         "name": "Grapevine Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.904583,
+          40.697661
+        ]
+      },
+      "properties": {
+        "feet": 7382,
+        "meters": 2250,
+        "latitude": 40.697661,
+        "longitude": -115.904583,
+        "name": "Grindstone Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.200861,
+          36.657839
+        ]
+      },
+      "properties": {
+        "feet": 9925,
+        "meters": 3025,
+        "latitude": 36.657839,
+        "longitude": -115.200861,
+        "name": "Hayford Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.122411,
+          40.950894
+        ]
+      },
+      "properties": {
+        "feet": 11312,
+        "meters": 3448,
+        "latitude": 40.950894,
+        "longitude": -115.122411,
+        "name": "Hole in the Mountain Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.478055,
+          36.072794
+        ]
+      },
+      "properties": {
+        "feet": 6463,
+        "meters": 1970,
+        "latitude": 36.072794,
+        "longitude": -115.478055,
+        "name": "Indecision Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.494193,
+          36.116314
+        ]
+      },
+      "properties": {
+        "feet": 6109,
+        "meters": 1862,
+        "latitude": 36.116314,
+        "longitude": -115.494193,
+        "name": "Juniper Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.470028,
+          40.476461
+        ]
+      },
+      "properties": {
+        "feet": 11037,
+        "meters": 3364,
+        "latitude": 40.476461,
+        "longitude": -115.470028,
+        "name": "King Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.496298,
+          36.122671
+        ]
+      },
+      "properties": {
+        "feet": 5364,
+        "meters": 1635,
+        "latitude": 36.122671,
+        "longitude": -115.496298,
+        "name": "Magic Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.37409,
+          41.810879
+        ]
+      },
+      "properties": {
+        "feet": 10843,
+        "meters": 3305,
+        "latitude": 41.810879,
+        "longitude": -115.37409,
+        "name": "Matterhorn",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.973583,
+          41.521561
+        ]
+      },
+      "properties": {
+        "feet": 10443,
+        "meters": 3183,
+        "latitude": 41.521561,
+        "longitude": -115.973583,
+        "name": "McAfee Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.726483,
+          36.342503
+        ]
+      },
+      "properties": {
+        "feet": 10748,
+        "meters": 3276,
+        "latitude": 36.342503,
+        "longitude": -115.726483,
+        "name": "McFarland Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.496528,
+          36.122917
+        ]
+      },
+      "properties": {
+        "feet": 5440,
+        "meters": 1658,
+        "latitude": 36.122917,
+        "longitude": -115.496528,
+        "name": "Mescalito Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.191583,
+          38.065083
+        ]
+      },
+      "properties": {
+        "feet": 8737,
+        "meters": 2663,
+        "latitude": 38.065083,
+        "longitude": -118.191583,
+        "name": "Miller Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.468492,
+          36.044866
+        ]
+      },
+      "properties": {
+        "feet": 6280,
+        "meters": 1914,
+        "latitude": 36.044866,
+        "longitude": -115.468492,
+        "name": "Monument Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.501562,
+          36.973954
+        ]
+      },
+      "properties": {
+        "feet": 7415,
+        "meters": 2260,
+        "latitude": 36.973954,
+        "longitude": -114.501562,
+        "name": "Mormon Peak",
         "countries": [
           "United States"
         ],
@@ -174,6 +824,240 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.663694,
+          39.308061
+        ]
+      },
+      "properties": {
+        "feet": 7867,
+        "meters": 2398,
+        "latitude": 39.308061,
+        "longitude": -119.663694,
+        "name": "Mount Davidson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.742267,
+          38.692606
+        ]
+      },
+      "properties": {
+        "feet": 10997,
+        "meters": 3352,
+        "latitude": 38.692606,
+        "longitude": -114.742267,
+        "name": "Mount Grafton",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.926861,
+          38.752139
+        ]
+      },
+      "properties": {
+        "feet": 11946,
+        "meters": 3641,
+        "latitude": 38.752139,
+        "longitude": -116.926861,
+        "name": "Mount Jefferson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.198861,
+          39.273061
+        ]
+      },
+      "properties": {
+        "feet": 12073,
+        "meters": 3680,
+        "latitude": 39.273061,
+        "longitude": -114.198861,
+        "name": "Mount Moriah",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.502326,
+          38.889703
+        ]
+      },
+      "properties": {
+        "feet": 9455,
+        "meters": 2882,
+        "latitude": 38.889703,
+        "longitude": -119.502326,
+        "name": "Mount Siegel",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.583,
+          40.163117
+        ]
+      },
+      "properties": {
+        "feet": 9157,
+        "meters": 2791,
+        "latitude": 40.163117,
+        "longitude": -116.583,
+        "name": "Mount Tenabo",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.526049,
+          40.37638
+        ]
+      },
+      "properties": {
+        "feet": 9777,
+        "meters": 2980,
+        "latitude": 40.37638,
+        "longitude": -117.526049,
+        "name": "Mount Tobin",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.484417,
+          36.092906
+        ]
+      },
+      "properties": {
+        "feet": 7070,
+        "meters": 2155,
+        "latitude": 36.092906,
+        "longitude": -115.484417,
+        "name": "Mount Wilson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.693472,
+          36.29875
+        ]
+      },
+      "properties": {
+        "feet": 5387,
+        "meters": 1642,
+        "latitude": 36.29875,
+        "longitude": -114.693472,
+        "name": "Muddy Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -115.649,
           36.2994
         ]
@@ -193,6 +1077,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.599833,
+          39.413389
+        ]
+      },
+      "properties": {
+        "feet": 11883,
+        "meters": 3622,
+        "latitude": 39.413389,
+        "longitude": -114.599833,
+        "name": "North Schell Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.932278,
+          39.587058
+        ]
+      },
+      "properties": {
+        "feet": 8268,
+        "meters": 2520,
+        "latitude": 39.587058,
+        "longitude": -119.932278,
+        "name": "Peavine Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -234,6 +1170,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.908803,
+          37.704149
+        ]
+      },
+      "properties": {
+        "feet": 9452,
+        "meters": 2881,
+        "latitude": 37.704149,
+        "longitude": -117.908803,
+        "name": "Piper Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.136883,
+          41.680839
+        ]
+      },
+      "properties": {
+        "feet": 9272,
+        "meters": 2826,
+        "latitude": 41.680839,
+        "longitude": -116.136883,
+        "name": "Porter Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.501806,
+          35.965694
+        ]
+      },
+      "properties": {
+        "feet": 8504,
+        "meters": 2592,
+        "latitude": 35.965694,
+        "longitude": -115.501806,
+        "name": "Potosi Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.416417,
+          41.303439
+        ]
+      },
+      "properties": {
+        "feet": 9098,
+        "meters": 2773,
+        "latitude": 41.303439,
+        "longitude": -118.416417,
+        "name": "Quinn Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.489869,
+          36.108163
+        ]
+      },
+      "properties": {
+        "feet": 6808,
+        "meters": 2075,
+        "latitude": 36.108163,
+        "longitude": -115.489869,
+        "name": "Rainbow Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -115.475472,
           40.621733
         ]
@@ -244,6 +1310,292 @@
         "latitude": 40.621733,
         "longitude": -115.475472,
         "name": "Ruby Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.472732,
+          36.05772
+        ]
+      },
+      "properties": {
+        "feet": 5797,
+        "meters": 1767,
+        "latitude": 36.05772,
+        "longitude": -115.472732,
+        "name": "Sandstone Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.92769,
+          38.508168
+        ]
+      },
+      "properties": {
+        "feet": 9826,
+        "meters": 2995,
+        "latitude": 38.508168,
+        "longitude": -114.92769,
+        "name": "Shingle Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.883417,
+          39.154217
+        ]
+      },
+      "properties": {
+        "feet": 9219,
+        "meters": 2810,
+        "latitude": 39.154217,
+        "longitude": -119.883417,
+        "name": "Snow Valley Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.72175,
+          35.274861
+        ]
+      },
+      "properties": {
+        "feet": 5643,
+        "meters": 1720,
+        "latitude": 35.274861,
+        "longitude": -114.72175,
+        "name": "Spirit Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.976899,
+          36.224551
+        ]
+      },
+      "properties": {
+        "feet": 3366,
+        "meters": 1026,
+        "latitude": 36.224551,
+        "longitude": -114.976899,
+        "name": "Sunrise Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.359003,
+          37.344131
+        ]
+      },
+      "properties": {
+        "feet": 7913,
+        "meters": 2412,
+        "latitude": 37.344131,
+        "longitude": -115.359003,
+        "name": "Tikaboo Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.65837,
+          39.88672
+        ]
+      },
+      "properties": {
+        "feet": 5535,
+        "meters": 1687,
+        "latitude": 39.88672,
+        "longitude": -118.65837,
+        "name": "Topog Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.445706,
+          36.180928
+        ]
+      },
+      "properties": {
+        "feet": 6325,
+        "meters": 1928,
+        "latitude": 36.180928,
+        "longitude": -115.445706,
+        "name": "Turtlehead Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.844519,
+          40.928781
+        ]
+      },
+      "properties": {
+        "feet": 7480,
+        "meters": 2280,
+        "latitude": 40.928781,
+        "longitude": -115.844519,
+        "name": "Twin Peaks",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.357692,
+          40.644511
+        ]
+      },
+      "properties": {
+        "feet": 11073,
+        "meters": 3375,
+        "latitude": 40.644511,
+        "longitude": -115.357692,
+        "name": "Verdi Peaks",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.920861,
+          39.100339
+        ]
+      },
+      "properties": {
+        "feet": 10942,
+        "meters": 3335,
+        "latitude": 39.100339,
+        "longitude": -114.920861,
+        "name": "Ward Mountain",
         "countries": [
           "United States"
         ],
@@ -279,6 +1631,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.495972,
+          36.169028
+        ]
+      },
+      "properties": {
+        "feet": 6453,
+        "meters": 1967,
+        "latitude": 36.169028,
+        "longitude": -115.495972,
+        "name": "White Rock Hills Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.470638,
+          36.021134
+        ]
+      },
+      "properties": {
+        "feet": 6243,
+        "meters": 1903,
+        "latitude": 36.021134,
+        "longitude": -115.470638,
+        "name": "Windy Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.485139,
+          36.940339
+        ]
+      },
+      "properties": {
+        "feet": 6706,
+        "meters": 2044,
+        "latitude": 36.940339,
+        "longitude": -116.485139,
+        "name": "Yucca Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Nevada"
         ],
         "continent": "North America",
         "marker-size": "medium",

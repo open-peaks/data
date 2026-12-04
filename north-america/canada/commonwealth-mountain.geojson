@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -76.757917,
+      82.40125
+    ]
+  },
+  "properties": {
+    "feet": 7300,
+    "meters": 2225,
+    "latitude": 82.40125,
+    "longitude": -76.757917,
+    "name": "Commonwealth Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.715717,
+      50.339839
+    ]
+  },
+  "properties": {
+    "feet": 1473,
+    "meters": 449,
+    "latitude": 50.339839,
+    "longitude": 10.715717,
+    "name": "Straufhain",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

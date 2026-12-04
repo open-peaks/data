@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.697361,
+      45.528473
+    ]
+  },
+  "properties": {
+    "feet": 2710,
+    "meters": 826,
+    "latitude": 45.528473,
+    "longitude": -70.697361,
+    "name": "Wait Benchmark",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -114.64625,
+      49.665417
+    ]
+  },
+  "properties": {
+    "feet": 8356,
+    "meters": 2547,
+    "latitude": 49.665417,
+    "longitude": -114.64625,
+    "name": "Mount Tecumseh",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

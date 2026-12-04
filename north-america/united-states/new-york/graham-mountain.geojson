@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.549183,
+      42.039439
+    ]
+  },
+  "properties": {
+    "feet": 3868,
+    "meters": 1179,
+    "latitude": 42.039439,
+    "longitude": -74.549183,
+    "name": "Graham Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

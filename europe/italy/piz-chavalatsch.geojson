@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.492361,
+      46.615417
+    ]
+  },
+  "properties": {
+    "feet": 9065,
+    "meters": 2763,
+    "latitude": 46.615417,
+    "longitude": 10.492361,
+    "name": "Piz Chavalatsch",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

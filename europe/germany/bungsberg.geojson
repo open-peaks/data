@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.724583,
+      54.210417
+    ]
+  },
+  "properties": {
+    "feet": 551,
+    "meters": 168,
+    "latitude": 54.210417,
+    "longitude": 10.724583,
+    "name": "Bungsberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

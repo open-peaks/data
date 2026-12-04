@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.497917,
+      43.864031
+    ]
+  },
+  "properties": {
+    "feet": 3599,
+    "meters": 1097,
+    "latitude": 43.864031,
+    "longitude": 7.497917,
+    "name": "Tête de Cuore",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

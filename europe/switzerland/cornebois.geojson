@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.809811,
+      46.211821
+    ]
+  },
+  "properties": {
+    "feet": 7218,
+    "meters": 2200,
+    "latitude": 46.211821,
+    "longitude": 6.809811,
+    "name": "Cornebois",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

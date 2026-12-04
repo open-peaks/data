@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.410861,
+      41.182961
+    ]
+  },
+  "properties": {
+    "feet": 6962,
+    "meters": 2122,
+    "latitude": 41.182961,
+    "longitude": -123.410861,
+    "name": "Salmon Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.344306,
+      45.915139
+    ]
+  },
+  "properties": {
+    "feet": 10981,
+    "meters": 3347,
+    "latitude": 45.915139,
+    "longitude": 7.344306,
+    "name": "Mont Avril",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

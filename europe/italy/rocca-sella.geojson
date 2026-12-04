@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.351026,
+      45.140265
+    ]
+  },
+  "properties": {
+    "feet": 4948,
+    "meters": 1508,
+    "latitude": 45.140265,
+    "longitude": 7.351026,
+    "name": "Rocca Sella",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

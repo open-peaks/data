@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.395439,
+      47.173483
+    ]
+  },
+  "properties": {
+    "feet": 8609,
+    "meters": 2624,
+    "latitude": 47.173483,
+    "longitude": 10.395439,
+    "name": "Samspitze",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.647961,
+      42.241561
+    ]
+  },
+  "properties": {
+    "feet": 1201,
+    "meters": 366,
+    "latitude": 42.241561,
+    "longitude": -72.647961,
+    "name": "Mount Tom",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Massachusetts"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

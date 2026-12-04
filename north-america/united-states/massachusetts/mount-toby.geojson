@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.537083,
+      42.487361
+    ]
+  },
+  "properties": {
+    "feet": 1270,
+    "meters": 387,
+    "latitude": 42.487361,
+    "longitude": -72.537083,
+    "name": "Mount Toby",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Massachusetts"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

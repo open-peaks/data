@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.849667,
+      49.828528
+    ]
+  },
+  "properties": {
+    "feet": 2234,
+    "meters": 681,
+    "latitude": 49.828528,
+    "longitude": 11.849667,
+    "name": "Rauher Kulm",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

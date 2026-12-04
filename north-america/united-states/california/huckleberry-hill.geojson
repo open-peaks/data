@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.922083,
+      36.587083
+    ]
+  },
+  "properties": {
+    "feet": 823,
+    "meters": 251,
+    "latitude": 36.587083,
+    "longitude": -121.922083,
+    "name": "Huckleberry Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

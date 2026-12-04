@@ -530,6 +530,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.39125,
+          50.083194
+        ]
+      },
+      "properties": {
+        "feet": 1086,
+        "meters": 331,
+        "latitude": 50.083194,
+        "longitude": 14.39125,
+        "name": "Petřín",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.231278,
           50.083056
         ]
@@ -568,6 +591,29 @@
         ],
         "continent": "Europe",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.289773,
+          50.386947
+        ]
+      },
+      "properties": {
+        "feet": 1512,
+        "meters": 461,
+        "latitude": 50.386947,
+        "longitude": 14.289773,
+        "name": "Říp Mountain",
+        "countries": [
+          "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },

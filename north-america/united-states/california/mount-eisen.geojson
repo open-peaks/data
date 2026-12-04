@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.568644,
+      36.500642
+    ]
+  },
+  "properties": {
+    "feet": 12185,
+    "meters": 3714,
+    "latitude": 36.500642,
+    "longitude": -118.568644,
+    "name": "Mount Eisen",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

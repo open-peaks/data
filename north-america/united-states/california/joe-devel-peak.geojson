@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.296343,
+      36.515354
+    ]
+  },
+  "properties": {
+    "feet": 13327,
+    "meters": 4062,
+    "latitude": 36.515354,
+    "longitude": -118.296343,
+    "name": "Joe Devel Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

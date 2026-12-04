@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.123203,
+      42.90385
+    ]
+  },
+  "properties": {
+    "feet": 7976,
+    "meters": 2431,
+    "latitude": 42.90385,
+    "longitude": -122.123203,
+    "name": "Garfield Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

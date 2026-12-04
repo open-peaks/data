@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.883761,
+      41.117683
+    ]
+  },
+  "properties": {
+    "feet": 1608,
+    "meters": 490,
+    "latitude": 41.117683,
+    "longitude": -74.883761,
+    "name": "Paradise Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Jersey"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

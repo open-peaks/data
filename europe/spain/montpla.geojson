@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.141406,
+      42.056192
+    ]
+  },
+  "properties": {
+    "feet": 1020,
+    "meters": 311,
+    "latitude": 42.056192,
+    "longitude": 3.141406,
+    "name": "Montplà",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

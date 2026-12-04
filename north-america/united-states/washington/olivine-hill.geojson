@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.688472,
+      48.549583
+    ]
+  },
+  "properties": {
+    "feet": 591,
+    "meters": 180,
+    "latitude": 48.549583,
+    "longitude": -122.688472,
+    "name": "Olivine Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

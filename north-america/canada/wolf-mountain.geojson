@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -90.934583,
+      79.438472
+    ]
+  },
+  "properties": {
+    "feet": 3806,
+    "meters": 1160,
+    "latitude": 79.438472,
+    "longitude": -90.934583,
+    "name": "Wolf Mountain",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

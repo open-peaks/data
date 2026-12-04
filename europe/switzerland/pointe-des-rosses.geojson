@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.886624,
+      46.097201
+    ]
+  },
+  "properties": {
+    "feet": 9731,
+    "meters": 2966,
+    "latitude": 46.097201,
+    "longitude": 6.886624,
+    "name": "Pointe des Rosses",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

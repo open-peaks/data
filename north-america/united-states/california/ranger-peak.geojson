@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.82225,
+      33.841861
+    ]
+  },
+  "properties": {
+    "feet": 5085,
+    "meters": 1550,
+    "latitude": 33.841861,
+    "longitude": -116.82225,
+    "name": "Ranger Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

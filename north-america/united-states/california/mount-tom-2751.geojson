@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.179028,
+      37.37625
+    ]
+  },
+  "properties": {
+    "feet": 9026,
+    "meters": 2751,
+    "latitude": 37.37625,
+    "longitude": -119.179028,
+    "name": "Mount Tom",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

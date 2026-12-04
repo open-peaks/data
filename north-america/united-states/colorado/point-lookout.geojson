@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -108.418559,
+      37.315412
+    ]
+  },
+  "properties": {
+    "feet": 8428,
+    "meters": 2569,
+    "latitude": 37.315412,
+    "longitude": -108.418559,
+    "name": "Point Lookout",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Colorado"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

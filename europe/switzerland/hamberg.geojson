@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.002949,
+      47.388881
+    ]
+  },
+  "properties": {
+    "feet": 3068,
+    "meters": 935,
+    "latitude": 47.388881,
+    "longitude": 9.002949,
+    "name": "Hamberg",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.280461,
+      51.240183
+    ]
+  },
+  "properties": {
+    "feet": 1247,
+    "meters": 380,
+    "latitude": 51.240183,
+    "longitude": 11.280461,
+    "name": "Künzelsberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

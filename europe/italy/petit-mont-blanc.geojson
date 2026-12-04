@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.833361,
+      45.791561
+    ]
+  },
+  "properties": {
+    "feet": 11234,
+    "meters": 3424,
+    "latitude": 45.791561,
+    "longitude": 6.833361,
+    "name": "Petit Mont Blanc",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.142083,
+      53.115417
+    ]
+  },
+  "properties": {
+    "feet": 11220,
+    "meters": 3420,
+    "latitude": 53.115417,
+    "longitude": -119.142083,
+    "name": "The Helmet",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

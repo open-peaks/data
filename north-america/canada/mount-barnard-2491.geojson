@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -136.970121,
+      59.101858
+    ]
+  },
+  "properties": {
+    "feet": 8173,
+    "meters": 2491,
+    "latitude": 59.101858,
+    "longitude": -136.970121,
+    "name": "Mount Barnard",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

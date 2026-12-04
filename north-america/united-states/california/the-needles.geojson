@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.485139,
+      36.109694
+    ]
+  },
+  "properties": {
+    "feet": 8258,
+    "meters": 2517,
+    "latitude": 36.109694,
+    "longitude": -118.485139,
+    "name": "The Needles",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

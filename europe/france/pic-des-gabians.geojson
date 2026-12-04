@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.334935,
+      43.211195
+    ]
+  },
+  "properties": {
+    "feet": 453,
+    "meters": 138,
+    "latitude": 43.211195,
+    "longitude": 5.334935,
+    "name": "Pic des Gabians",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

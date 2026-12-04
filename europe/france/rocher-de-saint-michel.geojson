@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.366226,
+      43.217644
+    ]
+  },
+  "properties": {
+    "feet": 1060,
+    "meters": 323,
+    "latitude": 43.217644,
+    "longitude": 5.366226,
+    "name": "Rocher de Saint-Michel",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.795417,
+      37.43875
+    ]
+  },
+  "properties": {
+    "feet": 11555,
+    "meters": 3522,
+    "latitude": 37.43875,
+    "longitude": -118.795417,
+    "name": "Mono Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

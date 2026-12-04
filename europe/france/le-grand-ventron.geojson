@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.925417,
+      47.960417
+    ]
+  },
+  "properties": {
+    "feet": 3950,
+    "meters": 1204,
+    "latitude": 47.960417,
+    "longitude": 6.925417,
+    "name": "Le Grand Ventron",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

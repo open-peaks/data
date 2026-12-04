@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.817361,
+      37.296806
+    ]
+  },
+  "properties": {
+    "feet": 12858,
+    "meters": 3919,
+    "latitude": 37.296806,
+    "longitude": -118.817361,
+    "name": "Gemini",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

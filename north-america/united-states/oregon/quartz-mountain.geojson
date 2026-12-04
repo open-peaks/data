@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.671861,
+      43.163639
+    ]
+  },
+  "properties": {
+    "feet": 5420,
+    "meters": 1652,
+    "latitude": 43.163639,
+    "longitude": -122.671861,
+    "name": "Quartz Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

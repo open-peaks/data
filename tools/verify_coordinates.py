@@ -26,7 +26,7 @@ import numpy as np
 import rasterio
 from numpy.lib.stride_tricks import sliding_window_view
 from rasterio.enums import Resampling
-from rasterio.windows import from_bounds
+from rasterio.windows import Window, from_bounds
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://copernicus-dem-30m.s3.amazonaws.com"
@@ -98,8 +98,13 @@ def window(lat, lon, r):
                 continue
             # Tile columns are wider than 1 arcsec above 50 degrees latitude, so resample
             # (nearest) onto a regular 1 arcsec grid instead of assuming native spacing.
-            arr = src.read(1, window=from_bounds(*b, transform=src.transform), out_shape=(h, w),
-                           resampling=Resampling.nearest).astype("float32")
+            win = from_bounds(*b, transform=src.transform)
+            try:
+                # Float rounding can put a window on the raster edge one column or row out of range.
+                win = win.intersection(Window(0, 0, src.width, src.height))
+                arr = src.read(1, window=win, out_shape=(h, w), resampling=Resampling.nearest).astype("float32")
+            except (ValueError, rasterio.errors.RasterioError):
+                continue  # leave this part NaN; the neighbouring tile may still cover the summit
             out[r0:r0 + h, c0:c0 + w] = arr
     return out, (la1, lo0, step)
 

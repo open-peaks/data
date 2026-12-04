@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.842467,
+      50.717161
+    ]
+  },
+  "properties": {
+    "feet": 1814,
+    "meters": 553,
+    "latitude": 50.717161,
+    "longitude": 9.842467,
+    "name": "Stallberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

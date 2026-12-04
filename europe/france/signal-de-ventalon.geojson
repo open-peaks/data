@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.814583,
+      44.312083
+    ]
+  },
+  "properties": {
+    "feet": 4429,
+    "meters": 1350,
+    "latitude": 44.312083,
+    "longitude": 3.814583,
+    "name": "Signal de Ventalon",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

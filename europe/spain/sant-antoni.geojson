@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.375814,
+      42.305262
+    ]
+  },
+  "properties": {
+    "feet": 4465,
+    "meters": 1361,
+    "latitude": 42.305262,
+    "longitude": 2.375814,
+    "name": "Sant Antoni",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.719745,
+      37.103332
+    ]
+  },
+  "properties": {
+    "feet": 13563,
+    "meters": 4134,
+    "latitude": 37.103332,
+    "longitude": -118.719745,
+    "name": "Mount Goddard",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

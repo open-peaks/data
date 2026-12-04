@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.199351,
+      41.920261
+    ]
+  },
+  "properties": {
+    "feet": 6696,
+    "meters": 2041,
+    "latitude": 41.920261,
+    "longitude": -123.199351,
+    "name": "Kangaroo Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

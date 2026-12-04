@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      3.249579,
+      44.525161
+    ]
+  },
+  "properties": {
+    "feet": 2900,
+    "meters": 884,
+    "latitude": 44.525161,
+    "longitude": 3.249579,
+    "name": "Truc de la Fare",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

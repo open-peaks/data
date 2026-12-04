@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.235969,
+      45.847117
+    ]
+  },
+  "properties": {
+    "feet": 3504,
+    "meters": 1068,
+    "latitude": 45.847117,
+    "longitude": 9.235969,
+    "name": "Monte Barzaghino",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.811139,
+      51.705161
+    ]
+  },
+  "properties": {
+    "feet": 10312,
+    "meters": 3143,
+    "latitude": 51.705161,
+    "longitude": -116.811139,
+    "name": "Mount Barlow",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

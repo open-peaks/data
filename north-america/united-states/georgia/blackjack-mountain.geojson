@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -85.265939,
+      33.436661
+    ]
+  },
+  "properties": {
+    "feet": 1545,
+    "meters": 471,
+    "latitude": 33.436661,
+    "longitude": -85.265939,
+    "name": "Blackjack Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Georgia"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

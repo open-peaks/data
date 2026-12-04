@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.020389,
+      46.478139
+    ]
+  },
+  "properties": {
+    "feet": 12503,
+    "meters": 3811,
+    "latitude": 46.478139,
+    "longitude": 8.020389,
+    "name": "Dreieckhorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

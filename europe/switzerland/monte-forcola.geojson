@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.350472,
+      46.557333
+    ]
+  },
+  "properties": {
+    "feet": 9534,
+    "meters": 2906,
+    "latitude": 46.557333,
+    "longitude": 10.350472,
+    "name": "Monte Forcola",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

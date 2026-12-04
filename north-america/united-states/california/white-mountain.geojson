@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.309461,
+      37.947009
+    ]
+  },
+  "properties": {
+    "feet": 12057,
+    "meters": 3675,
+    "latitude": 37.947009,
+    "longitude": -119.309461,
+    "name": "White Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

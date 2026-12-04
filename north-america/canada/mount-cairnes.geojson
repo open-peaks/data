@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.780694,
+      51.685694
+    ]
+  },
+  "properties": {
+    "feet": 10108,
+    "meters": 3081,
+    "latitude": 51.685694,
+    "longitude": -116.780694,
+    "name": "Mount Cairnes",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.501806,
+      35.965694
+    ]
+  },
+  "properties": {
+    "feet": 8504,
+    "meters": 2592,
+    "latitude": 35.965694,
+    "longitude": -115.501806,
+    "name": "Potosi Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Nevada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

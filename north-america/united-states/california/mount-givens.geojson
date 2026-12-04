@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.055417,
+      37.279028
+    ]
+  },
+  "properties": {
+    "feet": 10646,
+    "meters": 3245,
+    "latitude": 37.279028,
+    "longitude": -119.055417,
+    "name": "Mount Givens",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

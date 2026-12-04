@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.610417,
+      48.957639
+    ]
+  },
+  "properties": {
+    "feet": 1578,
+    "meters": 481,
+    "latitude": 48.957639,
+    "longitude": 7.610417,
+    "name": "Reisberg",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

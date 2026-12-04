@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.951583,
+      41.282461
+    ]
+  },
+  "properties": {
+    "feet": 8199,
+    "meters": 2499,
+    "latitude": 41.282461,
+    "longitude": -122.951583,
+    "name": "Russian Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

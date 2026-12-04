@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.412566,
+      42.16555
+    ]
+  },
+  "properties": {
+    "feet": 7316,
+    "meters": 2230,
+    "latitude": 42.16555,
+    "longitude": 13.412566,
+    "name": "Punta Trieste",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

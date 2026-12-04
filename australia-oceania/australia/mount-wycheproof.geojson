@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      143.234028,
+      -36.076806
+    ]
+  },
+  "properties": {
+    "feet": 486,
+    "meters": 148,
+    "latitude": -36.076806,
+    "longitude": 143.234028,
+    "name": "Mount Wycheproof",
+    "countries": [
+      "Australia"
+    ],
+    "continent": "Australia/Oceania",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

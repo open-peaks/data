@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.398066,
+      42.823189
+    ]
+  },
+  "properties": {
+    "feet": 1401,
+    "meters": 427,
+    "latitude": 42.823189,
+    "longitude": 10.398066,
+    "name": "Monte Strega",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

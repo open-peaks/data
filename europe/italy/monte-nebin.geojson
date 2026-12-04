@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.145151,
+      44.543039
+    ]
+  },
+  "properties": {
+    "feet": 8235,
+    "meters": 2510,
+    "latitude": 44.543039,
+    "longitude": 7.145151,
+    "name": "Monte Nebin",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

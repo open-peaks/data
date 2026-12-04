@@ -29,6 +29,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          99.141426,
+          20.076112
+        ]
+      },
+      "properties": {
+        "feet": 7497,
+        "meters": 2285,
+        "latitude": 20.076112,
+        "longitude": 99.141426,
+        "name": "Doi Pha Hom Pok",
+        "countries": [
+          "Thailand"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           99.729306,
           8.494306
         ]
@@ -44,6 +67,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.316694,
+          7.881664
+        ]
+      },
+      "properties": {
+        "feet": 1736,
+        "meters": 529,
+        "latitude": 7.881664,
+        "longitude": 98.316694,
+        "name": "Khao Mai Thao Sip Song",
+        "countries": [
+          "Thailand"
+        ],
+        "continent": "Asia",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     }

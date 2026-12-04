@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.915417,
+      51.79875
+    ]
+  },
+  "properties": {
+    "feet": 9984,
+    "meters": 3043,
+    "latitude": 51.79875,
+    "longitude": -116.915417,
+    "name": "Mount Garth",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

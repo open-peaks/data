@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -120.365139,
+      39.432961
+    ]
+  },
+  "properties": {
+    "feet": 9147,
+    "meters": 2788,
+    "latitude": 39.432961,
+    "longitude": -120.365139,
+    "name": "Mount Lola",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

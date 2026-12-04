@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      135.634028,
+      35.060139
+    ]
+  },
+  "properties": {
+    "feet": 3031,
+    "meters": 924,
+    "latitude": 35.060139,
+    "longitude": 135.634028,
+    "name": "Mount Atago",
+    "countries": [
+      "Japan"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

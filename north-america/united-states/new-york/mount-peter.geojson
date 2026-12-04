@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.290183,
+      41.241261
+    ]
+  },
+  "properties": {
+    "feet": 1220,
+    "meters": 372,
+    "latitude": 41.241261,
+    "longitude": -74.290183,
+    "name": "Mount Peter",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

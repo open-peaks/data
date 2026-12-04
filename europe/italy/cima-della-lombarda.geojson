@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.162921,
+      44.208161
+    ]
+  },
+  "properties": {
+    "feet": 9186,
+    "meters": 2800,
+    "latitude": 44.208161,
+    "longitude": 7.162921,
+    "name": "Cima della Lombarda",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

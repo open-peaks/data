@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.41132,
+      43.221304
+    ]
+  },
+  "properties": {
+    "feet": 797,
+    "meters": 243,
+    "latitude": 43.221304,
+    "longitude": 5.41132,
+    "name": "Colline de Lun",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

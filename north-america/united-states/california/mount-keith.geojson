@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.343583,
+      36.699961
+    ]
+  },
+  "properties": {
+    "feet": 13983,
+    "meters": 4262,
+    "latitude": 36.699961,
+    "longitude": -118.343583,
+    "name": "Mount Keith",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

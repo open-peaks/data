@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.968103,
+      47.669389
+    ]
+  },
+  "properties": {
+    "feet": 3323,
+    "meters": 1013,
+    "latitude": 47.669389,
+    "longitude": -123.968103,
+    "name": "Kloochman Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

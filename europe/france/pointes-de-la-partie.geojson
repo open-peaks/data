@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.685725,
+      45.26786
+    ]
+  },
+  "properties": {
+    "feet": 10823,
+    "meters": 3299,
+    "latitude": 45.26786,
+    "longitude": 6.685725,
+    "name": "Pointes de la Partie",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

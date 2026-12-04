@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.093241,
+      42.204629
+    ]
+  },
+  "properties": {
+    "feet": 4396,
+    "meters": 1340,
+    "latitude": 42.204629,
+    "longitude": -123.093241,
+    "name": "Negro Ben Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

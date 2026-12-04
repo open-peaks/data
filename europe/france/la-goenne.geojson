@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.42543,
+      45.810794
+    ]
+  },
+  "properties": {
+    "feet": 7133,
+    "meters": 2174,
+    "latitude": 45.810794,
+    "longitude": 6.42543,
+    "name": "La Goenne",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

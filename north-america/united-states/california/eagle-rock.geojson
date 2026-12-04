@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.571972,
+      34.107361
+    ]
+  },
+  "properties": {
+    "feet": 1955,
+    "meters": 596,
+    "latitude": 34.107361,
+    "longitude": -118.571972,
+    "name": "Eagle Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

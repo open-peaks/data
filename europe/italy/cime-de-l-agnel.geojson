@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.340699,
+      44.145661
+    ]
+  },
+  "properties": {
+    "feet": 9603,
+    "meters": 2927,
+    "latitude": 44.145661,
+    "longitude": 7.340699,
+    "name": "Cime de l'Agnel",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

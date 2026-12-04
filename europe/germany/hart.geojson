@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.114028,
+      49.506661
+    ]
+  },
+  "properties": {
+    "feet": 1906,
+    "meters": 581,
+    "latitude": 49.506661,
+    "longitude": 9.114028,
+    "name": "Hart",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

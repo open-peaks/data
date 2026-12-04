@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      2.156958,
+      42.423692
+    ]
+  },
+  "properties": {
+    "feet": 9150,
+    "meters": 2789,
+    "latitude": 42.423692,
+    "longitude": 2.156958,
+    "name": "Pic d'Eina",
+    "countries": [
+      "France",
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

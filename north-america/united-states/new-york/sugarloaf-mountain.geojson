@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.975417,
+      41.45875
+    ]
+  },
+  "properties": {
+    "feet": 899,
+    "meters": 274,
+    "latitude": 41.45875,
+    "longitude": -73.975417,
+    "name": "Sugarloaf Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

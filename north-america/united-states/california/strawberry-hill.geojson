@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.475972,
+      37.768639
+    ]
+  },
+  "properties": {
+    "feet": 404,
+    "meters": 123,
+    "latitude": 37.768639,
+    "longitude": -122.475972,
+    "name": "Strawberry Hill",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

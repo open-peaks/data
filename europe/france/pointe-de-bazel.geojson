@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.060263,
+      45.471213
+    ]
+  },
+  "properties": {
+    "feet": 11286,
+    "meters": 3440,
+    "latitude": 45.471213,
+    "longitude": 7.060263,
+    "name": "Pointe de Bazel",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

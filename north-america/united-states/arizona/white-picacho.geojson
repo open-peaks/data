@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -112.510034,
+      33.971838
+    ]
+  },
+  "properties": {
+    "feet": 4285,
+    "meters": 1306,
+    "latitude": 33.971838,
+    "longitude": -112.510034,
+    "name": "White Picacho",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

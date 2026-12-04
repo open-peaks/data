@@ -52,6 +52,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          166.754306,
+          -15.362917
+        ]
+      },
+      "properties": {
+        "feet": 6165,
+        "meters": 1879,
+        "latitude": -15.362917,
+        "longitude": 166.754306,
+        "name": "Mount Tabwemasana",
+        "countries": [
+          "Vanuatu"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           169.388194,
           -19.576806
         ]

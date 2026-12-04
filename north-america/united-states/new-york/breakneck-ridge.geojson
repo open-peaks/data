@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.958761,
+      41.460117
+    ]
+  },
+  "properties": {
+    "feet": 1260,
+    "meters": 384,
+    "latitude": 41.460117,
+    "longitude": -73.958761,
+    "name": "Breakneck Ridge",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.179519,
+      45.837269
+    ]
+  },
+  "properties": {
+    "feet": 4321,
+    "meters": 1317,
+    "latitude": 45.837269,
+    "longitude": 9.179519,
+    "name": "Bollettone",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

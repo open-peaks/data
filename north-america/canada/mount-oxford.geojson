@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.181283,
+      82.165172
+    ]
+  },
+  "properties": {
+    "feet": 7251,
+    "meters": 2210,
+    "latitude": 82.165172,
+    "longitude": -73.181283,
+    "name": "Mount Oxford",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

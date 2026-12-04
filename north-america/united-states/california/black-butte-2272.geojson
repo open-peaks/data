@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.872417,
+      39.726561
+    ]
+  },
+  "properties": {
+    "feet": 7454,
+    "meters": 2272,
+    "latitude": 39.726561,
+    "longitude": -122.872417,
+    "name": "Black Butte",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

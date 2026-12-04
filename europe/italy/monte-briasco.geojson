@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.317139,
+      45.793824
+    ]
+  },
+  "properties": {
+    "feet": 3888,
+    "meters": 1185,
+    "latitude": 45.793824,
+    "longitude": 8.317139,
+    "name": "Monte Briasco",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

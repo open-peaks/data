@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.471144,
+      47.578559
+    ]
+  },
+  "properties": {
+    "feet": 5292,
+    "meters": 1613,
+    "latitude": 47.578559,
+    "longitude": -123.471144,
+    "name": "Mount Olson",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

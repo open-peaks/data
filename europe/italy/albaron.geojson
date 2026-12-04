@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.101965,
+      45.333119
+    ]
+  },
+  "properties": {
+    "feet": 11932,
+    "meters": 3637,
+    "latitude": 45.333119,
+    "longitude": 7.101965,
+    "name": "Albaron",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

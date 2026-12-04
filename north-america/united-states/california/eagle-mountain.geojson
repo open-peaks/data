@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.354898,
+      36.20982
+    ]
+  },
+  "properties": {
+    "feet": 3822,
+    "meters": 1165,
+    "latitude": 36.20982,
+    "longitude": -116.354898,
+    "name": "Eagle Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

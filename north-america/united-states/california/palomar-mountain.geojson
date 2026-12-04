@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.836256,
+      33.363622
+    ]
+  },
+  "properties": {
+    "feet": 6142,
+    "meters": 1872,
+    "latitude": 33.363622,
+    "longitude": -116.836256,
+    "name": "Palomar Mountain",
+    "countries": [
+      "United States",
+      "Mexico"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

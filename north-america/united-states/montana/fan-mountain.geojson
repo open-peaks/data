@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.524028,
+      45.298194
+    ]
+  },
+  "properties": {
+    "feet": 10312,
+    "meters": 3143,
+    "latitude": 45.298194,
+    "longitude": -111.524028,
+    "name": "Fan Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

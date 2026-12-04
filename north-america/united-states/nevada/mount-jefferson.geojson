@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.926861,
+      38.752139
+    ]
+  },
+  "properties": {
+    "feet": 11946,
+    "meters": 3641,
+    "latitude": 38.752139,
+    "longitude": -116.926861,
+    "name": "Mount Jefferson",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Nevada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

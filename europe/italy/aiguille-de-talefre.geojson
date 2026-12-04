@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.00375,
+      45.900139
+    ]
+  },
+  "properties": {
+    "feet": 12238,
+    "meters": 3730,
+    "latitude": 45.900139,
+    "longitude": 7.00375,
+    "name": "Aiguille de Talèfre",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

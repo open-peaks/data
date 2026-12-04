@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.625139,
+      38.413339
+    ]
+  },
+  "properties": {
+    "feet": 1909,
+    "meters": 582,
+    "latitude": 38.413339,
+    "longitude": -122.625139,
+    "name": "Bennett Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

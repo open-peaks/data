@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.670102,
+      43.998562
+    ]
+  },
+  "properties": {
+    "feet": 6604,
+    "meters": 2013,
+    "latitude": 43.998562,
+    "longitude": 7.670102,
+    "name": "Monte Grai",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -113.963417,
+      46.852361
+    ]
+  },
+  "properties": {
+    "feet": 5157,
+    "meters": 1572,
+    "latitude": 46.852361,
+    "longitude": -113.963417,
+    "name": "Mount Sentinel",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Montana"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

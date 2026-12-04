@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -138.798194,
+      59.924028
+    ]
+  },
+  "properties": {
+    "feet": 9285,
+    "meters": 2830,
+    "latitude": 59.924028,
+    "longitude": -138.798194,
+    "name": "Mount Aylesworth",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Alaska"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

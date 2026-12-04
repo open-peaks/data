@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.81261,
+      48.023482
+    ]
+  },
+  "properties": {
+    "feet": 4751,
+    "meters": 1448,
+    "latitude": 48.023482,
+    "longitude": -123.81261,
+    "name": "Aurora Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

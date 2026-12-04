@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.661144,
+      47.375501
+    ]
+  },
+  "properties": {
+    "feet": 2283,
+    "meters": 696,
+    "latitude": 47.375501,
+    "longitude": -123.661144,
+    "name": "Fitzgerald Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

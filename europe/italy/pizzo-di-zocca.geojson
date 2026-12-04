@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.648748,
+      46.289839
+    ]
+  },
+  "properties": {
+    "feet": 10413,
+    "meters": 3174,
+    "latitude": 46.289839,
+    "longitude": 9.648748,
+    "name": "Pizzo di Zocca",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.092583,
+      37.224294
+    ]
+  },
+  "properties": {
+    "feet": 3235,
+    "meters": 986,
+    "latitude": 37.224294,
+    "longitude": -122.092583,
+    "name": "Mount Bielawski",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.793667,
+      45.3652
+    ]
+  },
+  "properties": {
+    "feet": 10167,
+    "meters": 3099,
+    "latitude": 45.3652,
+    "longitude": 6.793667,
+    "name": "Roche Ferran",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

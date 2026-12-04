@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -124.358472,
+      42.541806
+    ]
+  },
+  "properties": {
+    "feet": 1227,
+    "meters": 374,
+    "latitude": 42.541806,
+    "longitude": -124.358472,
+    "name": "Ulmer Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

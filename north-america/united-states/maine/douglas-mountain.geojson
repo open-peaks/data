@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.697639,
+      43.871528
+    ]
+  },
+  "properties": {
+    "feet": 1381,
+    "meters": 421,
+    "latitude": 43.871528,
+    "longitude": -70.697639,
+    "name": "Douglas Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.622963,
+      45.109409
+    ]
+  },
+  "properties": {
+    "feet": 5994,
+    "meters": 1827,
+    "latitude": 45.109409,
+    "longitude": 5.622963,
+    "name": "Grand Cheval",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

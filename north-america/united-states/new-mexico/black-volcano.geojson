@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -106.772861,
+      35.132639
+    ]
+  },
+  "properties": {
+    "feet": 5984,
+    "meters": 1824,
+    "latitude": 35.132639,
+    "longitude": -106.772861,
+    "name": "Black Volcano",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Mexico"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

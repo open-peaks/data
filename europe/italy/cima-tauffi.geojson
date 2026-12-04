@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.745106,
+      44.156461
+    ]
+  },
+  "properties": {
+    "feet": 5902,
+    "meters": 1799,
+    "latitude": 44.156461,
+    "longitude": 10.745106,
+    "name": "Cima Tauffi",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

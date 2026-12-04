@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.95875,
+      46.829583
+    ]
+  },
+  "properties": {
+    "feet": 11240,
+    "meters": 3426,
+    "latitude": 46.829583,
+    "longitude": 10.95875,
+    "name": "Spiegelkogel",
+    "countries": [
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

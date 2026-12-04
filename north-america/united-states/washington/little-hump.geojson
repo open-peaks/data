@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.059306,
+      47.682361
+    ]
+  },
+  "properties": {
+    "feet": 997,
+    "meters": 304,
+    "latitude": 47.682361,
+    "longitude": -123.059306,
+    "name": "Little Hump",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

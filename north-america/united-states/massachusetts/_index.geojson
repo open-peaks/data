@@ -6,6 +6,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.531261,
+          42.303561
+        ]
+      },
+      "properties": {
+        "feet": 1014,
+        "meters": 309,
+        "latitude": 42.303561,
+        "longitude": -72.531261,
+        "name": "Bare Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.274539,
+          42.582917
+        ]
+      },
+      "properties": {
+        "feet": 2621,
+        "meters": 799,
+        "latitude": 42.582917,
+        "longitude": -73.274539,
+        "name": "Brodie Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.660439,
+          42.202406
+        ]
+      },
+      "properties": {
+        "feet": 774,
+        "meters": 236,
+        "latitude": 42.202406,
+        "longitude": -72.660439,
+        "name": "East Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.446528,
+          42.597361
+        ]
+      },
+      "properties": {
+        "feet": 1066,
+        "meters": 325,
+        "latitude": 42.597361,
+        "longitude": -72.446528,
+        "name": "Farley Ledges",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.106266,
           42.641003
         ]
@@ -25,6 +129,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.482961,
+          42.305417
+        ]
+      },
+      "properties": {
+        "feet": 919,
+        "meters": 280,
+        "latitude": 42.305417,
+        "longitude": -72.482961,
+        "name": "Long Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
         ],
         "continent": "North America",
         "marker-size": "small",
@@ -88,6 +218,214 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.586806,
+          42.300972
+        ]
+      },
+      "properties": {
+        "feet": 935,
+        "meters": 285,
+        "latitude": 42.300972,
+        "longitude": -72.586806,
+        "name": "Mount Holyoke",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.620139,
+          42.280139
+        ]
+      },
+      "properties": {
+        "feet": 827,
+        "meters": 252,
+        "latitude": 42.280139,
+        "longitude": -72.620139,
+        "name": "Mount Nonotuck",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.510417,
+          42.305694
+        ]
+      },
+      "properties": {
+        "feet": 1106,
+        "meters": 337,
+        "latitude": 42.305694,
+        "longitude": -72.510417,
+        "name": "Mount Norwottuck",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.537083,
+          42.487361
+        ]
+      },
+      "properties": {
+        "feet": 1270,
+        "meters": 387,
+        "latitude": 42.487361,
+        "longitude": -72.537083,
+        "name": "Mount Toby",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.647961,
+          42.241561
+        ]
+      },
+      "properties": {
+        "feet": 1201,
+        "meters": 366,
+        "latitude": 42.241561,
+        "longitude": -72.647961,
+        "name": "Mount Tom",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.703761,
+          42.085394
+        ]
+      },
+      "properties": {
+        "feet": 600,
+        "meters": 183,
+        "latitude": 42.085394,
+        "longitude": -72.703761,
+        "name": "Provin Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.351839,
+          42.483583
+        ]
+      },
+      "properties": {
+        "feet": 289,
+        "meters": 88,
+        "latitude": 42.483583,
+        "longitude": -71.351839,
+        "name": "Punkatasset Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.591806,
+          42.470994
+        ]
+      },
+      "properties": {
+        "feet": 653,
+        "meters": 199,
+        "latitude": 42.470994,
+        "longitude": -72.591806,
+        "name": "Sugarloaf Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.887,
           42.489
         ]
@@ -106,6 +444,32 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.065694,
+          42.43375
+        ]
+      },
+      "properties": {
+        "feet": 217,
+        "meters": 66,
+        "latitude": 42.43375,
+        "longitude": -71.065694,
+        "name": "Waitt's Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     }

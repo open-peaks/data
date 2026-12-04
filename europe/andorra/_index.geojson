@@ -107,6 +107,77 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.686708,
+          42.508787
+        ]
+      },
+      "properties": {
+        "feet": 9124,
+        "meters": 2781,
+        "latitude": 42.508787,
+        "longitude": 1.686708,
+        "name": "Montmalús",
+        "countries": [
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.468161,
+          42.630765
+        ]
+      },
+      "properties": {
+        "feet": 8963,
+        "meters": 2732,
+        "latitude": 42.630765,
+        "longitude": 1.468161,
+        "name": "Pic de Cabanyó",
+        "countries": [
+          "Andorra",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.477489,
+          42.614817
+        ]
+      },
+      "properties": {
+        "feet": 9249,
+        "meters": 2819,
+        "latitude": 42.614817,
+        "longitude": 1.477489,
+        "name": "Pic de l'Angonella",
+        "countries": [
+          "Andorra",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.592445,
           42.608559
         ]
@@ -119,6 +190,101 @@
         "name": "Pic de l'Estanyó",
         "countries": [
           "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.518622,
+          42.645439
+        ]
+      },
+      "properties": {
+        "feet": 8799,
+        "meters": 2682,
+        "latitude": 42.645439,
+        "longitude": 1.518622,
+        "name": "Pic de les Fangasses",
+        "countries": [
+          "Andorra",
+          "France"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.561167,
+          42.458664
+        ]
+      },
+      "properties": {
+        "feet": 8671,
+        "meters": 2643,
+        "latitude": 42.458664,
+        "longitude": 1.561167,
+        "name": "Pic Negre d'Urgell",
+        "countries": [
+          "Andorra",
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.598644,
+          42.502836
+        ]
+      },
+      "properties": {
+        "feet": 8717,
+        "meters": 2657,
+        "latitude": 42.502836,
+        "longitude": 1.598644,
+        "name": "Tosa del Braibal",
+        "countries": [
+          "Andorra"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.585641,
+          42.459057
+        ]
+      },
+      "properties": {
+        "feet": 9032,
+        "meters": 2753,
+        "latitude": 42.459057,
+        "longitude": 1.585641,
+        "name": "Tossal de la Truita",
+        "countries": [
+          "Andorra",
+          "Spain"
         ],
         "continent": "Europe",
         "marker-size": "medium",

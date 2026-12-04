@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.381711,
+      47.921891
+    ]
+  },
+  "properties": {
+    "feet": 6450,
+    "meters": 1966,
+    "latitude": 47.921891,
+    "longitude": -123.381711,
+    "name": "Obstruction Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

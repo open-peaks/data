@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -80.162661,
+      37.179461
+    ]
+  },
+  "properties": {
+    "feet": 3927,
+    "meters": 1197,
+    "latitude": 37.179461,
+    "longitude": -80.162661,
+    "name": "Poor Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Virginia"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

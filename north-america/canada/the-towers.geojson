@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.602361,
+      50.887361
+    ]
+  },
+  "properties": {
+    "feet": 9324,
+    "meters": 2842,
+    "latitude": 50.887361,
+    "longitude": -115.602361,
+    "name": "The Towers",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

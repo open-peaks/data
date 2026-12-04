@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.133158,
+      -49.266618
+    ]
+  },
+  "properties": {
+    "feet": 7946,
+    "meters": 2422,
+    "latitude": -49.266618,
+    "longitude": -73.133158,
+    "name": "Cerro Rincón",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

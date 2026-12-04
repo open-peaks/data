@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.670311,
+      47.459949
+    ]
+  },
+  "properties": {
+    "feet": 4147,
+    "meters": 1264,
+    "latitude": 47.459949,
+    "longitude": -123.670311,
+    "name": "Moonlight Dome",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

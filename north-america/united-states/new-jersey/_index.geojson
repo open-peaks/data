@@ -6,6 +6,214 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -74.773357,
+          40.935789
+        ]
+      },
+      "properties": {
+        "feet": 1220,
+        "meters": 372,
+        "latitude": 40.935789,
+        "longitude": -74.773357,
+        "name": "Allamuchy Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.200694,
+          41.12125
+        ]
+      },
+      "properties": {
+        "feet": 1152,
+        "meters": 351,
+        "latitude": 41.12125,
+        "longitude": -74.200694,
+        "name": "Bald Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.386128,
+          41.144121
+        ]
+      },
+      "properties": {
+        "feet": 1480,
+        "meters": 451,
+        "latitude": 41.144121,
+        "longitude": -74.386128,
+        "name": "Bearfort Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.858483,
+          41.141261
+        ]
+      },
+      "properties": {
+        "feet": 1496,
+        "meters": 456,
+        "latitude": 41.141261,
+        "longitude": -74.858483,
+        "name": "Bird Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.848761,
+          41.146761
+        ]
+      },
+      "properties": {
+        "feet": 1421,
+        "meters": 433,
+        "latitude": 41.146761,
+        "longitude": -74.848761,
+        "name": "Blue Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.199994,
+          41.055272
+        ]
+      },
+      "properties": {
+        "feet": 751,
+        "meters": 229,
+        "latitude": 41.055272,
+        "longitude": -74.199994,
+        "name": "Campgaw Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.973194,
+          41.047639
+        ]
+      },
+      "properties": {
+        "feet": 1562,
+        "meters": 476,
+        "latitude": 41.047639,
+        "longitude": -74.973194,
+        "name": "Catfish Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.766561,
+          41.187106
+        ]
+      },
+      "properties": {
+        "feet": 1499,
+        "meters": 457,
+        "latitude": 41.187106,
+        "longitude": -74.766561,
+        "name": "Culver Ridge",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -74.661562,
           41.320948
         ]
@@ -21,6 +229,110 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.575313,
+          41.019801
+        ]
+      },
+      "properties": {
+        "feet": 1394,
+        "meters": 425,
+        "latitude": 41.019801,
+        "longitude": -74.575313,
+        "name": "Morris County High Point",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.042617,
+          41.014861
+        ]
+      },
+      "properties": {
+        "feet": 1581,
+        "meters": 482,
+        "latitude": 41.014861,
+        "longitude": -75.042617,
+        "name": "Mount Mohican",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.883761,
+          41.117683
+        ]
+      },
+      "properties": {
+        "feet": 1608,
+        "meters": 490,
+        "latitude": 41.117683,
+        "longitude": -74.883761,
+        "name": "Paradise Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.863539,
+          41.132061
+        ]
+      },
+      "properties": {
+        "feet": 1490,
+        "meters": 454,
+        "latitude": 41.132061,
+        "longitude": -74.863539,
+        "name": "Rattlesnake Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Jersey"
         ],
         "continent": "North America",
         "marker-size": "small",

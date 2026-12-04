@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.440083,
+      45.803169
+    ]
+  },
+  "properties": {
+    "feet": 8944,
+    "meters": 2726,
+    "latitude": 45.803169,
+    "longitude": 7.440083,
+    "name": "Mont Grand Pays",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

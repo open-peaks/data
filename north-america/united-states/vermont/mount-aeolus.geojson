@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.038561,
+      43.240461
+    ]
+  },
+  "properties": {
+    "feet": 3228,
+    "meters": 984,
+    "latitude": 43.240461,
+    "longitude": -73.038561,
+    "name": "Mount Aeolus",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Vermont"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

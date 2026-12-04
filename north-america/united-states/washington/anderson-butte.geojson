@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.55864,
+      47.386066
+    ]
+  },
+  "properties": {
+    "feet": 3419,
+    "meters": 1042,
+    "latitude": 47.386066,
+    "longitude": -123.55864,
+    "name": "Anderson Butte",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

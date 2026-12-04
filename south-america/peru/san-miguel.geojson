@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.565309,
+      -13.162179
+    ]
+  },
+  "properties": {
+    "feet": 9560,
+    "meters": 2914,
+    "latitude": -13.162179,
+    "longitude": -72.565309,
+    "name": "San Miguel",
+    "countries": [
+      "Peru"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

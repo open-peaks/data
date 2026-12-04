@@ -34,6 +34,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.010694,
+          49.611528
+        ]
+      },
+      "properties": {
+        "feet": 4003,
+        "meters": 1220,
+        "latitude": 49.611528,
+        "longitude": 19.010694,
+        "name": "Barania Góra",
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.3956,
           49.5739
         ]
@@ -48,6 +71,30 @@
           "Eastern Europe Ranges",
           "Carpathian Mountains"
         ],
+        "countries": [
+          "Poland",
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.842639,
+          49.18875
+        ]
+      },
+      "properties": {
+        "feet": 7375,
+        "meters": 2248,
+        "latitude": 49.18875,
+        "longitude": 19.842639,
+        "name": "Bystrá",
         "countries": [
           "Poland",
           "Slovakia"
@@ -218,6 +265,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.547361,
+          49.090972
+        ]
+      },
+      "properties": {
+        "feet": 3940,
+        "meters": 1201,
+        "latitude": 49.090972,
+        "longitude": 22.547361,
+        "name": "Kamenná lúka",
+        "countries": [
+          "Poland",
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.981556,
           49.232003
         ]
@@ -313,6 +384,31 @@
         "countries": [
           "Poland",
           "Czech Republic"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.567528,
+          49.088556
+        ]
+      },
+      "properties": {
+        "feet": 4006,
+        "meters": 1221,
+        "latitude": 49.088556,
+        "longitude": 22.567528,
+        "name": "Kremenec",
+        "countries": [
+          "Poland",
+          "Ukraine",
+          "Slovakia"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -423,6 +519,29 @@
         "countries": [
           "Poland",
           "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.620694,
+          49.624028
+        ]
+      },
+      "properties": {
+        "feet": 4491,
+        "meters": 1369,
+        "latitude": 49.624028,
+        "longitude": 19.620694,
+        "name": "Polica",
+        "countries": [
+          "Poland"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -656,6 +775,29 @@
           "Eastern Europe Ranges",
           "Carpathian Mountains"
         ],
+        "countries": [
+          "Poland"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.278194,
+          50.680972
+        ]
+      },
+      "properties": {
+        "feet": 3071,
+        "meters": 936,
+        "latitude": 50.680972,
+        "longitude": 16.278194,
+        "name": "Waligóra",
         "countries": [
           "Poland"
         ],

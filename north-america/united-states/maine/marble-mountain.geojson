@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.012917,
+      45.333472
+    ]
+  },
+  "properties": {
+    "feet": 3028,
+    "meters": 923,
+    "latitude": 45.333472,
+    "longitude": -71.012917,
+    "name": "Marble Mountain",
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

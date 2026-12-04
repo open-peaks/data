@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.092203,
+      46.858418
+    ]
+  },
+  "properties": {
+    "feet": 10643,
+    "meters": 3244,
+    "latitude": 46.858418,
+    "longitude": 10.092203,
+    "name": "Silvrettahorn",
+    "countries": [
+      "Austria",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

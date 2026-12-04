@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.404861,
+      47.383472
+    ]
+  },
+  "properties": {
+    "feet": 3743,
+    "meters": 1141,
+    "latitude": 47.383472,
+    "longitude": -121.404861,
+    "name": "Mount Hyak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

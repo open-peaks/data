@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -116.580139,
+      33.315339
+    ]
+  },
+  "properties": {
+    "feet": 6535,
+    "meters": 1992,
+    "latitude": 33.315339,
+    "longitude": -116.580139,
+    "name": "Hot Springs Mountain",
+    "countries": [
+      "United States",
+      "Mexico"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

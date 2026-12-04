@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.028017,
+      50.801094
+    ]
+  },
+  "properties": {
+    "feet": 2057,
+    "meters": 627,
+    "latitude": 50.801094,
+    "longitude": 10.028017,
+    "name": "Öchsen",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

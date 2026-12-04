@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.488139,
+      42.090939
+    ]
+  },
+  "properties": {
+    "feet": 3609,
+    "meters": 1100,
+    "latitude": 42.090939,
+    "longitude": -74.488139,
+    "name": "Balsam Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

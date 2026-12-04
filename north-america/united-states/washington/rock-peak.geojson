@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.382083,
+      47.404861
+    ]
+  },
+  "properties": {
+    "feet": 3340,
+    "meters": 1018,
+    "latitude": 47.404861,
+    "longitude": -123.382083,
+    "name": "Rock Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

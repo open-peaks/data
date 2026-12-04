@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.146177,
+      46.277124
+    ]
+  },
+  "properties": {
+    "feet": 7625,
+    "meters": 2324,
+    "latitude": 46.277124,
+    "longitude": 7.146177,
+    "name": "Cheval Blanc",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

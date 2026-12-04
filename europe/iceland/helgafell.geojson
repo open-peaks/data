@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -20.260239,
+      63.428883
+    ]
+  },
+  "properties": {
+    "feet": 745,
+    "meters": 227,
+    "latitude": 63.428883,
+    "longitude": -20.260239,
+    "name": "Helgafell",
+    "countries": [
+      "Iceland"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

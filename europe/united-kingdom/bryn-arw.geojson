@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -3.011461,
+      51.871639
+    ]
+  },
+  "properties": {
+    "feet": 1260,
+    "meters": 384,
+    "latitude": 51.871639,
+    "longitude": -3.011461,
+    "name": "Bryn Arw",
+    "countries": [
+      "United Kingdom"
+    ],
+    "continent": "Europe",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

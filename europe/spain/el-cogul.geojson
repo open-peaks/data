@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      1.639314,
+      42.109618
+    ]
+  },
+  "properties": {
+    "feet": 5007,
+    "meters": 1526,
+    "latitude": 42.109618,
+    "longitude": 1.639314,
+    "name": "El Cogul",
+    "countries": [
+      "Spain"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.656861,
+          16.033539
+        ]
+      },
+      "properties": {
+        "feet": 3789,
+        "meters": 1155,
+        "latitude": 16.033539,
+        "longitude": -61.656861,
+        "name": "Citerne",
+        "countries": [
+          "Guadeloupe"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.657361,
+          16.040139
+        ]
+      },
+      "properties": {
+        "feet": 4583,
+        "meters": 1397,
+        "latitude": 16.040139,
+        "longitude": -61.657361,
+        "name": "L'Échelle",
+        "countries": [
+          "Guadeloupe"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.642899,
+          16.014491
+        ]
+      },
+      "properties": {
+        "feet": 3192,
+        "meters": 973,
+        "latitude": 16.014491,
+        "longitude": -61.642899,
+        "name": "Piton L'Herminier",
+        "countries": [
+          "Guadeloupe"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.663817,
+          16.044772
+        ]
+      },
+      "properties": {
+        "feet": 4813,
+        "meters": 1467,
+        "latitude": 16.044772,
+        "longitude": -61.663817,
+        "name": "Soufrière",
+        "countries": [
+          "Guadeloupe"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

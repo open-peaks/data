@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -117.177583,
+      33.109361
+    ]
+  },
+  "properties": {
+    "feet": 1647,
+    "meters": 502,
+    "latitude": 33.109361,
+    "longitude": -117.177583,
+    "name": "Double Peak",
+    "countries": [
+      "United States",
+      "Mexico"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

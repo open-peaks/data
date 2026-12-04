@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      140.302917,
+      40.65625
+    ]
+  },
+  "properties": {
+    "feet": 5331,
+    "meters": 1625,
+    "latitude": 40.65625,
+    "longitude": 140.302917,
+    "name": "Mount Iwaki",
+    "countries": [
+      "Japan"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

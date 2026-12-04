@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.482961,
+      42.305417
+    ]
+  },
+  "properties": {
+    "feet": 919,
+    "meters": 280,
+    "latitude": 42.305417,
+    "longitude": -72.482961,
+    "name": "Long Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Massachusetts"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

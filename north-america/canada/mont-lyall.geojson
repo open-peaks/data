@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -66.09125,
+      48.79125
+    ]
+  },
+  "properties": {
+    "feet": 3071,
+    "meters": 936,
+    "latitude": 48.79125,
+    "longitude": -66.09125,
+    "name": "Mont Lyall",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

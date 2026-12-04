@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.946123,
+      49.000888
+    ]
+  },
+  "properties": {
+    "feet": 8117,
+    "meters": 2474,
+    "latitude": 49.000888,
+    "longitude": -119.946123,
+    "name": "Armstrong Mountain",
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

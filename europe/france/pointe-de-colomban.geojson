@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.387175,
+      45.512601
+    ]
+  },
+  "properties": {
+    "feet": 8054,
+    "meters": 2455,
+    "latitude": 45.512601,
+    "longitude": 6.387175,
+    "name": "Pointe de Colomban",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

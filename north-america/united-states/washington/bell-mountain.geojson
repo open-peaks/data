@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.828651,
+      47.437167
+    ]
+  },
+  "properties": {
+    "feet": 2733,
+    "meters": 833,
+    "latitude": 47.437167,
+    "longitude": -123.828651,
+    "name": "Bell Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

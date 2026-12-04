@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.819107,
+      45.14415
+    ]
+  },
+  "properties": {
+    "feet": 9997,
+    "meters": 3047,
+    "latitude": 45.14415,
+    "longitude": 6.819107,
+    "name": "Gros Peyron",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.96875,
+      43.566528
+    ]
+  },
+  "properties": {
+    "feet": 2444,
+    "meters": 745,
+    "latitude": 43.566528,
+    "longitude": -73.96875,
+    "name": "Huckleberry Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

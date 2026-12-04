@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.385685,
+      46.165656
+    ]
+  },
+  "properties": {
+    "feet": 3150,
+    "meters": 960,
+    "latitude": 46.165656,
+    "longitude": 6.385685,
+    "name": "Mont de Vouan",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

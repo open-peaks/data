@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.879056,
+      45.852428
+    ]
+  },
+  "properties": {
+    "feet": 3363,
+    "meters": 1025,
+    "latitude": 45.852428,
+    "longitude": 5.879056,
+    "name": "Mont Clergeon",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

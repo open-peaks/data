@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.100303,
+      45.454408
+    ]
+  },
+  "properties": {
+    "feet": 9954,
+    "meters": 3034,
+    "latitude": 45.454408,
+    "longitude": 7.100303,
+    "name": "Grand Cocor",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

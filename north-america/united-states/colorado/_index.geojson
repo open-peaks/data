@@ -91,6 +91,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -106.218417,
+          38.325139
+        ]
+      },
+      "properties": {
+        "feet": 13274,
+        "meters": 4046,
+        "latitude": 38.325139,
+        "longitude": -106.218417,
+        "name": "Antora Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.512861,
+          39.049039
+        ]
+      },
+      "properties": {
+        "feet": 11296,
+        "meters": 3443,
+        "latitude": 39.049039,
+        "longitude": -105.512861,
+        "name": "Badger Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -107.846,
           37.8964
         ]
@@ -110,6 +162,162 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.804139,
+          39.720161
+        ]
+      },
+      "properties": {
+        "feet": 13648,
+        "meters": 4160,
+        "latitude": 39.720161,
+        "longitude": -105.804139,
+        "name": "Bard Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.295139,
+          39.960183
+        ]
+      },
+      "properties": {
+        "feet": 8458,
+        "meters": 2578,
+        "latitude": 39.960183,
+        "longitude": -105.295139,
+        "name": "Bear Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.434139,
+          37.483439
+        ]
+      },
+      "properties": {
+        "feet": 13209,
+        "meters": 4026,
+        "latitude": 37.483439,
+        "longitude": -106.434139,
+        "name": "Bennett Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.497643,
+          39.238744
+        ]
+      },
+      "properties": {
+        "feet": 12431,
+        "meters": 3789,
+        "latitude": 39.238744,
+        "longitude": -105.497643,
+        "name": "Bison Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.687639,
+          38.718472
+        ]
+      },
+      "properties": {
+        "feet": 11650,
+        "meters": 3551,
+        "latitude": 38.718472,
+        "longitude": -105.687639,
+        "name": "Black Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.417861,
+          39.794261
+        ]
+      },
+      "properties": {
+        "feet": 11463,
+        "meters": 3494,
+        "latitude": 39.794261,
+        "longitude": -107.417861,
+        "name": "Blair Mountain (Colorado)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -241,6 +449,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.152639,
+          38.277639
+        ]
+      },
+      "properties": {
+        "feet": 9035,
+        "meters": 2754,
+        "latitude": 38.277639,
+        "longitude": -107.152639,
+        "name": "Cap Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -107.082,
           39.1503
         ]
@@ -263,6 +497,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.043194,
+          38.794028
+        ]
+      },
+      "properties": {
+        "feet": 12087,
+        "meters": 3684,
+        "latitude": 38.794028,
+        "longitude": -107.043194,
+        "name": "Carbon Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -446,6 +706,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.191861,
+          40.880117
+        ]
+      },
+      "properties": {
+        "feet": 10253,
+        "meters": 3125,
+        "latitude": 40.880117,
+        "longitude": -107.191861,
+        "name": "Columbus Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.570972,
+          37.289028
+        ]
+      },
+      "properties": {
+        "feet": 13179,
+        "meters": 4017,
+        "latitude": 37.289028,
+        "longitude": -106.570972,
+        "name": "Conejos Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.863799,
           39.014266
         ]
@@ -468,6 +780,58 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.157224,
+          39.468863
+        ]
+      },
+      "properties": {
+        "feet": 12441,
+        "meters": 3792,
+        "latitude": 39.468863,
+        "longitude": -106.157224,
+        "name": "Copper Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.662861,
+          39.039839
+        ]
+      },
+      "properties": {
+        "feet": 11332,
+        "meters": 3454,
+        "latitude": 39.039839,
+        "longitude": -107.662861,
+        "name": "Crater Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -652,6 +1016,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -105.102639,
+          39.260694
+        ]
+      },
+      "properties": {
+        "feet": 9751,
+        "meters": 2972,
+        "latitude": 39.260694,
+        "longitude": -105.102639,
+        "name": "Devils Head",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.878139,
+          40.950161
+        ]
+      },
+      "properties": {
+        "feet": 9665,
+        "meters": 2946,
+        "latitude": 40.950161,
+        "longitude": -108.878139,
+        "name": "Diamond Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.223417,
+          38.846517
+        ]
+      },
+      "properties": {
+        "feet": 12441,
+        "meters": 3792,
+        "latitude": 38.846517,
+        "longitude": -107.223417,
+        "name": "East Beckwith Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.920136,
+          37.393489
+        ]
+      },
+      "properties": {
+        "feet": 12687,
+        "meters": 3867,
+        "latitude": 37.393489,
+        "longitude": -104.920136,
+        "name": "East Spanish Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -108.005,
           37.8394
         ]
@@ -682,6 +1150,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -105.294861,
+          39.914306
+        ]
+      },
+      "properties": {
+        "feet": 8343,
+        "meters": 2543,
+        "latitude": 39.914306,
+        "longitude": -105.294861,
+        "name": "Eldorado Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.128694,
+          40.162039
+        ]
+      },
+      "properties": {
+        "feet": 11424,
+        "meters": 3482,
+        "latitude": 40.162039,
+        "longitude": -106.128694,
+        "name": "Elk Mountain (Colorado)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.967639,
+          40.569306
+        ]
+      },
+      "properties": {
+        "feet": 8727,
+        "meters": 2660,
+        "latitude": 40.569306,
+        "longitude": -106.967639,
+        "name": "Elk Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.492,
           37.5825
         ]
@@ -704,6 +1250,58 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.462639,
+          37.097917
+        ]
+      },
+      "properties": {
+        "feet": 9633,
+        "meters": 2936,
+        "latitude": 37.097917,
+        "longitude": -104.462639,
+        "name": "Fishers Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.307639,
+          40.001528
+        ]
+      },
+      "properties": {
+        "feet": 6982,
+        "meters": 2128,
+        "latitude": 40.001528,
+        "longitude": -105.307639,
+        "name": "Flagstaff Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -761,6 +1359,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.010306,
+          38.955983
+        ]
+      },
+      "properties": {
+        "feet": 12631,
+        "meters": 3850,
+        "latitude": 38.955983,
+        "longitude": -107.010306,
+        "name": "Gothic Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.376139,
+          37.497339
+        ]
+      },
+      "properties": {
+        "feet": 12536,
+        "meters": 3821,
+        "latitude": 37.497339,
+        "longitude": -107.376139,
+        "name": "Graham Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -832,6 +1482,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -105.300409,
+          39.305687
+        ]
+      },
+      "properties": {
+        "feet": 10427,
+        "meters": 3178,
+        "latitude": 39.305687,
+        "longitude": -105.300409,
+        "name": "Green Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.301583,
+          39.982339
+        ]
+      },
+      "properties": {
+        "feet": 8150,
+        "meters": 2484,
+        "latitude": 39.982339,
+        "longitude": -105.301583,
+        "name": "Green Mountain (Boulder, Colorado)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.177917,
+          39.70125
+        ]
+      },
+      "properties": {
+        "feet": 6854,
+        "meters": 2089,
+        "latitude": 39.70125,
+        "longitude": -105.177917,
+        "name": "Green Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.013194,
+          37.881528
+        ]
+      },
+      "properties": {
+        "feet": 12352,
+        "meters": 3765,
+        "latitude": 37.881528,
+        "longitude": -105.013194,
+        "name": "Greenhorn Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.292583,
+          40.715739
+        ]
+      },
+      "properties": {
+        "feet": 7615,
+        "meters": 2321,
+        "latitude": 40.715739,
+        "longitude": -105.292583,
+        "name": "Greyrock Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.597,
           39.0425
         ]
@@ -851,6 +1631,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.929861,
+          40.842639
+        ]
+      },
+      "properties": {
+        "feet": 10843,
+        "meters": 3305,
+        "latitude": 40.842639,
+        "longitude": -106.929861,
+        "name": "Hahns Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.465417,
+          37.864306
+        ]
+      },
+      "properties": {
+        "feet": 13848,
+        "meters": 4221,
+        "latitude": 37.864306,
+        "longitude": -107.465417,
+        "name": "Half Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
         ],
         "continent": "North America",
         "marker-size": "large",
@@ -952,6 +1784,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -108.088861,
+          37.445139
+        ]
+      },
+      "properties": {
+        "feet": 13238,
+        "meters": 4035,
+        "latitude": 37.445139,
+        "longitude": -108.088861,
+        "name": "Hesperus Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.286306,
+          37.308439
+        ]
+      },
+      "properties": {
+        "feet": 9951,
+        "meters": 3033,
+        "latitude": 37.308439,
+        "longitude": -107.286306,
+        "name": "Horse Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.931694,
+          38.193739
+        ]
+      },
+      "properties": {
+        "feet": 10354,
+        "meters": 3156,
+        "latitude": 38.193739,
+        "longitude": -107.931694,
+        "name": "Horsefly Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.185,
           39.1858
         ]
@@ -974,6 +1884,58 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.196806,
+          40.541528
+        ]
+      },
+      "properties": {
+        "feet": 7257,
+        "meters": 2212,
+        "latitude": 40.541528,
+        "longitude": -105.196806,
+        "name": "Horsetooth Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.826861,
+          37.753761
+        ]
+      },
+      "properties": {
+        "feet": 6175,
+        "meters": 1882,
+        "latitude": 37.753761,
+        "longitude": -104.826861,
+        "name": "Huerfano Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1094,6 +2056,136 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.729682,
+          39.11262
+        ]
+      },
+      "properties": {
+        "feet": 5387,
+        "meters": 1642,
+        "latitude": 39.11262,
+        "longitude": -108.729682,
+        "name": "Independence Monument",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.053549,
+          38.252793
+        ]
+      },
+      "properties": {
+        "feet": 9252,
+        "meters": 2820,
+        "latitude": 38.252793,
+        "longitude": -107.053549,
+        "name": "Iron Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.254028,
+          37.637639
+        ]
+      },
+      "properties": {
+        "feet": 11417,
+        "meters": 3480,
+        "latitude": 37.637639,
+        "longitude": -105.254028,
+        "name": "Iron Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.752583,
+          38.945361
+        ]
+      },
+      "properties": {
+        "feet": 13386,
+        "meters": 4080,
+        "latitude": 38.945361,
+        "longitude": -106.752583,
+        "name": "Italian Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.197306,
+          39.454817
+        ]
+      },
+      "properties": {
+        "feet": 13212,
+        "meters": 4027,
+        "latitude": 39.454817,
+        "longitude": -106.197306,
+        "name": "Jacque Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1308,6 +2400,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.950761,
+          37.835689
+        ]
+      },
+      "properties": {
+        "feet": 13120,
+        "meters": 3999,
+        "latitude": 37.835689,
+        "longitude": -107.950761,
+        "name": "Lizard Head",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.255583,
+          37.887961
+        ]
+      },
+      "properties": {
+        "feet": 12618,
+        "meters": 3846,
+        "latitude": 37.887961,
+        "longitude": -108.255583,
+        "name": "Lone Cone (Colorado)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.65125,
           40.079039
         ]
@@ -1428,6 +2572,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.243861,
+          38.930139
+        ]
+      },
+      "properties": {
+        "feet": 11352,
+        "meters": 3460,
+        "latitude": 38.930139,
+        "longitude": -107.243861,
+        "name": "Marcellina Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.989,
           39.0708
         ]
@@ -1450,6 +2620,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.496211,
+          38.065369
+        ]
+      },
+      "properties": {
+        "feet": 13589,
+        "meters": 4142,
+        "latitude": 38.065369,
+        "longitude": -107.496211,
+        "name": "Matterhorn Peak (Colorado)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1959,6 +3155,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.385861,
+          38.719561
+        ]
+      },
+      "properties": {
+        "feet": 12057,
+        "meters": 3675,
+        "latitude": 38.719561,
+        "longitude": -107.385861,
+        "name": "Mount Guero",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.382417,
+          38.812061
+        ]
+      },
+      "properties": {
+        "feet": 12726,
+        "meters": 3879,
+        "latitude": 38.812061,
+        "longitude": -107.382417,
+        "name": "Mount Gunnison",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.937861,
+          39.458561
+        ]
+      },
+      "properties": {
+        "feet": 13376,
+        "meters": 4077,
+        "latitude": 39.458561,
+        "longitude": -105.937861,
+        "name": "Mount Guyot (Colorado)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.32,
           38.9244
         ]
@@ -2169,6 +3443,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -105.464417,
+          40.672339
+        ]
+      },
+      "properties": {
+        "feet": 8012,
+        "meters": 2442,
+        "latitude": 40.672339,
+        "longitude": -105.464417,
+        "name": "Mount McConnel",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.604,
           40.2486
         ]
@@ -2191,6 +3491,58 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.147139,
+          37.582939
+        ]
+      },
+      "properties": {
+        "feet": 11575,
+        "meters": 3528,
+        "latitude": 37.582939,
+        "longitude": -105.147139,
+        "name": "Mount Mestas",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.219861,
+          39.669061
+        ]
+      },
+      "properties": {
+        "feet": 7881,
+        "meters": 2402,
+        "latitude": 39.669061,
+        "longitude": -105.219861,
+        "name": "Mount Morrison",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2738,6 +4090,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -105.241861,
+          39.743739
+        ]
+      },
+      "properties": {
+        "feet": 7060,
+        "meters": 2152,
+        "latitude": 39.743739,
+        "longitude": -105.241861,
+        "name": "Mount Zion",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.663139,
           40.832628
         ]
@@ -2823,6 +4201,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.866417,
+          39.386539
+        ]
+      },
+      "properties": {
+        "feet": 11129,
+        "meters": 3392,
+        "latitude": 39.386539,
+        "longitude": -107.866417,
+        "name": "North Mamm Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.9871,
           39.076
         ]
@@ -2845,6 +4249,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.220447,
+          39.779019
+        ]
+      },
+      "properties": {
+        "feet": 6555,
+        "meters": 1998,
+        "latitude": 39.779019,
+        "longitude": -105.220447,
+        "name": "North Table Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -3063,6 +4493,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -108.418559,
+          37.315412
+        ]
+      },
+      "properties": {
+        "feet": 8428,
+        "meters": 2569,
+        "latitude": 37.315412,
+        "longitude": -108.418559,
+        "name": "Point Lookout",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.174,
           39.1506
         ]
@@ -3182,6 +4638,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -106.771139,
+          39.418239
+        ]
+      },
+      "properties": {
+        "feet": 12044,
+        "meters": 3671,
+        "latitude": 39.418239,
+        "longitude": -106.771139,
+        "name": "Red Table Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -107.421,
           37.9408
         ]
@@ -3272,6 +4754,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -105.661306,
+          38.102939
+        ]
+      },
+      "properties": {
+        "feet": 13802,
+        "meters": 4207,
+        "latitude": 38.102939,
+        "longitude": -105.661306,
+        "name": "Rito Alto Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.931,
           37.9869
         ]
@@ -3294,6 +4802,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.103472,
+          37.615694
+        ]
+      },
+      "properties": {
+        "feet": 10525,
+        "meters": 3208,
+        "latitude": 37.615694,
+        "longitude": -105.103472,
+        "name": "Silver Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -3392,6 +4926,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -105.696139,
+          40.752661
+        ]
+      },
+      "properties": {
+        "feet": 11010,
+        "meters": 3356,
+        "latitude": 40.752661,
+        "longitude": -105.696139,
+        "name": "South Bald Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.981583,
+          37.573761
+        ]
+      },
+      "properties": {
+        "feet": 13153,
+        "meters": 4009,
+        "latitude": 37.573761,
+        "longitude": -106.981583,
+        "name": "South River Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.208361,
+          39.757861
+        ]
+      },
+      "properties": {
+        "feet": 6339,
+        "meters": 1932,
+        "latitude": 39.757861,
+        "longitude": -105.208361,
+        "name": "South Table Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.808583,
+          40.444839
+        ]
+      },
+      "properties": {
+        "feet": 12493,
+        "meters": 3808,
+        "latitude": 40.444839,
+        "longitude": -105.808583,
+        "name": "Specimen Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -106.923,
           38.0233
         ]
@@ -3441,6 +5079,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.703861,
+          37.785939
+        ]
+      },
+      "properties": {
+        "feet": 13373,
+        "meters": 4076,
+        "latitude": 37.785939,
+        "longitude": -107.703861,
+        "name": "Sultan Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3542,6 +5206,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -108.766139,
+          40.425939
+        ]
+      },
+      "properties": {
+        "feet": 8727,
+        "meters": 2660,
+        "latitude": 40.425939,
+        "longitude": -108.766139,
+        "name": "Tanks Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.68,
           40.2744
         ]
@@ -3561,6 +5251,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.555417,
+          38.832339
+        ]
+      },
+      "properties": {
+        "feet": 11552,
+        "meters": 3521,
+        "latitude": 38.832339,
+        "longitude": -105.555417,
+        "name": "Thirtynine Mile Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.529139,
+          38.485139
+        ]
+      },
+      "properties": {
+        "feet": 11470,
+        "meters": 3496,
+        "latitude": 38.485139,
+        "longitude": -106.529139,
+        "name": "Tomichi Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3594,6 +5336,84 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.623139,
+          37.857339
+        ]
+      },
+      "properties": {
+        "feet": 13556,
+        "meters": 4132,
+        "latitude": 37.857339,
+        "longitude": -107.623139,
+        "name": "Tower Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.123139,
+          39.024261
+        ]
+      },
+      "properties": {
+        "feet": 13537,
+        "meters": 4126,
+        "latitude": 39.024261,
+        "longitude": -107.123139,
+        "name": "Treasure Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.727083,
+          37.662917
+        ]
+      },
+      "properties": {
+        "feet": 13163,
+        "meters": 4012,
+        "latitude": 37.662917,
+        "longitude": -107.727083,
+        "name": "Twilight Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -3721,6 +5541,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -108.778472,
+          37.284306
+        ]
+      },
+      "properties": {
+        "feet": 9984,
+        "meters": 3043,
+        "latitude": 37.284306,
+        "longitude": -108.778472,
+        "name": "Ute Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.82785,
+          37.798964
+        ]
+      },
+      "properties": {
+        "feet": 13901,
+        "meters": 4237,
+        "latitude": 37.798964,
+        "longitude": -107.82785,
+        "name": "Vermilion Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -107.602,
           37.6894
         ]
@@ -3762,6 +5634,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.124861,
+          38.991839
+        ]
+      },
+      "properties": {
+        "feet": 13333,
+        "meters": 4064,
+        "latitude": 38.991839,
+        "longitude": -106.124861,
+        "name": "West Buffalo Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.199417,
+          38.717961
+        ]
+      },
+      "properties": {
+        "feet": 13041,
+        "meters": 3975,
+        "latitude": 38.717961,
+        "longitude": -107.199417,
+        "name": "West Elk Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3862,6 +5786,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -106.980417,
+          38.822617
+        ]
+      },
+      "properties": {
+        "feet": 12526,
+        "meters": 3818,
+        "latitude": 38.822617,
+        "longitude": -106.980417,
+        "name": "Whetstone Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -107.984,
           37.8603
         ]
@@ -3914,6 +5864,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.870139,
+          40.607317
+        ]
+      },
+      "properties": {
+        "feet": 9022,
+        "meters": 2750,
+        "latitude": 40.607317,
+        "longitude": -108.870139,
+        "name": "Zenobia Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     }

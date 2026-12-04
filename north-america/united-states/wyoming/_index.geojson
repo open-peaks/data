@@ -62,6 +62,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.107361,
+          44.254583
+        ]
+      },
+      "properties": {
+        "feet": 12323,
+        "meters": 3756,
+        "latitude": 44.254583,
+        "longitude": -107.107361,
+        "name": "Bighorn Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.692861,
+          43.635439
+        ]
+      },
+      "properties": {
+        "feet": 7687,
+        "meters": 2343,
+        "latitude": 43.635439,
+        "longitude": -110.692861,
+        "name": "Blacktail Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.707016,
+          44.932297
+        ]
+      },
+      "properties": {
+        "feet": 8563,
+        "meters": 2610,
+        "latitude": 44.932297,
+        "longitude": -110.707016,
+        "name": "Bunsen Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.734583,
+          44.964817
+        ]
+      },
+      "properties": {
+        "feet": 8041,
+        "meters": 2451,
+        "latitude": 44.964817,
+        "longitude": -110.734583,
+        "name": "Clagett Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -107.173,
           44.3822
         ]
@@ -148,6 +252,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.779139,
+          43.911261
+        ]
+      },
+      "properties": {
+        "feet": 11355,
+        "meters": 3461,
+        "latitude": 43.911261,
+        "longitude": -110.779139,
+        "name": "Doane Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.286306,
+          43.347628
+        ]
+      },
+      "properties": {
+        "feet": 11719,
+        "meters": 3572,
+        "latitude": 43.347628,
+        "longitude": -110.286306,
+        "name": "Doubletop Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.673,
           43.31
         ]
@@ -167,6 +323,110 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.027183,
+          44.320283
+        ]
+      },
+      "properties": {
+        "feet": 11362,
+        "meters": 3463,
+        "latitude": 44.320283,
+        "longitude": -110.027183,
+        "name": "Eagle Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.802139,
+          43.977339
+        ]
+      },
+      "properties": {
+        "feet": 10722,
+        "meters": 3268,
+        "latitude": 43.977339,
+        "longitude": -110.802139,
+        "name": "Elk Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.526139,
+          41.633339
+        ]
+      },
+      "properties": {
+        "feet": 11161,
+        "meters": 3402,
+        "latitude": 41.633339,
+        "longitude": -106.526139,
+        "name": "Elk Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.797639,
+          44.337361
+        ]
+      },
+      "properties": {
+        "feet": 12090,
+        "meters": 3685,
+        "latitude": 44.337361,
+        "longitude": -109.797639,
+        "name": "Fortress Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -268,6 +528,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -107.264694,
+          42.782639
+        ]
+      },
+      "properties": {
+        "feet": 8245,
+        "meters": 2513,
+        "latitude": 42.782639,
+        "longitude": -107.264694,
+        "name": "Garfield Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.802,
           43.7411
         ]
@@ -298,6 +584,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.119306,
+          44.665694
+        ]
+      },
+      "properties": {
+        "feet": 8123,
+        "meters": 2476,
+        "latitude": 44.665694,
+        "longitude": -109.119306,
+        "name": "Heart Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.600627,
+          44.088131
+        ]
+      },
+      "properties": {
+        "feet": 9623,
+        "meters": 2933,
+        "latitude": 44.088131,
+        "longitude": -110.600627,
+        "name": "Huckleberry Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.576306,
+          43.099839
+        ]
+      },
+      "properties": {
+        "feet": 13005,
+        "meters": 3964,
+        "latitude": 43.099839,
+        "longitude": -109.576306,
+        "name": "Knife Point Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.442657,
           42.268163
         ]
@@ -316,6 +680,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.198072,
+          42.790072
+        ]
+      },
+      "properties": {
+        "feet": 12848,
+        "meters": 3916,
+        "latitude": 42.790072,
+        "longitude": -109.198072,
+        "name": "Lizard Head Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.851139,
+          43.825139
+        ]
+      },
+      "properties": {
+        "feet": 11138,
+        "meters": 3395,
+        "latitude": 43.825139,
+        "longitude": -110.851139,
+        "name": "Maidenform Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.146583,
+          44.324061
+        ]
+      },
+      "properties": {
+        "feet": 12402,
+        "meters": 3780,
+        "latitude": 44.324061,
+        "longitude": -107.146583,
+        "name": "Mather Peaks",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -357,6 +799,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.908139,
+          41.352478
+        ]
+      },
+      "properties": {
+        "feet": 8609,
+        "meters": 2624,
+        "latitude": 41.352478,
+        "longitude": -110.908139,
+        "name": "Medicine Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.811,
           43.73
         ]
@@ -376,6 +844,162 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.780417,
+          44.61955
+        ]
+      },
+      "properties": {
+        "feet": 5374,
+        "meters": 1638,
+        "latitude": 44.61955,
+        "longitude": -104.780417,
+        "name": "Missouri Buttes",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.905917,
+          43.671839
+        ]
+      },
+      "properties": {
+        "feet": 10965,
+        "meters": 3342,
+        "latitude": 43.671839,
+        "longitude": -110.905917,
+        "name": "Mount Bannon",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.661181,
+          44.975352
+        ]
+      },
+      "properties": {
+        "feet": 7844,
+        "meters": 2391,
+        "latitude": 44.975352,
+        "longitude": -110.661181,
+        "name": "Mount Everts",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.776306,
+          42.724294
+        ]
+      },
+      "properties": {
+        "feet": 10906,
+        "meters": 3324,
+        "latitude": 42.724294,
+        "longitude": -110.776306,
+        "name": "Mount Fitzpatrick",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.950139,
+          43.507317
+        ]
+      },
+      "properties": {
+        "feet": 10033,
+        "meters": 3058,
+        "latitude": 43.507317,
+        "longitude": -110.950139,
+        "name": "Mount Glory",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.94725,
+          44.632106
+        ]
+      },
+      "properties": {
+        "feet": 8235,
+        "meters": 2510,
+        "latitude": 44.632106,
+        "longitude": -110.94725,
+        "name": "Mount Haynes",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -447,6 +1071,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.094139,
+          42.641817
+        ]
+      },
+      "properties": {
+        "feet": 12362,
+        "meters": 3768,
+        "latitude": 42.641817,
+        "longitude": -109.094139,
+        "name": "Mount Nystrom",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.811306,
           43.730094
         ]
@@ -477,6 +1127,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.772861,
+          43.782039
+        ]
+      },
+      "properties": {
+        "feet": 11434,
+        "meters": 3485,
+        "latitude": 43.782039,
+        "longitude": -110.772861,
+        "name": "Mount Saint John",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.529417,
+          44.266239
+        ]
+      },
+      "properties": {
+        "feet": 10299,
+        "meters": 3139,
+        "latitude": 44.266239,
+        "longitude": -110.529417,
+        "name": "Mount Sheridan",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.434,
           44.7978
         ]
@@ -492,6 +1194,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.692517,
+          43.168699
+        ]
+      },
+      "properties": {
+        "feet": 13025,
+        "meters": 3970,
+        "latitude": 43.168699,
+        "longitude": -109.692517,
+        "name": "Mount Whitecap",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -533,6 +1261,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.871028,
+          44.637039
+        ]
+      },
+      "properties": {
+        "feet": 7549,
+        "meters": 2301,
+        "latitude": 44.637039,
+        "longitude": -110.871028,
+        "name": "National Park Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.232617,
           42.783783
         ]
@@ -552,6 +1306,162 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.849417,
+          43.649261
+        ]
+      },
+      "properties": {
+        "feet": 11240,
+        "meters": 3426,
+        "latitude": 43.649261,
+        "longitude": -110.849417,
+        "name": "Prospectors Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.861028,
+          44.667061
+        ]
+      },
+      "properties": {
+        "feet": 8392,
+        "meters": 2558,
+        "latitude": 44.667061,
+        "longitude": -110.861028,
+        "name": "Purple Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.763583,
+          43.928739
+        ]
+      },
+      "properties": {
+        "feet": 11355,
+        "meters": 3461,
+        "latitude": 43.928739,
+        "longitude": -110.763583,
+        "name": "Ranger Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.905139,
+          43.567361
+        ]
+      },
+      "properties": {
+        "feet": 10928,
+        "meters": 3331,
+        "latitude": 43.567361,
+        "longitude": -110.905139,
+        "name": "Rendezvous Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.524139,
+          43.543761
+        ]
+      },
+      "properties": {
+        "feet": 11240,
+        "meters": 3426,
+        "latitude": 43.543761,
+        "longitude": -110.524139,
+        "name": "Sheep Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.567417,
+          43.848761
+        ]
+      },
+      "properties": {
+        "feet": 7720,
+        "meters": 2353,
+        "latitude": 43.848761,
+        "longitude": -110.567417,
+        "name": "Signal Mountain (Wyoming)",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -623,6 +1533,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.055485,
+          44.295666
+        ]
+      },
+      "properties": {
+        "feet": 11070,
+        "meters": 3374,
+        "latitude": 44.295666,
+        "longitude": -110.055485,
+        "name": "Table Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.779,
           43.7472
         ]
@@ -653,6 +1589,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.170861,
+          42.698461
+        ]
+      },
+      "properties": {
+        "feet": 12976,
+        "meters": 3955,
+        "latitude": 42.698461,
+        "longitude": -109.170861,
+        "name": "Temple Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.734583,
+          44.955639
+        ]
+      },
+      "properties": {
+        "feet": 8002,
+        "meters": 2439,
+        "latitude": 44.955639,
+        "longitude": -110.734583,
+        "name": "Terrace Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.626528,
+          43.352661
+        ]
+      },
+      "properties": {
+        "feet": 12182,
+        "meters": 3713,
+        "latitude": 43.352661,
+        "longitude": -109.626528,
+        "name": "Torrey Peak, Wyoming",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.794861,
+          43.867683
+        ]
+      },
+      "properties": {
+        "feet": 11050,
+        "meters": 3368,
+        "latitude": 43.867683,
+        "longitude": -110.794861,
+        "name": "Traverse Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -109.128,
           42.7085
         ]
@@ -672,6 +1712,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.62393,
+          42.604516
+        ]
+      },
+      "properties": {
+        "feet": 11385,
+        "meters": 3470,
+        "latitude": 42.604516,
+        "longitude": -110.62393,
+        "name": "Wyoming Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.866806,
+          43.982083
+        ]
+      },
+      "properties": {
+        "feet": 12156,
+        "meters": 3705,
+        "latitude": 43.982083,
+        "longitude": -109.866806,
+        "name": "Younts Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",

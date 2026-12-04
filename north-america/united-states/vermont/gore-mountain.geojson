@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.794139,
+      44.919661
+    ]
+  },
+  "properties": {
+    "feet": 3333,
+    "meters": 1016,
+    "latitude": 44.919661,
+    "longitude": -71.794139,
+    "name": "Gore Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Vermont"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

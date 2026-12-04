@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -77.322039,
+      -9.485693
+    ]
+  },
+  "properties": {
+    "feet": 18045,
+    "meters": 5500,
+    "latitude": -9.485693,
+    "longitude": -77.322039,
+    "name": "Carhuascancha",
+    "countries": [
+      "Peru"
+    ],
+    "continent": "South America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

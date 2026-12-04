@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      55.78211,
+      24.05671
+    ]
+  },
+  "properties": {
+    "feet": 3635,
+    "meters": 1108,
+    "latitude": 24.05671,
+    "longitude": 55.78211,
+    "name": "Jabal Hafit",
+    "countries": [
+      "United Arab Emirates",
+      "Oman"
+    ],
+    "continent": "Asia",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

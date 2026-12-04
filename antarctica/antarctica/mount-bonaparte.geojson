@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      160.841247,
+      -83.085969
+    ]
+  },
+  "properties": {
+    "feet": 11253,
+    "meters": 3430,
+    "latitude": -83.085969,
+    "longitude": 160.841247,
+    "name": "Mount Bonaparte",
+    "countries": [
+      "Antarctica"
+    ],
+    "continent": "Antarctica",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

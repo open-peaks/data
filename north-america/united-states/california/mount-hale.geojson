@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.314397,
+      36.587296
+    ]
+  },
+  "properties": {
+    "feet": 13501,
+    "meters": 4115,
+    "latitude": 36.587296,
+    "longitude": -118.314397,
+    "name": "Mount Hale",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

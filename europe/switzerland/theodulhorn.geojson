@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.708833,
+      45.94975
+    ]
+  },
+  "properties": {
+    "feet": 11381,
+    "meters": 3469,
+    "latitude": 45.94975,
+    "longitude": 7.708833,
+    "name": "Theodulhorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

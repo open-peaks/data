@@ -6,6 +6,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          36.099306,
+          -2.622083
+        ]
+      },
+      "properties": {
+        "feet": 9652,
+        "meters": 2942,
+        "latitude": -2.622083,
+        "longitude": 36.099306,
+        "name": "Gelai Volcano",
+        "countries": [
+          "Tanzania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.211694,
+          -2.879083
+        ]
+      },
+      "properties": {
+        "feet": 9400,
+        "meters": 2865,
+        "latitude": -2.879083,
+        "longitude": 36.211694,
+        "name": "Kitumbeine Volcano",
+        "countries": [
+          "Tanzania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.817083,
           -3.05125
         ]
@@ -129,6 +175,29 @@
         ],
         "continent": "Africa",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.668472,
+          -9.134583
+        ]
+      },
+      "properties": {
+        "feet": 9688,
+        "meters": 2953,
+        "latitude": -9.134583,
+        "longitude": 33.668472,
+        "name": "Mount Rungwe",
+        "countries": [
+          "Tanzania"
+        ],
+        "continent": "Africa",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
