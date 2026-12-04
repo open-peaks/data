@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.400509,
+      36.743964
+    ]
+  },
+  "properties": {
+    "feet": 12356,
+    "meters": 3766,
+    "latitude": 36.743964,
+    "longitude": -118.400509,
+    "name": "East Vidette",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

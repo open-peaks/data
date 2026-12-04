@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.927183,
+      45.847761
+    ]
+  },
+  "properties": {
+    "feet": 11699,
+    "meters": 3566,
+    "latitude": 45.847761,
+    "longitude": 6.927183,
+    "name": "Grand Flambeau",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.210694,
+      50.66375
+    ]
+  },
+  "properties": {
+    "feet": 8350,
+    "meters": 2545,
+    "latitude": 50.66375,
+    "longitude": -115.210694,
+    "name": "Mount Nomad",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

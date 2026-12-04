@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.665694,
+          13.340139
+        ]
+      },
+      "properties": {
+        "feet": 1332,
+        "meters": 406,
+        "latitude": 13.340139,
+        "longitude": 144.665694,
+        "name": "Mount Lamlam",
+        "countries": [
+          "Guam",
+          "United States"
+        ],
+        "continent": "Australia/Oceania",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    }
+  ]
+}

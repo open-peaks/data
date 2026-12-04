@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.073223,
+      45.473439
+    ]
+  },
+  "properties": {
+    "feet": 11302,
+    "meters": 3445,
+    "latitude": 45.473439,
+    "longitude": 7.073223,
+    "name": "Punta Calabre",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

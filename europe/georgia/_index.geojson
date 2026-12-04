@@ -386,6 +386,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          44.512083,
+          42.672639
+        ]
+      },
+      "properties": {
+        "feet": 14016,
+        "meters": 4272,
+        "latitude": 42.672639,
+        "longitude": 44.512083,
+        "name": "Mount Stepan Bandera",
+        "countries": [
+          "Georgia"
+        ],
+        "continent": "Europe",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           43.332206,
           42.893898
         ]

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.525972,
+      48.044028
+    ]
+  },
+  "properties": {
+    "feet": 6181,
+    "meters": 1884,
+    "latitude": 48.044028,
+    "longitude": -121.525972,
+    "name": "Big Four Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.740861,
+      38.806983
+    ]
+  },
+  "properties": {
+    "feet": 4724,
+    "meters": 1440,
+    "latitude": 38.806983,
+    "longitude": -122.740861,
+    "name": "Cobb Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

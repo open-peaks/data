@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.556529,
+      46.847011
+    ]
+  },
+  "properties": {
+    "feet": 9554,
+    "meters": 2912,
+    "latitude": 46.847011,
+    "longitude": 10.556529,
+    "name": "Bergkastelspitze",
+    "countries": [
+      "Italy",
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

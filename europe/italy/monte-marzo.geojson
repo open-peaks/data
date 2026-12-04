@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.608433,
+      45.562817
+    ]
+  },
+  "properties": {
+    "feet": 9042,
+    "meters": 2756,
+    "latitude": 45.562817,
+    "longitude": 7.608433,
+    "name": "Monte Marzo",
+    "countries": [
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

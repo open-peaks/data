@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.300417,
+      46.98375
+    ]
+  },
+  "properties": {
+    "feet": 9898,
+    "meters": 3017,
+    "latitude": 46.98375,
+    "longitude": 11.300417,
+    "name": "Weißwandspitze",
+    "countries": [
+      "Italy",
+      "Austria"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.265503,
+      36.576739
+    ]
+  },
+  "properties": {
+    "feet": 12306,
+    "meters": 3751,
+    "latitude": 36.576739,
+    "longitude": -118.265503,
+    "name": "Thor Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

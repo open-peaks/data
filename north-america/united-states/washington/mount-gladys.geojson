@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.326692,
+      47.569119
+    ]
+  },
+  "properties": {
+    "feet": 5574,
+    "meters": 1699,
+    "latitude": 47.569119,
+    "longitude": -123.326692,
+    "name": "Mount Gladys",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

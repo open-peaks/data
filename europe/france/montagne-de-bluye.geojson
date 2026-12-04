@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.254583,
+      44.230694
+    ]
+  },
+  "properties": {
+    "feet": 3488,
+    "meters": 1063,
+    "latitude": 44.230694,
+    "longitude": 5.254583,
+    "name": "Montagne de Bluye",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

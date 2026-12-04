@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.386694,
+      43.700161
+    ]
+  },
+  "properties": {
+    "feet": 3898,
+    "meters": 1188,
+    "latitude": 43.700161,
+    "longitude": -74.386694,
+    "name": "Snowy Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

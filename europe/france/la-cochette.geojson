@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.835972,
+      45.455972
+    ]
+  },
+  "properties": {
+    "feet": 5308,
+    "meters": 1618,
+    "latitude": 45.455972,
+    "longitude": 5.835972,
+    "name": "La Cochette",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

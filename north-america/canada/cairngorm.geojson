@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.190972,
+      52.932917
+    ]
+  },
+  "properties": {
+    "feet": 8563,
+    "meters": 2610,
+    "latitude": 52.932917,
+    "longitude": -118.190972,
+    "name": "Cairngorm",
+    "countries": [
+      "Canada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

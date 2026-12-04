@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -110.529417,
+      44.266239
+    ]
+  },
+  "properties": {
+    "feet": 10299,
+    "meters": 3139,
+    "latitude": 44.266239,
+    "longitude": -110.529417,
+    "name": "Mount Sheridan",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Wyoming"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

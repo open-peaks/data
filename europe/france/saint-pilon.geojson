@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.766702,
+      43.327418
+    ]
+  },
+  "properties": {
+    "feet": 3281,
+    "meters": 1000,
+    "latitude": 43.327418,
+    "longitude": 5.766702,
+    "name": "Saint-Pilon",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

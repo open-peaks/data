@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.694511,
+          44.920658
+        ]
+      },
+      "properties": {
+        "feet": 1923,
+        "meters": 586,
+        "latitude": 44.920658,
+        "longitude": -89.694511,
+        "name": "Rib Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wisconsin"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.1951,
           45.4511
         ]

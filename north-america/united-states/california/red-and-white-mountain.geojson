@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.857639,
+      37.480139
+    ]
+  },
+  "properties": {
+    "feet": 12822,
+    "meters": 3908,
+    "latitude": 37.480139,
+    "longitude": -118.857639,
+    "name": "Red and White Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

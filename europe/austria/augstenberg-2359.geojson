@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.610417,
+      47.082083
+    ]
+  },
+  "properties": {
+    "feet": 7740,
+    "meters": 2359,
+    "latitude": 47.082083,
+    "longitude": 9.610417,
+    "name": "Augstenberg",
+    "countries": [
+      "Austria",
+      "Liechtenstein"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

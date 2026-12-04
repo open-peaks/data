@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -115.470638,
+      36.021134
+    ]
+  },
+  "properties": {
+    "feet": 6243,
+    "meters": 1903,
+    "latitude": 36.021134,
+    "longitude": -115.470638,
+    "name": "Windy Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Nevada"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

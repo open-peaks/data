@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.105515,
+      45.008823
+    ]
+  },
+  "properties": {
+    "feet": 6909,
+    "meters": 2106,
+    "latitude": 45.008823,
+    "longitude": 6.105515,
+    "name": "Le Mais",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

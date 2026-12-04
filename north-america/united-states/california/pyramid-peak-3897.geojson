@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.462249,
+      36.906361
+    ]
+  },
+  "properties": {
+    "feet": 12785,
+    "meters": 3897,
+    "latitude": 36.906361,
+    "longitude": -118.462249,
+    "name": "Pyramid Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

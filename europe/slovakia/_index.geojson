@@ -589,6 +589,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.053183,
+          49.163761
+        ]
+      },
+      "properties": {
+        "feet": 7946,
+        "meters": 2422,
+        "latitude": 49.163761,
+        "longitude": 20.053183,
+        "name": "Satan",
+        "countries": [
+          "Slovakia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.184639,
           49.166222
         ]

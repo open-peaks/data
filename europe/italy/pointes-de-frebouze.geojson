@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.002629,
+      45.881834
+    ]
+  },
+  "properties": {
+    "feet": 11581,
+    "meters": 3530,
+    "latitude": 45.881834,
+    "longitude": 7.002629,
+    "name": "Pointes de Frébouze",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

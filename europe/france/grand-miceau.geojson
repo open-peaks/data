@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.206485,
+      45.371497
+    ]
+  },
+  "properties": {
+    "feet": 8632,
+    "meters": 2631,
+    "latitude": 45.371497,
+    "longitude": 6.206485,
+    "name": "Grand Miceau",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

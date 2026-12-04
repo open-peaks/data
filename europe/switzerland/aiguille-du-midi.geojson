@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.006098,
+      46.000074
+    ]
+  },
+  "properties": {
+    "feet": 10833,
+    "meters": 3302,
+    "latitude": 46.000074,
+    "longitude": 7.006098,
+    "name": "Aiguille du Midi",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

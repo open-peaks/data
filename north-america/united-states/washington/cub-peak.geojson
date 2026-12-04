@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.294576,
+      47.536667
+    ]
+  },
+  "properties": {
+    "feet": 4754,
+    "meters": 1449,
+    "latitude": 47.536667,
+    "longitude": -123.294576,
+    "name": "Cub Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

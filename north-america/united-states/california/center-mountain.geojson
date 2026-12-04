@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.489199,
+      38.144501
+    ]
+  },
+  "properties": {
+    "feet": 11270,
+    "meters": 3435,
+    "latitude": 38.144501,
+    "longitude": -119.489199,
+    "name": "Center Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

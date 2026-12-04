@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.666316,
+      45.32927
+    ]
+  },
+  "properties": {
+    "feet": 9990,
+    "meters": 3045,
+    "latitude": 45.32927,
+    "longitude": 6.666316,
+    "name": "Aiguille de Chanrossa",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -96,6 +96,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.941361,
+          33.815161
+        ]
+      },
+      "properties": {
+        "feet": 3402,
+        "meters": 1037,
+        "latitude": 33.815161,
+        "longitude": -111.941361,
+        "name": "Black Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -111.646,
           35.33
         ]
@@ -241,6 +267,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.854028,
+          34.77125
+        ]
+      },
+      "properties": {
+        "feet": 5131,
+        "meters": 1564,
+        "latitude": 34.77125,
+        "longitude": -111.854028,
+        "name": "House Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -111.678086,
           35.346481
         ]
@@ -327,6 +379,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.406474,
+          35.527583
+        ]
+      },
+      "properties": {
+        "feet": 5394,
+        "meters": 1644,
+        "latitude": 35.527583,
+        "longitude": -111.406474,
+        "name": "Little Doney Crater",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.543472,
+          32.220139
+        ]
+      },
+      "properties": {
+        "feet": 8668,
+        "meters": 2642,
+        "latitude": 32.220139,
+        "longitude": -110.543472,
+        "name": "Mica Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.304528,
           31.41315
         ]
@@ -382,6 +486,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.963806,
+          31.447361
+        ]
+      },
+      "properties": {
+        "feet": 7375,
+        "meters": 2248,
+        "latitude": 31.447361,
+        "longitude": -109.963806,
+        "name": "Mount Ballard",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.715,
           32.4155
         ]
@@ -401,6 +531,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.987028,
+          31.952361
+        ]
+      },
+      "properties": {
+        "feet": 7523,
+        "meters": 2293,
+        "latitude": 31.952361,
+        "longitude": -109.987028,
+        "name": "Mount Glenn",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -464,6 +620,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -114.192886,
+          35.539008
+        ]
+      },
+      "properties": {
+        "feet": 7152,
+        "meters": 2180,
+        "latitude": 35.539008,
+        "longitude": -114.192886,
+        "name": "Mount Tipton",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.260781,
           33.073811
         ]
@@ -474,6 +656,32 @@
         "latitude": 33.073811,
         "longitude": -110.260781,
         "name": "Mount Turnbull",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.404417,
+          34.415139
+        ]
+      },
+      "properties": {
+        "feet": 7989,
+        "meters": 2435,
+        "latitude": 34.415139,
+        "longitude": -112.404417,
+        "name": "Mount Union",
         "countries": [
           "United States"
         ],
@@ -505,6 +713,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.611734,
+          35.996724
+        ]
+      },
+      "properties": {
+        "feet": 5446,
+        "meters": 1660,
+        "latitude": 35.996724,
+        "longitude": -114.611734,
+        "name": "Mount Wilson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -602,6 +836,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.157961,
+          33.257097
+        ]
+      },
+      "properties": {
+        "feet": 4377,
+        "meters": 1334,
+        "latitude": 33.257097,
+        "longitude": -111.157961,
+        "name": "Picketpost Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.821528,
+          33.282639
+        ]
+      },
+      "properties": {
+        "feet": 7848,
+        "meters": 2392,
+        "latitude": 33.282639,
+        "longitude": -110.821528,
+        "name": "Pinal Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.089861,
+          35.820694
+        ]
+      },
+      "properties": {
+        "feet": 7323,
+        "meters": 2232,
+        "latitude": 35.820694,
+        "longitude": -112.089861,
+        "name": "Red Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -111.75,
           32.5
         ]
@@ -617,6 +929,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.812229,
+          33.644349
+        ]
+      },
+      "properties": {
+        "feet": 3983,
+        "meters": 1214,
+        "latitude": 33.644349,
+        "longitude": -111.812229,
+        "name": "Thompson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Arizona"
         ],
         "continent": "North America",
         "marker-size": "medium",

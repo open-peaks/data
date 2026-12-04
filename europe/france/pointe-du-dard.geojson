@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.765972,
+      45.36375
+    ]
+  },
+  "properties": {
+    "feet": 10512,
+    "meters": 3204,
+    "latitude": 45.36375,
+    "longitude": 6.765972,
+    "name": "Pointe du Dard",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

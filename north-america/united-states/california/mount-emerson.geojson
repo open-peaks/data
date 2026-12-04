@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.654139,
+      37.242539
+    ]
+  },
+  "properties": {
+    "feet": 13205,
+    "meters": 4025,
+    "latitude": 37.242539,
+    "longitude": -118.654139,
+    "name": "Mount Emerson",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

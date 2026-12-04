@@ -32,6 +32,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -120.09875,
+          39.910139
+        ]
+      },
+      "properties": {
+        "feet": 8199,
+        "meters": 2499,
+        "latitude": 39.910139,
+        "longitude": -120.09875,
+        "name": "Adams Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.815694,
           38.457361
         ]
@@ -81,6 +107,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.445783,
+          36.264522
+        ]
+      },
+      "properties": {
+        "feet": 10197,
+        "meters": 3108,
+        "latitude": 36.264522,
+        "longitude": -118.445783,
+        "name": "Angora Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.112139,
+          34.877317
+        ]
+      },
+      "properties": {
+        "feet": 6850,
+        "meters": 2088,
+        "latitude": 34.877317,
+        "longitude": -119.112139,
+        "name": "Antimony Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.530521,
+          37.118131
+        ]
+      },
+      "properties": {
+        "feet": 13264,
+        "meters": 4043,
+        "latitude": 37.118131,
+        "longitude": -118.530521,
+        "name": "Aperture Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -208,6 +312,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.628139,
+          38.149239
+        ]
+      },
+      "properties": {
+        "feet": 10538,
+        "meters": 3212,
+        "latitude": 38.149239,
+        "longitude": -119.628139,
+        "name": "Bigelow Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.348139,
+          41.366439
+        ]
+      },
+      "properties": {
+        "feet": 6335,
+        "meters": 1931,
+        "latitude": 41.366439,
+        "longitude": -122.348139,
+        "name": "Black Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.648857,
           37.102577
         ]
@@ -227,6 +383,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.708921,
+          38.206167
+        ]
+      },
+      "properties": {
+        "feet": 10348,
+        "meters": 3154,
+        "latitude": 38.206167,
+        "longitude": -119.708921,
+        "name": "Black Hawk Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -268,6 +450,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.378289,
+          36.809239
+        ]
+      },
+      "properties": {
+        "feet": 13271,
+        "meters": 4045,
+        "latitude": 36.809239,
+        "longitude": -118.378289,
+        "name": "Black Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.196119,
+          37.793959
+        ]
+      },
+      "properties": {
+        "feet": 12720,
+        "meters": 3877,
+        "latitude": 37.793959,
+        "longitude": -119.196119,
+        "name": "Blacktop Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.090861,
+          32.621006
+        ]
+      },
+      "properties": {
+        "feet": 4551,
+        "meters": 1387,
+        "latitude": 32.621006,
+        "longitude": -116.090861,
+        "name": "Blue Angels Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.587028,
           35.451239
         ]
@@ -298,6 +558,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.718194,
+          37.405694
+        ]
+      },
+      "properties": {
+        "feet": 13068,
+        "meters": 3983,
+        "latitude": 37.405694,
+        "longitude": -118.718194,
+        "name": "Broken Finger Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.517789,
+          37.593961
+        ]
+      },
+      "properties": {
+        "feet": 9698,
+        "meters": 2956,
+        "latitude": 37.593961,
+        "longitude": -119.517789,
+        "name": "Buena Vista Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.892269,
           38.475607
         ]
@@ -317,6 +629,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.498731,
+          40.461131
+        ]
+      },
+      "properties": {
+        "feet": 8757,
+        "meters": 2669,
+        "latitude": 40.461131,
+        "longitude": -121.498731,
+        "name": "Bumpass Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -384,6 +722,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.390511,
+          36.688681
+        ]
+      },
+      "properties": {
+        "feet": 13832,
+        "meters": 4216,
+        "latitude": 36.688681,
+        "longitude": -118.390511,
+        "name": "Caltech Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.324183,
+          38.060059
+        ]
+      },
+      "properties": {
+        "feet": 11739,
+        "meters": 3578,
+        "latitude": 38.060059,
+        "longitude": -119.324183,
+        "name": "Camiaca Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.412639,
+          36.999114
+        ]
+      },
+      "properties": {
+        "feet": 13402,
+        "meters": 4085,
+        "latitude": 36.999114,
+        "longitude": -118.412639,
+        "name": "Cardinal Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.099583,
+          38.649339
+        ]
+      },
+      "properties": {
+        "feet": 830,
+        "meters": 253,
+        "latitude": 38.649339,
+        "longitude": -121.099583,
+        "name": "Carpenter Hill",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.124028,
           37.747639
         ]
@@ -403,6 +845,136 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.102336,
+          36.324778
+        ]
+      },
+      "properties": {
+        "feet": 10479,
+        "meters": 3194,
+        "latitude": 36.324778,
+        "longitude": -118.102336,
+        "name": "Cartago Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.404861,
+          37.849783
+        ]
+      },
+      "properties": {
+        "feet": 10912,
+        "meters": 3326,
+        "latitude": 37.849783,
+        "longitude": -119.404861,
+        "name": "Cathedral Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.489199,
+          38.144501
+        ]
+      },
+      "properties": {
+        "feet": 11270,
+        "meters": 3435,
+        "latitude": 38.144501,
+        "longitude": -119.489199,
+        "name": "Center Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.362734,
+          36.722021
+        ]
+      },
+      "properties": {
+        "feet": 12730,
+        "meters": 3880,
+        "latitude": 36.722021,
+        "longitude": -118.362734,
+        "name": "Center Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.786887,
+          36.537849
+        ]
+      },
+      "properties": {
+        "feet": 9186,
+        "meters": 2800,
+        "latitude": 36.537849,
+        "longitude": -117.786887,
+        "name": "Cerro Gordo Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -474,6 +1046,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.618583,
+          38.098717
+        ]
+      },
+      "properties": {
+        "feet": 9685,
+        "meters": 2952,
+        "latitude": 38.098717,
+        "longitude": -119.618583,
+        "name": "Chittenden Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549969,
+          37.14563
+        ]
+      },
+      "properties": {
+        "feet": 11683,
+        "meters": 3561,
+        "latitude": 37.14563,
+        "longitude": -118.549969,
+        "name": "Chocolate Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.319278,
           40.548636
         ]
@@ -523,6 +1147,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.588861,
+          35.525183
+        ]
+      },
+      "properties": {
+        "feet": 7933,
+        "meters": 2418,
+        "latitude": 35.525183,
+        "longitude": -115.588861,
+        "name": "Clark Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529973,
+          37.143402
+        ]
+      },
+      "properties": {
+        "feet": 13524,
+        "meters": 4122,
+        "latitude": 37.143402,
+        "longitude": -118.529973,
+        "name": "Cloudripper",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -624,6 +1300,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.740861,
+          38.806983
+        ]
+      },
+      "properties": {
+        "feet": 4724,
+        "meters": 1440,
+        "latitude": 38.806983,
+        "longitude": -122.740861,
+        "name": "Cobb Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.385017,
+          37.835619
+        ]
+      },
+      "properties": {
+        "feet": 11053,
+        "meters": 3369,
+        "latitude": 37.835619,
+        "longitude": -119.385017,
+        "name": "Cockscomb",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.367009,
+          36.906903
+        ]
+      },
+      "properties": {
+        "feet": 12451,
+        "meters": 3795,
+        "latitude": 36.906903,
+        "longitude": -118.367009,
+        "name": "Colosseum Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.541897,
+          37.089231
+        ]
+      },
+      "properties": {
+        "feet": 12661,
+        "meters": 3859,
+        "latitude": 37.089231,
+        "longitude": -118.541897,
+        "name": "Columbine Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.031861,
           32.812661
         ]
@@ -650,6 +1430,188 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.447172,
+          36.312283
+        ]
+      },
+      "properties": {
+        "feet": 10892,
+        "meters": 3320,
+        "latitude": 36.312283,
+        "longitude": -118.447172,
+        "name": "Coyote Peaks",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.558646,
+          38.129499
+        ]
+      },
+      "properties": {
+        "feet": 11086,
+        "meters": 3379,
+        "latitude": 38.129499,
+        "longitude": -119.558646,
+        "name": "Craig Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.337361,
+          38.122639
+        ]
+      },
+      "properties": {
+        "feet": 11411,
+        "meters": 3478,
+        "latitude": 38.122639,
+        "longitude": -119.337361,
+        "name": "Crater Crest",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.420771,
+          36.922477
+        ]
+      },
+      "properties": {
+        "feet": 12854,
+        "meters": 3918,
+        "latitude": 36.922477,
+        "longitude": -118.420771,
+        "name": "Crater Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.619009,
+          40.698079
+        ]
+      },
+      "properties": {
+        "feet": 8684,
+        "meters": 2647,
+        "latitude": 40.698079,
+        "longitude": -121.619009,
+        "name": "Crater Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.457809,
+          38.110889
+        ]
+      },
+      "properties": {
+        "feet": 11299,
+        "meters": 3444,
+        "latitude": 38.110889,
+        "longitude": -119.457809,
+        "name": "Crown Point",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.014028,
+          37.59125
+        ]
+      },
+      "properties": {
+        "feet": 10305,
+        "meters": 3141,
+        "latitude": 37.59125,
+        "longitude": -119.014028,
+        "name": "Crystal Crag",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.606694,
           32.946839
         ]
@@ -660,6 +1622,58 @@
         "latitude": 32.946839,
         "longitude": -116.606694,
         "name": "Cuyamaca Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.400861,
+          32.839717
+        ]
+      },
+      "properties": {
+        "feet": 6388,
+        "meters": 1947,
+        "latitude": 32.839717,
+        "longitude": -116.400861,
+        "name": "Cuyapaipe Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.004647,
+          36.711473
+        ]
+      },
+      "properties": {
+        "feet": 3035,
+        "meters": 925,
+        "latitude": 36.711473,
+        "longitude": -117.004647,
+        "name": "Death Valley Buttes",
         "countries": [
           "United States"
         ],
@@ -706,6 +1720,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -121.524564,
+          40.449742
+        ]
+      },
+      "properties": {
+        "feet": 7969,
+        "meters": 2429,
+        "latitude": 40.449742,
+        "longitude": -121.524564,
+        "name": "Diamond Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.15125,
+          38.900694
+        ]
+      },
+      "properties": {
+        "feet": 9974,
+        "meters": 3040,
+        "latitude": 38.900694,
+        "longitude": -120.15125,
+        "name": "Dicks Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.734028,
+          38.44875
+        ]
+      },
+      "properties": {
+        "feet": 10046,
+        "meters": 3062,
+        "latitude": 38.44875,
+        "longitude": -119.734028,
+        "name": "Disaster Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.311,
           39.3089
         ]
@@ -725,6 +1817,240 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.232781,
+          37.774791
+        ]
+      },
+      "properties": {
+        "feet": 12024,
+        "meters": 3665,
+        "latitude": 37.774791,
+        "longitude": -119.232781,
+        "name": "Donohue Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.123221,
+          33.723771
+        ]
+      },
+      "properties": {
+        "feet": 2579,
+        "meters": 786,
+        "latitude": 33.723771,
+        "longitude": -117.123221,
+        "name": "Double Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376033,
+          36.790264
+        ]
+      },
+      "properties": {
+        "feet": 12897,
+        "meters": 3931,
+        "latitude": 36.790264,
+        "longitude": -118.376033,
+        "name": "Dragon Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.597989,
+          36.908959
+        ]
+      },
+      "properties": {
+        "feet": 8678,
+        "meters": 2645,
+        "latitude": 36.908959,
+        "longitude": -117.597989,
+        "name": "Dry Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.354898,
+          36.20982
+        ]
+      },
+      "properties": {
+        "feet": 3822,
+        "meters": 1165,
+        "latitude": 36.20982,
+        "longitude": -116.354898,
+        "name": "Eagle Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.01625,
+          37.08875
+        ]
+      },
+      "properties": {
+        "feet": 10318,
+        "meters": 3145,
+        "latitude": 37.08875,
+        "longitude": -119.01625,
+        "name": "Eagle Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.133861,
+          34.907639
+        ]
+      },
+      "properties": {
+        "feet": 6007,
+        "meters": 1831,
+        "latitude": 34.907639,
+        "longitude": -119.133861,
+        "name": "Eagle Rest Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561619,
+          36.545917
+        ]
+      },
+      "properties": {
+        "feet": 12001,
+        "meters": 3658,
+        "latitude": 36.545917,
+        "longitude": -118.561619,
+        "name": "Eagle Scout Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.400509,
+          36.743964
+        ]
+      },
+      "properties": {
+        "feet": 12356,
+        "meters": 3766,
+        "latitude": 36.743964,
+        "longitude": -118.400509,
+        "name": "East Vidette",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -796,6 +2122,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.515311,
+          38.137837
+        ]
+      },
+      "properties": {
+        "feet": 11247,
+        "meters": 3428,
+        "latitude": 38.137837,
+        "longitude": -119.515311,
+        "name": "Ehrnbeck Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.637,
           37.7342
         ]
@@ -815,6 +2167,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.576072,
+          34.018469
+        ]
+      },
+      "properties": {
+        "feet": 1808,
+        "meters": 551,
+        "latitude": 34.018469,
+        "longitude": -119.576072,
+        "name": "El Montañon",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.260281,
+          37.705347
+        ]
+      },
+      "properties": {
+        "feet": 12441,
+        "meters": 3792,
+        "latitude": 37.705347,
+        "longitude": -119.260281,
+        "name": "Electra Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -855,6 +2259,188 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -120.55125,
+          39.446528
+        ]
+      },
+      "properties": {
+        "feet": 8376,
+        "meters": 2553,
+        "latitude": 39.446528,
+        "longitude": -120.55125,
+        "name": "English Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.305019,
+          38.059501
+        ]
+      },
+      "properties": {
+        "feet": 10951,
+        "meters": 3338,
+        "latitude": 38.059501,
+        "longitude": -119.305019,
+        "name": "Epidote Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.305562,
+          38.024233
+        ]
+      },
+      "properties": {
+        "feet": 12438,
+        "meters": 3791,
+        "latitude": 38.024233,
+        "longitude": -119.305562,
+        "name": "Excelsior Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.778472,
+          37.325972
+        ]
+      },
+      "properties": {
+        "feet": 13251,
+        "meters": 4039,
+        "latitude": 37.325972,
+        "longitude": -118.778472,
+        "name": "Feather Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.985139,
+          34.743361
+        ]
+      },
+      "properties": {
+        "feet": 4534,
+        "meters": 1382,
+        "latitude": 34.743361,
+        "longitude": -119.985139,
+        "name": "Figueroa Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.412527,
+          36.814114
+        ]
+      },
+      "properties": {
+        "feet": 11634,
+        "meters": 3546,
+        "latitude": 36.814114,
+        "longitude": -118.412527,
+        "name": "Fin Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.730241,
+          37.029523
+        ]
+      },
+      "properties": {
+        "feet": 12405,
+        "meters": 3781,
+        "latitude": 37.029523,
+        "longitude": -118.730241,
+        "name": "Finger Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.815972,
           38.495972
         ]
@@ -874,6 +2460,136 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.580864,
+          38.157551
+        ]
+      },
+      "properties": {
+        "feet": 11178,
+        "meters": 3407,
+        "latitude": 38.157551,
+        "longitude": -119.580864,
+        "name": "Forsyth Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.694583,
+          37.305417
+        ]
+      },
+      "properties": {
+        "feet": 12710,
+        "meters": 3874,
+        "latitude": 37.305417,
+        "longitude": -118.694583,
+        "name": "Four Gables",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.969139,
+          34.775139
+        ]
+      },
+      "properties": {
+        "feet": 8018,
+        "meters": 2444,
+        "latitude": 34.775139,
+        "longitude": -118.969139,
+        "name": "Frazier Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.53575,
+          37.454817
+        ]
+      },
+      "properties": {
+        "feet": 7543,
+        "meters": 2299,
+        "latitude": 37.454817,
+        "longitude": -119.53575,
+        "name": "Fresno Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.312689,
+          38.073994
+        ]
+      },
+      "properties": {
+        "feet": 11001,
+        "meters": 3353,
+        "latitude": 38.073994,
+        "longitude": -119.312689,
+        "name": "Gabbro Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -916,6 +2632,214 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.265293,
+          37.918671
+        ]
+      },
+      "properties": {
+        "feet": 10994,
+        "meters": 3351,
+        "latitude": 37.918671,
+        "longitude": -119.265293,
+        "name": "Gaylor Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.817361,
+          37.296806
+        ]
+      },
+      "properties": {
+        "feet": 12858,
+        "meters": 3919,
+        "latitude": 37.296806,
+        "longitude": -118.817361,
+        "name": "Gemini",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.531639,
+          37.126463
+        ]
+      },
+      "properties": {
+        "feet": 13251,
+        "meters": 4039,
+        "latitude": 37.126463,
+        "longitude": -118.531639,
+        "name": "Gendarme Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.793091,
+          38.113941
+        ]
+      },
+      "properties": {
+        "feet": 8360,
+        "meters": 2548,
+        "latitude": 38.113941,
+        "longitude": -119.793091,
+        "name": "Gillett Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.565124,
+          37.077251
+        ]
+      },
+      "properties": {
+        "feet": 12615,
+        "meters": 3845,
+        "latitude": 37.077251,
+        "longitude": -118.565124,
+        "name": "Giraud Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563009,
+          36.631747
+        ]
+      },
+      "properties": {
+        "feet": 12359,
+        "meters": 3767,
+        "latitude": 36.631747,
+        "longitude": -118.563009,
+        "name": "Glacier Ridge",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.574072,
+          36.869608
+        ]
+      },
+      "properties": {
+        "feet": 12201,
+        "meters": 3719,
+        "latitude": 36.869608,
+        "longitude": -118.574072,
+        "name": "Goat Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38641,
+          36.97203
+        ]
+      },
+      "properties": {
+        "feet": 12749,
+        "meters": 3886,
+        "latitude": 36.97203,
+        "longitude": -118.38641,
+        "name": "Goodale Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.287139,
           39.198439
         ]
@@ -926,6 +2850,58 @@
         "latitude": 39.198439,
         "longitude": -120.287139,
         "name": "Granite Chief",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.872694,
+          40.909961
+        ]
+      },
+      "properties": {
+        "feet": 8094,
+        "meters": 2467,
+        "latitude": 40.909961,
+        "longitude": -122.872694,
+        "name": "Granite Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.419996,
+          37.674362
+        ]
+      },
+      "properties": {
+        "feet": 11575,
+        "meters": 3528,
+        "latitude": 37.674362,
+        "longitude": -119.419996,
+        "name": "Gray Peak",
         "countries": [
           "United States"
         ],
@@ -972,6 +2948,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.620028,
+          38.191446
+        ]
+      },
+      "properties": {
+        "feet": 10371,
+        "meters": 3161,
+        "latitude": 38.191446,
+        "longitude": -119.620028,
+        "name": "Grizzly Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.532,
           37.7461
         ]
@@ -991,6 +2993,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.508081,
+          38.152559
+        ]
+      },
+      "properties": {
+        "feet": 11135,
+        "meters": 3394,
+        "latitude": 38.152559,
+        "longitude": -119.508081,
+        "name": "Hawksbeak Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.683094,
+          38.106167
+        ]
+      },
+      "properties": {
+        "feet": 9987,
+        "meters": 3044,
+        "latitude": 38.106167,
+        "longitude": -119.683094,
+        "name": "Haystack Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1032,6 +3086,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.755636,
+          38.543553
+        ]
+      },
+      "properties": {
+        "feet": 10935,
+        "meters": 3333,
+        "latitude": 38.543553,
+        "longitude": -119.755636,
+        "name": "Highland Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.803472,
           38.477917
         ]
@@ -1051,6 +3131,162 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.711626,
+          36.876749
+        ]
+      },
+      "properties": {
+        "feet": 11076,
+        "meters": 3376,
+        "latitude": 36.876749,
+        "longitude": -118.711626,
+        "name": "Hogback Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.739128,
+          36.385089
+        ]
+      },
+      "properties": {
+        "feet": 9022,
+        "meters": 2750,
+        "latitude": 36.385089,
+        "longitude": -118.739128,
+        "name": "Homers Nose",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.470964,
+          41.83363
+        ]
+      },
+      "properties": {
+        "feet": 4081,
+        "meters": 1244,
+        "latitude": 41.83363,
+        "longitude": -121.470964,
+        "name": "Hospital Rock",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.565803,
+          37.140348
+        ]
+      },
+      "properties": {
+        "feet": 12244,
+        "meters": 3732,
+        "latitude": 37.140348,
+        "longitude": -118.565803,
+        "name": "Hurd Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.331903,
+          36.760909
+        ]
+      },
+      "properties": {
+        "feet": 11716,
+        "meters": 3571,
+        "latitude": 36.760909,
+        "longitude": -118.331903,
+        "name": "Independence Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.1649,
+          37.611562
+        ]
+      },
+      "properties": {
+        "feet": 11076,
+        "meters": 3376,
+        "latitude": 37.611562,
+        "longitude": -119.1649,
+        "name": "Iron Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1092,6 +3328,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.323657,
+          37.651311
+        ]
+      },
+      "properties": {
+        "feet": 10997,
+        "meters": 3352,
+        "latitude": 37.651311,
+        "longitude": -119.323657,
+        "name": "Isberg Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.679028,
           33.80625
         ]
@@ -1107,6 +3369,136 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.296343,
+          36.515354
+        ]
+      },
+      "properties": {
+        "feet": 13327,
+        "meters": 4062,
+        "latitude": 36.515354,
+        "longitude": -118.296343,
+        "name": "Joe Devel Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.349005,
+          37.835273
+        ]
+      },
+      "properties": {
+        "feet": 11053,
+        "meters": 3369,
+        "latitude": 37.835273,
+        "longitude": -119.349005,
+        "name": "Johnson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.582674,
+          35.897877
+        ]
+      },
+      "properties": {
+        "feet": 2543,
+        "meters": 775,
+        "latitude": 35.897877,
+        "longitude": -116.582674,
+        "name": "Jubilee Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.180028,
+          37.298928
+        ]
+      },
+      "properties": {
+        "feet": 10308,
+        "meters": 3142,
+        "latitude": 37.298928,
+        "longitude": -119.180028,
+        "name": "Kaiser Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347181,
+          36.789517
+        ]
+      },
+      "properties": {
+        "feet": 12621,
+        "meters": 3847,
+        "latitude": 36.789517,
+        "longitude": -118.347181,
+        "name": "Kearsarge Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1140,6 +3532,136 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.668013,
+          36.879247
+        ]
+      },
+      "properties": {
+        "feet": 11434,
+        "meters": 3485,
+        "latitude": 36.879247,
+        "longitude": -118.668013,
+        "name": "Kennedy Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.444753,
+          36.596824
+        ]
+      },
+      "properties": {
+        "feet": 12766,
+        "meters": 3891,
+        "latitude": 36.596824,
+        "longitude": -118.444753,
+        "name": "Kern Point",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.428909,
+          38.122841
+        ]
+      },
+      "properties": {
+        "feet": 11001,
+        "meters": 3353,
+        "latitude": 38.122841,
+        "longitude": -119.428909,
+        "name": "Kettle Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.591419,
+          38.139779
+        ]
+      },
+      "properties": {
+        "feet": 10617,
+        "meters": 3236,
+        "latitude": 38.139779,
+        "longitude": -119.591419,
+        "name": "Keyes Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.429983,
+          37.100906
+        ]
+      },
+      "properties": {
+        "feet": 11690,
+        "meters": 3563,
+        "latitude": 37.100906,
+        "longitude": -118.429983,
+        "name": "Kid Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1208,6 +3730,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.514677,
+          36.560357
+        ]
+      },
+      "properties": {
+        "feet": 13120,
+        "meters": 3999,
+        "latitude": 36.560357,
+        "longitude": -118.514677,
+        "name": "Lawson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.198629,
+          37.972559
+        ]
+      },
+      "properties": {
+        "feet": 11696,
+        "meters": 3565,
+        "latitude": 37.972559,
+        "longitude": -119.198629,
+        "name": "Lee Vining Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.346823,
           37.88187
         ]
@@ -1227,6 +3801,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.532861,
+          37.728639
+        ]
+      },
+      "properties": {
+        "feet": 7080,
+        "meters": 2158,
+        "latitude": 37.728639,
+        "longitude": -119.532861,
+        "name": "Liberty Cap",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.542126,
+          36.582487
+        ]
+      },
+      "properties": {
+        "feet": 12369,
+        "meters": 3770,
+        "latitude": 36.582487,
+        "longitude": -118.542126,
+        "name": "Lion Rock",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1324,6 +3950,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.716119,
+          36.773149
+        ]
+      },
+      "properties": {
+        "feet": 8510,
+        "meters": 2594,
+        "latitude": 36.773149,
+        "longitude": -118.716119,
+        "name": "Lookout Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.544007,
+          40.487799
+        ]
+      },
+      "properties": {
+        "feet": 8658,
+        "meters": 2639,
+        "latitude": 40.487799,
+        "longitude": -121.544007,
+        "name": "Loomis Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.471694,
+          33.664617
+        ]
+      },
+      "properties": {
+        "feet": 4514,
+        "meters": 1376,
+        "latitude": 33.664617,
+        "longitude": -117.471694,
+        "name": "Los Pinos Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.374769,
+          37.537742
+        ]
+      },
+      "properties": {
+        "feet": 10509,
+        "meters": 3203,
+        "latitude": 37.537742,
+        "longitude": -119.374769,
+        "name": "Madera Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.032,
           37.631
         ]
@@ -1354,6 +4084,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.11686,
+          35.915089
+        ]
+      },
+      "properties": {
+        "feet": 7178,
+        "meters": 2188,
+        "latitude": 35.915089,
+        "longitude": -117.11686,
+        "name": "Manly Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.522463,
+          36.957017
+        ]
+      },
+      "properties": {
+        "feet": 12726,
+        "meters": 3879,
+        "latitude": 36.957017,
+        "longitude": -118.522463,
+        "name": "Marion Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.382,
           38.0933
         ]
@@ -1373,6 +4155,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.81125,
+          37.567083
+        ]
+      },
+      "properties": {
+        "feet": 10843,
+        "meters": 3305,
+        "latitude": 37.567083,
+        "longitude": -118.81125,
+        "name": "McGee Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1425,6 +4233,58 @@
         "latitude": 37.635061,
         "longitude": -119.394583,
         "name": "Merced Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.765417,
+          37.309583
+        ]
+      },
+      "properties": {
+        "feet": 13104,
+        "meters": 3994,
+        "latitude": 37.309583,
+        "longitude": -118.765417,
+        "name": "Merriam Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.636861,
+          37.71445
+        ]
+      },
+      "properties": {
+        "feet": 6647,
+        "meters": 2026,
+        "latitude": 37.71445,
+        "longitude": -119.636861,
+        "name": "Middle Cathedral Rock",
         "countries": [
           "United States"
         ],
@@ -1501,6 +4361,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.715387,
+          36.732141
+        ]
+      },
+      "properties": {
+        "feet": 10364,
+        "meters": 3159,
+        "latitude": 36.732141,
+        "longitude": -118.715387,
+        "name": "Mitchell Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.765694,
+          36.548506
+        ]
+      },
+      "properties": {
+        "feet": 6726,
+        "meters": 2050,
+        "latitude": 36.548506,
+        "longitude": -118.765694,
+        "name": "Moro Rock",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.86755,
           35.36943
         ]
@@ -1523,6 +4435,32 @@
         ],
         "continent": "North America",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.680784,
+          36.278417
+        ]
+      },
+      "properties": {
+        "feet": 9331,
+        "meters": 2844,
+        "latitude": 36.278417,
+        "longitude": -118.680784,
+        "name": "Moses Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -1591,6 +4529,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.842917,
+          37.545972
+        ]
+      },
+      "properties": {
+        "feet": 11549,
+        "meters": 3520,
+        "latitude": 37.545972,
+        "longitude": -118.842917,
+        "name": "Mount Aggie",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.466082,
+          37.123687
+        ]
+      },
+      "properties": {
+        "feet": 11614,
+        "meters": 3540,
+        "latitude": 37.123687,
+        "longitude": -118.466082,
+        "name": "Mount Alice",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.871417,
+          37.499039
+        ]
+      },
+      "properties": {
+        "feet": 2664,
+        "meters": 812,
+        "latitude": 37.499039,
+        "longitude": -121.871417,
+        "name": "Mount Allison",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.76464,
           34.35853
         ]
@@ -1610,6 +4626,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.438019,
+          36.770349
+        ]
+      },
+      "properties": {
+        "feet": 11834,
+        "meters": 3607,
+        "latitude": 36.770349,
+        "longitude": -118.438019,
+        "name": "Mount Bago",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.851528,
+          37.532361
+        ]
+      },
+      "properties": {
+        "feet": 12592,
+        "meters": 3838,
+        "latitude": 37.532361,
+        "longitude": -118.851528,
+        "name": "Mount Baldwin",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.441071,
+          37.046181
+        ]
+      },
+      "properties": {
+        "feet": 13491,
+        "meters": 4112,
+        "latitude": 37.046181,
+        "longitude": -118.441071,
+        "name": "Mount Bolton Brown",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1651,6 +4745,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.277733,
+          36.592569
+        ]
+      },
+      "properties": {
+        "feet": 13553,
+        "meters": 4131,
+        "latitude": 36.592569,
+        "longitude": -118.277733,
+        "name": "Mount Carillon",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.298793,
+          36.611733
+        ]
+      },
+      "properties": {
+        "feet": 13225,
+        "meters": 4031,
+        "latitude": 36.611733,
+        "longitude": -118.298793,
+        "name": "Mount Carl Heller",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387739,
+          36.903959
+        ]
+      },
+      "properties": {
+        "feet": 12372,
+        "meters": 3771,
+        "latitude": 36.903959,
+        "longitude": -118.387739,
+        "name": "Mount Cedric Wright",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.310789,
+          36.533689
+        ]
+      },
+      "properties": {
+        "feet": 13169,
+        "meters": 4014,
+        "latitude": 36.533689,
+        "longitude": -118.310789,
+        "name": "Mount Chamberlin",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.446694,
           36.833161
         ]
@@ -1661,6 +4859,32 @@
         "latitude": 36.833161,
         "longitude": -118.446694,
         "name": "Mount Clarence King",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.501229,
+          40.428909
+        ]
+      },
+      "properties": {
+        "feet": 8117,
+        "meters": 2474,
+        "latitude": 40.428909,
+        "longitude": -121.501229,
+        "name": "Mount Conard",
         "countries": [
           "United States"
         ],
@@ -1696,6 +4920,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.825694,
+          37.482917
+        ]
+      },
+      "properties": {
+        "feet": 12457,
+        "meters": 3797,
+        "latitude": 37.482917,
+        "longitude": -118.825694,
+        "name": "Mount Crocker",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1827,6 +5077,162 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.568644,
+          36.500642
+        ]
+      },
+      "properties": {
+        "feet": 12185,
+        "meters": 3714,
+        "latitude": 36.500642,
+        "longitude": -118.568644,
+        "name": "Mount Eisen",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.689306,
+          39.708472
+        ]
+      },
+      "properties": {
+        "feet": 7818,
+        "meters": 2383,
+        "latitude": 39.708472,
+        "longitude": -120.689306,
+        "name": "Mount Elwell",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.654139,
+          37.242539
+        ]
+      },
+      "properties": {
+        "feet": 13205,
+        "meters": 4025,
+        "latitude": 37.242539,
+        "longitude": -118.654139,
+        "name": "Mount Emerson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498028,
+          36.728739
+        ]
+      },
+      "properties": {
+        "feet": 12881,
+        "meters": 3926,
+        "latitude": 36.728739,
+        "longitude": -118.498028,
+        "name": "Mount Farquhar",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.315972,
+          37.739861
+        ]
+      },
+      "properties": {
+        "feet": 12569,
+        "meters": 3831,
+        "latitude": 37.739861,
+        "longitude": -119.315972,
+        "name": "Mount Florence",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.434186,
+          36.683724
+        ]
+      },
+      "properties": {
+        "feet": 13068,
+        "meters": 3983,
+        "latitude": 36.683724,
+        "longitude": -118.434186,
+        "name": "Mount Genevra",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.597,
           37.1372
         ]
@@ -1846,6 +5252,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.055417,
+          37.279028
+        ]
+      },
+      "properties": {
+        "feet": 10646,
+        "meters": 3245,
+        "latitude": 37.279028,
+        "longitude": -119.055417,
+        "name": "Mount Givens",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.702473,
+          37.206186
+        ]
+      },
+      "properties": {
+        "feet": 13264,
+        "meters": 4043,
+        "latitude": 37.206186,
+        "longitude": -118.702473,
+        "name": "Mount Goethe",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.568523,
+          37.122888
+        ]
+      },
+      "properties": {
+        "feet": 13091,
+        "meters": 3990,
+        "latitude": 37.122888,
+        "longitude": -118.568523,
+        "name": "Mount Goode",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1917,6 +5401,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.314397,
+          36.587296
+        ]
+      },
+      "properties": {
+        "feet": 13501,
+        "meters": 4115,
+        "latitude": 36.587296,
+        "longitude": -118.314397,
+        "name": "Mount Hale",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -121.633,
           37.35
         ]
@@ -1932,6 +5442,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.733298,
+          36.868968
+        ]
+      },
+      "properties": {
+        "feet": 11010,
+        "meters": 3356,
+        "latitude": 36.868968,
+        "longitude": -118.733298,
+        "name": "Mount Harrington",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -1973,6 +5509,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -121.503091,
+          40.471037
+        ]
+      },
+      "properties": {
+        "feet": 8842,
+        "meters": 2695,
+        "latitude": 40.471037,
+        "longitude": -121.503091,
+        "name": "Mount Helen",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.827083,
+          37.360417
+        ]
+      },
+      "properties": {
+        "feet": 13360,
+        "meters": 4072,
+        "latitude": 37.360417,
+        "longitude": -118.827083,
+        "name": "Mount Hilgard",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.311899,
+          36.555074
+        ]
+      },
+      "properties": {
+        "feet": 13192,
+        "meters": 4021,
+        "latitude": 36.555074,
+        "longitude": -118.311899,
+        "name": "Mount Hitchcock",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.895417,
+          37.292361
+        ]
+      },
+      "properties": {
+        "feet": 12349,
+        "meters": 3764,
+        "latitude": 37.292361,
+        "longitude": -118.895417,
+        "name": "Mount Hooper",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.673,
           37.2706
         ]
@@ -1995,6 +5635,58 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.777361,
+          37.469861
+        ]
+      },
+      "properties": {
+        "feet": 12356,
+        "meters": 3766,
+        "latitude": 37.469861,
+        "longitude": -118.777361,
+        "name": "Mount Huntington",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.020139,
+          37.261806
+        ]
+      },
+      "properties": {
+        "feet": 10617,
+        "meters": 3236,
+        "latitude": 37.261806,
+        "longitude": -119.020139,
+        "name": "Mount Ian Campbell",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2063,6 +5755,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.889861,
+          37.470139
+        ]
+      },
+      "properties": {
+        "feet": 12051,
+        "meters": 3673,
+        "latitude": 37.470139,
+        "longitude": -118.889861,
+        "name": "Mount Izaak Walton",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.449679,
+          36.682299
+        ]
+      },
+      "properties": {
+        "feet": 13343,
+        "meters": 4067,
+        "latitude": 36.682299,
+        "longitude": -118.449679,
+        "name": "Mount Jordan",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.765861,
+          38.974739
+        ]
+      },
+      "properties": {
+        "feet": 4304,
+        "meters": 1312,
+        "latitude": 38.974739,
+        "longitude": -122.765861,
+        "name": "Mount Konocti",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.670803,
+          37.194791
+        ]
+      },
+      "properties": {
+        "feet": 13419,
+        "meters": 4090,
+        "latitude": 37.194791,
+        "longitude": -118.670803,
+        "name": "Mount Lamarck",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.238889,
           36.523333
         ]
@@ -2093,6 +5889,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.320769,
+          34.134736
+        ]
+      },
+      "properties": {
+        "feet": 1709,
+        "meters": 521,
+        "latitude": 34.134736,
+        "longitude": -118.320769,
+        "name": "Mount Lee",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.238583,
+          34.268761
+        ]
+      },
+      "properties": {
+        "feet": 5075,
+        "meters": 1547,
+        "latitude": 34.268761,
+        "longitude": -118.238583,
+        "name": "Mount Lukens",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.271,
           37.7394
         ]
@@ -2112,6 +5960,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.64378,
+          37.073664
+        ]
+      },
+      "properties": {
+        "feet": 13281,
+        "meters": 4048,
+        "latitude": 37.073664,
+        "longitude": -118.64378,
+        "name": "Mount McDuffie",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.73857,
+          37.139238
+        ]
+      },
+      "properties": {
+        "feet": 12920,
+        "meters": 3938,
+        "latitude": 37.139238,
+        "longitude": -118.73857,
+        "name": "Mount McGee",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -2179,6 +6079,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.858417,
+          37.561439
+        ]
+      },
+      "properties": {
+        "feet": 12303,
+        "meters": 3750,
+        "latitude": 37.561439,
+        "longitude": -118.858417,
+        "name": "Mount Morrison",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.291253,
           36.564743
         ]
@@ -2201,6 +6127,188 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.293837,
+          36.540079
+        ]
+      },
+      "properties": {
+        "feet": 13422,
+        "meters": 4091,
+        "latitude": 36.540079,
+        "longitude": -118.293837,
+        "name": "Mount Newcomb",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.245972,
+          38.040972
+        ]
+      },
+      "properties": {
+        "feet": 11050,
+        "meters": 3368,
+        "latitude": 38.040972,
+        "longitude": -119.245972,
+        "name": "Mount Olsen",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.419861,
+          33.375239
+        ]
+      },
+      "properties": {
+        "feet": 2126,
+        "meters": 648,
+        "latitude": 33.375239,
+        "longitude": -118.419861,
+        "name": "Mount Orizaba",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.133259,
+          36.907027
+        ]
+      },
+      "properties": {
+        "feet": 7959,
+        "meters": 2426,
+        "latitude": 36.907027,
+        "longitude": -117.133259,
+        "name": "Mount Palmer",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381419,
+          36.927091
+        ]
+      },
+      "properties": {
+        "feet": 12572,
+        "meters": 3832,
+        "latitude": 36.927091,
+        "longitude": -118.381419,
+        "name": "Mount Perkins",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291337,
+          36.527299
+        ]
+      },
+      "properties": {
+        "feet": 13474,
+        "meters": 4107,
+        "latitude": 36.527299,
+        "longitude": -118.291337,
+        "name": "Mount Pickering",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.738579,
+          37.079797
+        ]
+      },
+      "properties": {
+        "feet": 12585,
+        "meters": 3836,
+        "latitude": 37.079797,
+        "longitude": -118.738579,
+        "name": "Mount Reinstein",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2239,6 +6347,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.398782,
+          36.78512
+        ]
+      },
+      "properties": {
+        "feet": 12894,
+        "meters": 3930,
+        "latitude": 36.78512,
+        "longitude": -118.398782,
+        "name": "Mount Rixford",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.918,
           39.3438
         ]
@@ -2258,6 +6392,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473214,
+          36.978606
+        ]
+      },
+      "properties": {
+        "feet": 12927,
+        "meters": 3940,
+        "latitude": 36.978606,
+        "longitude": -118.473214,
+        "name": "Mount Ruskin",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -2381,6 +6541,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.858194,
+          37.277917
+        ]
+      },
+      "properties": {
+        "feet": 12287,
+        "meters": 3745,
+        "latitude": 37.277917,
+        "longitude": -118.858194,
+        "name": "Mount Senger",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.195048,
           41.409357
         ]
@@ -2433,6 +6619,58 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.76625,
+          37.427083
+        ]
+      },
+      "properties": {
+        "feet": 12841,
+        "meters": 3914,
+        "latitude": 37.427083,
+        "longitude": -118.76625,
+        "name": "Mount Starr",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554861,
+          36.569839
+        ]
+      },
+      "properties": {
+        "feet": 12165,
+        "meters": 3708,
+        "latitude": 36.569839,
+        "longitude": -118.554861,
+        "name": "Mount Stewart",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2590,6 +6828,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.223496,
+          37.989795
+        ]
+      },
+      "properties": {
+        "feet": 12326,
+        "meters": 3757,
+        "latitude": 37.989795,
+        "longitude": -119.223496,
+        "name": "Mount Warren",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.517233,
+          37.783249
+        ]
+      },
+      "properties": {
+        "feet": 8497,
+        "meters": 2590,
+        "latitude": 37.783249,
+        "longitude": -119.517233,
+        "name": "Mount Watkins",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.292327,
           36.578523
         ]
@@ -2669,6 +6959,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.402741,
+          36.938129
+        ]
+      },
+      "properties": {
+        "feet": 13186,
+        "meters": 4019,
+        "latitude": 36.938129,
+        "longitude": -118.402741,
+        "name": "Mount Wynne",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.327449,
+          36.581189
+        ]
+      },
+      "properties": {
+        "feet": 13182,
+        "meters": 4018,
+        "latitude": 36.581189,
+        "longitude": -118.327449,
+        "name": "Mount Young",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -2770,6 +7112,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.125224,
+          36.400634
+        ]
+      },
+      "properties": {
+        "feet": 11017,
+        "meters": 3358,
+        "latitude": 36.400634,
+        "longitude": -118.125224,
+        "name": "Muah Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.693447,
+          37.217607
+        ]
+      },
+      "properties": {
+        "feet": 12936,
+        "meters": 3943,
+        "latitude": 37.217607,
+        "longitude": -118.693447,
+        "name": "Muriel Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.537814,
+          36.454509
+        ]
+      },
+      "properties": {
+        "feet": 12536,
+        "meters": 3821,
+        "latitude": 36.454509,
+        "longitude": -118.537814,
+        "name": "Needham Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.469361,
           37.070694
         ]
@@ -2792,6 +7212,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.637761,
+          36.276939
+        ]
+      },
+      "properties": {
+        "feet": 10233,
+        "meters": 3119,
+        "latitude": 36.276939,
+        "longitude": -118.637761,
+        "name": "North Maggie Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -2860,6 +7306,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.523233,
+          37.023161
+        ]
+      },
+      "properties": {
+        "feet": 12362,
+        "meters": 3768,
+        "latitude": 37.023161,
+        "longitude": -118.523233,
+        "name": "Observation Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.11823,
           36.26522
         ]
@@ -2909,6 +7381,188 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.996831,
+          35.7384
+        ]
+      },
+      "properties": {
+        "feet": 8451,
+        "meters": 2576,
+        "latitude": 35.7384,
+        "longitude": -117.996831,
+        "name": "Owens Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.184132,
+          37.814155
+        ]
+      },
+      "properties": {
+        "feet": 12867,
+        "meters": 3922,
+        "latitude": 37.814155,
+        "longitude": -119.184132,
+        "name": "Parker Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474121,
+          36.576689
+        ]
+      },
+      "properties": {
+        "feet": 12283,
+        "meters": 3744,
+        "latitude": 36.576689,
+        "longitude": -118.474121,
+        "name": "Picket Guard Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.539417,
+          37.12924
+        ]
+      },
+      "properties": {
+        "feet": 13281,
+        "meters": 4048,
+        "latitude": 37.12924,
+        "longitude": -118.539417,
+        "name": "Picture Puzzle",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.757639,
+          37.273472
+        ]
+      },
+      "properties": {
+        "feet": 12244,
+        "meters": 3732,
+        "latitude": 37.273472,
+        "longitude": -118.757639,
+        "name": "Pilot Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.226309,
+          36.383969
+        ]
+      },
+      "properties": {
+        "feet": 7507,
+        "meters": 2288,
+        "latitude": 36.383969,
+        "longitude": -117.226309,
+        "name": "Pinto Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.548417,
+          38.034079
+        ]
+      },
+      "properties": {
+        "feet": 10541,
+        "meters": 3213,
+        "latitude": 38.034079,
+        "longitude": -119.548417,
+        "name": "Piute Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3006,6 +7660,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.334211,
+          36.67266
+        ]
+      },
+      "properties": {
+        "feet": 13025,
+        "meters": 3970,
+        "latitude": 36.67266,
+        "longitude": -118.334211,
+        "name": "Polychrome Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.612356,
+          41.835481
+        ]
+      },
+      "properties": {
+        "feet": 7313,
+        "meters": 2229,
+        "latitude": 41.835481,
+        "longitude": -123.612356,
+        "name": "Preston Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.34625,
+          40.573194
+        ]
+      },
+      "properties": {
+        "feet": 8323,
+        "meters": 2537,
+        "latitude": 40.573194,
+        "longitude": -121.34625,
+        "name": "Prospect Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.462249,
+          36.906361
+        ]
+      },
+      "properties": {
+        "feet": 12785,
+        "meters": 3897,
+        "latitude": 36.906361,
+        "longitude": -118.462249,
+        "name": "Pyramid Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -120.15781,
           38.84502
         ]
@@ -3062,6 +7820,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.355016,
+          37.932008
+        ]
+      },
+      "properties": {
+        "feet": 10912,
+        "meters": 3326,
+        "latitude": 37.932008,
+        "longitude": -119.355016,
+        "name": "Ragged Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.833361,
+          38.603585
+        ]
+      },
+      "properties": {
+        "feet": 10013,
+        "meters": 3052,
+        "latitude": 38.603585,
+        "longitude": -119.833361,
+        "name": "Raymond Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.855417,
+          37.382639
+        ]
+      },
+      "properties": {
+        "feet": 12812,
+        "meters": 3905,
+        "latitude": 37.382639,
+        "longitude": -118.855417,
+        "name": "Recess Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.857639,
+          37.480139
+        ]
+      },
+      "properties": {
+        "feet": 12822,
+        "meters": 3908,
+        "latitude": 37.480139,
+        "longitude": -118.857639,
+        "name": "Red and White Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.987,
           38.7141
         ]
@@ -3092,6 +7954,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.734861,
+          37.523194
+        ]
+      },
+      "properties": {
+        "feet": 11467,
+        "meters": 3495,
+        "latitude": 37.523194,
+        "longitude": -118.734861,
+        "name": "Red Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.869444,
           37.507417
         ]
@@ -3102,6 +7990,136 @@
         "latitude": 37.507417,
         "longitude": -118.869444,
         "name": "Red Slate Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.692809,
+          38.083671
+        ]
+      },
+      "properties": {
+        "feet": 9849,
+        "meters": 3002,
+        "latitude": 38.083671,
+        "longitude": -119.692809,
+        "name": "Richardson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.386691,
+          38.166171
+        ]
+      },
+      "properties": {
+        "feet": 10794,
+        "meters": 3290,
+        "latitude": 38.166171,
+        "longitude": -119.386691,
+        "name": "Robinson Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.228647,
+          35.901098
+        ]
+      },
+      "properties": {
+        "feet": 8360,
+        "meters": 2548,
+        "latitude": 35.901098,
+        "longitude": -118.228647,
+        "name": "Rockhouse Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.002083,
+          38.66375
+        ]
+      },
+      "properties": {
+        "feet": 10381,
+        "meters": 3164,
+        "latitude": 38.66375,
+        "longitude": -120.002083,
+        "name": "Round Top",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.770972,
+          37.318472
+        ]
+      },
+      "properties": {
+        "feet": 13278,
+        "meters": 4047,
+        "latitude": 37.318472,
+        "longitude": -118.770972,
+        "name": "Royce Peak",
         "countries": [
           "United States"
         ],
@@ -3208,6 +8226,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.106528,
+          37.719306
+        ]
+      },
+      "properties": {
+        "feet": 11568,
+        "meters": 3526,
+        "latitude": 37.719306,
+        "longitude": -119.106528,
+        "name": "San Joaquin Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.931861,
           34.120439
         ]
@@ -3289,6 +8333,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.676427,
+          38.094219
+        ]
+      },
+      "properties": {
+        "feet": 9944,
+        "meters": 3031,
+        "latitude": 38.094219,
+        "longitude": -119.676427,
+        "name": "Schofield Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.529299,
+          41.738074
+        ]
+      },
+      "properties": {
+        "feet": 5292,
+        "meters": 1613,
+        "latitude": 41.738074,
+        "longitude": -121.529299,
+        "name": "Schonchin Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.689967,
+          37.080357
+        ]
+      },
+      "properties": {
+        "feet": 12956,
+        "meters": 3949,
+        "latitude": 37.080357,
+        "longitude": -118.689967,
+        "name": "Scylla",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.834028,
+          37.311806
+        ]
+      },
+      "properties": {
+        "feet": 13002,
+        "meters": 3963,
+        "latitude": 37.311806,
+        "longitude": -118.834028,
+        "name": "Seven Gables",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.390972,
+          36.010139
+        ]
+      },
+      "properties": {
+        "feet": 9911,
+        "meters": 3021,
+        "latitude": 36.010139,
+        "longitude": -118.390972,
+        "name": "Sherman Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.881742,
           34.127082
         ]
@@ -3319,6 +8493,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -120.647561,
+          39.593883
+        ]
+      },
+      "properties": {
+        "feet": 8589,
+        "meters": 2618,
+        "latitude": 39.593883,
+        "longitude": -120.647561,
+        "name": "Sierra Buttes",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.294583,
+          37.760694
+        ]
+      },
+      "properties": {
+        "feet": 12497,
+        "meters": 3809,
+        "latitude": 37.760694,
+        "longitude": -119.294583,
+        "name": "Simmons Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.686917,
+          36.018517
+        ]
+      },
+      "properties": {
+        "feet": 5915,
+        "meters": 1803,
+        "latitude": 36.018517,
+        "longitude": -116.686917,
+        "name": "Smith Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.735139,
+          37.926939
+        ]
+      },
+      "properties": {
+        "feet": 7756,
+        "meters": 2364,
+        "latitude": 37.926939,
+        "longitude": -119.735139,
+        "name": "Smith Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.571514,
+          38.115456
+        ]
+      },
+      "properties": {
+        "feet": 10945,
+        "meters": 3336,
+        "latitude": 38.115456,
+        "longitude": -119.571514,
+        "name": "Snow Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.017361,
           34.333472
         ]
@@ -3329,6 +8633,58 @@
         "latitude": 34.333472,
         "longitude": -119.017361,
         "name": "South Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.891528,
+          36.909306
+        ]
+      },
+      "properties": {
+        "feet": 10052,
+        "meters": 3064,
+        "latitude": 36.909306,
+        "longitude": -118.891528,
+        "name": "Spanish Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.000826,
+          35.771582
+        ]
+      },
+      "properties": {
+        "feet": 7841,
+        "meters": 2390,
+        "latitude": 35.771582,
+        "longitude": -118.000826,
+        "name": "Spanish Needle",
         "countries": [
           "United States"
         ],
@@ -3375,6 +8731,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.667083,
+          38.384028
+        ]
+      },
+      "properties": {
+        "feet": 11234,
+        "meters": 3424,
+        "latitude": 38.384028,
+        "longitude": -119.667083,
+        "name": "Stanislaus Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.363079,
+          38.057559
+        ]
+      },
+      "properties": {
+        "feet": 11696,
+        "meters": 3565,
+        "latitude": 38.057559,
+        "longitude": -119.363079,
+        "name": "Stanton Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.5142,
           37.094167
         ]
@@ -3397,6 +8805,58 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.545521,
+          36.932019
+        ]
+      },
+      "properties": {
+        "feet": 12598,
+        "meters": 3840,
+        "latitude": 36.932019,
+        "longitude": -118.545521,
+        "name": "State Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.120694,
+          34.283739
+        ]
+      },
+      "properties": {
+        "feet": 6168,
+        "meters": 1880,
+        "latitude": 34.283739,
+        "longitude": -118.120694,
+        "name": "Strawberry Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -3449,6 +8909,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.303464,
+          35.856289
+        ]
+      },
+      "properties": {
+        "feet": 8802,
+        "meters": 2683,
+        "latitude": 35.856289,
+        "longitude": -118.303464,
+        "name": "Taylor Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.780801,
+          36.918689
+        ]
+      },
+      "properties": {
+        "feet": 7684,
+        "meters": 2342,
+        "latitude": 36.918689,
+        "longitude": -118.780801,
+        "name": "Tehipite Dome",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3550,6 +9062,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.275109,
+          36.597274
+        ]
+      },
+      "properties": {
+        "feet": 13383,
+        "meters": 4079,
+        "latitude": 36.597274,
+        "longitude": -118.275109,
+        "name": "The Cleaver",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.718348,
+          37.162758
+        ]
+      },
+      "properties": {
+        "feet": 12329,
+        "meters": 3758,
+        "latitude": 37.162758,
+        "longitude": -118.718348,
+        "name": "The Hermit",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.446116,
+          37.071341
+        ]
+      },
+      "properties": {
+        "feet": 13356,
+        "meters": 4071,
+        "latitude": 37.071341,
+        "longitude": -118.446116,
+        "name": "The Thumb",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.048694,
           41.000361
         ]
@@ -3565,6 +9155,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.265503,
+          36.576739
+        ]
+      },
+      "properties": {
+        "feet": 12306,
+        "meters": 3751,
+        "latitude": 36.576739,
+        "longitude": -118.265503,
+        "name": "Thor Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.060972,
+          37.141528
+        ]
+      },
+      "properties": {
+        "feet": 10614,
+        "meters": 3235,
+        "latitude": 37.141528,
+        "longitude": -119.060972,
+        "name": "Three Sisters",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3606,6 +9248,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.475861,
+          36.669239
+        ]
+      },
+      "properties": {
+        "feet": 13524,
+        "meters": 4122,
+        "latitude": 36.669239,
+        "longitude": -118.475861,
+        "name": "Thunder Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.514528,
           37.09425
         ]
@@ -3636,6 +9304,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.456199,
+          36.886674
+        ]
+      },
+      "properties": {
+        "feet": 8953,
+        "meters": 2729,
+        "latitude": 36.886674,
+        "longitude": -117.456199,
+        "name": "Tin Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.285139,
+          39.244861
+        ]
+      },
+      "properties": {
+        "feet": 8950,
+        "meters": 2728,
+        "latitude": 39.244861,
+        "longitude": -120.285139,
+        "name": "Tinker Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.246,
           37.9494
         ]
@@ -3655,6 +9375,136 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.547531,
+          38.144221
+        ]
+      },
+      "properties": {
+        "feet": 11755,
+        "meters": 3583,
+        "latitude": 38.144221,
+        "longitude": -119.547531,
+        "name": "Tower Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.190221,
+          36.427571
+        ]
+      },
+      "properties": {
+        "feet": 11604,
+        "meters": 3537,
+        "latitude": 36.427571,
+        "longitude": -118.190221,
+        "name": "Trail Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.757817,
+          37.329051
+        ]
+      },
+      "properties": {
+        "feet": 12562,
+        "meters": 3829,
+        "latitude": 37.329051,
+        "longitude": -118.757817,
+        "name": "Treasure Benchmark",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.422417,
+          37.83095
+        ]
+      },
+      "properties": {
+        "feet": 10600,
+        "meters": 3231,
+        "latitude": 37.83095,
+        "longitude": -119.422417,
+        "name": "Tresidder Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.530583,
+          36.592939
+        ]
+      },
+      "properties": {
+        "feet": 12595,
+        "meters": 3839,
+        "latitude": 36.592939,
+        "longitude": -118.530583,
+        "name": "Triple Divide Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3696,6 +9546,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.130161,
+          36.499828
+        ]
+      },
+      "properties": {
+        "feet": 6699,
+        "meters": 2042,
+        "latitude": 36.499828,
+        "longitude": -117.130161,
+        "name": "Tucki Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.688297,
+          36.995359
+        ]
+      },
+      "properties": {
+        "feet": 11893,
+        "meters": 3625,
+        "latitude": 36.995359,
+        "longitude": -118.688297,
+        "name": "Tunemah Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.282601,
+          36.604989
+        ]
+      },
+      "properties": {
+        "feet": 13566,
+        "meters": 4135,
+        "latitude": 36.604989,
+        "longitude": -118.282601,
+        "name": "Tunnabora Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.484749,
+          37.875894
+        ]
+      },
+      "properties": {
+        "feet": 10846,
+        "meters": 3306,
+        "latitude": 37.875894,
+        "longitude": -119.484749,
+        "name": "Tuolumne Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523019,
+          37.129799
+        ]
+      },
+      "properties": {
+        "feet": 12966,
+        "meters": 3952,
+        "latitude": 37.129799,
+        "longitude": -118.523019,
+        "name": "Two Eagle Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.361,
           36.7481
         ]
@@ -3726,6 +9706,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.530491,
+          37.149603
+        ]
+      },
+      "properties": {
+        "feet": 13373,
+        "meters": 4076,
+        "latitude": 37.149603,
+        "longitude": -118.530491,
+        "name": "Vagabond Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.581096,
+          36.398219
+        ]
+      },
+      "properties": {
+        "feet": 11929,
+        "meters": 3636,
+        "latitude": 36.398219,
+        "longitude": -118.581096,
+        "name": "Vandever Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.714811,
+          36.297044
+        ]
+      },
+      "properties": {
+        "feet": 4856,
+        "meters": 1480,
+        "latitude": 36.297044,
+        "longitude": -121.714811,
+        "name": "Ventana Double Cone",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.358079,
+          38.065889
+        ]
+      },
+      "properties": {
+        "feet": 11998,
+        "meters": 3657,
+        "latitude": 38.065889,
+        "longitude": -119.358079,
+        "name": "Virginia Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.620019,
           33.164486
         ]
@@ -3742,6 +9826,136 @@
         "countries": [
           "United States",
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.488359,
+          38.005891
+        ]
+      },
+      "properties": {
+        "feet": 10489,
+        "meters": 3197,
+        "latitude": 38.005891,
+        "longitude": -119.488359,
+        "name": "Volunteer Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.529472,
+          38.120331
+        ]
+      },
+      "properties": {
+        "feet": 11109,
+        "meters": 3386,
+        "latitude": 38.120331,
+        "longitude": -119.529472,
+        "name": "Wells Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.419889,
+          36.734028
+        ]
+      },
+      "properties": {
+        "feet": 12533,
+        "meters": 3820,
+        "latitude": 36.734028,
+        "longitude": -118.419889,
+        "name": "West Vidette",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.531349,
+          36.630637
+        ]
+      },
+      "properties": {
+        "feet": 11716,
+        "meters": 3571,
+        "latitude": 36.630637,
+        "longitude": -118.531349,
+        "name": "Whaleback",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.731979,
+          38.100329
+        ]
+      },
+      "properties": {
+        "feet": 8976,
+        "meters": 2736,
+        "latitude": 38.100329,
+        "longitude": -119.731979,
+        "name": "Wheeler Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -3805,6 +10019,136 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.309461,
+          37.947009
+        ]
+      },
+      "properties": {
+        "feet": 12057,
+        "meters": 3675,
+        "latitude": 37.947009,
+        "longitude": -119.309461,
+        "name": "White Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.046528,
+          37.725417
+        ]
+      },
+      "properties": {
+        "feet": 10007,
+        "meters": 3050,
+        "latitude": 37.725417,
+        "longitude": -119.046528,
+        "name": "White Wing Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.078811,
+          36.275641
+        ]
+      },
+      "properties": {
+        "feet": 9068,
+        "meters": 2764,
+        "latitude": 36.275641,
+        "longitude": -117.078811,
+        "name": "Wildrose Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.115139,
+          37.919028
+        ]
+      },
+      "properties": {
+        "feet": 8428,
+        "meters": 2569,
+        "latitude": 37.919028,
+        "longitude": -119.115139,
+        "name": "Williams Butte",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.279669,
+          36.567014
+        ]
+      },
+      "properties": {
+        "feet": 12717,
+        "meters": 3876,
+        "latitude": 36.567014,
+        "longitude": -118.279669,
+        "name": "Wotan's Throne",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "California"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

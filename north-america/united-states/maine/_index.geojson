@@ -212,6 +212,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -69.061061,
+          45.936039
+        ]
+      },
+      "properties": {
+        "feet": 3488,
+        "meters": 1063,
+        "latitude": 45.936039,
+        "longitude": -69.061061,
+        "name": "Doubletop Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.927328,
+          45.924117
+        ]
+      },
+      "properties": {
+        "feet": 4757,
+        "meters": 1450,
+        "latitude": 45.924117,
+        "longitude": -68.927328,
+        "name": "Hamlin Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.28795,
+          45.146883
+        ]
+      },
+      "properties": {
+        "feet": 4144,
+        "meters": 1263,
+        "latitude": 45.146883,
+        "longitude": -70.28795,
+        "name": "Mount Bigelow",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -68.9167,
           45.9
         ]
@@ -231,6 +309,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.733761,
+          45.699839
+        ]
+      },
+      "properties": {
+        "feet": 1788,
+        "meters": 545,
+        "latitude": 45.699839,
+        "longitude": -69.733761,
+        "name": "Mount Kineo",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.953806,
+          44.571028
+        ]
+      },
+      "properties": {
+        "feet": 4170,
+        "meters": 1271,
+        "latitude": 44.571028,
+        "longitude": -70.953806,
+        "name": "Old Speck Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -265,6 +395,84 @@
         ],
         "continent": "North America",
         "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.709161,
+          45.291639
+        ]
+      },
+      "properties": {
+        "feet": 3960,
+        "meters": 1207,
+        "latitude": 45.291639,
+        "longitude": -70.709161,
+        "name": "Snow Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.001694,
+          45.94425
+        ]
+      },
+      "properties": {
+        "feet": 3970,
+        "meters": 1210,
+        "latitude": 45.94425,
+        "longitude": -69.001694,
+        "name": "South Brother",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.313469,
+          45.031551
+        ]
+      },
+      "properties": {
+        "feet": 4236,
+        "meters": 1291,
+        "latitude": 45.031551,
+        "longitude": -70.313469,
+        "name": "Sugarloaf Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Maine"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

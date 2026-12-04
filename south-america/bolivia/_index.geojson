@@ -631,6 +631,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.195117,
+          -16.187339
+        ]
+      },
+      "properties": {
+        "feet": 16929,
+        "meters": 5160,
+        "latitude": -16.187339,
+        "longitude": -68.195117,
+        "name": "Kunturiri (La Paz)",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.8275,
           -16.530556
         ]

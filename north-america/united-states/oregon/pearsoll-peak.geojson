@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.846556,
+      42.298611
+    ]
+  },
+  "properties": {
+    "feet": 5098,
+    "meters": 1554,
+    "latitude": 42.298611,
+    "longitude": -123.846556,
+    "name": "Pearsoll Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.110876,
+      45.447047
+    ]
+  },
+  "properties": {
+    "feet": 10449,
+    "meters": 3185,
+    "latitude": 45.447047,
+    "longitude": 7.110876,
+    "name": "Cime de la Vache",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

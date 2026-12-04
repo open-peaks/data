@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.243346,
+      45.234366
+    ]
+  },
+  "properties": {
+    "feet": 7431,
+    "meters": 2265,
+    "latitude": 45.234366,
+    "longitude": 6.243346,
+    "name": "Pointe du Corbier",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

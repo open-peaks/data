@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.78943,
+      45.15351
+    ]
+  },
+  "properties": {
+    "feet": 10633,
+    "meters": 3241,
+    "latitude": 45.15351,
+    "longitude": 6.78943,
+    "name": "Pierre Minieu",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

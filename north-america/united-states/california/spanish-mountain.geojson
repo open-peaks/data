@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.891528,
+      36.909306
+    ]
+  },
+  "properties": {
+    "feet": 10052,
+    "meters": 3064,
+    "latitude": 36.909306,
+    "longitude": -118.891528,
+    "name": "Spanish Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

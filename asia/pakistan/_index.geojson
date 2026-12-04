@@ -1190,6 +1190,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          76.412147,
+          35.591228
+        ]
+      },
+      "properties": {
+        "feet": 20000,
+        "meters": 6096,
+        "latitude": 35.591228,
+        "longitude": 76.412147,
+        "name": "Laila Peak",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           74.46386,
           35.105983
         ]

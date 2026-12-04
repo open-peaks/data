@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.739861,
+      43.430461
+    ]
+  },
+  "properties": {
+    "feet": 2687,
+    "meters": 819,
+    "latitude": 43.430461,
+    "longitude": 5.739861,
+    "name": "Mont Olympe",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

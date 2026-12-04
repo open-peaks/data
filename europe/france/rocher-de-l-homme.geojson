@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.893646,
+      45.101436
+    ]
+  },
+  "properties": {
+    "feet": 5915,
+    "meters": 1803,
+    "latitude": 45.101436,
+    "longitude": 5.893646,
+    "name": "Rocher de l'Homme",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

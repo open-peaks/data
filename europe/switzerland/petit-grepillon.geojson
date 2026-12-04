@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.054306,
+      45.915472
+    ]
+  },
+  "properties": {
+    "feet": 11017,
+    "meters": 3358,
+    "latitude": 45.915472,
+    "longitude": 7.054306,
+    "name": "Petit Grépillon",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

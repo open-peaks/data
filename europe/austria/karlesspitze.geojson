@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.974601,
+      46.772431
+    ]
+  },
+  "properties": {
+    "feet": 11358,
+    "meters": 3462,
+    "latitude": 46.772431,
+    "longitude": 10.974601,
+    "name": "Karlesspitze",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.162343,
+      45.376542
+    ]
+  },
+  "properties": {
+    "feet": 11168,
+    "meters": 3404,
+    "latitude": 45.376542,
+    "longitude": 7.162343,
+    "name": "Pointe de Groscavallo",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

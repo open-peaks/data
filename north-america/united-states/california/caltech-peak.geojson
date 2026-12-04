@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.390511,
+      36.688681
+    ]
+  },
+  "properties": {
+    "feet": 13832,
+    "meters": 4216,
+    "latitude": 36.688681,
+    "longitude": -118.390511,
+    "name": "Caltech Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "large",
+    "marker-symbol": "triangle"
+  }
+}

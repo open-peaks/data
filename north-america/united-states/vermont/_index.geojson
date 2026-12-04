@@ -32,6 +32,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.028022,
+          43.309381
+        ]
+      },
+      "properties": {
+        "feet": 3766,
+        "meters": 1148,
+        "latitude": 43.309381,
+        "longitude": -73.028022,
+        "name": "Dorset Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Vermont"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.116355,
           43.166049
         ]
@@ -42,6 +68,32 @@
         "latitude": 43.166049,
         "longitude": -73.116355,
         "name": "Equinox Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Vermont"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.071356,
+          42.977717
+        ]
+      },
+      "properties": {
+        "feet": 3743,
+        "meters": 1141,
+        "latitude": 42.977717,
+        "longitude": -73.071356,
+        "name": "Glastenbury Mountain",
         "countries": [
           "United States"
         ],
@@ -77,6 +129,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.846061,
+          43.595239
+        ]
+      },
+      "properties": {
+        "feet": 3839,
+        "meters": 1170,
+        "latitude": 43.595239,
+        "longitude": -72.846061,
+        "name": "Mendon Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Vermont"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.936061,
+          44.120539
+        ]
+      },
+      "properties": {
+        "feet": 3960,
+        "meters": 1207,
+        "latitude": 44.120539,
+        "longitude": -72.936061,
+        "name": "Mount Abraham",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Vermont"
         ],
         "continent": "North America",
         "marker-size": "medium",

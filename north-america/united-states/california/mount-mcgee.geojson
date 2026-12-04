@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.73857,
+      37.139238
+    ]
+  },
+  "properties": {
+    "feet": 12920,
+    "meters": 3938,
+    "latitude": 37.139238,
+    "longitude": -118.73857,
+    "name": "Mount McGee",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

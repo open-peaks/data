@@ -138,6 +138,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          51.502917,
+          36.169306
+        ]
+      },
+      "properties": {
+        "feet": 14288,
+        "meters": 4355,
+        "latitude": 36.169306,
+        "longitude": 51.502917,
+        "name": "Azad Kuh",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           52.115021,
           35.785165
         ]

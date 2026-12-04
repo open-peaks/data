@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.159176,
+      45.371503
+    ]
+  },
+  "properties": {
+    "feet": 11273,
+    "meters": 3436,
+    "latitude": 45.371503,
+    "longitude": 7.159176,
+    "name": "Pointe Mezzenile",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

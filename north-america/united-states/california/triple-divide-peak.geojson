@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.530583,
+      36.592939
+    ]
+  },
+  "properties": {
+    "feet": 12595,
+    "meters": 3839,
+    "latitude": 36.592939,
+    "longitude": -118.530583,
+    "name": "Triple Divide Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

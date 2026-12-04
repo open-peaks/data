@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.101212,
+      46.585437
+    ]
+  },
+  "properties": {
+    "feet": 10000,
+    "meters": 3048,
+    "latitude": 46.585437,
+    "longitude": 10.101212,
+    "name": "Piz Saliente",
+    "countries": [
+      "Italy",
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

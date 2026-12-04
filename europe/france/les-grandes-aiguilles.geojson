@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.785017,
+      45.705406
+    ]
+  },
+  "properties": {
+    "feet": 9531,
+    "meters": 2905,
+    "latitude": 45.705406,
+    "longitude": 6.785017,
+    "name": "Les Grandes Aiguilles",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

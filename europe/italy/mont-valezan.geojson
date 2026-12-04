@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.902191,
+      45.663939
+    ]
+  },
+  "properties": {
+    "feet": 9485,
+    "meters": 2891,
+    "latitude": 45.663939,
+    "longitude": 6.902191,
+    "name": "Mont Valezan",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

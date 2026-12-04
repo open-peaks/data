@@ -298,6 +298,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -109.119306,
+          44.665694
+        ]
+      },
+      "properties": {
+        "feet": 8123,
+        "meters": 2476,
+        "latitude": 44.665694,
+        "longitude": -109.119306,
+        "name": "Heart Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.442657,
           42.268163
         ]
@@ -466,6 +492,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.529417,
+          44.266239
+        ]
+      },
+      "properties": {
+        "feet": 10299,
+        "meters": 3139,
+        "latitude": 44.266239,
+        "longitude": -110.529417,
+        "name": "Mount Sheridan",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Wyoming"
         ],
         "continent": "North America",
         "marker-size": "medium",

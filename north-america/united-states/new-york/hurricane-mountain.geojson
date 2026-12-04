@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.710161,
+      44.235417
+    ]
+  },
+  "properties": {
+    "feet": 3678,
+    "meters": 1121,
+    "latitude": 44.235417,
+    "longitude": -73.710161,
+    "name": "Hurricane Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

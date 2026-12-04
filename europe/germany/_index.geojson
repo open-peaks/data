@@ -29,6 +29,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.482079,
+          50.212637
+        ]
+      },
+      "properties": {
+        "feet": 2618,
+        "meters": 798,
+        "latitude": 50.212637,
+        "longitude": 8.482079,
+        "name": "Altkönig",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.840106,
           47.551806
         ]
@@ -207,6 +230,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.143534,
+          48.39978
+        ]
+      },
+      "properties": {
+        "feet": 2890,
+        "meters": 881,
+        "latitude": 48.39978,
+        "longitude": 9.143534,
+        "name": "Bolberg",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.383196,
           47.469501
         ]
@@ -221,6 +267,75 @@
           "Northern Alps",
           "Bavarian Alps"
         ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.840689,
+          47.855511
+        ]
+      },
+      "properties": {
+        "feet": 3678,
+        "meters": 1121,
+        "latitude": 47.855511,
+        "longitude": 7.840689,
+        "name": "Breitnauer Kopf",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.158192,
+          48.079539
+        ]
+      },
+      "properties": {
+        "feet": 3770,
+        "meters": 1149,
+        "latitude": 48.079539,
+        "longitude": 8.158192,
+        "name": "Brend",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.981867,
+          47.813251
+        ]
+      },
+      "properties": {
+        "feet": 4088,
+        "meters": 1246,
+        "latitude": 47.813251,
+        "longitude": 7.981867,
+        "name": "Brenntkopf",
         "countries": [
           "Germany"
         ],
@@ -275,6 +390,29 @@
           "Central Europe Ranges",
           "Swabian Alb"
         ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.017697,
+          49.631341
+        ]
+      },
+      "properties": {
+        "feet": 2280,
+        "meters": 695,
+        "latitude": 49.631341,
+        "longitude": 7.017697,
+        "name": "Dollberg",
         "countries": [
           "Germany"
         ],
@@ -390,6 +528,29 @@
         "latitude": 49.72944,
         "longitude": 7.08889,
         "name": "Erbeskopf",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.181219,
+          48.256801
+        ]
+      },
+      "properties": {
+        "feet": 2589,
+        "meters": 789,
+        "latitude": 48.256801,
+        "longitude": 8.181219,
+        "name": "Farrenkopf",
         "countries": [
           "Germany"
         ],
@@ -583,6 +744,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.021959,
+          47.848257
+        ]
+      },
+      "properties": {
+        "feet": 4518,
+        "meters": 1377,
+        "latitude": 47.848257,
+        "longitude": 8.021959,
+        "name": "Grafenmatt",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.222361,
           47.397239
         ]
@@ -722,6 +906,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.466639,
+          50.851061
+        ]
+      },
+      "properties": {
+        "feet": 3005,
+        "meters": 916,
+        "latitude": 50.851061,
+        "longitude": 10.466639,
+        "name": "Großer Inselsberg",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.389306,
           48.978472
         ]
@@ -845,6 +1052,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.957971,
+          47.819699
+        ]
+      },
+      "properties": {
+        "feet": 3793,
+        "meters": 1156,
+        "latitude": 47.819699,
+        "longitude": 7.957971,
+        "name": "Hasenhorn",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.280829,
           47.612521
         ]
@@ -855,6 +1085,29 @@
         "latitude": 47.612521,
         "longitude": 11.280829,
         "name": "Heimgarten",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.019583,
+          47.835417
+        ]
+      },
+      "properties": {
+        "feet": 4646,
+        "meters": 1416,
+        "latitude": 47.835417,
+        "longitude": 8.019583,
+        "name": "Herzogenhorn",
         "countries": [
           "Germany"
         ],
@@ -986,6 +1239,29 @@
           "Central Europe Ranges",
           "Black Forest"
         ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.185139,
+          47.900972
+        ]
+      },
+      "properties": {
+        "feet": 3904,
+        "meters": 1190,
+        "latitude": 47.900972,
+        "longitude": 8.185139,
+        "name": "Hochfirst",
         "countries": [
           "Germany"
         ],
@@ -1276,6 +1552,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.106607,
+          48.114007
+        ]
+      },
+      "properties": {
+        "feet": 3757,
+        "meters": 1145,
+        "latitude": 48.114007,
+        "longitude": 8.106607,
+        "name": "Ibichkopf",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.357139,
           47.484359
         ]
@@ -1528,6 +1827,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.040694,
+          49.470972
+        ]
+      },
+      "properties": {
+        "feet": 2054,
+        "meters": 626,
+        "latitude": 49.470972,
+        "longitude": 9.040694,
+        "name": "Katzenbuckel",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.045691,
+          47.609779
+        ]
+      },
+      "properties": {
+        "feet": 6171,
+        "meters": 1881,
+        "latitude": 47.609779,
+        "longitude": 13.045691,
+        "name": "Kehlstein",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.51403,
           47.566085
         ]
@@ -1565,6 +1910,29 @@
           "Northern Alps",
           "Bavarian Alps"
         ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.778073,
+          47.790591
+        ]
+      },
+      "properties": {
+        "feet": 4035,
+        "meters": 1230,
+        "latitude": 47.790591,
+        "longitude": 7.778073,
+        "name": "Köhlgarten",
         "countries": [
           "Germany"
         ],
@@ -1850,6 +2218,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.280699,
+          48.764539
+        ]
+      },
+      "properties": {
+        "feet": 2195,
+        "meters": 669,
+        "latitude": 48.764539,
+        "longitude": 8.280699,
+        "name": "Merkur",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.898194,
+          50.545139
+        ]
+      },
+      "properties": {
+        "feet": 2740,
+        "meters": 835,
+        "latitude": 50.545139,
+        "longitude": 9.898194,
+        "name": "Milseburg",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.91667,
           50.5
         ]
@@ -1860,6 +2274,29 @@
         "latitude": 50.5,
         "longitude": -9.91667,
         "name": "Milseburg",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.300306,
+          48.240861
+        ]
+      },
+      "properties": {
+        "feet": 2884,
+        "meters": 879,
+        "latitude": 48.240861,
+        "longitude": 8.300306,
+        "name": "Mooswaldkopf",
         "countries": [
           "Germany"
         ],
@@ -1909,6 +2346,29 @@
         "latitude": 49.719306,
         "longitude": 8.770139,
         "name": "Neunkircher Höhe",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.116841,
+          48.113376
+        ]
+      },
+      "properties": {
+        "feet": 3865,
+        "meters": 1178,
+        "latitude": 48.113376,
+        "longitude": 8.116841,
+        "name": "Obereck",
         "countries": [
           "Germany"
         ],
@@ -2196,6 +2656,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.215694,
+          48.535972
+        ]
+      },
+      "properties": {
+        "feet": 3465,
+        "meters": 1056,
+        "latitude": 48.535972,
+        "longitude": 8.215694,
+        "name": "Schliffkopf",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.853557,
           50.052326
         ]
@@ -2236,6 +2719,52 @@
         "countries": [
           "Germany",
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.09336,
+          47.819513
+        ]
+      },
+      "properties": {
+        "feet": 4262,
+        "meters": 1299,
+        "latitude": 47.819513,
+        "longitude": 8.09336,
+        "name": "Schnepfhalde",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.095591,
+          48.109371
+        ]
+      },
+      "properties": {
+        "feet": 3533,
+        "meters": 1077,
+        "latitude": 48.109371,
+        "longitude": 8.095591,
+        "name": "Schultiskopf",
+        "countries": [
+          "Germany"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -2328,6 +2857,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.99625,
+          47.837917
+        ]
+      },
+      "properties": {
+        "feet": 4459,
+        "meters": 1359,
+        "latitude": 47.837917,
+        "longitude": 7.99625,
+        "name": "Silberberg",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.3575,
           47.481944
         ]
@@ -2393,6 +2945,29 @@
           "Northern Alps",
           "Austrian Alps"
         ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.040767,
+          47.83055
+        ]
+      },
+      "properties": {
+        "feet": 4432,
+        "meters": 1351,
+        "latitude": 47.83055,
+        "longitude": 8.040767,
+        "name": "Spießhorn",
         "countries": [
           "Germany"
         ],
@@ -2557,6 +3132,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.990421,
+          47.892361
+        ]
+      },
+      "properties": {
+        "feet": 4337,
+        "meters": 1322,
+        "latitude": 47.892361,
+        "longitude": 7.990421,
+        "name": "Toter Mann",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.923098,
           47.630867
         ]
@@ -2597,6 +3195,29 @@
         "regions": [
           "Northern Alps"
         ],
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.888021,
+          47.868017
+        ]
+      },
+      "properties": {
+        "feet": 4206,
+        "meters": 1282,
+        "latitude": 47.868017,
+        "longitude": 7.888021,
+        "name": "Trubelsmattkopf",
         "countries": [
           "Germany"
         ],
@@ -2654,6 +3275,52 @@
         "countries": [
           "Germany",
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.212509,
+          48.557999
+        ]
+      },
+      "properties": {
+        "feet": 3465,
+        "meters": 1056,
+        "latitude": 48.557999,
+        "longitude": 8.212509,
+        "name": "Vogelskopf",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.804941,
+          48.162402
+        ]
+      },
+      "properties": {
+        "feet": 3304,
+        "meters": 1007,
+        "latitude": 48.162402,
+        "longitude": 8.804941,
+        "name": "Wandbühl",
+        "countries": [
+          "Germany"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -2804,6 +3471,29 @@
         "latitude": 47.549712,
         "longitude": 10.386426,
         "name": "Wertacher Hörnle",
+        "countries": [
+          "Germany"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.454628,
+          50.450139
+        ]
+      },
+      "properties": {
+        "feet": 2602,
+        "meters": 793,
+        "latitude": 50.450139,
+        "longitude": 11.454628,
+        "name": "Wetzstein",
         "countries": [
           "Germany"
         ],

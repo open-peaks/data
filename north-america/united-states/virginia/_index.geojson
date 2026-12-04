@@ -96,6 +96,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -82.629461,
+          36.892739
+        ]
+      },
+      "properties": {
+        "feet": 4222,
+        "meters": 1287,
+        "latitude": 36.892739,
+        "longitude": -82.629461,
+        "name": "High Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Virginia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.27408,
+          38.762156
+        ]
+      },
+      "properties": {
+        "feet": 3471,
+        "meters": 1058,
+        "latitude": 38.762156,
+        "longitude": -78.27408,
+        "name": "Hogback Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Virginia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.487883,
           38.74205
         ]

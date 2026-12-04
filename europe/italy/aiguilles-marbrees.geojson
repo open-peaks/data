@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.941201,
+      45.850983
+    ]
+  },
+  "properties": {
+    "feet": 11598,
+    "meters": 3535,
+    "latitude": 45.850983,
+    "longitude": 6.941201,
+    "name": "Aiguilles Marbrées",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

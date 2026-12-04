@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.191135,
+      45.216119
+    ]
+  },
+  "properties": {
+    "feet": 7946,
+    "meters": 2422,
+    "latitude": 45.216119,
+    "longitude": 6.191135,
+    "name": "Le Man",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

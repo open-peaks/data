@@ -36,6 +36,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -78.666217,
+          38.940461
+        ]
+      },
+      "properties": {
+        "feet": 2963,
+        "meters": 903,
+        "latitude": 38.940461,
+        "longitude": -78.666217,
+        "name": "Big Schloss",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "West Virginia"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -80.9801,
           37.2927
         ]

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.016057,
+      45.410267
+    ]
+  },
+  "properties": {
+    "feet": 10112,
+    "meters": 3082,
+    "latitude": 45.410267,
+    "longitude": 7.016057,
+    "name": "L'Ouillette",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

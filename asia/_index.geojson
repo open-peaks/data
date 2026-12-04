@@ -52,6 +52,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          72.16177,
+          36.659472
+        ]
+      },
+      "properties": {
+        "feet": 23091,
+        "meters": 7038,
+        "latitude": 36.659472,
+        "longitude": 72.16177,
+        "name": "Kohe Urgunt",
+        "countries": [
+          "Afghanistan",
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           70.983194,
           36.17875
         ]
@@ -283,6 +307,29 @@
         "countries": [
           "Afghanistan",
           "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.625417,
+          34.642639
+        ]
+      },
+      "properties": {
+        "feet": 16562,
+        "meters": 5048,
+        "latitude": 34.642639,
+        "longitude": 67.625417,
+        "name": "Shāh Fōlādī",
+        "countries": [
+          "Afghanistan"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -2111,6 +2158,30 @@
         "name": "Mount Xuebaoding",
         "countries": [
           "China"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.269299,
+          42.281761
+        ]
+      },
+      "properties": {
+        "feet": 20164,
+        "meters": 6146,
+        "latitude": 42.281761,
+        "longitude": 80.269299,
+        "name": "Mramornaja Stena",
+        "countries": [
+          "China",
+          "Kazakhstan"
         ],
         "continent": "Asia",
         "marker-size": "large",
@@ -5909,6 +5980,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          125.405694,
+          2.77625
+        ]
+      },
+      "properties": {
+        "feet": 5994,
+        "meters": 1827,
+        "latitude": 2.77625,
+        "longitude": 125.405694,
+        "name": "Karangetang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           100.473472,
           -0.380417
         ]
@@ -5965,6 +6059,29 @@
         "latitude": 3.68253,
         "longitude": 125.44762,
         "name": "Mount Awu",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.955417,
+          -7.941806
+        ]
+      },
+      "properties": {
+        "feet": 7641,
+        "meters": 2329,
+        "latitude": -7.941806,
+        "longitude": 112.955417,
+        "name": "Mount Bromo",
         "countries": [
           "Indonesia"
         ],
@@ -6446,6 +6563,29 @@
         ],
         "continent": "Asia",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.502917,
+          36.169306
+        ]
+      },
+      "properties": {
+        "feet": 14288,
+        "meters": 4355,
+        "latitude": 36.169306,
+        "longitude": 51.502917,
+        "name": "Azad Kuh",
+        "countries": [
+          "Iran"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
         "marker-symbol": "triangle"
       }
     },
@@ -8128,6 +8268,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.490139,
+          36.764861
+        ]
+      },
+      "properties": {
+        "feet": 8150,
+        "meters": 2484,
+        "latitude": 36.764861,
+        "longitude": 139.490139,
+        "name": "Mount Nantai",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.375972,
           36.79875
         ]
@@ -8629,6 +8792,29 @@
           "Japanese Archipelago",
           "Honshu"
         ],
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.612361,
+          35.909306
+        ]
+      },
+      "properties": {
+        "feet": 7933,
+        "meters": 2418,
+        "latitude": 35.909306,
+        "longitude": 138.612361,
+        "name": "Ogawayama",
         "countries": [
           "Japan"
         ],
@@ -15201,6 +15387,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          76.412147,
+          35.591228
+        ]
+      },
+      "properties": {
+        "feet": 20000,
+        "meters": 6096,
+        "latitude": 35.591228,
+        "longitude": 76.412147,
+        "name": "Laila Peak",
+        "countries": [
+          "Pakistan"
+        ],
+        "continent": "Asia",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           74.46386,
           35.105983
         ]
@@ -18472,6 +18681,29 @@
         ],
         "continent": "Asia",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158.711528,
+          53.320694
+        ]
+      },
+      "properties": {
+        "feet": 11339,
+        "meters": 3456,
+        "latitude": 53.320694,
+        "longitude": 158.711528,
+        "name": "Koryaksky",
+        "countries": [
+          "Russia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

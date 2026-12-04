@@ -136,6 +136,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.610417,
+          47.082083
+        ]
+      },
+      "properties": {
+        "feet": 7740,
+        "meters": 2359,
+        "latitude": 47.082083,
+        "longitude": 9.610417,
+        "name": "Augstenberg",
+        "countries": [
+          "Austria",
+          "Liechtenstein"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.203126,
           46.862557
         ]
@@ -458,6 +482,30 @@
         "name": "Drei Türme",
         "countries": [
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.13125,
+          46.963778
+        ]
+      },
+      "properties": {
+        "feet": 9944,
+        "meters": 3031,
+        "latitude": 46.963778,
+        "longitude": 12.13125,
+        "name": "Dreieckspitze",
+        "countries": [
+          "Austria",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -2539,6 +2587,77 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.764419,
+          46.822787
+        ]
+      },
+      "properties": {
+        "feet": 11434,
+        "meters": 3485,
+        "latitude": 46.822787,
+        "longitude": 10.764419,
+        "name": "Hintere Hintereisspitze",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.693191,
+          46.857643
+        ]
+      },
+      "properties": {
+        "feet": 10367,
+        "meters": 3160,
+        "latitude": 46.857643,
+        "longitude": 10.693191,
+        "name": "Hintere Karlesspitze",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.849861,
+          46.88625
+        ]
+      },
+      "properties": {
+        "feet": 11903,
+        "meters": 3628,
+        "latitude": 46.88625,
+        "longitude": 10.849861,
+        "name": "Hinterer Brochkogel",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.821978,
           47.522207
         ]
@@ -3203,6 +3322,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.972084,
+          47.165417
+        ]
+      },
+      "properties": {
+        "feet": 9852,
+        "meters": 3003,
+        "latitude": 47.165417,
+        "longitude": 10.972084,
+        "name": "Hohe Wasserfalle",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.022897,
           46.764297
         ]
@@ -3577,6 +3719,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.783194,
+          46.795694
+        ]
+      },
+      "properties": {
+        "feet": 10728,
+        "meters": 3270,
+        "latitude": 46.795694,
+        "longitude": 10.783194,
+        "name": "Im Hinteren Eis",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.962777,
           46.913013
         ]
@@ -3735,6 +3901,30 @@
         "name": "Karhorn",
         "countries": [
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.974601,
+          46.772431
+        ]
+      },
+      "properties": {
+        "feet": 11358,
+        "meters": 3462,
+        "latitude": 46.772431,
+        "longitude": 10.974601,
+        "name": "Karlesspitze",
+        "countries": [
+          "Austria",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -4036,6 +4226,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.410346,
+          46.446509
+        ]
+      },
+      "properties": {
+        "feet": 7008,
+        "meters": 2136,
+        "latitude": 46.446509,
+        "longitude": 14.410346,
+        "name": "Koschutnikturm / Košutnikov turn",
+        "countries": [
+          "Austria",
+          "Slovenia"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.25,
           47.25
         ]
@@ -4232,6 +4446,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.745972,
+          46.804861
+        ]
+      },
+      "properties": {
+        "feet": 11575,
+        "meters": 3528,
+        "latitude": 46.804861,
+        "longitude": 10.745972,
+        "name": "Langtauferer Spitze",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.354591,
           46.976203
         ]
@@ -4320,6 +4558,30 @@
         ],
         "countries": [
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.167083,
+          46.939306
+        ]
+      },
+      "properties": {
+        "feet": 10617,
+        "meters": 3236,
+        "latitude": 46.939306,
+        "longitude": 12.167083,
+        "name": "Lenkstein",
+        "countries": [
+          "Austria",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -4795,6 +5057,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.624306,
+          46.864583
+        ]
+      },
+      "properties": {
+        "feet": 9980,
+        "meters": 3042,
+        "latitude": 46.864583,
+        "longitude": 10.624306,
+        "name": "Nauderer Hennesiglspitze",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.474748,
           47.034508
         ]
@@ -4933,6 +5219,30 @@
         "name": "Östliche Eisentalerspitze",
         "countries": [
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.660887,
+          46.872028
+        ]
+      },
+      "properties": {
+        "feet": 10223,
+        "meters": 3116,
+        "latitude": 46.872028,
+        "longitude": 10.660887,
+        "name": "Östlicher Hennesiglkopf",
+        "countries": [
+          "Austria",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -5101,6 +5411,31 @@
         "name": "Patteriol",
         "countries": [
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.71395,
+          46.522847
+        ]
+      },
+      "properties": {
+        "feet": 4948,
+        "meters": 1508,
+        "latitude": 46.522847,
+        "longitude": 13.71395,
+        "name": "Peč",
+        "countries": [
+          "Austria",
+          "Slovenia",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -5690,6 +6025,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.498751,
+          46.685534
+        ]
+      },
+      "properties": {
+        "feet": 8540,
+        "meters": 2603,
+        "latitude": 46.685534,
+        "longitude": 12.498751,
+        "name": "Rosskopf",
+        "countries": [
+          "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.614481,
           47.501383
         ]
@@ -5748,6 +6106,30 @@
         "name": "Rotenkogel",
         "countries": [
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.943983,
+          46.775394
+        ]
+      },
+      "properties": {
+        "feet": 11132,
+        "meters": 3393,
+        "latitude": 46.775394,
+        "longitude": 10.943983,
+        "name": "Rötenspitze",
+        "countries": [
+          "Austria",
+          "Italy"
         ],
         "continent": "Europe",
         "marker-size": "medium",
@@ -7162,6 +7544,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.209253,
+          47.032479
+        ]
+      },
+      "properties": {
+        "feet": 10791,
+        "meters": 3289,
+        "latitude": 47.032479,
+        "longitude": 12.209253,
+        "name": "Untere Rötspitze",
+        "countries": [
+          "Austria",
+          "Italy"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.126061,
           47.164661
         ]
@@ -7595,6 +8001,30 @@
         "name": "Weiße Spitze",
         "countries": [
           "Austria"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.150972,
+          46.443194
+        ]
+      },
+      "properties": {
+        "feet": 6903,
+        "meters": 2104,
+        "latitude": 46.443194,
+        "longitude": 14.150972,
+        "name": "Weinasch",
+        "countries": [
+          "Austria",
+          "Slovenia"
         ],
         "continent": "Europe",
         "marker-size": "medium",

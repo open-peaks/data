@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      13.812361,
+      46.238472
+    ]
+  },
+  "properties": {
+    "feet": 6306,
+    "meters": 1922,
+    "latitude": 46.238472,
+    "longitude": 13.812361,
+    "name": "Vogel",
+    "countries": [
+      "Slovenia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

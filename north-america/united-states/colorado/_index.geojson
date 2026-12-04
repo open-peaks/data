@@ -1102,6 +1102,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -108.729682,
+          39.11262
+        ]
+      },
+      "properties": {
+        "feet": 5387,
+        "meters": 1642,
+        "latitude": 39.11262,
+        "longitude": -108.729682,
+        "name": "Independence Monument",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.69,
           39.8522
         ]
@@ -3055,6 +3081,32 @@
         ],
         "continent": "North America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.418559,
+          37.315412
+        ]
+      },
+      "properties": {
+        "feet": 8428,
+        "meters": 2569,
+        "latitude": 37.315412,
+        "longitude": -108.418559,
+        "name": "Point Lookout",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Colorado"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },

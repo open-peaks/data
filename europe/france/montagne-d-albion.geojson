@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.544545,
+      44.165907
+    ]
+  },
+  "properties": {
+    "feet": 4636,
+    "meters": 1413,
+    "latitude": 44.165907,
+    "longitude": 5.544545,
+    "name": "Montagne d'Albion",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

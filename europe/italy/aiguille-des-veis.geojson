@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.830793,
+      45.702021
+    ]
+  },
+  "properties": {
+    "feet": 9921,
+    "meters": 3024,
+    "latitude": 45.702021,
+    "longitude": 6.830793,
+    "name": "Aiguille des Veis",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -133,6 +133,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.552083,
+          14.757361
+        ]
+      },
+      "properties": {
+        "feet": 12375,
+        "meters": 3772,
+        "latitude": 14.757361,
+        "longitude": -91.552083,
+        "name": "Santa María",
+        "countries": [
+          "Guatemala"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -91.479028,
           14.711528
         ]

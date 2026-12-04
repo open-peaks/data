@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.836816,
+      45.934007
+    ]
+  },
+  "properties": {
+    "feet": 8284,
+    "meters": 2525,
+    "latitude": 45.934007,
+    "longitude": 6.836816,
+    "name": "Le Brévent",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

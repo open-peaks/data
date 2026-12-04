@@ -96,6 +96,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.375744,
+          34.529086
+        ]
+      },
+      "properties": {
+        "feet": 1736,
+        "meters": 529,
+        "latitude": 34.529086,
+        "longitude": -83.375744,
+        "name": "Currahee Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Georgia"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -84.3077,
           34.5066
         ]

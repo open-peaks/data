@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.485694,
+      47.791339
+    ]
+  },
+  "properties": {
+    "feet": 6214,
+    "meters": 1894,
+    "latitude": 47.791339,
+    "longitude": -123.485694,
+    "name": "Mount Dana",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

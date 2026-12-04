@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.332524,
+      45.01625
+    ]
+  },
+  "properties": {
+    "feet": 11004,
+    "meters": 3354,
+    "latitude": 45.01625,
+    "longitude": 6.332524,
+    "name": "Bec de l'Homme",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

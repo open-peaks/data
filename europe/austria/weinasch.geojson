@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      14.150972,
+      46.443194
+    ]
+  },
+  "properties": {
+    "feet": 6903,
+    "meters": 2104,
+    "latitude": 46.443194,
+    "longitude": 14.150972,
+    "name": "Weinasch",
+    "countries": [
+      "Austria",
+      "Slovenia"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

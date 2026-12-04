@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -70.709161,
+      45.291639
+    ]
+  },
+  "properties": {
+    "feet": 3960,
+    "meters": 1207,
+    "latitude": 45.291639,
+    "longitude": -70.709161,
+    "name": "Snow Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Maine"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.466639,
+      50.851061
+    ]
+  },
+  "properties": {
+    "feet": 3005,
+    "meters": 916,
+    "latitude": 50.851061,
+    "longitude": 10.466639,
+    "name": "Großer Inselsberg",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

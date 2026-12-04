@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.842917,
+      37.545972
+    ]
+  },
+  "properties": {
+    "feet": 11549,
+    "meters": 3520,
+    "latitude": 37.545972,
+    "longitude": -118.842917,
+    "name": "Mount Aggie",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

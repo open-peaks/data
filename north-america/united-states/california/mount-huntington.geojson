@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.777361,
+      37.469861
+    ]
+  },
+  "properties": {
+    "feet": 12356,
+    "meters": 3766,
+    "latitude": 37.469861,
+    "longitude": -118.777361,
+    "name": "Mount Huntington",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

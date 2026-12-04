@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.113748,
+      45.441539
+    ]
+  },
+  "properties": {
+    "feet": 10748,
+    "meters": 3276,
+    "latitude": 45.441539,
+    "longitude": 7.113748,
+    "name": "Cima d'Oin",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

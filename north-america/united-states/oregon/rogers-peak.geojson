@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.547758,
+      45.664972
+    ]
+  },
+  "properties": {
+    "feet": 3707,
+    "meters": 1130,
+    "latitude": 45.664972,
+    "longitude": -123.547758,
+    "name": "Rogers Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

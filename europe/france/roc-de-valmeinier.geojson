@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.561597,
+      45.105685
+    ]
+  },
+  "properties": {
+    "feet": 9925,
+    "meters": 3025,
+    "latitude": 45.105685,
+    "longitude": 6.561597,
+    "name": "Roc de Valmeinier",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

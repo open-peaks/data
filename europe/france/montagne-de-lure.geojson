@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.802888,
+      44.122705
+    ]
+  },
+  "properties": {
+    "feet": 5988,
+    "meters": 1825,
+    "latitude": 44.122705,
+    "longitude": 5.802888,
+    "name": "Montagne de Lure",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

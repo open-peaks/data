@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.571514,
+      38.115456
+    ]
+  },
+  "properties": {
+    "feet": 10945,
+    "meters": 3336,
+    "latitude": 38.115456,
+    "longitude": -119.571514,
+    "name": "Snow Peak",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

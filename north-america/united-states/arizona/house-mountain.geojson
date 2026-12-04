@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.854028,
+      34.77125
+    ]
+  },
+  "properties": {
+    "feet": 5131,
+    "meters": 1564,
+    "latitude": 34.77125,
+    "longitude": -111.854028,
+    "name": "House Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

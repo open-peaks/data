@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.895417,
+      37.292361
+    ]
+  },
+  "properties": {
+    "feet": 12349,
+    "meters": 3764,
+    "latitude": 37.292361,
+    "longitude": -118.895417,
+    "name": "Mount Hooper",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.605426,
+      45.301195
+    ]
+  },
+  "properties": {
+    "feet": 10098,
+    "meters": 3078,
+    "latitude": 45.301195,
+    "longitude": 6.605426,
+    "name": "Pointe du Borgne",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

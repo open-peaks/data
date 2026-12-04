@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.595017,
+      47.762196
+    ]
+  },
+  "properties": {
+    "feet": 6447,
+    "meters": 1965,
+    "latitude": 47.762196,
+    "longitude": -123.595017,
+    "name": "Mount Queets",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

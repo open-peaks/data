@@ -130,6 +130,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -75.389028,
+          4.715694
+        ]
+      },
+      "properties": {
+        "feet": 15617,
+        "meters": 4760,
+        "latitude": 4.715694,
+        "longitude": -75.389028,
+        "name": "Nevado del Quindío",
+        "countries": [
+          "Colombia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.3225,
           4.895278
         ]

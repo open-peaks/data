@@ -4439,6 +4439,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.782664,
+          39.773783
+        ]
+      },
+      "properties": {
+        "feet": 3642,
+        "meters": 1110,
+        "latitude": 39.773783,
+        "longitude": 2.782664,
+        "name": "Puig de sa Rateta",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.185972,
           39.455422
         ]
@@ -5099,6 +5122,29 @@
         "latitude": 42.115139,
         "longitude": 0.873058,
         "name": "Serrat del Pui",
+        "countries": [
+          "Spain"
+        ],
+        "continent": "Europe",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.26625,
+          38.649583
+        ]
+      },
+      "properties": {
+        "feet": 5112,
+        "meters": 1558,
+        "latitude": 38.649583,
+        "longitude": -0.26625,
+        "name": "Sierra de Aitana",
         "countries": [
           "Spain"
         ],

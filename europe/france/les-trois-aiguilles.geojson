@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.443965,
+      45.831314
+    ]
+  },
+  "properties": {
+    "feet": 7470,
+    "meters": 2277,
+    "latitude": 45.831314,
+    "longitude": 6.443965,
+    "name": "Les Trois Aiguilles",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.744306,
+      45.240972
+    ]
+  },
+  "properties": {
+    "feet": 3445,
+    "meters": 1050,
+    "latitude": 45.240972,
+    "longitude": 5.744306,
+    "name": "Mont Rachais",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

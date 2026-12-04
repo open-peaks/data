@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.656028,
+      43.575272
+    ]
+  },
+  "properties": {
+    "feet": 5994,
+    "meters": 1827,
+    "latitude": 43.575272,
+    "longitude": -122.656028,
+    "name": "Bohemia Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

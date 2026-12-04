@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.979778,
+      47.325472
+    ]
+  },
+  "properties": {
+    "feet": 4236,
+    "meters": 1291,
+    "latitude": 47.325472,
+    "longitude": 8.979778,
+    "name": "Schnebelhorn",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.035556,
+      45.93875
+    ]
+  },
+  "properties": {
+    "feet": 12073,
+    "meters": 3680,
+    "latitude": 45.93875,
+    "longitude": 7.035556,
+    "name": "Pointe Kurz",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

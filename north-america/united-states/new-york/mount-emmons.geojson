@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -74.214139,
+      44.143839
+    ]
+  },
+  "properties": {
+    "feet": 4039,
+    "meters": 1231,
+    "latitude": 44.143839,
+    "longitude": -74.214139,
+    "name": "Mount Emmons",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

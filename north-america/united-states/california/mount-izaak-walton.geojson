@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.889861,
+      37.470139
+    ]
+  },
+  "properties": {
+    "feet": 12051,
+    "meters": 3673,
+    "latitude": 37.470139,
+    "longitude": -118.889861,
+    "name": "Mount Izaak Walton",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

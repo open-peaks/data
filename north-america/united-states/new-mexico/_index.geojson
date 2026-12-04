@@ -36,6 +36,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -108.398514,
+          31.635239
+        ]
+      },
+      "properties": {
+        "feet": 8360,
+        "meters": 2548,
+        "latitude": 31.635239,
+        "longitude": -108.398514,
+        "name": "Big Hatchet Peak",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Mexico"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -105.082139,
           36.44955
         ]

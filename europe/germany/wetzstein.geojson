@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      11.454628,
+      50.450139
+    ]
+  },
+  "properties": {
+    "feet": 2602,
+    "meters": 793,
+    "latitude": 50.450139,
+    "longitude": 11.454628,
+    "name": "Wetzstein",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

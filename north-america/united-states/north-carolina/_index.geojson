@@ -92,6 +92,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.2763,
+          35.232489
+        ]
+      },
+      "properties": {
+        "feet": 1624,
+        "meters": 495,
+        "latitude": 35.232489,
+        "longitude": -81.2763,
+        "name": "Crowder's Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.811389,
           36.111111
         ]
@@ -111,6 +137,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.99375,
+          35.322083
+        ]
+      },
+      "properties": {
+        "feet": 5558,
+        "meters": 1694,
+        "latitude": 35.322083,
+        "longitude": -83.99375,
+        "name": "Huckleberry Knob",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -228,6 +280,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.483739,
+          35.050417
+        ]
+      },
+      "properties": {
+        "feet": 5200,
+        "meters": 1585,
+        "latitude": 35.050417,
+        "longitude": -83.483739,
+        "name": "Mount Albert",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -495,6 +573,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.537917,
+          35.035694
+        ]
+      },
+      "properties": {
+        "feet": 5499,
+        "meters": 1676,
+        "latitude": 35.035694,
+        "longitude": -83.537917,
+        "name": "Standing Indian Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "North Carolina"
         ],
         "continent": "North America",
         "marker-size": "medium",

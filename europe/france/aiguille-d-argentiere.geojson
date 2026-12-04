@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.360417,
+      45.10625
+    ]
+  },
+  "properties": {
+    "feet": 10620,
+    "meters": 3237,
+    "latitude": 45.10625,
+    "longitude": 6.360417,
+    "name": "Aiguille d'Argentière",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

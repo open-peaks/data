@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.330318,
+      45.695352
+    ]
+  },
+  "properties": {
+    "feet": 6040,
+    "meters": 1841,
+    "latitude": 45.695352,
+    "longitude": 6.330318,
+    "name": "La Belle Étoile",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

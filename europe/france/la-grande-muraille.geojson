@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.382742,
+      45.510164
+    ]
+  },
+  "properties": {
+    "feet": 8077,
+    "meters": 2462,
+    "latitude": 45.510164,
+    "longitude": 6.382742,
+    "name": "La Grande Muraille",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

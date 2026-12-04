@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.466082,
+      37.123687
+    ]
+  },
+  "properties": {
+    "feet": 11614,
+    "meters": 3540,
+    "latitude": 37.123687,
+    "longitude": -118.466082,
+    "name": "Mount Alice",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

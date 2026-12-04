@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.625306,
+      48.454494
+    ]
+  },
+  "properties": {
+    "feet": 1273,
+    "meters": 388,
+    "latitude": 48.454494,
+    "longitude": -122.625306,
+    "name": "Mount Erie",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

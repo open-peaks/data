@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      12.451528,
+      43.932361
+    ]
+  },
+  "properties": {
+    "feet": 2480,
+    "meters": 756,
+    "latitude": 43.932361,
+    "longitude": 12.451528,
+    "name": "Monte Titano",
+    "countries": [
+      "San Marino"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

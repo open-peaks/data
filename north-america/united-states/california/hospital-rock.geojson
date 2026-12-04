@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -121.470964,
+      41.83363
+    ]
+  },
+  "properties": {
+    "feet": 4081,
+    "meters": 1244,
+    "latitude": 41.83363,
+    "longitude": -121.470964,
+    "name": "Hospital Rock",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

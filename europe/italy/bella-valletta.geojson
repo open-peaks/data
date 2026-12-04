@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.906691,
+      45.670607
+    ]
+  },
+  "properties": {
+    "feet": 9222,
+    "meters": 2811,
+    "latitude": 45.670607,
+    "longitude": 6.906691,
+    "name": "Bella Valletta",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

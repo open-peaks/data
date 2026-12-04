@@ -2211,6 +2211,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.195117,
+          -16.187339
+        ]
+      },
+      "properties": {
+        "feet": 16929,
+        "meters": 5160,
+        "latitude": -16.187339,
+        "longitude": -68.195117,
+        "name": "Kunturiri (La Paz)",
+        "countries": [
+          "Bolivia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -67.8275,
           -16.530556
         ]
@@ -2946,6 +2969,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -68.665972,
+          -26.99125
+        ]
+      },
+      "properties": {
+        "feet": 20075,
+        "meters": 6119,
+        "latitude": -26.99125,
+        "longitude": -68.665972,
+        "name": "Barrancas Blancas",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.618472,
           -41.332361
         ]
@@ -3457,6 +3503,29 @@
         ],
         "continent": "South America",
         "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.504694,
+          -49.019417
+        ]
+      },
+      "properties": {
+        "feet": 11834,
+        "meters": 3607,
+        "latitude": -49.019417,
+        "longitude": -73.504694,
+        "name": "Lautaro",
+        "countries": [
+          "Chile"
+        ],
+        "continent": "South America",
+        "marker-size": "medium",
         "marker-symbol": "triangle"
       }
     },
@@ -4402,6 +4471,29 @@
         "latitude": 2.932361,
         "longitude": -76.026806,
         "name": "Nevado del Huila",
+        "countries": [
+          "Colombia"
+        ],
+        "continent": "South America",
+        "marker-size": "large",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.389028,
+          4.715694
+        ]
+      },
+      "properties": {
+        "feet": 15617,
+        "meters": 4760,
+        "latitude": 4.715694,
+        "longitude": -75.389028,
+        "name": "Nevado del Quindío",
         "countries": [
           "Colombia"
         ],

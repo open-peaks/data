@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.336147,
+      47.639399
+    ]
+  },
+  "properties": {
+    "feet": 6224,
+    "meters": 1897,
+    "latitude": 47.639399,
+    "longitude": -123.336147,
+    "name": "Mount Steel",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

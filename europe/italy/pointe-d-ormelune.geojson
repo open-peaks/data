@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.987783,
+      45.579961
+    ]
+  },
+  "properties": {
+    "feet": 10682,
+    "meters": 3256,
+    "latitude": 45.579961,
+    "longitude": 6.987783,
+    "name": "Pointe d'Ormelune",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

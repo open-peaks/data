@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.23881,
+      44.313552
+    ]
+  },
+  "properties": {
+    "feet": 3911,
+    "meters": 1192,
+    "latitude": 44.313552,
+    "longitude": 5.23881,
+    "name": "Montagne de Linceuil",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

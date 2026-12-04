@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.056477,
+      45.991471
+    ]
+  },
+  "properties": {
+    "feet": 10971,
+    "meters": 3344,
+    "latitude": 45.991471,
+    "longitude": 7.056477,
+    "name": "Le Portalet",
+    "countries": [
+      "Switzerland"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

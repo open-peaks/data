@@ -271,6 +271,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          125.405694,
+          2.77625
+        ]
+      },
+      "properties": {
+        "feet": 5994,
+        "meters": 1827,
+        "latitude": 2.77625,
+        "longitude": 125.405694,
+        "name": "Karangetang",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           100.473472,
           -0.380417
         ]
@@ -327,6 +350,29 @@
         "latitude": 3.68253,
         "longitude": 125.44762,
         "name": "Mount Awu",
+        "countries": [
+          "Indonesia"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.955417,
+          -7.941806
+        ]
+      },
+      "properties": {
+        "feet": 7641,
+        "meters": 2329,
+        "latitude": -7.941806,
+        "longitude": 112.955417,
+        "name": "Mount Bromo",
         "countries": [
           "Indonesia"
         ],

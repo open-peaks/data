@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.504694,
+      -49.019417
+    ]
+  },
+  "properties": {
+    "feet": 11834,
+    "meters": 3607,
+    "latitude": -49.019417,
+    "longitude": -73.504694,
+    "name": "Lautaro",
+    "countries": [
+      "Chile"
+    ],
+    "continent": "South America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

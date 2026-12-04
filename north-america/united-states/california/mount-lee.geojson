@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.320769,
+      34.134736
+    ]
+  },
+  "properties": {
+    "feet": 1709,
+    "meters": 521,
+    "latitude": 34.134736,
+    "longitude": -118.320769,
+    "name": "Mount Lee",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "small",
+    "marker-symbol": "triangle"
+  }
+}

@@ -6,6 +6,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.3691,
+          43.517994
+        ]
+      },
+      "properties": {
+        "feet": 2382,
+        "meters": 726,
+        "latitude": 43.517994,
+        "longitude": -71.3691,
+        "name": "Belknap Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.116072,
+          43.331917
+        ]
+      },
+      "properties": {
+        "feet": 1358,
+        "meters": 414,
+        "latitude": 43.331917,
+        "longitude": -71.116072,
+        "name": "Blue Job Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.540667,
           44.140667
         ]
@@ -36,6 +88,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.698817,
+          44.156639
+        ]
+      },
+      "properties": {
+        "feet": 4081,
+        "meters": 1244,
+        "latitude": 44.156639,
+        "longitude": -71.698817,
+        "name": "Cannon Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.178889,
           44.266944
         ]
@@ -55,6 +133,84 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.520483,
+          44.006097
+        ]
+      },
+      "properties": {
+        "feet": 4157,
+        "meters": 1267,
+        "latitude": 44.006097,
+        "longitude": -71.520483,
+        "name": "East Peak Mount Osceola",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0941,
+          44.105761
+        ]
+      },
+      "properties": {
+        "feet": 3268,
+        "meters": 996,
+        "latitude": 44.105761,
+        "longitude": -71.0941,
+        "name": "Kearsarge North",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.736561,
+          44.123139
+        ]
+      },
+      "properties": {
+        "feet": 4357,
+        "meters": 1328,
+        "latitude": 44.123139,
+        "longitude": -71.736561,
+        "name": "Kinsman Mountain",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -330,6 +486,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.330183,
+          44.249639
+        ]
+      },
+      "properties": {
+        "feet": 5000,
+        "meters": 1524,
+        "latitude": 44.249639,
+        "longitude": -71.330183,
+        "name": "Mount Franklin",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.6114,
           44.1869
         ]
@@ -379,6 +561,58 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.375228,
+          44.20325
+        ]
+      },
+      "properties": {
+        "feet": 4052,
+        "meters": 1235,
+        "latitude": 44.20325,
+        "longitude": -71.375228,
+        "name": "Mount Jackson",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.857139,
+          43.383261
+        ]
+      },
+      "properties": {
+        "feet": 2936,
+        "meters": 895,
+        "latitude": 43.383261,
+        "longitude": -71.857139,
+        "name": "Mount Kearsarge",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",
@@ -497,6 +731,32 @@
         ],
         "countries": [
           "United States"
+        ],
+        "continent": "North America",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.830778,
+          44.024372
+        ]
+      },
+      "properties": {
+        "feet": 4803,
+        "meters": 1464,
+        "latitude": 44.024372,
+        "longitude": -71.830778,
+        "name": "Mount Moosilauke",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "New Hampshire"
         ],
         "continent": "North America",
         "marker-size": "medium",

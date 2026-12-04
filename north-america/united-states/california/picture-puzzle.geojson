@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -118.539417,
+      37.12924
+    ]
+  },
+  "properties": {
+    "feet": 13281,
+    "meters": 4048,
+    "latitude": 37.12924,
+    "longitude": -118.539417,
+    "name": "Picture Puzzle",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.088358,
+      45.470615
+    ]
+  },
+  "properties": {
+    "feet": 10564,
+    "meters": 3220,
+    "latitude": 45.470615,
+    "longitude": 7.088358,
+    "name": "Roc de Bassagne",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

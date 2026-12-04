@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.936972,
+      40.282528
+    ]
+  },
+  "properties": {
+    "feet": 7694,
+    "meters": 2345,
+    "latitude": 40.282528,
+    "longitude": -111.936972,
+    "name": "Lake Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Utah"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

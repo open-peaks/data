@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.990194,
+      46.003111
+    ]
+  },
+  "properties": {
+    "feet": 10177,
+    "meters": 3102,
+    "latitude": 46.003111,
+    "longitude": 6.990194,
+    "name": "Pointe des Grands",
+    "countries": [
+      "Switzerland",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

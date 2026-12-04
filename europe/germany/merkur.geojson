@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.280699,
+      48.764539
+    ]
+  },
+  "properties": {
+    "feet": 2195,
+    "meters": 669,
+    "latitude": 48.764539,
+    "longitude": 8.280699,
+    "name": "Merkur",
+    "countries": [
+      "Germany"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

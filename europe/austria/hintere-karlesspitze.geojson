@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.693191,
+      46.857643
+    ]
+  },
+  "properties": {
+    "feet": 10367,
+    "meters": 3160,
+    "latitude": 46.857643,
+    "longitude": 10.693191,
+    "name": "Hintere Karlesspitze",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

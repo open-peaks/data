@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      10.660887,
+      46.872028
+    ]
+  },
+  "properties": {
+    "feet": 10223,
+    "meters": 3116,
+    "latitude": 46.872028,
+    "longitude": 10.660887,
+    "name": "Östlicher Hennesiglkopf",
+    "countries": [
+      "Austria",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

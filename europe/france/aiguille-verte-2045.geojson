@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.432806,
+      45.982127
+    ]
+  },
+  "properties": {
+    "feet": 6709,
+    "meters": 2045,
+    "latitude": 45.982127,
+    "longitude": 6.432806,
+    "name": "Aiguille Verte",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

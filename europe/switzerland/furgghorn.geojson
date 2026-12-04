@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.699861,
+      45.954306
+    ]
+  },
+  "properties": {
+    "feet": 11322,
+    "meters": 3451,
+    "latitude": 45.954306,
+    "longitude": 7.699861,
+    "name": "Furgghorn",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

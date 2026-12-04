@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.446528,
+          42.597361
+        ]
+      },
+      "properties": {
+        "feet": 1066,
+        "meters": 325,
+        "latitude": 42.597361,
+        "longitude": -72.446528,
+        "name": "Farley Ledges",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.106266,
           42.641003
         ]
@@ -80,6 +106,58 @@
         ],
         "continent": "North America",
         "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.586806,
+          42.300972
+        ]
+      },
+      "properties": {
+        "feet": 935,
+        "meters": 285,
+        "latitude": 42.300972,
+        "longitude": -72.586806,
+        "name": "Mount Holyoke",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.537083,
+          42.487361
+        ]
+      },
+      "properties": {
+        "feet": 1270,
+        "meters": 387,
+        "latitude": 42.487361,
+        "longitude": -72.537083,
+        "name": "Mount Toby",
+        "countries": [
+          "United States"
+        ],
+        "states": [
+          "Massachusetts"
+        ],
+        "continent": "North America",
+        "marker-size": "small",
         "marker-symbol": "triangle"
       }
     },

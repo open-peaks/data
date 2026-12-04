@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.532861,
+      37.728639
+    ]
+  },
+  "properties": {
+    "feet": 7080,
+    "meters": 2158,
+    "latitude": 37.728639,
+    "longitude": -119.532861,
+    "name": "Liberty Cap",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

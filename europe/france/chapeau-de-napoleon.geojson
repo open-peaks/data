@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.18465,
+      45.595077
+    ]
+  },
+  "properties": {
+    "feet": 6083,
+    "meters": 1854,
+    "latitude": 45.595077,
+    "longitude": 6.18465,
+    "name": "Chapeau de Napoléon",
+    "countries": [
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

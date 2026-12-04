@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -73.975239,
+      44.103239
+    ]
+  },
+  "properties": {
+    "feet": 3944,
+    "meters": 1202,
+    "latitude": 44.103239,
+    "longitude": -73.975239,
+    "name": "Cliff Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New York"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

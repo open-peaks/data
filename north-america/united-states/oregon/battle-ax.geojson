@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.139728,
+      44.82675
+    ]
+  },
+  "properties": {
+    "feet": 5564,
+    "meters": 1696,
+    "latitude": 44.82675,
+    "longitude": -122.139728,
+    "name": "Battle Ax",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Oregon"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

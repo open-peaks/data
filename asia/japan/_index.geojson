@@ -887,6 +887,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.490139,
+          36.764861
+        ]
+      },
+      "properties": {
+        "feet": 8150,
+        "meters": 2484,
+        "latitude": 36.764861,
+        "longitude": 139.490139,
+        "name": "Mount Nantai",
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.375972,
           36.79875
         ]
@@ -1388,6 +1411,29 @@
           "Japanese Archipelago",
           "Honshu"
         ],
+        "countries": [
+          "Japan"
+        ],
+        "continent": "Asia",
+        "marker-size": "medium",
+        "marker-symbol": "triangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.612361,
+          35.909306
+        ]
+      },
+      "properties": {
+        "feet": 7933,
+        "meters": 2418,
+        "latitude": 35.909306,
+        "longitude": 138.612361,
+        "name": "Ogawayama",
         "countries": [
           "Japan"
         ],

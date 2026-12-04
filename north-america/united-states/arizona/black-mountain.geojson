@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -111.941361,
+      33.815161
+    ]
+  },
+  "properties": {
+    "feet": 3402,
+    "meters": 1037,
+    "latitude": 33.815161,
+    "longitude": -111.941361,
+    "name": "Black Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Arizona"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

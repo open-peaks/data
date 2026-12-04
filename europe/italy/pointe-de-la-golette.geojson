@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.055451,
+      45.487751
+    ]
+  },
+  "properties": {
+    "feet": 10682,
+    "meters": 3256,
+    "latitude": 45.487751,
+    "longitude": 7.055451,
+    "name": "Pointe de la Golette",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "continent": "Europe",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

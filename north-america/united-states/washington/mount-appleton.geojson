@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -123.733387,
+      47.950229
+    ]
+  },
+  "properties": {
+    "feet": 6017,
+    "meters": 1834,
+    "latitude": 47.950229,
+    "longitude": -123.733387,
+    "name": "Mount Appleton",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "Washington"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

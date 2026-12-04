@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.375228,
+      44.20325
+    ]
+  },
+  "properties": {
+    "feet": 4052,
+    "meters": 1235,
+    "latitude": 44.20325,
+    "longitude": -71.375228,
+    "name": "Mount Jackson",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "New Hampshire"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

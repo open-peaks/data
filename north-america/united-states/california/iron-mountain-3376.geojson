@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -119.1649,
+      37.611562
+    ]
+  },
+  "properties": {
+    "feet": 11076,
+    "meters": 3376,
+    "latitude": 37.611562,
+    "longitude": -119.1649,
+    "name": "Iron Mountain",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}

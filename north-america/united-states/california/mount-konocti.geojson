@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -122.765861,
+      38.974739
+    ]
+  },
+  "properties": {
+    "feet": 4304,
+    "meters": 1312,
+    "latitude": 38.974739,
+    "longitude": -122.765861,
+    "name": "Mount Konocti",
+    "countries": [
+      "United States"
+    ],
+    "states": [
+      "California"
+    ],
+    "continent": "North America",
+    "marker-size": "medium",
+    "marker-symbol": "triangle"
+  }
+}
