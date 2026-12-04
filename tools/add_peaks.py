@@ -111,7 +111,7 @@ def place(c):
     for m in heights:
         s = _accept(vc.summits(c["lat"], c["lon"], m))
         if s and vc.in_country(s[2], s[3], c.get("countries")) is not False:
-            return s[2], s[3]
+            return s[2], s[3], m
     return None
 
 
@@ -292,7 +292,7 @@ def main(argv):
         if p is None:
             report["failed the terrain or country check"] += 1
             continue
-        lat, lon = p
+        lat, lon, matched = p
         info = describe(world, c, lat, lon)
         if isinstance(info, str):
             report[info] += 1
@@ -306,12 +306,12 @@ def main(argv):
         parts = [cont, slug(countries[0])] + ([slug(state)] if state else [])
         rel = "/".join(parts + [base + ".geojson"])
         if rel in used or rel in world.existing:
-            rel = "/".join(parts + ["%s-%d.geojson" % (base, round(c["m"]))])
+            rel = "/".join(parts + ["%s-%d.geojson" % (base, round(matched))])
             if rel in used or rel in world.existing:
                 report["file name already taken"] += 1
                 continue
         used.add(rel)
-        m = int(round(c["m"]))
+        m = int(round(matched))
         props = {"feet": int(round(m * FEET)), "meters": m, "latitude": round(lat, 6), "longitude": round(lon, 6),
                  "name": name, "countries": countries}
         if state:
